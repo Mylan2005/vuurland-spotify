@@ -9112,12 +9112,6 @@
     "_v116_fifo_seq": 14255
   },
   {
-    "artist": "The Rifles",
-    "title": "Science Is Violence",
-    "source": "indie_select",
-    "_v116_fifo_seq": 14256
-  },
-  {
     "artist": "Beulah",
     "title": "Calm Go the Wild Seas",
     "source": "duyster",
@@ -145434,5 +145428,22 @@
     "title": "Get Up",
     "source": "dj_neihtul",
     "_v116_fifo_seq": 41080
+  },
+  {
+    "artist": "The Rifles",
+    "title": "Science Is Violence",
+    "source": "indie_select",
+    "_v116_fifo_seq": 14256,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "Science Is Violence Rifles"
+      ],
+      "at": 1795955109,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1795955709
   }
 ]
