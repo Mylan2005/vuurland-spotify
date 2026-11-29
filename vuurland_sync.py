@@ -21,6 +21,7 @@ from v214_processed_history import preserve_processed_playlist_history
 from v215_multi_version_guard import has_unrequested_performance_modifiers
 from v243_remix_fallback import safe_remix_original_fallback
 import v263_matcher_core as v263
+import v264_adaptive_matcher as v264
 from v258_matcher_triage import (classify_candidates as v258_classify, early_park_after_weak_results as v258_early_park, record_miss as v258_record_miss)
 from v250_cure_album_version import owner_approved_album_version
 from v252_unavailable_radio_x import skip_unavailable_radio_x_recording
@@ -2722,9 +2723,10 @@ def v82_match_diagnosis(items, artist, title):
 def find_spotify_track(
     artist,
     title,
-    search_variant=0
+    search_variant=0, matcher_state=None
 ):
     global LAST_SPOTIFY_MATCH_ISRC, LAST_SPOTIFY_MATCH_METADATA, LAST_SPOTIFY_TRIAGE
+    matcher_state = matcher_state if isinstance(matcher_state, dict) else {}
     LAST_SPOTIFY_MATCH_ISRC = None
     LAST_SPOTIFY_MATCH_METADATA = None
     LAST_SPOTIFY_TRIAGE = ("uncertain", [])
@@ -3799,6 +3801,10 @@ def find_spotify_track(
     if not catalog_id and v263_family:
         query = v263.version_query(spotify_search_artist, v263_core, v263_label, search_variant) or query
 
+    if not catalog_id and search_variant >= 1 and not v263_family:
+        hint = v264.artist_hint(load_cache(), primary_search_artist)
+        query = v264.adaptive_query(matcher_state, hint or spotify_search_artist, title, query, search_variant)
+    matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
         print(f"📀 {catalog_reason} cataloguscontrole: {artist} — {title} (geen Search nodig; volledige validatie)")
         catalog_track = spotify_request(
@@ -3827,6 +3833,9 @@ def find_spotify_track(
         "items",
         []
     )
+
+    v264.remember_candidates(matcher_state, items, artist, title, query)
+    matcher_state["reason"] = v263.diagnostic(items, artist, title)
 
     # ---------------------------------------------------------
     # ALGEMENE STRUCTURELE SEARCH-RESCUE
@@ -5835,7 +5844,7 @@ def find_spotify_track(
             or (primary_artist_exact and missing_feature_count == 0
                 and not solo_collab_fallback and not guest_only_catalog_match
                 and wanted_version == spotify_version
-                and v263.equivalent_title(wanted_title_base_for_match, spotify_title_base))
+                and v264.title_equal(wanted_title_base_for_match, spotify_title_base))
             or v239_title_equivalent(
                 wanted_title_for_match, item.get("name", ""),
                 primary_artist_exact=primary_artist_exact,
@@ -6376,6 +6385,8 @@ def find_spotify_track(
                 print("🧭 V263: meerdere gelijkwaardige kandidaten; geen willekeurige keuze.")
                 return None
 
+        matcher_state["reason"] = candidates[0][9]
+        matcher_state["selected"] = next((x for x in items if x.get("uri") == candidates[0][5]), None)
         LAST_SPOTIFY_MATCH_METADATA = (candidates[0][8], candidates[0][7])
         LAST_SPOTIFY_MATCH_ISRC = candidates[0][6]
         print(
@@ -9712,10 +9723,12 @@ def sync():
 
             try:
 
+                matcher_state = item.setdefault("_v264_matcher", {})
                 uri = find_spotify_track(
                     artist,
                     title,
                     search_variant=int(item.get("_v34_search_variant", 0) or 0),
+                    matcher_state=matcher_state,
                 )
 
             except RuntimeError as error:
@@ -9735,6 +9748,14 @@ def sync():
                 raise
 
             searches_used += 1
+            v264.metrics(cache, item.get("source", "duyster"),
+                         int(item.get("_v34_search_variant", 0) or 0),
+                         uri is not None, matcher_state.get("reason", "no_safe_match"),
+                         matcher_state.get("request_kind", "unknown"))
+            if uri is not None:
+                v264.learn_id(cache, artist, title, matcher_state.pop("selected", None))
+                item.pop("_v264_matcher", None)
+                print("📊 V264 matcher metrics:", json.dumps(v264.report(cache), ensure_ascii=False))
 
             if uri is not None:
 
