@@ -10,7 +10,15 @@ tree = ast.parse(source)
 funcs = {n.name: n for n in tree.body if isinstance(n, ast.FunctionDef)}
 assert 'find_spotify_track' in funcs and 'sync' in funcs
 matcher = ast.get_source_segment(source, funcs['find_spotify_track'])
-assert 'if wanted_named_variant and spotify_named_variant != wanted_named_variant:' in matcher
+# Explicit version mismatch is still rejected unless the narrowly validated
+# ordinary-recording fallback was granted by V263.
+assert 'if wanted_named_variant and spotify_named_variant != wanted_named_variant and not v263_fallback:' in matcher
+from v263_matcher_core import fallback_allowed
+assert not fallback_allowed("mix", "remix", 2, True, True, "Song", "Song")
+assert not fallback_allowed("mix", None, 2, False, True, "Song", "Song")
+assert not fallback_allowed("mix", None, 2, True, False, "Song", "Song")
+assert not fallback_allowed("mix", None, 0, True, True, "Song", "Song")
+assert fallback_allowed("mix", None, 1, True, True, "Song", "Song")
 assert 'if version_tier and (not same_core_title or primary_artist_score < 0.98):' in matcher
 assert 'if not primary_artist_exact or spotify_base_compact != wanted_base_compact:' in matcher
 assert 'if wanted_family != "ordinary":' in matcher
