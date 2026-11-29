@@ -9542,12 +9542,6 @@
     "_v116_fifo_seq": 14430
   },
   {
-    "artist": "The Armoury Show",
-    "title": "We Can Be Brave Again (Extended Version)",
-    "source": "indie_select",
-    "_v116_fifo_seq": 14431
-  },
-  {
     "artist": "Mark Eitzel",
     "title": "To the Sea",
     "source": "duyster",
@@ -145727,12 +145721,6 @@
     "_v116_fifo_seq": 41357
   },
   {
-    "artist": "Moderat",
-    "title": "Intruder",
-    "source": "indie_select",
-    "_v116_fifo_seq": 41358
-  },
-  {
     "artist": "My Guitar Is Trying to Kill Me",
     "title": "Holy Day, Holy God, This Night is Falling Apart",
     "source": "ignoreradio_shoegaze",
@@ -146842,5 +146830,22 @@
     "title": "Good Fellas",
     "source": "dj_neihtul",
     "_v116_fifo_seq": 41493
+  },
+  {
+    "artist": "The Armoury Show",
+    "title": "We Can Be Brave Again (Extended Version)",
+    "source": "indie_select",
+    "_v116_fifo_seq": 14431,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "Armoury Show We Can Be Brave Again (Extended Version)"
+      ],
+      "at": 1795990494,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1795991094
   }
 ]
