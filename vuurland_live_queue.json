@@ -9202,12 +9202,6 @@
     "_v116_fifo_seq": 14288
   },
   {
-    "artist": "laut fm",
-    "title": "laut.fm - pssst",
-    "source": "indie_select",
-    "_v116_fifo_seq": 14290
-  },
-  {
     "artist": "Kelly Moran",
     "title": "Vesela",
     "source": "duyster",
@@ -145769,5 +145763,40 @@
     "title": "Right In The Dark",
     "source": "dj_neihtul",
     "_v116_fifo_seq": 41186
+  },
+  {
+    "artist": "Soft Science",
+    "title": "Thread",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 41187
+  },
+  {
+    "artist": "Hammock",
+    "title": "Still Point",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 41188
+  },
+  {
+    "artist": "Jetlag, Esther",
+    "title": "Walk With Me",
+    "source": "gri_balkon",
+    "_v116_fifo_seq": 41189
+  },
+  {
+    "artist": "laut fm",
+    "title": "laut.fm - pssst",
+    "source": "indie_select",
+    "_v116_fifo_seq": 14290,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "laut fm laut.fm pssst"
+      ],
+      "at": 1795964172,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1795964772
   }
 ]
