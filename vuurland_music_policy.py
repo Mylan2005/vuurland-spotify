@@ -12,6 +12,7 @@ from dark_edge_filter import dark_edge_reject_reason
 # v218: de historische bronoeverstijgende blokkades los van Dark Edge bewaren.
 # Dark Edge mag onbekende artiesten toelaten zonder andere bronnen te wijzigen.
 GLOBAL_LEGACY_BLOCKED_ARTISTS = frozenset({
+    # Persoonlijke voorkeur: Amenra blijft expliciet gewenst; niet toevoegen aan de metalblokkades.
     # Persoonlijke uitsluiting.
     "dua lipa",
     # Expliciete gebruikerfeedback: Sam Smith past niet in Vuurland via Dark Edge.
