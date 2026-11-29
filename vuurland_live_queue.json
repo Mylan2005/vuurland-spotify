@@ -10082,12 +10082,6 @@
     "_v116_fifo_seq": 14540
   },
   {
-    "artist": "Two Harbors",
-    "title": "Here Comes A Regular",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 14544
-  },
-  {
     "artist": "Songs: Ohia",
     "title": "Coxcomb Red",
     "source": "duyster",
@@ -144827,12 +144821,6 @@
     "_v34_retry_at": 1795958322
   },
   {
-    "artist": "hazy waters",
-    "title": "are you there",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 41117
-  },
-  {
     "artist": "The Smashing Pumpkins",
     "title": "Behold! The Night Mare",
     "source": "ignoreradio_shoegaze",
@@ -146173,5 +146161,28 @@
     "title": "Pipeline",
     "source": "indie_x_fm",
     "_v116_fifo_seq": 41323
+  },
+  {
+    "artist": "Everclear",
+    "title": "I Will Buy You a New Life",
+    "source": "wbru",
+    "_v116_fifo_seq": 41324
+  },
+  {
+    "artist": "Two Harbors",
+    "title": "Here Comes A Regular",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 14544,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "Two Harbors Here Comes A Regular"
+      ],
+      "at": 1795975322,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1795975922
   }
 ]
