@@ -7636,12 +7636,6 @@
     "_v116_fifo_seq": 13809
   },
   {
-    "artist": "Bang Bang Machine",
-    "title": "Geek Love (Original 12 Version)",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 13813
-  },
-  {
     "artist": "Bob Tilton",
     "title": "Beach Combing",
     "source": "duyster",
@@ -145069,5 +145063,22 @@
     "title": "Boys",
     "source": "dark_edge",
     "_v116_fifo_seq": 40946
+  },
+  {
+    "artist": "Bang Bang Machine",
+    "title": "Geek Love (Original 12 Version)",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 13813,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "Geek Love (Original 12 Version) Bang Bang"
+      ],
+      "at": 1795942382,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1795942982
   }
 ]
