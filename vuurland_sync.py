@@ -3794,8 +3794,9 @@ def find_spotify_track(
         name = str(spotify_search_artist).replace('"', ' ').strip()
         query = f'artist:"{name}" track:"{core}"' if search_variant == 1 else f'{name} "{core}"'
 
-    if search_variant >= 1 and catalog_id:
-        # A rejected locator must not consume every independent retry.
+    if search_variant >= 1 and catalog_id and matcher_state.get("request_kind") == "locator":
+        # Only skip a locator actually tried and rejected for this queue item.
+        # Preserve verified catalog lookups on standalone calls and old queues.
         catalog_id = None
         catalog_reason = None
     if not catalog_id and v263_family:
