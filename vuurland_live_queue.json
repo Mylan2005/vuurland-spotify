@@ -107215,12 +107215,6 @@
     "_v116_fifo_seq": 34761
   },
   {
-    "artist": "THAO & Tune-Yards",
-    "title": "Sick of the Times (feat. The Linda Lindas)",
-    "source": "indie_x_fm",
-    "_v116_fifo_seq": 34762
-  },
-  {
     "artist": "GIFT",
     "title": "Every Step",
     "source": "indie_x_fm",
@@ -145092,5 +145086,22 @@
     "title": "Luminous L.A.",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 40955
+  },
+  {
+    "artist": "THAO & Tune-Yards",
+    "title": "Sick of the Times (feat. The Linda Lindas)",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 34762,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "\"Tune-Yards\" Sick of the Times"
+      ],
+      "at": 1795943475,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1795944075
   }
 ]
