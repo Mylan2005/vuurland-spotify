@@ -15544,12 +15544,6 @@
     "_v34_retry_at": 1794578953
   },
   {
-    "artist": "Eagles",
-    "title": "Hotel California (live acoustic)",
-    "source": "mellow_mix",
-    "_v116_fifo_seq": 15729
-  },
-  {
     "artist": "CAROLINE POLACHEK",
     "title": "Door",
     "source": "dark_edge",
@@ -143503,12 +143497,6 @@
     "_v116_fifo_seq": 41003
   },
   {
-    "artist": "Peter Gabriel",
-    "title": "Love Can Heal",
-    "source": "mellow_mix",
-    "_v116_fifo_seq": 41004
-  },
-  {
     "artist": "ARCTIC MONKEYS",
     "title": "Tranquility Base Hotel Casino",
     "source": "dark_edge",
@@ -146592,5 +146580,75 @@
     "title": "Heartbeats",
     "source": "dreampop_radio",
     "_v116_fifo_seq": 41453
+  },
+  {
+    "artist": "Lite Door",
+    "title": "Plataform",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 41454
+  },
+  {
+    "artist": "Caution",
+    "title": "Swerve",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 41455
+  },
+  {
+    "artist": "Eagles",
+    "title": "Hotel California (live acoustic)",
+    "source": "mellow_mix",
+    "_v116_fifo_seq": 15729,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [
+        {
+          "title": "Hotel California - Live On MTV, 1994",
+          "artists": [
+            "Eagles"
+          ],
+          "id": "2GpBrAoCwt48fxjgjlzMd4",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Hotel California - Live From The Forum, Inglewood, CA, 9/12, 14, 15/2018",
+          "artists": [
+            "Eagles"
+          ],
+          "id": "3Tu7tYAgL3ypN4J5OJqyX9",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Hotel California - 2013 Remaster",
+          "artists": [
+            "Eagles"
+          ],
+          "id": "40riOy7x9W7GXjyGp4pjAv",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Hotel California - Live at The Forum, Los Angeles, CA, 10/20-22/1976",
+          "artists": [
+            "Eagles"
+          ],
+          "id": "0cNwyA4Qiyr29I90ezhr0X",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Hotel California (live acoustic) Eagles"
+      ],
+      "at": 1795987764,
+      "reason": "artiest_gevonden_titel_wijkt_af"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1795988364
   }
 ]
