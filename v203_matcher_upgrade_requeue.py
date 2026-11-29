@@ -5,6 +5,7 @@ rule must be added explicitly to this registry together with regression tests.
 No network calls, no cache-wide resets, no fabricated source or song.
 """
 import time
+from v263_matcher_core import retry_relevant
 
 
 from v194_matcher_metadata import canonical_artist, canonical_title
@@ -59,6 +60,7 @@ MATCHER_RETRY_RULES = (
     "v239_reported_source_retry",
     "v242_reported_source_retry",
     "v241_final_plural_title",
+    "v263_general_metadata_version",
 )
 _RULE_HISTORY = "__v203_matcher_upgrade_retried_rules"
 _LAST_RELEASE = "__v203_matcher_upgrade_last_release"
@@ -149,6 +151,8 @@ def applicable_rules(artist, title):
         hits.append("v239_reported_source_retry")
     if reported_v242_track(artist, title):
         hits.append("v242_reported_source_retry")
+    if retry_relevant(artist, title):
+        hits.append("v263_general_metadata_version")
     return tuple(rule for rule in MATCHER_RETRY_RULES if rule in hits)
 
 
