@@ -145458,23 +145458,6 @@
     "_v34_retry_at": 1795960623
   },
   {
-    "artist": "Eternal Summers",
-    "title": "Not For This One",
-    "source": "dreampop_radio",
-    "_v116_fifo_seq": 41024,
-    "_v264_matcher": {
-      "request_kind": "search",
-      "hints": [],
-      "queries": [
-        "Eternal Summers Not For This One"
-      ],
-      "at": 1795957163,
-      "reason": "hoofdartiest_of_zoekranking"
-    },
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795957763
-  },
-  {
     "artist": "Lubec",
     "title": "Breakup Haircut",
     "source": "ignoreradio_shoegaze",
@@ -145633,5 +145616,29 @@
     "title": "All We Ever Knew",
     "source": "dark_edge",
     "_v116_fifo_seq": 41133
+  },
+  {
+    "artist": "Sidewave",
+    "title": "Tempest Mirage",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 41134
+  },
+  {
+    "artist": "Eternal Summers",
+    "title": "Not For This One",
+    "source": "dreampop_radio",
+    "_v116_fifo_seq": 41024,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "Eternal Summers Not For This One",
+        "artist:\"Eternal Summers\" track:\"Not For This One\""
+      ],
+      "at": 1795959525,
+      "reason": "geen_resultaten"
+    },
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1795960125
   }
 ]
