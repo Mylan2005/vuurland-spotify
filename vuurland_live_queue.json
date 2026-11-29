@@ -56645,14 +56645,6 @@
     "_v116_fifo_seq": 25646
   },
   {
-    "artist": "Re. You, AIKON",
-    "title": "Rain (Day Vision)",
-    "source": "gri_balkon",
-    "_v116_fifo_seq": 19825,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795006511
-  },
-  {
     "artist": "Lubec",
     "title": "Comfort Zone",
     "source": "ignoreradio_shoegaze",
@@ -145893,5 +145885,22 @@
     "title": "Away",
     "source": "radio_britannia",
     "_v116_fifo_seq": 41222
+  },
+  {
+    "artist": "Re. You, AIKON",
+    "title": "Rain (Day Vision)",
+    "source": "gri_balkon",
+    "_v116_fifo_seq": 19825,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1795967925,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "Re. You, AIKON Rain (Day Vision)"
+      ],
+      "at": 1795967325,
+      "reason": "hoofdartiest_of_zoekranking"
+    }
   }
 ]
