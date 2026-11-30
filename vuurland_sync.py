@@ -4866,7 +4866,9 @@ def find_spotify_track(
 
     wanted_title = normalize(title)
     wanted_title_base = title_base(title)
-    wanted_version = "remix" if featured_bare_remix else requested_version(title)
+    wanted_version = requested_version(title)
+    if featured_bare_remix:
+        wanted_version = "remix"
 
     wanted_artists = artist_parts(artist)
 
