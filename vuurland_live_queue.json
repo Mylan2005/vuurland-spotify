@@ -10712,12 +10712,6 @@
     "_v116_fifo_seq": 14857
   },
   {
-    "artist": "The Most Serene Republic",
-    "title": "Heavens To Purgatory 1",
-    "source": "indie_select",
-    "_v116_fifo_seq": 14859
-  },
-  {
     "artist": "Lou Barlow",
     "title": "Puzzle",
     "source": "duyster",
@@ -150531,5 +150525,22 @@
     "title": "Baby Blues",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 42442
+  },
+  {
+    "artist": "The Most Serene Republic",
+    "title": "Heavens To Purgatory 1",
+    "source": "indie_select",
+    "_v116_fifo_seq": 14859,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "Heavens To Purgatory 1 Most Serene"
+      ],
+      "at": 1796076251,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796079851
   }
 ]
