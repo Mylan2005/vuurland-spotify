@@ -149851,12 +149851,6 @@
     "_v116_fifo_seq": 42327
   },
   {
-    "artist": "Sfire 3",
-    "title": "Sfire 3 (John Talabot's Warehouse Dub)",
-    "source": "gri_balkon",
-    "_v116_fifo_seq": 42329
-  },
-  {
     "artist": "GRAZER",
     "title": "One Another",
     "source": "dark_edge",
@@ -150401,5 +150395,40 @@
     "title": "Uncle Joe",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 42395
+  },
+  {
+    "artist": "group therapy",
+    "title": "Anchor",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 42396
+  },
+  {
+    "artist": "Sfire 3",
+    "title": "Sfire 3 (John Talabot's Warehouse Dub)",
+    "source": "gri_balkon",
+    "_v116_fifo_seq": 42329,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [
+        {
+          "title": "Sfire 3 - John Talabot's Warehouse Dub",
+          "artists": [
+            "Sfire",
+            "John Talabot"
+          ],
+          "id": "5W6vMfHoXQNFa7y8mJywdC",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Sfire 3 Sfire"
+      ],
+      "at": 1796072163,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796075763
   }
 ]
