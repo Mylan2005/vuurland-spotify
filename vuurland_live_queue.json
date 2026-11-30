@@ -50595,12 +50595,6 @@
     "_v116_fifo_seq": 24590
   },
   {
-    "artist": "Kraftwerk 4",
-    "title": "Trans Europa Express",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 24593
-  },
-  {
     "artist": "BEACH FOSSILS",
     "title": "Agony",
     "source": "dark_edge",
@@ -150288,12 +150282,6 @@
     "_v116_fifo_seq": 42433
   },
   {
-    "artist": "Chromatics",
-    "title": "Cherry",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 42434
-  },
-  {
     "artist": "Dummy",
     "title": "Pepsi Vacuum",
     "source": "dkfm_shoegaze",
@@ -150768,5 +150756,28 @@
     "title": "These Are the Days",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 42484
+  },
+  {
+    "artist": "Biffy Clyro",
+    "title": "The Captain",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 42485
+  },
+  {
+    "artist": "Kraftwerk 4",
+    "title": "Trans Europa Express",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 24593,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "Trans Europa Express Kraftwerk"
+      ],
+      "at": 1796079850,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796083450
   }
 ]
