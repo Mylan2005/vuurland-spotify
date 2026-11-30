@@ -44225,12 +44225,6 @@
     "_v116_fifo_seq": 23215
   },
   {
-    "artist": "Rubur",
-    "title": "(Acheron River)",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 23217
-  },
-  {
     "artist": "American Football",
     "title": "Bad Moons",
     "source": "duyster",
@@ -149941,13 +149935,6 @@
     "_v34_retry_at": 1796070541
   },
   {
-    "artist": "Rocketship",
-    "title": "I Just Can't Get Enough of You",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 20407,
-    "_v34_retry_at": 1796070705
-  },
-  {
     "artist": "BOOTER",
     "title": "Know Completely",
     "source": "dark_edge",
@@ -150430,5 +150417,29 @@
     },
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796075763
+  },
+  {
+    "artist": "Rocketship",
+    "title": "I Just Can't Get Enough of You",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 20407,
+    "_v34_retry_at": 1796075926
+  },
+  {
+    "artist": "Rubur",
+    "title": "(Acheron River)",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 23217,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "(Acheron River) Rubur"
+      ],
+      "at": 1796072328,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796075928
   }
 ]
