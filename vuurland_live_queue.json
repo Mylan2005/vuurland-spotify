@@ -54243,14 +54243,6 @@
     "_v116_fifo_seq": 25513
   },
   {
-    "artist": "Jacob Collier feat. Mahalia, Ty Dolla $ign",
-    "title": "All I Need",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 19080,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794999493
-  },
-  {
     "artist": "Plenamente",
     "title": "Rosario",
     "source": "ignoreradio_shoegaze",
@@ -150687,5 +150679,70 @@
     "title": "Mesmerized",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 42479
+  },
+  {
+    "artist": "Jacob Collier feat. Mahalia, Ty Dolla $ign",
+    "title": "All I Need",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 19080,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796101119,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [
+        {
+          "title": "All I Need (with Mahalia & Ty Dolla $ign)",
+          "artists": [
+            "Jacob Collier",
+            "Mahalia",
+            "Ty Dolla $ign"
+          ],
+          "id": "164VgxTozx99XCinCB9ITR",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "All I Need (with Mahalia & Ty Dolla $ign)",
+          "artists": [
+            "Jacob Collier",
+            "Mahalia",
+            "Ty Dolla $ign"
+          ],
+          "id": "68j5DYmCikBzcp60Sv6xWO",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "All I Need",
+          "artists": [
+            "Jacob Collier",
+            "Mahalia",
+            "Ty Dolla $ign"
+          ],
+          "id": "41hbMR5kgq8b7DoZARDXMM",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "All I Need - Radio Edit",
+          "artists": [
+            "The Mackenzie",
+            "Jessy"
+          ],
+          "id": "02wG2ujQkvqD2tY3rWw0sx",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Jacob Collier All I Need"
+      ],
+      "at": 1796079519,
+      "reason": "kerntitel_gevonden_credits_versie_of_guard"
+    }
   }
 ]
