@@ -37889,14 +37889,6 @@
     "_v116_fifo_seq": 21446
   },
   {
-    "artist": "Easy Life",
-    "title": "Ocean View",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 18385,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794821981
-  },
-  {
     "artist": "LIAM GALLAGHER",
     "title": "Greedy Soul",
     "source": "dark_edge",
@@ -147769,5 +147761,83 @@
     "title": "Yellow Flowers",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 41874
+  },
+  {
+    "artist": "Easy Life",
+    "title": "Ocean View",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 18385,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796052452,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [
+        {
+          "title": "ocean view",
+          "artists": [
+            "hard life"
+          ],
+          "id": "4MfLjVBgqn4e8fBKWJk6sU",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "ocean view",
+          "artists": [
+            "hard life"
+          ],
+          "id": "51PlVPvImH4zvzhUrTBcCQ",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "ocean view",
+          "artists": [
+            "hard life"
+          ],
+          "id": "5MWnUeJdFozmy39FWx5ej3",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "ocean view",
+          "artists": [
+            "hard life"
+          ],
+          "id": "0BOf0z4PtVwLO83jSnjzXM",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "ocean view",
+          "artists": [
+            "hard life"
+          ],
+          "id": "5vSVszwckgMS11KGo6JDQH",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "ocean view",
+          "artists": [
+            "hard life"
+          ],
+          "id": "6MGUSv51zmXboQqsyqbTPD",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "track:\"Ocean View\" Easy Life"
+      ],
+      "at": 1796030852,
+      "reason": "hoofdartiest_of_zoekranking"
+    }
   }
 ]
