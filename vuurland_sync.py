@@ -3254,7 +3254,20 @@ def find_spotify_track(
 
         return raw, None
 
+    # Explicit feature followed by a descriptive alternate title. Keep
+    # recording/version markers untouched and require every guest below.
+    trailing_feature_alias = re.fullmatch(
+        r"(.+?)\s+(?:feat\.?|ft\.?|featuring|w/)\s+([^()\[\]]+?)\s*\(([^()\[\]]+)\)\s*",
+        str(title or "").strip(), flags=re.I,
+    )
+    if trailing_feature_alias:
+        core, guests, alias = (x.strip() for x in trailing_feature_alias.groups())
+        if (len(core.split()) < 2 or not guests or len(alias.split()) < 2
+                or re.search(r"\b(?:live|acoustic|remix|mix|demo|edit|version|instrumental|session|take|remaster\w*|radio|extended|dub|cover|karaoke|rework|bootleg|feat\w*|ft)\b", alias, re.I)):
+            trailing_feature_alias = None
     search_title, title_feature_artist = split_title_feature(title)
+    if trailing_feature_alias:
+        search_title, title_feature_artist = core, guests
 
     # v211: catalogus gebruikt een andere VOLLEDIGE titel voor exact één
     # bewezen Mint Julep-single. Uitsluitend zoekhint: originele titel
@@ -5523,6 +5536,16 @@ def find_spotify_track(
                 and len(wanted_artists) == 1
                 and len(spotify_artists) > 1):
             continue
+
+        if trailing_feature_alias:
+            # No solo/guest-only or fuzzy title rescue for this metadata form.
+            if (not primary_artist_exact or missing_feature_count
+                    or guest_only_catalog_match or solo_collab_fallback
+                    or not all(alias_key(wanted) in {alias_key(actual) for actual in spotify_artists}
+                               for wanted in wanted_artists)
+                    or title_compact(item.get("name", "")) not in
+                       {title_compact(core), title_compact(core + " (" + alias + ")")}):
+                continue
 
         spotify_title = normalize(
             item.get("name", "")
