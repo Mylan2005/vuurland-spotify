@@ -36437,14 +36437,6 @@
     "_v116_fifo_seq": 20961
   },
   {
-    "artist": "Terrace Martin, Robert Glasper, 9th Wonder & Kamasi Washington feat. Phoelix",
-    "title": "Freeze Tag",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 18304,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794802569
-  },
-  {
     "artist": "Sparklehorse",
     "title": "Everybody's Gone to Sleep",
     "source": "duyster",
@@ -147453,5 +147445,22 @@
     "title": "Bury Me",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 41739
+  },
+  {
+    "artist": "Terrace Martin, Robert Glasper, 9th Wonder & Kamasi Washington feat. Phoelix",
+    "title": "Freeze Tag",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 18304,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796017851,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "track:\"Freeze Tag\" Terrace Martin, Robert Glasper, 9th Wonder & Kamasi Washington"
+      ],
+      "at": 1796017251,
+      "reason": "hoofdartiest_of_zoekranking"
+    }
   }
 ]
