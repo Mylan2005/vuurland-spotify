@@ -3180,7 +3180,8 @@ def find_spotify_track(
             f"({remaining} seconden resterend)"
         )
 
-    import re
+    # Use module-level re throughout find_spotify_track; a local import
+    # would shadow it before this point and crash early metadata validation.
     import unicodedata
     from difflib import SequenceMatcher
 
