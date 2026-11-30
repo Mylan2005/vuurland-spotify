@@ -147212,12 +147212,6 @@
     "_v116_fifo_seq": 41643
   },
   {
-    "artist": "Hope is a dangerous thing for a woman like me to have",
-    "title": "LANA DEL REY",
-    "source": "vuurland",
-    "_v116_fifo_seq": 41644
-  },
-  {
     "artist": "ROOSEVELT",
     "title": "Losing Touch",
     "source": "dark_edge",
@@ -147300,5 +147294,22 @@
     "title": "Somethinggreater",
     "source": "dark_edge",
     "_v116_fifo_seq": 41651
+  },
+  {
+    "artist": "Hope is a dangerous thing for a woman like me to have",
+    "title": "LANA DEL REY",
+    "source": "vuurland",
+    "_v116_fifo_seq": 41644,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "LANA DEL REY Hope is"
+      ],
+      "at": 1796006522,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796007122
   }
 ]
