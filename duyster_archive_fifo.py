@@ -57,6 +57,11 @@ def _load_candidates(data_dir, key_func):
         (os.path.join(data_dir, "duyster_aflevering_833.csv"), ("artist", "title")),
         (os.path.join(data_dir, "duyster_archief_uniek.csv"), ("artist", "title")),
     )
+    # User-supplied Instagram playlist; optional for older checkouts/tests.
+    # The website cursor and its play counts stay independent of this source.
+    manual = os.path.join(data_dir, "duyster_handmatig_2026-11-23.csv")
+    if os.path.isfile(manual):
+        paths += ((manual, ("artist", "title")),)
     entries, used = [], set()
     for path, required in paths:
         with open(path, "r", encoding="utf-8-sig", newline="") as handle:
