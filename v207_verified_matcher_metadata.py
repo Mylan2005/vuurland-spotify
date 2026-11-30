@@ -15,6 +15,7 @@ import re
 # qualifier is not part of the Spotify primary artist's name. The same exact
 # title is still mandatory in the general matcher.
 _EXACT_ARTIST_EQUIVALENTS = {
+    "tora": "Tora-i",
     "fink (uk)": "Fink",
     "the giraffe told me in my dream": "我夢見長頸鹿對我說",
 }
@@ -23,6 +24,8 @@ _EXACT_ARTIST_EQUIVALENTS = {
 def verified_artist_search_name(artist, title):
     """Only an exact complete source credit has an alternative search form."""
     raw = str(artist or "").strip()
+    if raw.casefold() == "tora" and str(title or "").strip().casefold() == "call your name":
+        return "Tora-i"
     if raw.casefold() == "fink (uk)" and str(title or "").strip().casefold() == "looking too closely":
         return "Fink"
     if (raw.casefold() == "the giraffe told me in my dream"
@@ -42,7 +45,8 @@ def verified_artist_identity(source_artist, spotify_primary, source_title, spoti
         return False
     # Only report-verified original track contexts, not every future recording
     # of the same artist with a short or ambiguous title.
-    return (raw == "fink (uk)" and requested == "looking too closely"
+    return (raw == "tora" and requested == "call your name"
+            and catalog_title == "call your name") or (raw == "fink (uk)" and requested == "looking too closely"
             and catalog_title == "looking too closely") or (
         raw == "the giraffe told me in my dream" and requested == "before"
         and catalog_title == "before"
