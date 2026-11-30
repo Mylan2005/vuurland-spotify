@@ -74087,12 +74087,6 @@
     "_v116_fifo_seq": 29433
   },
   {
-    "artist": "Tears Runs Rings",
-    "title": "Happiness 3",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 29434
-  },
-  {
     "artist": "Da Emperor",
     "title": "Work That Shit /Digital Punk Remix",
     "source": "dj_neihtul",
@@ -146511,12 +146505,6 @@
     "_v34_retry_at": 1796001465
   },
   {
-    "artist": "Xymox",
-    "title": "Imagination",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 41603
-  },
-  {
     "artist": "SHE PAST AWAY",
     "title": "Sanri",
     "source": "dark_edge",
@@ -147087,20 +147075,6 @@
     "_v116_fifo_seq": 41681
   },
   {
-    "artist": "Depeche Mode",
-    "title": "The Sun and the Rainfall",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 9728,
-    "_v34_retry_at": 1796012865
-  },
-  {
-    "artist": "Bluhm",
-    "title": "I Don't Care, I Want You Now",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 11596,
-    "_v34_retry_at": 1796012867
-  },
-  {
     "artist": "DEPECHE MODE",
     "title": "Surrender",
     "source": "dark_edge",
@@ -147330,5 +147304,36 @@
     "title": "Skinny",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 41713
+  },
+  {
+    "artist": "Depeche Mode",
+    "title": "The Sun and the Rainfall",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 9728,
+    "_v34_retry_at": 1796017767
+  },
+  {
+    "artist": "Bluhm",
+    "title": "I Don't Care, I Want You Now",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 11596,
+    "_v34_retry_at": 1796017769
+  },
+  {
+    "artist": "Tears Runs Rings",
+    "title": "Happiness 3",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 29434,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "artist:\"Tears Runs Rings\" track:\"Happiness 3\""
+      ],
+      "at": 1796014171,
+      "reason": "geen_resultaten"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796014771
   }
 ]
