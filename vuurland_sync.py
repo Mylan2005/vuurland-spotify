@@ -2779,6 +2779,11 @@ def find_spotify_track(
 
     artist, title = v262_metadata(artist, title)
     artist, title = v263.metadata(artist, title)
+    # Explicit guest plus bare Remix suffix is a recording request.
+    featured_bare_remix = bool(
+        re.search(r"\s+(?:feat\.?|ft\.?|featuring|w/)\s+\S", artist, re.I)
+        and re.fullmatch(r".+\s+remix", title, re.I)
+    )
     v263_core, v263_family, v263_label = v263.version_parts(title)
 
     # v250: owner explicitly requested the ordinary studio recording for
@@ -3818,6 +3823,16 @@ def find_spotify_track(
     if not catalog_id and search_variant >= 1 and not v263_family:
         hint = v264.artist_hint(load_cache(), primary_search_artist)
         query = v264.adaptive_query(matcher_state, hint or spotify_search_artist, title, query, search_variant)
+    if not catalog_id and featured_bare_remix:
+        query = f'{artist} {title}'
+    elif (not catalog_id and search_variant == 2 and not v263_family
+          and not v261_requested and not title_feature_artist
+          and not re.search(r"\b(?:live|remix|mix|edit|demo|acoustic|instrumental|version|session|remaster\w*)\b", title, re.I)):
+        # Last scheduled search: substantial title prefix may recover a typo.
+        # The complete title is still independently validated below.
+        prefix_words = search_title.split()
+        if len(prefix_words) >= 4 and len("".join(prefix_words[:-1])) >= 10:
+            query = f'{spotify_search_artist} {" ".join(prefix_words[:-1])}'
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
         print(f"📀 {catalog_reason} cataloguscontrole: {artist} — {title} (geen Search nodig; volledige validatie)")
@@ -4850,7 +4865,7 @@ def find_spotify_track(
 
     wanted_title = normalize(title)
     wanted_title_base = title_base(title)
-    wanted_version = requested_version(title)
+    wanted_version = "remix" if featured_bare_remix else requested_version(title)
 
     wanted_artists = artist_parts(artist)
 
@@ -5559,6 +5574,20 @@ def find_spotify_track(
         )
 
         spotify_version = spotify_candidate_version(item)
+        if featured_bare_remix:
+            # Recognize bare REMIX before an official trailing guest credit.
+            candidate_remix = re.sub(
+                r"\s*\((?:feat\.?|ft\.?|featuring)\s+[^()]+\)\s*$",
+                "", str(item.get("name", "")), flags=re.I,
+            ).strip()
+            if re.fullmatch(r".+\s+remix", candidate_remix, re.I):
+                spotify_version = "remix"
+            if (spotify_version != "remix" or not primary_artist_exact
+                    or missing_feature_count or guest_only_catalog_match or solo_collab_fallback
+                    or not all(alias_key(w) in {alias_key(a) for a in spotify_artists}
+                               for w in wanted_artists)
+                    or title_compact(title_base(title)) != title_compact(spotify_title_base)):
+                continue
 
         # v215: een expliciet gevraagde uitvoering kan meerdere kenmerken
         # tegelijk dragen (bv. 'Live Acoustic'). Andere extra kenmerken
@@ -6075,6 +6104,23 @@ def find_spotify_track(
                 if (len(_different) == 1
                         and len(_different[0][0]) == len(_different[0][1])
                         and sum(a != b for a, b in zip(*_different[0])) == 1):
+                    structural_title_match = True
+                    title_score = 0.997
+                    title_confidence = 4
+
+        # Adjacent letter transposition in a long title, with exact credits,
+        # same recording family and all remaining characters equal.
+        if (title_confidence == 1 and primary_artist_exact
+                and not missing_feature_count and not guest_only_catalog_match
+                and not solo_collab_fallback and wanted_version == spotify_version
+                and not wanted_version):
+            _left = re.sub(r"\s+", "", wanted_title_base_for_match.casefold())
+            _right = re.sub(r"\s+", "", spotify_title_base.casefold())
+            if len(_left) == len(_right) and len(_left) >= 12:
+                _diff = [i for i, (a, b) in enumerate(zip(_left, _right)) if a != b]
+                if (len(_diff) == 2 and _diff[1] == _diff[0] + 1
+                        and _left[_diff[0]:_diff[1]+1].isalpha()
+                        and _left[_diff[0]:_diff[1]+1] == _right[_diff[0]:_diff[1]+1][::-1]):
                     structural_title_match = True
                     title_score = 0.997
                     title_confidence = 4
