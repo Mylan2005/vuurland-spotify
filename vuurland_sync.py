@@ -9802,7 +9802,7 @@ def sync():
                 v258_record_miss(
                     cache, key, failed_source, artist, title,
                     triage_kind, triage_candidates, item.get("_v34_search_variant", 0))
-                if v258_should_park and int(item.get("_v34_search_variant", 0) or 0) >= 2:
+                if v258_should_park and int(item.get("_v34_search_variant", 0) or 0) >= 1:
                     v51_radio_park(cache, artist, title, failed_source, count)
                     # Keep clear diagnostic evidence even after parking.
                     cache.setdefault("__v51_radio_unmatched", {}).setdefault(key, {})[
@@ -9829,6 +9829,8 @@ def sync():
                 f"⚠️ Geen betrouwbare Spotify-match gevonden: "
                 f"{artist} - {title}"
             )
+            print(f"🔎 Zoekstrategie {int(item.get('_v34_search_variant', 0) or 0) + 1}/3; "
+                  f"triage: {LAST_SPOTIFY_TRIAGE[0]}.")
 
             print(
                 "ℹ️ Dit betekent niet dat het nummer niet op Spotify "
@@ -9841,12 +9843,13 @@ def sync():
             attempt = int(item.get("_v34_search_variant", 0) or 0)
             if attempt < 2:
                 item["_v34_search_variant"] = attempt + 1
-                item["_v34_retry_at"] = int(time.time()) + 600
+                retry_delay = (3600, 21600)[attempt] if failed_source in RADIO_SOURCE_ORDER else 600
+                item["_v34_retry_at"] = int(time.time()) + retry_delay
                 live_queue.append(live_queue.pop(0))
                 atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
                 save_cache(cache)
                 print(f"🔁 Geen match; zoekstrategie {attempt + 1}/2 "
-                      "wordt in een latere ronde geprobeerd.")
+                      f"wordt over minimaal {retry_delay // 60} minuten geprobeerd.")
                 print(f"🔎 Spotify Search gebruikt: "
                       f"{searches_used}/{MAX_SEARCHES_PER_RUN}")
                 continue
