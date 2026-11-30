@@ -7906,12 +7906,6 @@
     "_v116_fifo_seq": 13978
   },
   {
-    "artist": "Band of Susans",
-    "title": "Sermon on Competition, Part 2",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 13981
-  },
-  {
     "artist": "hania rani",
     "title": "Kyiv",
     "source": "duyster",
@@ -147061,5 +147055,22 @@
     "title": "Silver Sun",
     "source": "radio_britannia",
     "_v116_fifo_seq": 41602
+  },
+  {
+    "artist": "Band of Susans",
+    "title": "Sermon on Competition, Part 2",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 13981,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "of Susans Sermon on Competition, Part 2"
+      ],
+      "at": 1796000865,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796001465
   }
 ]
