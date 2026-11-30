@@ -15240,12 +15240,6 @@
     "_v116_fifo_seq": 15746
   },
   {
-    "artist": "MAGROOVE, MELANIE FAYE",
-    "title": "B Cool (feat. Melanie Faye)",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 15749
-  },
-  {
     "artist": "The Notwist",
     "title": "Casino",
     "source": "indie_select",
@@ -147424,5 +147418,40 @@
     "title": "Goth",
     "source": "indie_x_fm",
     "_v116_fifo_seq": 41736
+  },
+  {
+    "artist": "FONTAINES D.C.",
+    "title": "You Said",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 41737
+  },
+  {
+    "artist": "MAGROOVE, MELANIE FAYE",
+    "title": "B Cool (feat. Melanie Faye)",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 15749,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [
+        {
+          "title": "B Cool (feat. Melanie Faye)",
+          "artists": [
+            "Magroove",
+            "Melanie Faye"
+          ],
+          "id": "6EErYXgsGBMkwpITHuKuCI",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"MAGROOVE\" B Cool"
+      ],
+      "at": 1796016786,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796017386
   }
 ]
