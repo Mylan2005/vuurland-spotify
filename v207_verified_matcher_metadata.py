@@ -24,7 +24,7 @@ _EXACT_ARTIST_EQUIVALENTS = {
 def verified_artist_search_name(artist, title):
     """Only an exact complete source credit has an alternative search form."""
     raw = str(artist or "").strip()
-    if raw.casefold() == "tora" and str(title or "").strip().casefold() == "call your name":
+    if raw.casefold() == "tora":
         return "Tora-i"
     if raw.casefold() == "fink (uk)" and str(title or "").strip().casefold() == "looking too closely":
         return "Fink"
@@ -43,10 +43,9 @@ def verified_artist_identity(source_artist, spotify_primary, source_title, spoti
     expected = _EXACT_ARTIST_EQUIVALENTS.get(raw)
     if not expected or expected.casefold() != candidate:
         return False
-    # Only report-verified original track contexts, not every future recording
-    # of the same artist with a short or ambiguous title.
-    return (raw == "tora" and requested == "call your name"
-            and catalog_title == "call your name") or (raw == "fink (uk)" and requested == "looking too closely"
+    # User explicitly confirms Tora is Tora-i for all songs in this feed.
+    # Keep exact title validation; all other aliases remain track-specific.
+    return (raw == "tora" and bool(requested) and requested == catalog_title) or (raw == "fink (uk)" and requested == "looking too closely"
             and catalog_title == "looking too closely") or (
         raw == "the giraffe told me in my dream" and requested == "before"
         and catalog_title == "before"
