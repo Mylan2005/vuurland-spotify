@@ -30326,14 +30326,6 @@
     "_v116_fifo_seq": 18683
   },
   {
-    "artist": "Woman",
-    "title": "Love",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 18034,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794726416
-  },
-  {
     "artist": "GINGER ROOT",
     "title": "Shmoopie",
     "source": "dark_edge",
@@ -147017,5 +147009,28 @@
     },
     "_v34_search_variant": 1,
     "_v34_retry_at": 1795999279
+  },
+  {
+    "artist": "Young Prisms",
+    "title": "Yourside",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 41583
+  },
+  {
+    "artist": "Woman",
+    "title": "Love",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 18034,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1795999519,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "track:\"Love\" Woman"
+      ],
+      "at": 1795998919,
+      "reason": "hoofdartiest_of_zoekranking"
+    }
   }
 ]
