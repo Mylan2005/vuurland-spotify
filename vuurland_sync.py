@@ -24,6 +24,7 @@ import v263_matcher_core as v263
 import v264_adaptive_matcher as v264
 import v265_credit_search as v265
 import v268_matcher_observability as v268
+import v269_candidate_pipeline as v269
 from v258_matcher_triage import (classify_candidates as v258_classify, early_park_after_weak_results as v258_early_park, record_miss as v258_record_miss)
 from v250_cure_album_version import owner_approved_album_version
 from v252_unavailable_radio_x import skip_unavailable_radio_x_recording
@@ -3889,6 +3890,8 @@ def find_spotify_track(
         []
     )
 
+    matcher_state["replay_items"] = v269.snapshot_candidates(items)
+    matcher_state["replay_query"] = query
     v264.remember_candidates(matcher_state, items, artist, title, query)
     matcher_state["reason"] = v263.diagnostic(items, artist, title)
 
@@ -6512,45 +6515,11 @@ def find_spotify_track(
             print("🎸 Akoestische match niet gevonden; gewone versie later proberen.")
 
     if candidates:
-        candidates.sort(
-            key=lambda candidate: (
-                candidate[0],  # requested version order (only safe matches reach this stage)
-                candidate[1],  # complete artist/featured credits within version
-                candidate[2],  # title confidence class
-                candidate[3],  # detailed score
-                candidate[4],  # Spotify order tie-break
-            ),
-            reverse=True
-        )
-
-        # Als twee verschillende opnames praktisch gelijk scoren binnen
-        # dezelfde confidence- en versieklasse: liever overslaan dan gokken.
-        # Dezelfde ISRC is echter dezelfde opname op een andere release en
-        # mag dus nooit kunstmatige ambiguïteit veroorzaken.
+        candidates = v269.rank_candidates(candidates)
         if len(candidates) > 1:
             best, second = candidates[0], candidates[1]
-            same_recording = bool(best[6] and second[6] and best[6] == second[6])
-
-            # Meerdere officiële varianten van exact dezelfde kerntitel binnen
-            # dezelfde fallback-familie (bv. Bright-Side Mix / Dark-Side Mix)
-            # zijn geen song-ambiguïteit. Als er geen ordinary/remaster/edit
-            # beschikbaar is, mag Spotify's eigen ranking de variant kiezen.
-            same_core_variant_family = (
-                best[10] == second[10]
-                and best[10] in hard_alternative_versions
-                and title_identity(title_base(best[7])) == title_identity(title_base(second[7]))
-            )
-
-            if (
-                not same_recording
-                and not same_core_variant_family
-                and best[5] != second[5]
-                and best[0] == second[0]
-                and best[1] == second[1]
-                and best[2] == second[2]
-                and abs(best[3] - second[3]) < 0.015
-                and best[3] < 2.40
-            ):
+            if v269.ambiguous(best, second, hard_alternative_versions,
+                              lambda value: title_identity(title_base(value))):
                 LAST_SPOTIFY_TRIAGE = v258_classify(artist, title, items)
                 matcher_state["reason"] = "ambiguous_candidates"
                 print("🧭 V263: meerdere gelijkwaardige kandidaten; geen willekeurige keuze.")
@@ -9927,6 +9896,8 @@ def sync():
                          uri is not None, matcher_state.get("reason", "no_safe_match"),
                          matcher_state.get("request_kind", "unknown"))
             v268.record(cache, item.get("source", "duyster"), artist, title, matcher_state, uri is not None, int(item.get("_v34_search_variant", 0) or 0))
+            v269.capture(cache, artist, title, matcher_state, uri is not None, int(item.get("_v34_search_variant", 0) or 0), item.get("source", "duyster"))
+            matcher_state.pop("replay_items", None)
             print("📊 V268 matcher metrics:", json.dumps(v268.report(cache), ensure_ascii=False))
             if uri is not None:
                 selected_track = matcher_state.pop("selected", None)
