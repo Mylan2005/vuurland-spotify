@@ -10855,12 +10855,6 @@
     "_v116_fifo_seq": 15050
   },
   {
-    "artist": "Draminine",
-    "title": "Better Or Worse",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 15051
-  },
-  {
     "artist": "Boduf Songs",
     "title": "Quiet When Group",
     "source": "duyster",
@@ -155661,13 +155655,6 @@
     "_v116_fifo_seq": 43394
   },
   {
-    "artist": "CIEL",
-    "title": "Baby Don't You Know",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 12633,
-    "_v34_retry_at": 1796167125
-  },
-  {
     "artist": "Port Royal",
     "title": "- Spetsnaz/Paul Leni",
     "source": "ignoreradio_shoegaze",
@@ -156294,5 +156281,136 @@
     "title": "20 Blanks",
     "source": "radio_britannia",
     "_v116_fifo_seq": 43448
+  },
+  {
+    "artist": "CIEL",
+    "title": "Baby Don't You Know",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 12633,
+    "_v34_retry_at": 1796172333
+  },
+  {
+    "artist": "Draminine",
+    "title": "Better Or Worse",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 15051,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3uxHu2QnKxXrb4d5FcyeBw",
+          "title": "Better or Worse",
+          "artists": [
+            "Dramamine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4bzbaBvahwx1R0jyh5TO8U",
+          "title": "Surreal",
+          "artists": [
+            "Flawed Mangoes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5c09miCbkmZviJyPEmxdxy",
+          "title": "Better Or Worse",
+          "artists": [
+            "Milow"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0AjcdGri5vhJsmZnduCEqd",
+          "title": "October Passed Me By",
+          "artists": [
+            "girl in red"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4WUnM4KNZ0kjp0CUeoyOnS",
+          "title": "I Swear",
+          "artists": [
+            "All-4-One"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7795WJLVKJoAyVoOtCWqXN",
+          "title": "I'm Not The Only One",
+          "artists": [
+            "Sam Smith"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1WGjiEuPkKrSupBG6rURKg",
+          "title": "Bed Fest",
+          "artists": [
+            "Slaughter Beach, Dog"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "74rfrufWL0TF6ORmled9w8",
+          "title": "Better, I Swear",
+          "artists": [
+            "BLUAI",
+            "Lara Chedraoui"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7kgJYw0D1wagiWV2rcWIhr",
+          "title": "Better Ways",
+          "artists": [
+            "Alice Mae"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7Mz6wXz42WOrJTWXRUkLoS",
+          "title": "I'm Not The Only One",
+          "artists": [
+            "Sam Smith"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "replay_query": "Better Or Worse Draminine",
+      "hints": [
+        {
+          "title": "Better or Worse",
+          "artists": [
+            "Dramamine"
+          ],
+          "id": "3uxHu2QnKxXrb4d5FcyeBw",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Better Or Worse",
+          "artists": [
+            "Milow"
+          ],
+          "id": "5c09miCbkmZviJyPEmxdxy",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Better Or Worse Draminine"
+      ],
+      "at": 1796168735,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796172335
   }
 ]
