@@ -23,6 +23,7 @@ from v243_remix_fallback import safe_remix_original_fallback
 import v263_matcher_core as v263
 import v264_adaptive_matcher as v264
 import v265_credit_search as v265
+import v268_matcher_observability as v268
 from v258_matcher_triage import (classify_candidates as v258_classify, early_park_after_weak_results as v258_early_park, record_miss as v258_record_miss)
 from v250_cure_album_version import owner_approved_album_version
 from v252_unavailable_radio_x import skip_unavailable_radio_x_recording
@@ -2728,6 +2729,7 @@ def find_spotify_track(
 ):
     global LAST_SPOTIFY_MATCH_ISRC, LAST_SPOTIFY_MATCH_METADATA, LAST_SPOTIFY_TRIAGE
     matcher_state = matcher_state if isinstance(matcher_state, dict) else {}
+    v268.start(matcher_state)
     LAST_SPOTIFY_MATCH_ISRC = None
     LAST_SPOTIFY_MATCH_METADATA = None
     LAST_SPOTIFY_TRIAGE = ("uncertain", [])
@@ -3839,6 +3841,16 @@ def find_spotify_track(
         query = v265.search_rescue(hint or artist, search_title, matcher_state, query, search_variant)
     if not catalog_id and not featured_bare_remix and not trailing_feature_alias and not v263_family and not v261_requested:
         query = v265.semicolon_query(artist, search_title, matcher_state, search_variant) or query
+    if not catalog_id:
+        protected_query = bool(v263_family or v261_requested or featured_bare_remix or trailing_feature_alias or v265.semicolon_credits(artist) or re.search(r"\b(?:remix|mix|live|acoustic|demo|instrumental|edit|version|session)\b", title, re.I))
+        query = v268.plan_query(matcher_state, query, [
+            ("known_isrc", v268.known_recording_query(load_cache(), artist, title)),
+            ("artist_title", f'artist:"{spotify_search_artist}" track:"{search_title}"'),
+            ("title_artist", f'"{search_title}" "{spotify_search_artist}"'),
+            ("unquoted", f"{spotify_search_artist} {search_title}"),
+        ], search_variant, protected=protected_query)
+    else:
+        matcher_state["strategy"] = "locator"
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
         print(f"📀 {catalog_reason} cataloguscontrole: {artist} — {title} (geen Search nodig; volledige validatie)")
@@ -4933,6 +4945,7 @@ def find_spotify_track(
             # RadioBox vraagt de opname uit het album Manassas.
             if (item.get("id") != "6VyuVYEJnZmlEQ5GT9LQvT"
                     or str((item.get("album") or {}).get("name", "")).casefold().strip() != "manassas"):
+                v268.reject(matcher_state, item, "catalog_identity")
                 continue
         # v72: een resultaat dat voor dit account niet speelbaar is,
         # nooit toevoegen. Spotify Search met market=from_token kan
@@ -4940,9 +4953,11 @@ def find_spotify_track(
         # Ontbrekende velden betekenen niet automatisch 'onbeschikbaar'.
         if item.get("is_playable") is False:
             print(f"⏭️ Niet afspeelbaar in accountregio: {item.get('name', '')}")
+            v268.reject(matcher_state, item, "market_unplayable")
             continue
         if (item.get("restrictions") or {}).get("reason") == "market":
             print(f"⏭️ Regionaal geblokkeerd: {item.get('name', '')}")
+            v268.reject(matcher_state, item, "market_restricted")
             continue
         spotify_artist_objects = [
             a
@@ -4956,6 +4971,7 @@ def find_spotify_track(
         ]
 
         if not spotify_artists:
+            v268.reject(matcher_state, item, "missing_artist_metadata")
             continue
 
         # v238: bij A x B moet Spotify precies de twee VOLLEDIGE artiesten
@@ -4968,6 +4984,7 @@ def find_spotify_track(
             }
             credited = {alias_key(name) for name in spotify_artists}
             if len(required) != 2 or credited != required or len(spotify_artists) != 2:
+                v268.reject(matcher_state, item, "explicit_duo_mismatch")
                 continue
 
         # -------------------------------------------------
@@ -5002,6 +5019,7 @@ def find_spotify_track(
                 candidate_artist_ids
                 & allowed_spotify_artist_ids
             ):
+                v268.reject(matcher_state, item, "artist_id_mismatch")
                 continue
 
         spotify_artist_compact = {
@@ -5056,6 +5074,7 @@ def find_spotify_track(
         if v265.semicolon_credits(artist) and not v267_semicolon_match:
             # Never silently drop a semicolon-delimited collaboration credit.
             if not any(compact(artist) == compact(a) for a in spotify_artists):
+                v268.reject(matcher_state, item, "semicolon_credit_mismatch")
                 continue
         v265_collaboration = v267_semicolon_match or v265.exact_collaboration(artist, spotify_artists)
         primary_artist_score = SequenceMatcher(
@@ -5499,6 +5518,7 @@ def find_spotify_track(
             and not solo_collab_fallback
             and primary_artist_score < 0.90
         ):
+            v268.reject(matcher_state, item, "primary_artist_score")
             continue
 
         # Featured artiesten moeten aanwezig zijn wanneer
@@ -5541,9 +5561,11 @@ def find_spotify_track(
             # v210: de nieuwe v208-haakjesfeat is een expliciet gevraagde
             # volledige samenwerking, nooit een uitnodiging voor solo-fallback.
             if _v208_had_explicit_parenthesized_guest or _v211_had_confirmed_guest:
+                v268.reject(matcher_state, item, "mandatory_guest_missing")
                 continue
             if (not primary_artist_exact
                     or len(spotify_artists) != 1):
+                v268.reject(matcher_state, item, "guest_credit_mismatch")
                 continue
         feature_tier = 1 if explicit_feature_count and not missing_feature_count else 0
         # Spotify kan A & B ook als één gezamenlijke artiestnaam bewaren.
@@ -5574,6 +5596,7 @@ def find_spotify_track(
         if (alias_key(wanted_artists[0]) == "john lennon"
                 and len(wanted_artists) == 1
                 and len(spotify_artists) > 1):
+            v268.reject(matcher_state, item, "specific_credit_guard")
             continue
 
         if trailing_feature_alias:
@@ -5584,6 +5607,7 @@ def find_spotify_track(
                                for wanted in wanted_artists)
                     or title_compact(item.get("name", "")) not in
                        {title_compact(core), title_compact(core + " (" + alias + ")")}):
+                v268.reject(matcher_state, item, "trailing_credit_mismatch")
                 continue
 
         spotify_title = normalize(
@@ -5591,6 +5615,7 @@ def find_spotify_track(
         )
 
         if not spotify_title:
+            v268.reject(matcher_state, item, "missing_title")
             continue
 
         spotify_title_base = title_base(
@@ -5607,6 +5632,7 @@ def find_spotify_track(
                     or not all(alias_key(w) in {alias_key(a) for a in spotify_artists}
                                for w in wanted_artists)
                     or title_compact(requested_remix_core) != title_compact(candidate_remix_core)):
+                v268.reject(matcher_state, item, "featured_remix_identity")
                 continue
             spotify_version = "remix"
             spotify_title_base = normalize(candidate_remix_core)
@@ -5616,6 +5642,7 @@ def find_spotify_track(
         # op een Spotify-kandidaat zijn NOOIT dezelfde opname. Vergelijk
         # vóór eventuele titel-/fuzzy-score of vaste mapping.
         if has_unrequested_performance_modifiers(title, item.get("name", "")):
+            v268.reject(matcher_state, item, "performance_modifiers")
             continue
 
         # v243: on an existing later search attempt, the user permits an
@@ -5648,20 +5675,24 @@ def find_spotify_track(
             and title_base(title) == spotify_title_base
         )
         if v261_requested and spotify_version in (None, "original version", "album version", "single version", "remaster") and not v261_ordinary_fallback:
+            v268.reject(matcher_state, item, "instrumental_original_fallback")
             continue
         if v261_requested == "mix" and spotify_version in ("mix", "remix"):
             if v261_version_parts(item.get("name", ""))[1] != "mix":
+                v268.reject(matcher_state, item, "mix_label_mismatch")
                 continue
         v263_fallback = v263.fallback_allowed(
             v263_family, spotify_version, search_variant, primary_artist_exact,
             missing_feature_count == 0 and not guest_only_catalog_match and not solo_collab_fallback,
             title_base(v263_core), spotify_title_base)
         if v263_family and spotify_version in v263.ORDINARY and not v263_fallback:
+            v268.reject(matcher_state, item, "version_fallback_identity")
             continue
         if v263_family and spotify_version not in v263.ORDINARY:
             _, candidate_family_label, candidate_label = v263.version_parts(item.get("name", ""))
             if candidate_family_label != v263_family or (
                     v263_family == "mix" and candidate_label != v263_label):
+                v268.reject(matcher_state, item, "version_family_mismatch")
                 continue
         v243_remix_original = v243_remix_original or v261_ordinary_fallback or v263_fallback
 
@@ -5672,6 +5703,7 @@ def find_spotify_track(
         if (not v243_remix_original and not v211_version_guard(
                 artist, title, item.get('name', ''),
                 (item.get('album') or {}).get('name', ''), spotify_version)):
+            v268.reject(matcher_state, item, "named_version_guard")
             continue
 
         # v210: één bewezen bronspelfout met expliciet '(live)' mag
@@ -5681,6 +5713,7 @@ def find_spotify_track(
                 and title.strip().casefold()
                     == "for emily, whenever i may find her (live)"
                 and spotify_version != "live"):
+            v268.reject(matcher_state, item, "protected_live_version")
             continue
 
         # v94: a radio title without an explicit live request must never
@@ -5694,6 +5727,7 @@ def find_spotify_track(
                 r"\bbootleg\b", candidate_album, flags=re.IGNORECASE
             ))
         ):
+            v268.reject(matcher_state, item, "bootleg_guard")
             continue
 
         # "Soccer Mommy Version" <-> "Soccer Mommy Cut":
@@ -5760,6 +5794,7 @@ def find_spotify_track(
                      and spotify_named_variant
                      and spotify_named_variant.endswith(' ep'))
         ):
+            v268.reject(matcher_state, item, "named_variant_mismatch")
             continue
 
         # Specifieke live-opname met locatie + jaar.
@@ -5806,6 +5841,7 @@ def find_spotify_track(
                     for word in venue_words
                 )
             ):
+                v268.reject(matcher_state, item, "live_location_mismatch")
                 continue
 
         # Featuring-vermeldingen in de RadioBox-titel horen
@@ -6072,10 +6108,12 @@ def find_spotify_track(
                 and v265.typo_title(wanted_title_base_for_match, spotify_title_base)):
             structural_title_match = True
         if v267_semicolon_match and spotify_compact != wanted_compact and spotify_base_compact != wanted_base_compact:
+            v268.reject(matcher_state, item, "semicolon_title_mismatch")
             continue
         if v265_collaboration and (missing_feature_count or guest_only_catalog_match
                 or not (spotify_compact == wanted_compact or spotify_base_compact == wanted_base_compact
                         or structural_title_match)):
+            v268.reject(matcher_state, item, "collaboration_title_mismatch")
             continue
 
         # Confidence-klassen zijn belangrijker dan een klein scoreverschil.
@@ -6169,6 +6207,7 @@ def find_spotify_track(
             spotify_compact == wanted_compact
             or spotify_base_compact == wanted_base_compact
         ):
+            v268.reject(matcher_state, item, "guest_only_title_mismatch")
             continue
 
         # v51: een artiest op een andere creditpositie is uitsluitend veilig
@@ -6181,6 +6220,7 @@ def find_spotify_track(
             # de volledige hoofdtitel exact verplicht, geen substring.
             or (primary_artist_exact and extension_title_match)
         ):
+            v268.reject(matcher_state, item, "title_identity_threshold")
             continue
 
         # Korte/generieke titels zijn het gevaarlijkst: "Home", "Stay",
@@ -6191,9 +6231,11 @@ def find_spotify_track(
         if title_confidence == 1:
             if wanted_word_count <= 2 or wanted_identity_len <= 8:
                 if title_score < 0.97 or primary_artist_score < 0.97:
+                    v268.reject(matcher_state, item, "short_title_threshold")
                     continue
             elif wanted_word_count == 3:
                 if title_score < 0.945 or primary_artist_score < 0.94:
+                    v268.reject(matcher_state, item, "three_word_title_threshold")
                     continue
 
         # Harde veiligheidsgrens voor vrije fuzzy matches.
@@ -6215,6 +6257,7 @@ def find_spotify_track(
             and not extension_title_match
             and title_score < 0.93
         ):
+            v268.reject(matcher_state, item, "title_score_threshold")
             continue
 
         # =============================================
@@ -6301,6 +6344,7 @@ def find_spotify_track(
             if not (wanted_named_variant == 'ep'
                     and spotify_named_variant
                     and spotify_named_variant.endswith(' ep')):
+                v268.reject(matcher_state, item, "named_variant_ranking_guard")
                 continue
 
         def preferred_family(family):
@@ -6352,26 +6396,31 @@ def find_spotify_track(
                 if not primary_artist_exact or not same_core_title or (
                     spotify_base_compact != wanted_base_compact
                 ):
+                    v268.reject(matcher_state, item, "session_identity")
                     continue
                 version_tier = len(order)
             elif candidate_family in order:
                 # v243: never accept original/remaster for a requested remix
                 # unless all fallback identity gates were independently met.
                 if wanted_family == "mix" and candidate_family != "mix" and not v243_remix_original:
+                    v268.reject(matcher_state, item, "remix_fallback_guard")
                     continue
                 # Onbekende benoemde versie alleen als de basis ECHT exact is.
                 if candidate_family == "named version" and (
                     not primary_artist_exact or spotify_base_compact != wanted_base_compact
                 ):
+                    v268.reject(matcher_state, item, "named_version_identity")
                     continue
                 version_tier = order.index(candidate_family)
             else:
+                v268.reject(matcher_state, item, "version_not_allowed")
                 continue
             # Gewenste familie gaat vóór credit-tier bij al veilig bevonden matches.
         else:
             # Specifieke uitvoeringen die de gebruiker niet als een van de vier
             # fallbackfamilies heeft beschreven strikt blijven matchen.
             if spotify_version != wanted_version:
+                v268.reject(matcher_state, item, "explicit_version_mismatch")
                 continue
             version_tier = 0
 
@@ -6389,23 +6438,29 @@ def find_spotify_track(
         # Preserve v29's strong fallback checks: a loose title or artist
         # resemblance must never become valid only because of a version suffix.
         if version_tier and (not same_core_title or primary_artist_score < 0.98):
+            v268.reject(matcher_state, item, "fallback_identity_threshold")
             continue
         if spotify_version == "arrangement" and not wanted_version:
+            v268.reject(matcher_state, item, "arrangement_guard")
             continue
         if spotify_version in soft_fallback_versions and not wanted_version:
             if title_score < 0.985 or primary_artist_score < 0.95:
+                v268.reject(matcher_state, item, "soft_version_threshold")
                 continue
         if spotify_version == "original version" and not wanted_version:
             if not same_core_title or primary_artist_score < 0.95:
+                v268.reject(matcher_state, item, "original_version_identity")
                 continue
         if spotify_version == "named version" and not wanted_named_variant:
             # v75: alleen veilig als volledige kern én hoofdartiest exact zijn.
             if not primary_artist_exact or spotify_base_compact != wanted_base_compact:
+                v268.reject(matcher_state, item, "named_version_threshold")
                 continue
         # Een solo-collab fallback mag nooit een slecht passende titel redden.
         if (solo_collab_fallback or missing_feature_count) and (
             not same_core_title or spotify_base_compact != wanted_base_compact
         ):
+            v268.reject(matcher_state, item, "solo_collaboration_title")
             continue
 
         candidate_isrc = str(
@@ -6489,6 +6544,7 @@ def find_spotify_track(
                 and best[3] < 2.40
             ):
                 LAST_SPOTIFY_TRIAGE = v258_classify(artist, title, items)
+                matcher_state["reason"] = "ambiguous_candidates"
                 print("🧭 V263: meerdere gelijkwaardige kandidaten; geen willekeurige keuze.")
                 return None
 
@@ -6507,6 +6563,7 @@ def find_spotify_track(
     LAST_SPOTIFY_TRIAGE = v258_classify(artist, title, items)
     matcher_state["reason"] = v265.diagnostics(artist, title, items)
     print(f"🧭 V265 kandidaatbewijs: {matcher_state['reason']}")
+    print("🧭 V268 afwijsredenen:", json.dumps(matcher_state.get("rejections", []), ensure_ascii=False))
     print(f"🧪 v258 matcher-triage: {LAST_SPOTIFY_TRIAGE[0]} | zoekstrategie={search_variant}")
     print(f"🧭 V263: {v263.diagnostic(items, artist, title)}")
     print(f"🧭 v80 matcher-diagnose: {v80_failure_reason(items, artist, title)} | zoekstrategie={search_variant}")
@@ -9861,6 +9918,7 @@ def sync():
                          int(item.get("_v34_search_variant", 0) or 0),
                          uri is not None, matcher_state.get("reason", "no_safe_match"),
                          matcher_state.get("request_kind", "unknown"))
+            v268.record(cache, item.get("source", "duyster"), artist, title, matcher_state, uri is not None, int(item.get("_v34_search_variant", 0) or 0))
             if uri is not None:
                 selected_track = matcher_state.pop("selected", None)
                 v264.learn_id(cache, artist, title, selected_track)
