@@ -3826,7 +3826,7 @@ def find_spotify_track(
         hint = v265.learned_name(load_cache(), primary_search_artist) or v264.artist_hint(load_cache(), primary_search_artist)
         query = v264.adaptive_query(matcher_state, hint or spotify_search_artist, title, query, search_variant)
     if not catalog_id and featured_bare_remix:
-        query = f'{artist} {title}'
+        query = v265.featured_remix_queries(artist, title, matcher_state, search_variant) or query
     elif (not catalog_id and search_variant == 2 and not v263_family
           and not v261_requested and not title_feature_artist
           and not re.search(r"\b(?:live|remix|mix|edit|demo|acoustic|instrumental|version|session|remaster\w*)\b", title, re.I)):
@@ -5586,19 +5586,17 @@ def find_spotify_track(
 
         spotify_version = spotify_candidate_version(item)
         if featured_bare_remix:
-            # Recognize bare REMIX before an official trailing guest credit.
-            candidate_remix = re.sub(
-                r"\s*\((?:feat\.?|ft\.?|featuring)\s+[^()]+\)\s*$",
-                "", str(item.get("name", "")), flags=re.I,
-            ).strip()
-            if re.fullmatch(r".+\s+remix", candidate_remix, re.I):
-                spotify_version = "remix"
-            if (spotify_version != "remix" or not primary_artist_exact
-                    or missing_feature_count or guest_only_catalog_match or solo_collab_fallback
+            candidate_remix_core = v265.featured_remix_core(item.get("name", ""))
+            requested_remix_core = v265.featured_remix_core(title)
+            if (not candidate_remix_core or not requested_remix_core
+                    or not primary_artist_exact or missing_feature_count
+                    or guest_only_catalog_match or solo_collab_fallback
                     or not all(alias_key(w) in {alias_key(a) for a in spotify_artists}
                                for w in wanted_artists)
-                    or title_compact(title_base(title)) != title_compact(spotify_title_base)):
+                    or title_compact(requested_remix_core) != title_compact(candidate_remix_core)):
                 continue
+            spotify_version = "remix"
+            spotify_title_base = normalize(candidate_remix_core)
 
         # v215: een expliciet gevraagde uitvoering kan meerdere kenmerken
         # tegelijk dragen (bv. 'Live Acoustic'). Andere extra kenmerken
