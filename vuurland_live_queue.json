@@ -21958,14 +21958,6 @@
     "_v116_fifo_seq": 17095
   },
   {
-    "artist": "Serena Ryder",
-    "title": "The Funeral",
-    "source": "mellow_mix",
-    "_v116_fifo_seq": 7518,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794654077
-  },
-  {
     "artist": "FRACTURES",
     "title": "It's Alright",
     "source": "dark_edge",
@@ -153020,5 +153012,33 @@
     "title": "Dead Butterflies",
     "source": "indie_x_fm",
     "_v116_fifo_seq": 42920
+  },
+  {
+    "artist": "Serena Ryder",
+    "title": "The Funeral",
+    "source": "mellow_mix",
+    "_v116_fifo_seq": 7518,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796140498,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [
+        {
+          "title": "the funeral [Serena Ryder & The Beauties] - Bonus Version",
+          "artists": [
+            "Serena Ryder"
+          ],
+          "id": "3vMsgFdRw0Btjh4i77xAjW",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "track:\"The Funeral\" Serena Ryder"
+      ],
+      "at": 1796118898,
+      "reason": "artiest_gevonden_titel_wijkt_af"
+    }
   }
 ]
