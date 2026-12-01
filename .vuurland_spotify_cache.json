@@ -3,7 +3,7 @@
     "1": "555lFTvdRswe9ukybmOM8T",
     "2": "1J52ZM86jB2PaTw8KjAGDH"
   },
-  "__v150_next_spotify_round_at": 1796167995.392025,
+  "__v150_next_spotify_round_at": 1796168167.0426702,
   "__three_radio_reset_token": "2026-11-01-three-radio-fresh-start",
   "__v69_radio_only_fresh_start": false,
   "__v69_bootstrap_complete": true,
@@ -733,6 +733,7 @@
       "suede|||trash"
     ],
     "dark_edge": [
+      "goth babe|||her vacation",
       "big deal|||talk",
       "biffy clyro|||opposite",
       "coldplay|||speed of sound",
@@ -831,8 +832,7 @@
       "the magic gang|||somebody like you",
       "oasis|||don't go away",
       "norah jones|||burn",
-      "saint raymond|||right way round",
-      "jw francis|||wanderkid"
+      "saint raymond|||right way round"
     ],
     "dkfm_shoegaze": [
       "chuju|||box",
@@ -937,6 +937,8 @@
       "snarls|||sparkling"
     ],
     "dkfm_classic": [
+      "bailterspace|||begin",
+      "galaxie 500|||isn't it a pity",
       "mistle thrush|||do you know this bird?",
       "adorable|||still life",
       "cocteau twins|||multifoiled",
@@ -1034,9 +1036,7 @@
       "curve|||pink girl with the blues",
       "slowdive|||morningrise",
       "february|||rue mouffetard",
-      "breathless|||i never know where you are",
-      "the nightblooms|||sisters",
-      "half string|||asterisk"
+      "breathless|||i never know where you are"
     ],
     "egofm_rnb": [
       "benee|||doesn't matter",
@@ -1345,6 +1345,7 @@
       "kid koala|||skanky panky"
     ],
     "gri_balkon": [
+      "royksopp|||sparks",
       "unicorn heads|||a trip around the moon",
       "nightmares on wax|||back to nature",
       "grandbrothers|||ezra was right",
@@ -1443,8 +1444,7 @@
       "jesse bru|||searchinn",
       "adana twins|||relentless ft jeppe kjellberg",
       "almunia|||electro blues",
-      "morris jones kim greene|||mesmerizing philistic remix",
-      "olefonken|||ubuntu tutu"
+      "morris jones kim greene|||mesmerizing philistic remix"
     ],
     "ignoreradio_shoegaze": [
       "stomp talk modstone|||never knows",
@@ -1651,6 +1651,7 @@
       "good shoes|||the way my heart beats"
     ],
     "wbru": [
+      "fontaines d c|||where is gone? with rosalia",
       "r e m|||it's the end of the world as we know it and i feel fine",
       "beabadoobee|||no punctuation",
       "feist|||my moon my man",
@@ -1749,8 +1750,7 @@
       "hole|||celebrity skin",
       "new radicals|||you get what you give",
       "technology|||imac commercial with jeff goldblum 1999",
-      "beastie boys|||no sleep 'til brooklyn",
-      "green day|||longview"
+      "beastie boys|||no sleep 'til brooklyn"
     ],
     "indie_x_fm": [
       "cloud nothings|||final summer",
@@ -1857,24 +1857,24 @@
   },
   "__v174_radio_snapshot_times": {
     "vuurland": 1796101194.8123996,
-    "mellow_mix": 1796167964.7622676,
-    "big_sonic_heaven": 1796167964.7656853,
-    "radio_x_chilled": 1796167964.7688727,
-    "dreampop_radio": 1796167964.7720847,
-    "indie_select": 1796167964.777992,
-    "dkfm_edge": 1796167964.7812378,
+    "mellow_mix": 1796168019.871004,
+    "big_sonic_heaven": 1796168019.8743017,
+    "radio_x_chilled": 1796168019.8774347,
+    "dreampop_radio": 1796168019.8805776,
+    "indie_select": 1796168019.883958,
+    "dkfm_edge": 1796168019.8871417,
     "radio_x_main": 1793872191.321524,
-    "dark_edge": 1796167964.7865517,
-    "dkfm_shoegaze": 1796167964.7905595,
-    "dkfm_classic": 1796167964.7937663,
-    "egofm_rnb": 1796167964.7971427,
-    "egofm_chillout": 1796167964.8005493,
-    "dj_neihtul": 1796167964.8036158,
-    "gri_balkon": 1796167964.8060336,
-    "ignoreradio_shoegaze": 1796167965.187656,
-    "radio_britannia": 1796167965.548625,
-    "wbru": 1796167965.5515983,
-    "indie_x_fm": 1796167965.5550425
+    "dark_edge": 1796168020.246822,
+    "dkfm_shoegaze": 1796168020.2510195,
+    "dkfm_classic": 1796168020.254525,
+    "egofm_rnb": 1796168020.2578151,
+    "egofm_chillout": 1796168020.261172,
+    "dj_neihtul": 1796168020.2641556,
+    "gri_balkon": 1796168020.266682,
+    "ignoreradio_shoegaze": 1796168020.2708597,
+    "radio_britannia": 1796168020.2748442,
+    "wbru": 1796168020.3841147,
+    "indie_x_fm": 1796168020.3876507
   },
   "__v47_radio_discovered": {
     "vuurland": [
@@ -45787,6 +45787,15 @@
       "matching_version": 35,
       "failed_searches": 3,
       "v258_reason": "two_low_relevance_searches"
+    },
+    "cat stevens|||boy with a moon & star": {
+      "artist": "Cat Stevens",
+      "title": "Boy With A Moon & Star...",
+      "source": "mellow_mix",
+      "failed_at": 1796168052,
+      "matching_version": 35,
+      "failed_searches": 3,
+      "v258_reason": "two_low_relevance_searches"
     }
   },
   "__v71_six_matcher_retries_released": true,
@@ -45797,8 +45806,8 @@
   "__last_radio_key_mellow_mix": "awolnation|||panoramic view",
   "__last_radio_key_big_sonic_heaven": "lucid express|||take heart",
   "__v181_vuurland_two_missing_recovered": true,
-  "__v116_fifo_next_sequence": 43441,
-  "__v146_spotify_budget_slot": 1796167877.8973477,
+  "__v116_fifo_next_sequence": 43442,
+  "__v146_spotify_budget_slot": 1796168049.5489845,
   "__vuurland_active_playlist_count": 9239,
   "__vuurland_active_volume": 2,
   "__vuurland_active_playlist_id": "1J52ZM86jB2PaTw8KjAGDH",
@@ -141977,7 +141986,7 @@
     "the churchhill garden|||stranglehold": 1,
     "shiny toy guns|||starts with one young americans remix": 1,
     "swervedriver|||cars converge on paris": 1,
-    "cat stevens|||boy with a moon & star": 2,
+    "cat stevens|||boy with a moon & star": 3,
     "the sofas|||pass the time": 1,
     "flofilz/alfa mist|||uteki feat alfa mist": 1,
     "the avalanches|||can't get over losing you f portraits of tracy": 1,
@@ -181521,7 +181530,7 @@
   "__v187_dkfm_three_reactivated_20261105": true,
   "__last_radio_key_dkfm_edge": "closedown|||skywards",
   "__last_radio_key_dkfm_shoegaze": "chuju|||box",
-  "__last_radio_key_dkfm_classic": "mistle thrush|||do you know this bird?",
+  "__last_radio_key_dkfm_classic": "bailterspace|||begin",
   "__match_v35__this mortal coil|||sixteen days / gathering dust remastered": "spotify:track:4kLZR0q1u9R0Iz44JM64AV",
   "__match_v35__gillian welch|||howdy howdy": "spotify:track:40GVivEXHI3oBnywYuRnB6",
   "__v188_radio_x_main_baseline_20261105": true,
@@ -181533,7 +181542,7 @@
   "__match_v35__biffy clyro|||god only knows mtv unplugged live at roundhouse london": "spotify:track:77O5JuugEnvEkZkOyjuGQR",
   "__match_v35__jesse colin young|||morning sun": "spotify:track:2XI5jIhGo6Mx455FUGm8Sb",
   "__dark_edge_strict_baseline_20261105": true,
-  "__last_radio_key_dark_edge": "big deal|||talk",
+  "__last_radio_key_dark_edge": "goth babe|||her vacation",
   "__match_v35__beatsteaks|||ticket": "spotify:track:4Qhi9U0uuRj1f6Hfh1ZPsb",
   "__match_v35__bluai|||not the one": "spotify:track:74Zu26EVqhfSN5QpTWtvr4",
   "__match_v35__jack penate|||pull my heart away": "spotify:track:3LeI9vxM0nhkCZs765vgh7",
@@ -182269,7 +182278,7 @@
     "3547fcd27ff1ac39e03a66527a50c78d462f451c32be0e19d8aa6c96f8e88260"
   ],
   "__v192_duyster_archive_cursor": 8354,
-  "__v192_duyster_next_enqueue_at": 1796167994.8520374,
+  "__v192_duyster_next_enqueue_at": 1796168166.4934826,
   "__match_v35__the rolling stones|||wild horses stripped": "spotify:track:1hsrmBpddP05q7XvJA8ehw",
   "__match_v35__yves paquet|||a decent man": "spotify:track:0ZlYE0j5xrGLUhNNauAgFO",
   "__match_v35__the pains of being pure at heart|||heart in your heartbreak": "spotify:track:5rBMXxgKhRRzkEG3m9DAfZ",
@@ -185202,7 +185211,7 @@
   "__match_v35__so totally|||doz roses": "spotify:track:5Oc2stWDIG3dVHdardJWNV",
   "__match_v35__james|||hey ma": "spotify:track:7JXdXNYOoREpLq9rXo3QyA",
   "__match_v35__suzanne vega|||calypso": "spotify:track:5AflA0BW53NMe3z5qLFidF",
-  "__v221_last_selected_source": "duyster",
+  "__v221_last_selected_source": "mellow_mix",
   "__match_v35__eefje de visser|||onomkeerbaar": "spotify:track:32YAiVsFRvABOR2fVSYGty",
   "__match_v35__ziggy marley|||drive": "spotify:track:3uUBPCBs0ImFOnWnKy1SfH",
   "__match_v35__emma anderson|||taste the air": "spotify:track:0at1VzUT8rdqIaSp6nLUR7",
@@ -185214,7 +185223,7 @@
   "__match_v35__j bernardt|||wicked streets": "spotify:track:20hW80qQCtVEHIJgeBJsBW",
   "__match_v35__cat stevens|||blackness of the night": "spotify:track:4obCSDqXxraEBvuiO8O0pC",
   "__match_v35__bjork|||i've seen it all feat thom yorke": "spotify:track:4DXyc0dZSJex9pygvd9Qla",
-  "__v224_last_spotify_opportunity_source": "duyster",
+  "__v224_last_spotify_opportunity_source": "mellow_mix",
   "__match_v35__the notwist|||kong": "spotify:track:6GZPK2ju2nk34EexrTCJzu",
   "__match_v35__nick cave & the bad seeds|||nature boy": "spotify:track:6pmDHODsAiR8PZtlJZnJmC",
   "__match_v35__reina republicana|||tarde o temprano": "spotify:track:3SuNSiQVnWMHC7Wh2FH6xC",
@@ -185247,7 +185256,7 @@
   "__match_v35__the radio dept|||four months in the shade": "spotify:track:4VVVrh6DCdnilzIyKcR3sa",
   "__match_v35__oasis|||half the world away": "spotify:track:14jz7rVR3zpczqFhpXe08T",
   "__not_found_v35__all get out|||time and place": 1794433271,
-  "__v227_last_source_turn": "duyster",
+  "__v227_last_source_turn": "mellow_mix",
   "__not_found_v35__snow patrol|||how to be dead cla mix": 1794433670,
   "__not_found_v35__since always|||we still know how to dream": 1794433803,
   "__match_v35__the swords project|||shannon's wedding song": "spotify:track:3aRJQFDZwtIfRdebVKMUs7",
@@ -186947,7 +186956,7 @@
   "__match_v35__ora cogan|||lucile": "spotify:track:49e0T1sRkANZZWywTnRE0N",
   "__match_v35__the everly brothers|||all i have to do is dream": "spotify:track:7dblNGnRXEBrVJunazs2U5",
   "__match_v35__darksoft|||some things you just know": "spotify:track:1oaIbZyOhFyNzTgQjBVCLG",
-  "__last_radio_key_gri_balkon": "unicorn heads|||a trip around the moon",
+  "__last_radio_key_gri_balkon": "royksopp|||sparks",
   "__match_v35__polyana felbel tommy finke & daniel brandl|||yellow": "spotify:track:0SFe6VEkooXTd4W0igdNjJ",
   "__match_v35__interpol|||everything is wrong": "spotify:track:1L2s8JRlBAJG3HQ9reqCt4",
   "__match_v35__leavs|||to be here to stay here": "spotify:track:1AvePmjSW6pUotG3luJoW8",
@@ -188516,7 +188525,7 @@
   "__match_v35__tracy chapman|||change": "spotify:track:4q83spgP5cU0MXMqrYsxau",
   "__v256_new_radio_baseline_20261117": true,
   "__last_radio_key_radio_britannia": "the view|||face for the radio",
-  "__last_radio_key_wbru": "r e m|||it's the end of the world as we know it and i feel fine",
+  "__last_radio_key_wbru": "fontaines d c|||where is gone? with rosalia",
   "__match_v35__metric|||synthetica": "spotify:track:2rAMEH9r80J7vGtT2ZVuwn",
   "__match_v35__the fauns|||shake your hair": "spotify:track:6pkzfcZI7PsbC4nrMsfuIH",
   "__match_v35__deep sea diver|||impossible weight": "spotify:track:0BjkAJg3zBd2Dw5NDPnNqw",
@@ -193667,31 +193676,6 @@
       ],
       "status": "uncertain"
     },
-    "cat stevens|||boy with a moon & star": {
-      "source": "mellow_mix",
-      "artist": "Cat Stevens",
-      "title": "Boy With A Moon & Star...",
-      "kind": "weak",
-      "variant": 1,
-      "candidates": [
-        {
-          "artist": "Yusuf / Cat Stevens",
-          "title": "The Boy With A Moon And Star On His Head - Remastered 2022",
-          "spotify_id": "5utYA84Dm3AYAd4GTKKdfr"
-        },
-        {
-          "artist": "Yusuf / Cat Stevens",
-          "title": "The Boy With A Moon And Star On His Head - Remastered 2022",
-          "spotify_id": "4r9ffHdsxd3bKEQH56W1Tk"
-        },
-        {
-          "artist": "Yusuf / Cat Stevens",
-          "title": "Thinking 'Bout You",
-          "spotify_id": "6ROTtZJ6Uz1QXzthO1hcCr"
-        }
-      ],
-      "status": "low_relevance"
-    },
     "fabich & saint wknd feat olivia nelson|||elevation": {
       "source": "egofm_rnb",
       "artist": "Fabich & SAINT WKND feat. Olivia Nelson",
@@ -194538,6 +194522,26 @@
         }
       ],
       "status": "uncertain"
+    },
+    "cat stevens|||boy with a moon & star": {
+      "source": "mellow_mix",
+      "artist": "Cat Stevens",
+      "title": "Boy With A Moon & Star...",
+      "kind": "weak",
+      "variant": 2,
+      "candidates": [
+        {
+          "artist": "Yusuf / Cat Stevens",
+          "title": "The Boy With A Moon And Star On His Head - Remastered 2022",
+          "spotify_id": "5utYA84Dm3AYAd4GTKKdfr"
+        },
+        {
+          "artist": "Yusuf / Cat Stevens",
+          "title": "The Boy With A Moon And Star On His Head - Remastered 2022",
+          "spotify_id": "4r9ffHdsxd3bKEQH56W1Tk"
+        }
+      ],
+      "status": "low_relevance"
     }
   },
   "__match_v35__polica|||alive": "spotify:track:4qyntCIJADgqiFnJVFVnVd",
@@ -200808,21 +200812,21 @@
         "reason_hoofdartiest_of_zoekranking": 2
       },
       "mellow_mix": {
-        "attempts": 37,
-        "missed": 36,
+        "attempts": 38,
+        "missed": 37,
         "strategy_1": 22,
-        "request_search": 34,
+        "request_search": 35,
         "reason_hoofdartiest_of_zoekranking": 14,
         "reason_geen_resultaten": 6,
         "reason_artiest_gevonden_titel_wijkt_af": 12,
         "request_locator": 3,
-        "strategy_2": 15,
+        "strategy_2": 16,
         "matched": 1,
         "reason_structural title": 1,
         "matched_strategy_2": 1,
         "reason_no_results": 2,
         "reason_artist_found_title_differs": 1,
-        "reason_neither_identity_found": 1
+        "reason_neither_identity_found": 2
       },
       "big_sonic_heaven": {
         "attempts": 37,
@@ -208662,14 +208666,15 @@
           "rejected_primary_artist_score": 4
         },
         "mellow_mix": {
-          "attempts": 3,
-          "missed": 3,
-          "attempt_2": 2,
-          "strategy_planned": 3,
-          "strategy_planned_missed": 3,
+          "attempts": 4,
+          "missed": 4,
+          "attempt_2": 3,
+          "strategy_planned": 4,
+          "strategy_planned_missed": 4,
           "rejected_three_word_title_threshold": 1,
           "rejected_primary_artist_score": 1,
-          "attempt_1": 1
+          "attempt_1": 1,
+          "rejected_title_score_threshold": 1
         },
         "big_sonic_heaven": {
           "attempts": 3,
@@ -213111,6 +213116,96 @@
       ],
       "query": "artist:\"Jah One\" track:\"Morning Friends\"",
       "expected": "unconfirmed"
+    },
+    "catstevens|boywithamoonstar": {
+      "artist": "Cat Stevens",
+      "title": "Boy With A Moon & Star...",
+      "attempt": 2,
+      "source": "mellow_mix",
+      "items": [
+        {
+          "id": "5utYA84Dm3AYAd4GTKKdfr",
+          "uri": "spotify:track:5utYA84Dm3AYAd4GTKKdfr",
+          "name": "The Boy With A Moon And Star On His Head - Remastered 2022",
+          "duration_ms": 356400,
+          "explicit": false,
+          "is_playable": true,
+          "external_ids": {
+            "isrc": "GBUM72204346"
+          },
+          "type": "track",
+          "is_local": false,
+          "artists": [
+            {
+              "id": "08F3Y3SctIlsOEmKd6dnH8",
+              "name": "Yusuf / Cat Stevens",
+              "uri": "spotify:artist:08F3Y3SctIlsOEmKd6dnH8",
+              "type": "artist"
+            }
+          ],
+          "album": {
+            "id": "6ldykgZnNBeqd34eXntFNx",
+            "name": "Catch Bull At Four (Remastered 2022)",
+            "album_type": "album",
+            "release_date": "1972-09-27",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/08F3Y3SctIlsOEmKd6dnH8"
+                },
+                "href": "https://api.spotify.com/v1/artists/08F3Y3SctIlsOEmKd6dnH8",
+                "id": "08F3Y3SctIlsOEmKd6dnH8",
+                "name": "Yusuf / Cat Stevens",
+                "type": "artist",
+                "uri": "spotify:artist:08F3Y3SctIlsOEmKd6dnH8"
+              }
+            ],
+            "total_tracks": 10
+          }
+        },
+        {
+          "id": "4r9ffHdsxd3bKEQH56W1Tk",
+          "uri": "spotify:track:4r9ffHdsxd3bKEQH56W1Tk",
+          "name": "The Boy With A Moon And Star On His Head - Remastered 2022",
+          "duration_ms": 356400,
+          "explicit": false,
+          "is_playable": true,
+          "external_ids": {
+            "isrc": "GBUM72204346"
+          },
+          "type": "track",
+          "is_local": false,
+          "artists": [
+            {
+              "id": "08F3Y3SctIlsOEmKd6dnH8",
+              "name": "Yusuf / Cat Stevens",
+              "uri": "spotify:artist:08F3Y3SctIlsOEmKd6dnH8",
+              "type": "artist"
+            }
+          ],
+          "album": {
+            "id": "509k5bMKrNtxhcGJnlrxwb",
+            "name": "Family",
+            "album_type": "compilation",
+            "release_date": "2025-08-15",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/08F3Y3SctIlsOEmKd6dnH8"
+                },
+                "href": "https://api.spotify.com/v1/artists/08F3Y3SctIlsOEmKd6dnH8",
+                "id": "08F3Y3SctIlsOEmKd6dnH8",
+                "name": "Yusuf / Cat Stevens",
+                "type": "artist",
+                "uri": "spotify:artist:08F3Y3SctIlsOEmKd6dnH8"
+              }
+            ],
+            "total_tracks": 11
+          }
+        }
+      ],
+      "query": "artist:\"Cat Stevens\" track:\"Boy With A Moon & Star...\"",
+      "expected": "unconfirmed"
     }
   },
   "__match_v35__all about eve|||mine": "spotify:track:5nnorvw2FFQ0q505iJwxr5",
@@ -214143,6 +214238,35 @@
           "reason": "guest_credit_mismatch"
         }
       ]
+    },
+    "catstevens|boywithamoonstar": {
+      "artist": "Cat Stevens",
+      "title": "Boy With A Moon & Star...",
+      "source": "mellow_mix",
+      "attempt": 2,
+      "version": "268",
+      "queries": [
+        "Yusuf / Cat Stevens Boy With Moon Star",
+        "artist:\"Cat Stevens\" track:\"Boy With A Moon & Star...\""
+      ],
+      "rejections": [
+        {
+          "id": "5utYA84Dm3AYAd4GTKKdfr",
+          "title": "The Boy With A Moon And Star On His Head - Remastered 2022",
+          "artists": [
+            "Yusuf / Cat Stevens"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "4r9ffHdsxd3bKEQH56W1Tk",
+          "title": "The Boy With A Moon And Star On His Head - Remastered 2022",
+          "artists": [
+            "Yusuf / Cat Stevens"
+          ],
+          "reason": "title_score_threshold"
+        }
+      ]
     }
   },
   "__not_found_v35__jakob ogawa feat clairo|||you might be sleeping": 1796158780,
@@ -214180,7 +214304,8 @@
     "ghost of tom joad|||08 midnight marauder": true,
     "michelle|||surprise": true,
     "asta|||my heart is on fire marius horsturz edit": true,
-    "jah one|||morning friends ft dinar": true
+    "jah one|||morning friends ft dinar": true,
+    "cat stevens|||boy with a moon & star": true
   },
   "__match_v35__debo|||empathy": "spotify:track:24vMLWSgdITCmiFyi1Wrh7",
   "__match_v35__bloody knives|||afterimage": "spotify:track:6FyhsHEuPwO53H78NbxKCM",
