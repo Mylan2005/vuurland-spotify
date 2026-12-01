@@ -59893,12 +59893,6 @@
     "_v116_fifo_seq": 27067
   },
   {
-    "artist": "Sergeant",
-    "title": "Swiftly Does It",
-    "source": "radio_britannia",
-    "_v116_fifo_seq": 27068
-  },
-  {
     "artist": "Sylvan Esso",
     "title": "Radio",
     "source": "dj_neihtul",
@@ -151621,13 +151615,6 @@
     "_v116_fifo_seq": 42632
   },
   {
-    "artist": "The Charlatans",
-    "title": "Oh! Vanity",
-    "source": "radio_britannia",
-    "_v116_fifo_seq": 26536,
-    "_v34_retry_at": 1796095956
-  },
-  {
     "artist": "Metronomy",
     "title": "Old Skool",
     "source": "radio_britannia",
@@ -152374,5 +152361,29 @@
     "title": "Dream Big",
     "source": "radio_britannia",
     "_v116_fifo_seq": 42694
+  },
+  {
+    "artist": "The Charlatans",
+    "title": "Oh! Vanity",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 26536,
+    "_v34_retry_at": 1796100622
+  },
+  {
+    "artist": "Sergeant",
+    "title": "Swiftly Does It",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 27068,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "Swiftly Does It Sergeant"
+      ],
+      "at": 1796097024,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796100624
   }
 ]
