@@ -114,4 +114,11 @@ def learned_name(cache,artist):
         return row.get("name")
 
 def retry_relevant(artist,title):
-    return len(credit_parts(artist))>=2 or (len(key(title))>=14 and len(str(title).split())>=3) or str(title).casefold().startswith("the ")
+    # Only unambiguous source metadata, not ordinary long titles or band
+    # names containing ampersands. Candidate-based typo evidence is not
+    # available in the historical parked register.
+    if re.search(r"\b(?:remix|mix|live|acoustic|demo|edit|version|session|instrumental|remaster\w*)\b", title, re.I):
+        return False
+    return bool(len(credit_parts(artist)) >= 2 and
+                (re.search(r";", artist) or
+                 re.search(r"\s+(?:feat\.?|ft\.?|featuring|w/)\s+", artist, re.I)))
