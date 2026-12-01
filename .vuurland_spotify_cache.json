@@ -3,7 +3,7 @@
     "1": "555lFTvdRswe9ukybmOM8T",
     "2": "1J52ZM86jB2PaTw8KjAGDH"
   },
-  "__v150_next_spotify_round_at": 1796147852.8633037,
+  "__v150_next_spotify_round_at": 1796148014.7518108,
   "__three_radio_reset_token": "2026-11-01-three-radio-fresh-start",
   "__v69_radio_only_fresh_start": false,
   "__v69_bootstrap_complete": true,
@@ -525,6 +525,7 @@
       "roo panes|||tiger striped sky"
     ],
     "indie_select": [
+      "she wants revenge|||sugar",
       "dirk darmstadter|||everything beautiful",
       "the jam|||in the city",
       "lcd soundsystem|||all my friends",
@@ -623,10 +624,10 @@
       "paul smith|||our lady lourdes",
       "stars|||progress",
       "cosmonaut|||come alive",
-      "citizens!|||reptile",
-      "new order|||restless"
+      "citizens!|||reptile"
     ],
     "dkfm_edge": [
+      "bad light|||cyanide",
       "diffident daffodils|||desolation calls",
       "softcult|||9 circles",
       "sunsick daisy|||away from me",
@@ -725,8 +726,7 @@
       "indoor voices|||past present",
       "paastel|||on promises",
       "waves of dread|||motion",
-      "hatchie|||august",
-      "endlesss|||nothing left to say"
+      "hatchie|||august"
     ],
     "radio_x_main": [
       "the killers|||glamorous indie rock & roll",
@@ -1447,6 +1447,7 @@
       "frivolous|||the emoticon don movimento secondo"
     ],
     "ignoreradio_shoegaze": [
+      "pinkshinyultrablast|||metamorphosis",
       "george clanton|||slide",
       "loop|||afterglow",
       "blood estate|||decay",
@@ -1545,8 +1546,7 @@
       "sciflyer|||goddess",
       "mandarinaduck|||final scene",
       "dan deacon|||arp ii: float away",
-      "spectrum|||how you satisfy me",
-      "air formation|||pressure drop"
+      "spectrum|||how you satisfy me"
     ],
     "radio_britannia": [
       "lullaby|||speed",
@@ -1651,6 +1651,7 @@
       "the reytons|||listen"
     ],
     "wbru": [
+      "counting crows|||mr jones",
       "red hot chili peppers|||knock me down",
       "tv|||seinfeld \"they're my socks\"",
       "king missile|||detachable penis",
@@ -1749,8 +1750,7 @@
       "rainbow kitten surprise|||it's called: freefall",
       "cage the elephant|||dying in reverse",
       "eve 6|||inside out",
-      "beabadoobee|||no punctuation",
-      "the head and the heart|||honeybee"
+      "beabadoobee|||no punctuation"
     ],
     "indie_x_fm": [
       "the temper trap|||runaways",
@@ -1857,24 +1857,24 @@
   },
   "__v174_radio_snapshot_times": {
     "vuurland": 1796101194.8123996,
-    "mellow_mix": 1796147818.3682396,
-    "big_sonic_heaven": 1796147818.3713312,
-    "radio_x_chilled": 1796147818.3741198,
-    "dreampop_radio": 1796147818.3768892,
-    "indie_select": 1796147818.3799496,
-    "dkfm_edge": 1796147818.3828068,
+    "mellow_mix": 1796147868.868292,
+    "big_sonic_heaven": 1796147868.8712173,
+    "radio_x_chilled": 1796147868.8739722,
+    "dreampop_radio": 1796147868.8767676,
+    "indie_select": 1796147868.8824618,
+    "dkfm_edge": 1796147868.8855007,
     "radio_x_main": 1793872191.321524,
-    "dark_edge": 1796147818.7432942,
-    "dkfm_shoegaze": 1796147819.1609719,
-    "dkfm_classic": 1796147819.1641598,
-    "egofm_rnb": 1796147819.167236,
-    "egofm_chillout": 1796147819.1702068,
-    "dj_neihtul": 1796147819.1731045,
-    "gri_balkon": 1796147819.175288,
-    "ignoreradio_shoegaze": 1796147819.1792204,
-    "radio_britannia": 1796147819.1828358,
-    "wbru": 1796147819.1853945,
-    "indie_x_fm": 1796147819.188388
+    "dark_edge": 1796147868.890533,
+    "dkfm_shoegaze": 1796147868.8941884,
+    "dkfm_classic": 1796147868.8970883,
+    "egofm_rnb": 1796147868.8999653,
+    "egofm_chillout": 1796147868.902945,
+    "dj_neihtul": 1796147868.9057071,
+    "gri_balkon": 1796147868.9079056,
+    "ignoreradio_shoegaze": 1796147869.2827199,
+    "radio_britannia": 1796147869.2864845,
+    "wbru": 1796147869.289261,
+    "indie_x_fm": 1796147869.292261
   },
   "__v47_radio_discovered": {
     "vuurland": [
@@ -34585,6 +34585,7 @@
       "pinkshinyultrablast|||in the hanging gardens",
       "pinkshinyultrablast|||looming",
       "pinkshinyultrablast|||marigold",
+      "pinkshinyultrablast|||metamorphosis",
       "pinkshinyultrablast|||ode to godzilla",
       "pinkshinyultrablast|||ravestar supreme",
       "pinkshinyultrablast|||songs",
@@ -45508,6 +45509,14 @@
       "matching_version": 35,
       "failed_searches": 2,
       "v258_reason": "two_low_relevance_searches"
+    },
+    "giovanni battista pergolesi|||stabat mater dolorosa": {
+      "artist": "Giovanni Battista Pergolesi",
+      "title": "Stabat Mater dolorosa",
+      "source": "mellow_mix",
+      "failed_at": 1796147899,
+      "matching_version": 35,
+      "failed_searches": 5
     }
   },
   "__v71_six_matcher_retries_released": true,
@@ -45518,8 +45527,8 @@
   "__last_radio_key_mellow_mix": "gordon lightfoot|||race among the ruins",
   "__last_radio_key_big_sonic_heaven": "the secret french postcards|||last dance",
   "__v181_vuurland_two_missing_recovered": true,
-  "__v116_fifo_next_sequence": 43223,
-  "__v146_spotify_budget_slot": 1796147735.346181,
+  "__v116_fifo_next_sequence": 43224,
+  "__v146_spotify_budget_slot": 1796147897.2424219,
   "__vuurland_active_playlist_count": 9150,
   "__vuurland_active_volume": 2,
   "__vuurland_active_playlist_id": "1J52ZM86jB2PaTw8KjAGDH",
@@ -140872,7 +140881,7 @@
     "future islands|||seasons change": 4,
     "elbow|||on a day like this": 4,
     "bloc party|||lean": 4,
-    "giovanni battista pergolesi|||stabat mater dolorosa": 4,
+    "giovanni battista pergolesi|||stabat mater dolorosa": 5,
     "hot rocket|||do do do": 4,
     "fleeting joys|||hooked into my soul": 4,
     "hudson|||against the grain": 4,
@@ -179501,7 +179510,7 @@
   "__match_v35__martha wainwright|||far away": "spotify:track:5zkhiK4XU4jRqqJ5nR2fh6",
   "__match_v35__roxy music|||avalon": "spotify:track:7iWIdiJlKvJ4PjFYVrWLUU",
   "__match_v35__chris isaak|||i believe": "spotify:track:3k12tO96QQ2XfO53M6q7m7",
-  "__last_radio_key_indie_select": "dirk darmstadter|||everything beautiful",
+  "__last_radio_key_indie_select": "she wants revenge|||sugar",
   "__match_v35__pale saints|||half-life remembered": "spotify:track:49qmdrLGTD8du6CGnMgH2i",
   "__match_v35__romy & sampha|||i'm on your team": "spotify:track:6vHmrQXC2dACfRAQ4jivTF",
   "__match_v35__sinead o'connor|||nothing compares 2 u": "spotify:track:5GHY1DFWKz3Prg2V0Iodqo",
@@ -180863,7 +180872,7 @@
   "__match_v35__the beatles|||norwegian wood this bird has flown": "spotify:track:45D84Kj4p2NwvzlezCCT4p",
   "__match_v35__azure ray|||signs in the leaves": "spotify:track:7xBCwEjPMCHYcq7qDBISyD",
   "__v187_dkfm_three_reactivated_20261105": true,
-  "__last_radio_key_dkfm_edge": "diffident daffodils|||desolation calls",
+  "__last_radio_key_dkfm_edge": "bad light|||cyanide",
   "__last_radio_key_dkfm_shoegaze": "brilliant beast|||uncontested divorce no child",
   "__last_radio_key_dkfm_classic": "breathless|||bad blood",
   "__match_v35__this mortal coil|||sixteen days / gathering dust remastered": "spotify:track:4kLZR0q1u9R0Iz44JM64AV",
@@ -181613,7 +181622,7 @@
     "3547fcd27ff1ac39e03a66527a50c78d462f451c32be0e19d8aa6c96f8e88260"
   ],
   "__v192_duyster_archive_cursor": 8354,
-  "__v192_duyster_next_enqueue_at": 1796147852.2971811,
+  "__v192_duyster_next_enqueue_at": 1796148014.1821334,
   "__match_v35__the rolling stones|||wild horses stripped": "spotify:track:1hsrmBpddP05q7XvJA8ehw",
   "__match_v35__yves paquet|||a decent man": "spotify:track:0ZlYE0j5xrGLUhNNauAgFO",
   "__match_v35__the pains of being pure at heart|||heart in your heartbreak": "spotify:track:5rBMXxgKhRRzkEG3m9DAfZ",
@@ -184546,7 +184555,7 @@
   "__match_v35__so totally|||doz roses": "spotify:track:5Oc2stWDIG3dVHdardJWNV",
   "__match_v35__james|||hey ma": "spotify:track:7JXdXNYOoREpLq9rXo3QyA",
   "__match_v35__suzanne vega|||calypso": "spotify:track:5AflA0BW53NMe3z5qLFidF",
-  "__v221_last_selected_source": "duyster",
+  "__v221_last_selected_source": "mellow_mix",
   "__match_v35__eefje de visser|||onomkeerbaar": "spotify:track:32YAiVsFRvABOR2fVSYGty",
   "__match_v35__ziggy marley|||drive": "spotify:track:3uUBPCBs0ImFOnWnKy1SfH",
   "__match_v35__emma anderson|||taste the air": "spotify:track:0at1VzUT8rdqIaSp6nLUR7",
@@ -184558,7 +184567,7 @@
   "__match_v35__j bernardt|||wicked streets": "spotify:track:20hW80qQCtVEHIJgeBJsBW",
   "__match_v35__cat stevens|||blackness of the night": "spotify:track:4obCSDqXxraEBvuiO8O0pC",
   "__match_v35__bjork|||i've seen it all feat thom yorke": "spotify:track:4DXyc0dZSJex9pygvd9Qla",
-  "__v224_last_spotify_opportunity_source": "duyster",
+  "__v224_last_spotify_opportunity_source": "mellow_mix",
   "__match_v35__the notwist|||kong": "spotify:track:6GZPK2ju2nk34EexrTCJzu",
   "__match_v35__nick cave & the bad seeds|||nature boy": "spotify:track:6pmDHODsAiR8PZtlJZnJmC",
   "__match_v35__reina republicana|||tarde o temprano": "spotify:track:3SuNSiQVnWMHC7Wh2FH6xC",
@@ -184591,7 +184600,7 @@
   "__match_v35__the radio dept|||four months in the shade": "spotify:track:4VVVrh6DCdnilzIyKcR3sa",
   "__match_v35__oasis|||half the world away": "spotify:track:14jz7rVR3zpczqFhpXe08T",
   "__not_found_v35__all get out|||time and place": 1794433271,
-  "__v227_last_source_turn": "duyster",
+  "__v227_last_source_turn": "mellow_mix",
   "__not_found_v35__snow patrol|||how to be dead cla mix": 1794433670,
   "__not_found_v35__since always|||we still know how to dream": 1794433803,
   "__match_v35__the swords project|||shannon's wedding song": "spotify:track:3aRJQFDZwtIfRdebVKMUs7",
@@ -186314,7 +186323,7 @@
   "__match_v35__rosie lowe|||i've got you": "spotify:track:0aP2iaXIHCe1bJBclM3F9J",
   "__match_v35__jacob collier & justin kauflin|||flow freely from the documentary film “reflection - a walk with water”": "spotify:track:0M1uEYzwNYhEZQ5qItkBA1",
   "__match_v35__alison goldfrapp|||so hard so hot": "spotify:track:3lqTX3WLyt4q8NVvGNWAH3",
-  "__last_radio_key_ignoreradio_shoegaze": "george clanton|||slide",
+  "__last_radio_key_ignoreradio_shoegaze": "pinkshinyultrablast|||metamorphosis",
   "__match_v35__cocorosie|||werewolf": "spotify:track:1RgFmvtcKaMHHRtx1qrtM5",
   "__match_v35__the wailin' jennys|||storm comin'": "spotify:track:7o8m0wBOpvjO2s9D4WEW9S",
   "__match_v35__yello feat heidi happy|||you and me": "spotify:track:25I0bLnKazeoZiLVlvw8rF",
@@ -187859,7 +187868,7 @@
   "__match_v35__tracy chapman|||change": "spotify:track:4q83spgP5cU0MXMqrYsxau",
   "__v256_new_radio_baseline_20261117": true,
   "__last_radio_key_radio_britannia": "lullaby|||speed",
-  "__last_radio_key_wbru": "red hot chili peppers|||knock me down",
+  "__last_radio_key_wbru": "counting crows|||mr jones",
   "__match_v35__metric|||synthetica": "spotify:track:2rAMEH9r80J7vGtT2ZVuwn",
   "__match_v35__the fauns|||shake your hair": "spotify:track:6pkzfcZI7PsbC4nrMsfuIH",
   "__match_v35__deep sea diver|||impossible weight": "spotify:track:0BjkAJg3zBd2Dw5NDPnNqw",
@@ -187890,31 +187899,6 @@
   "__match_v35__kt tunstall|||white bird": "spotify:track:61qnl6ZTZDFKu2bNQ7Evla",
   "__match_v35__the cure|||cut here": "spotify:track:1SuAd1VNCDpM2ovs1ic9tN",
   "__v258_matcher_triage": {
-    "nicole moudaber|||watcha playin original mix": {
-      "source": "dj_neihtul",
-      "artist": "Nicole Moudaber",
-      "title": "Watcha Playin (Original Mix)",
-      "kind": "weak",
-      "variant": 0,
-      "candidates": [
-        {
-          "artist": "Nicole Azaela",
-          "title": "Mondrian",
-          "spotify_id": "0MDP2QCyh1mXKxNlHmfs7u"
-        },
-        {
-          "artist": "Nova Drift",
-          "title": "Watch Play",
-          "spotify_id": "54AdEHI3STZOGLVchlDeFQ"
-        },
-        {
-          "artist": "Nicole Mason",
-          "title": "Reminiscence Of You",
-          "spotify_id": "5rTIOQqXnvfBm36nYRwrdA"
-        }
-      ],
-      "status": "low_relevance"
-    },
     "the charlottes|||love in the emptiness alt version album version": {
       "source": "dkfm_classic",
       "artist": "The Charlottes",
@@ -194079,6 +194063,21 @@
           "artist": "Boozoo Bajou",
           "title": "Fuersattel",
           "spotify_id": "5PXtXZB8uvuDLsx3ExdrY1"
+        }
+      ],
+      "status": "uncertain"
+    },
+    "giovanni battista pergolesi|||stabat mater dolorosa": {
+      "source": "mellow_mix",
+      "artist": "Giovanni Battista Pergolesi",
+      "title": "Stabat Mater dolorosa",
+      "kind": "uncertain",
+      "variant": 1,
+      "candidates": [
+        {
+          "artist": "Giovanni Battista Pergolesi, Philippe Jaroussky, I Barocchisti, Julia Lezhneva, Diego Fasolis",
+          "title": "Pergolesi: Stabat Mater: I. Stabat mater dolorosa",
+          "spotify_id": "7LcypCVM2DeybABIv1Ydaa"
         }
       ],
       "status": "uncertain"
@@ -200352,14 +200351,14 @@
         "reason_hoofdartiest_of_zoekranking": 2
       },
       "mellow_mix": {
-        "attempts": 28,
-        "missed": 27,
-        "strategy_1": 18,
+        "attempts": 29,
+        "missed": 28,
+        "strategy_1": 19,
         "request_search": 26,
         "reason_hoofdartiest_of_zoekranking": 13,
         "reason_geen_resultaten": 4,
-        "reason_artiest_gevonden_titel_wijkt_af": 10,
-        "request_locator": 2,
+        "reason_artiest_gevonden_titel_wijkt_af": 11,
+        "request_locator": 3,
         "strategy_2": 10,
         "matched": 1,
         "reason_structural title": 1,
