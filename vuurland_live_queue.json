@@ -152697,12 +152697,6 @@
     "_v34_retry_at": 1796118672
   },
   {
-    "artist": "SAINT Wknd feat. Malou & Clouds",
-    "title": "Ridin' Solo",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 42877
-  },
-  {
     "artist": "Noel Gallagher",
     "title": "Merry Xmas Everybody",
     "source": "radio_x_chilled",
@@ -152782,5 +152776,47 @@
     "title": "CURSE",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 42883
+  },
+  {
+    "artist": "SAINT Wknd feat. Malou & Clouds",
+    "title": "Ridin' Solo",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 42877,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [
+        {
+          "title": "Ridin' Solo",
+          "artists": [
+            "SAINT WKND",
+            "Malou",
+            "Clouds"
+          ],
+          "id": "4AhDVGfkGxIVOdvQNwAE8P",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Ridin Solo - Mixed",
+          "artists": [
+            "SAINT WKND",
+            "Malou",
+            "Clouds"
+          ],
+          "id": "0kfAw9Ia2uf1wsrzVrogZn",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"SAINT Wknd\" track:\"Ridin' Solo\""
+      ],
+      "at": 1796115837,
+      "reason": "kerntitel_gevonden_credits_versie_of_guard"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796119437
   }
 ]
