@@ -122,3 +122,36 @@ def retry_relevant(artist,title):
     return bool(len(credit_parts(artist)) >= 2 and
                 (re.search(r";", artist) or
                  re.search(r"\s+(?:feat\.?|ft\.?|featuring|w/)\s+", artist, re.I)))
+
+
+def featured_remix_queries(artist, title, state, attempt):
+    parts = re.split(r"\s+(?:feat\.?|ft\.?|featuring|w/)\s+", str(artist).strip(), maxsplit=1, flags=re.I)
+    if len(parts) != 2:
+        return None
+    core = re.sub(r"\s+remix$", "", str(title).strip(), flags=re.I)
+    if not core:
+        return None
+    def q(v):
+        return '"' + v.replace('"', ' ').strip() + '"'
+    main, guests = parts
+    options = [
+        f'{q(main)} {q(core + " Remix")} {guests}',
+        f'artist:{q(main)} {q(core)} remix',
+        f'{q(core)} remix {q(guests)}',
+        f'{q(main)} {q(core)}',
+    ]
+    seen = state.get("queries", [])
+    order = options[attempt % len(options):] + options[:attempt % len(options)]
+    return next((x for x in order if x not in seen), order[0])
+
+def featured_remix_core(title):
+    raw = re.sub(r"\s*\((?:feat\.?|ft\.?|featuring|with)\s+[^()]+\)\s*$",
+                 "", str(title or ""), flags=re.I).strip()
+    m = re.fullmatch(r"(.+?)(?:\s+remix|\s*[-–—]\s*remix|\s*\(remix\))", raw, re.I)
+    if not m:
+        return None
+    core = m[1].strip()
+    # Do not interpret additional performance qualifiers as a plain remix.
+    if not core or re.search(r"\b(?:live|acoustic|demo|instrumental|edit|remix|mix|session)\b", core, re.I):
+        return None
+    return core
