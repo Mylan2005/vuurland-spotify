@@ -274,7 +274,7 @@ def release_for_matcher_upgrades(
         # Recover only this original observed item. Avoid global cache reset.
         live_queue.append({
             "artist": artist, "title": title, "source": source,
-            "_v34_search_variant": 0,
+            "_v34_search_variant": 0, "_v270_retry": True
         })
         queue_index[key] = live_queue[-1]
         for name in (
