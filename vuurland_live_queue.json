@@ -59705,14 +59705,6 @@
     "_v116_fifo_seq": 26980
   },
   {
-    "artist": "Kennedy Ryon",
-    "title": "Fire",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 19356,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795079800
-  },
-  {
     "artist": "MORCHEEBA",
     "title": "Howling",
     "source": "dark_edge",
@@ -151609,5 +151601,22 @@
     "title": "Cry Alone",
     "source": "dark_edge",
     "_v116_fifo_seq": 42599
+  },
+  {
+    "artist": "Kennedy Ryon",
+    "title": "Fire",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 19356,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796110942,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "track:\"Fire\" Kennedy Ryon"
+      ],
+      "at": 1796089342,
+      "reason": "geen_resultaten"
+    }
   }
 ]
