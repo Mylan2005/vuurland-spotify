@@ -90103,14 +90103,6 @@
     "_v116_fifo_seq": 32544
   },
   {
-    "artist": "DAB",
-    "title": "The Blues",
-    "source": "gri_balkon",
-    "_v116_fifo_seq": 22942,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795453573
-  },
-  {
     "artist": "SAN GABRIEL",
     "title": "Tape Machine",
     "source": "dark_edge",
@@ -152372,12 +152364,6 @@
     "_v116_fifo_seq": 42706
   },
   {
-    "artist": "Pale",
-    "title": "Fearing Faces (Vondelpark Dub Mix)",
-    "source": "gri_balkon",
-    "_v116_fifo_seq": 42707
-  },
-  {
     "artist": "The Besnard Lakes",
     "title": "Necronomicon",
     "source": "ignoreradio_shoegaze",
@@ -152447,5 +152433,22 @@
     "title": "Play It On My Radio",
     "source": "dark_edge",
     "_v116_fifo_seq": 42716
+  },
+  {
+    "artist": "DAB",
+    "title": "The Blues",
+    "source": "gri_balkon",
+    "_v116_fifo_seq": 22942,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796120722,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "track:\"The Blues\" DAB"
+      ],
+      "at": 1796099122,
+      "reason": "hoofdartiest_of_zoekranking"
+    }
   }
 ]
