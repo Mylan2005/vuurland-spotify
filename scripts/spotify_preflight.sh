@@ -89,4 +89,5 @@ python3 test_v265_credit_search_offline.py
 python3 test_v268_matcher_observability_offline.py
 python3 test_v269_candidate_pipeline_offline.py
 python3 v269_replay_offline.py --cache "${VUURLAND_DATA_DIR:-$HOME}/.vuurland_spotify_cache.json"
+python3 test_v270_retry_isolation_offline.py
 echo "✅ Volledige offline veiligheidstests geslaagd."

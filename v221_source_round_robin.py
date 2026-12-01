@@ -30,7 +30,7 @@ def fair_source_candidates(queue, source_order, last_source):
         # FIFO blijft strikt binnen de groepen "nog nooit gezocht" en
         # "retry"; een retry blijft bewaard, maar komt later aan bod.
         group.sort(key=lambda pair: (
-            int(pair[1].get("_v34_search_variant", 0) or 0) > 0,
+            bool(pair[1].get("_v270_retry")) or int(pair[1].get("_v34_search_variant", 0) or 0) > 0,
             pair[1].get("_v116_fifo_seq", 10**30), pair[0],
         ))
 

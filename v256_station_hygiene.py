@@ -18,6 +18,9 @@ def non_music_fragment(source, artist, title):
         )) or a == "daniel roggiano"
     if source != "wbru":
         return False
+    # Explicit programme/podcast credit, not a word in a musical song title.
+    if re.search(r"\bpodcast(?:s)?$", a) and (len(t.split()) >= 7 or "?" in t):
+        return True
     # Station IDs in seven source playlists arrive as 'artist - spoken text'.
     # Require clear broadcasting vocabulary, never a generic word 'radio',
     # 'new music', 'live' or a particular musical artist.
