@@ -42,3 +42,76 @@ def optional_article_title(a, b):
         if longer.startswith("the ") and longer[4:] == shorter and len(key(shorter)) >= 6:
             return True
     return False
+
+
+def typo_title(a, b):
+    # One insertion/deletion or adjacent swap, only with substantial context.
+    a,b = key(a),key(b)
+    if min(len(a),len(b)) < 14 or a == b:
+        return False
+    if len(a) == len(b):
+        d = [i for i,(x,y) in enumerate(zip(a,b)) if x != y]
+        return len(d)==2 and d[1]==d[0]+1 and a[d[0]:d[1]+1].isalpha() and a[d[0]:d[1]+1]==b[d[0]:d[1]+1][::-1]
+    if abs(len(a)-len(b)) != 1:
+        return False
+    short,long = sorted((a,b),key=len)
+    i = next((i for i,(x,y) in enumerate(zip(short,long)) if x!=y),len(short))
+    return long[i].isalpha() and long[:i]+long[i+1:]==short
+
+def diagnostics(artist,title,items):
+    """Explain observed candidate evidence, not an invented rejection reason."""
+    from v263_matcher_core import version_parts
+    from v264_adaptive_matcher import title_equal
+    rows = []
+    for item in items[:10]:
+        names = [a.get("name","") for a in item.get("artists",[]) if isinstance(a,dict)]
+        primary = bool(names and key(artist)==key(names[0]))
+        collab = exact_collaboration(artist,names)
+        same_title = title_equal(version_parts(title)[0],version_parts(item.get("name",""))[0])
+        playable = item.get("is_playable") is not False and (item.get("restrictions") or {}).get("reason")!="market"
+        rows.append({"primary":primary or collab,"title":same_title,"playable":playable})
+    if not rows: return "no_results"
+    if any(x["primary"] and x["title"] and x["playable"] for x in rows): return "identity_found_other_guard"
+    if any(x["primary"] and x["title"] for x in rows): return "market_unavailable"
+    if any(x["primary"] for x in rows): return "artist_found_title_differs"
+    if any(x["title"] for x in rows): return "title_found_credit_differs"
+    return "neither_identity_found"
+
+def learn_recording(cache,artist,title,track,confidence):
+    # Only independently accepted exact-title/structural matches; no fuzzy
+    # alias learning. IDs and ISRC remain search hints, not permission.
+    if confidence not in {"exact title","exact core title"} or not isinstance(track,dict):
+        return
+    from v264_adaptive_matcher import ID,title_equal
+    credits=track.get("artists",[])
+    if len(credits)!=1 or len(credit_parts(artist))!=1 or not title_equal(title,track.get("name")):
+        return
+    c=credits[0]
+    if not ID.fullmatch(str(c.get("id",""))): return
+    ledger=cache.setdefault("__v265_identity_evidence",{})
+    k=key(artist)
+    if k not in ledger and len(ledger)>=4000: return
+    row=ledger.setdefault(k,{"id":c["id"],"name":c.get("name",""),"songs":[]})
+    if row["id"]!=c["id"]:
+        row["conflict"]=True
+        return
+    song=key(title)
+    if song not in row["songs"] and len(row["songs"])<3: row["songs"].append(song)
+    if not row.get("conflict"):
+        row["name"]=c.get("name","")
+    isrc=str((track.get("external_ids") or {}).get("isrc","")).upper()
+    if re.fullmatch(r"[A-Z]{2}[A-Z0-9]{3}[0-9]{7}",isrc) and ID.fullmatch(str(track.get("id",""))):
+        rec=cache.setdefault("__v265_recordings",{})
+        rk=k+"|"+song
+        if rk in rec or len(rec)<10000:
+            old=rec.get(rk)
+            if old and old.get("isrc")!=isrc: old["conflict"]=True
+            elif not old: rec[rk]={"isrc":isrc,"id":track["id"]}
+
+def learned_name(cache,artist):
+    row=cache.get("__v265_identity_evidence",{}).get(key(artist),{})
+    if not row.get("conflict") and len(row.get("songs",[]))>=2:
+        return row.get("name")
+
+def retry_relevant(artist,title):
+    return len(credit_parts(artist))>=2 or (len(key(title))>=14 and len(str(title).split())>=3) or str(title).casefold().startswith("the ")
