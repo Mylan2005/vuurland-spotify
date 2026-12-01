@@ -19,3 +19,12 @@ assert not cache["__v268_replay"]
 row=next(iter(cache["__v268_metrics"].values()))["268"]["radio"]
 assert row["attempts"]==2 and row["matched"]==1 and row["missed"]==1
 print("V268 evidence and query planning tests passed")
+
+from v268_matcher_observability import catalog_number_query, observed_retry_relevant, report
+assert catalog_number_query("Artist","Song Pt. 2") == 'artist:"Artist" track:"Song part 2"'
+assert catalog_number_query("Artist","Song 2") is None
+evidence={"artist":"Artist","title":"Song","source":"radio","rejections":[{"reason":"mandatory_guest_missing"}]}
+assert observed_retry_relevant("Artist","Song",evidence)
+assert not observed_retry_relevant("Artist","Other",evidence)
+assert not observed_retry_relevant("Artist","Song",dict(evidence,rejections=[{"reason":"market_restricted"}]))
+assert report(cache)["268"]["radio"]["match_rate"]==50
