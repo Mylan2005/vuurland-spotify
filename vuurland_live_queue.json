@@ -75583,14 +75583,6 @@
     "_v116_fifo_seq": 30157
   },
   {
-    "artist": "Young War",
-    "title": "Darker Love",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 20078,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795277756
-  },
-  {
     "artist": "IAN BROWN",
     "title": "Golden Gaze",
     "source": "dark_edge",
@@ -153521,5 +153513,28 @@
     },
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796139566
+  },
+  {
+    "artist": "CHVRCHES",
+    "title": "He Said She Said",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 43094
+  },
+  {
+    "artist": "Young War",
+    "title": "Darker Love",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 20078,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796157721,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "track:\"Darker Love\" Young War"
+      ],
+      "at": 1796136121,
+      "reason": "geen_resultaten"
+    }
   }
 ]
