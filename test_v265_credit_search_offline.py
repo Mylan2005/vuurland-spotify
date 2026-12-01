@@ -39,3 +39,16 @@ assert not retry_relevant("Alpha & Beta", "Herside Story")
 assert not retry_relevant("Alpha", "Walking Through The Night")
 assert not retry_relevant("Alpha feat. Beta", "Long Song (Live)")
 assert retry_relevant("Alpha feat. Beta", "Long Song")
+
+from v265_credit_search import featured_remix_queries, featured_remix_core
+assert featured_remix_core("Long Song Remix (feat. Beta)") == "Long Song"
+assert featured_remix_core("Long Song - Remix") == "Long Song"
+assert featured_remix_core("Long Song (Remix)") == "Long Song"
+assert featured_remix_core("Long Song") is None
+assert featured_remix_core("Long Song Live Remix") is None
+assert featured_remix_core("Long Song (Acoustic Remix)") is None
+queries=[]
+for attempt in range(3):
+    q=featured_remix_queries("Alpha feat. Beta","Long Song Remix",{"queries":queries},attempt)
+    assert q not in queries and "remix" in q.lower()
+    queries.append(q)
