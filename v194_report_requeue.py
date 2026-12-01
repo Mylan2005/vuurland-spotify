@@ -92,7 +92,7 @@ def release_report_retries(cache, live_queue, seen, *, active_sources,
             continue
 
         live_queue.append({"artist": artist, "title": title, "source": src,
-                           "_v34_search_variant": 0})
+                           "_v34_search_variant": 0, "_v270_retry": True})
         indexed[key] = live_queue[-1]
         if src == "duyster" and isinstance(duyster_miss, dict):
             duyster_miss.pop(key, None)
