@@ -66,6 +66,7 @@ def release_report_retries(cache, live_queue, seen, *, active_sources,
             # poging opnieuw vrijgeven, geen duplicaat achteraan plaatsen.
             item.pop("_v34_retry_at", None)
             item["_v34_search_variant"] = 0
+            item["_v270_retry"] = True
             clean_one(key)
             done.add(key)
             refreshed += 1
