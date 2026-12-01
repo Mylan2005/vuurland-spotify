@@ -8304,12 +8304,6 @@
     "_v116_fifo_seq": 14258
   },
   {
-    "artist": "Ecstasy Of Saint Theresa",
-    "title": "Thorn In Y'r Grip",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 14260
-  },
-  {
     "artist": "Guther",
     "title": "You",
     "source": "duyster",
@@ -153229,5 +153223,22 @@
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 12633,
     "_v34_retry_at": 1796134296
+  },
+  {
+    "artist": "Ecstasy Of Saint Theresa",
+    "title": "Thorn In Y'r Grip",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 14260,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "Thorn In Y'r Grip Ecstasy Of"
+      ],
+      "at": 1796130851,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796134451
   }
 ]
