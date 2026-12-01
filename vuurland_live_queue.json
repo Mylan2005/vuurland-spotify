@@ -152587,12 +152587,6 @@
     "_v34_retry_at": 1796117512
   },
   {
-    "artist": "Noel Gallagher",
-    "title": "Merry Xmas Everybody",
-    "source": "radio_x_chilled",
-    "_v116_fifo_seq": 42864
-  },
-  {
     "artist": "CARDINAL",
     "title": "in dreams",
     "source": "dark_edge",
@@ -152725,5 +152719,39 @@
     "source": "big_sonic_heaven",
     "_v116_fifo_seq": 11596,
     "_v34_retry_at": 1796118672
+  },
+  {
+    "artist": "SAINT Wknd feat. Malou & Clouds",
+    "title": "Ridin' Solo",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 42877
+  },
+  {
+    "artist": "Noel Gallagher",
+    "title": "Merry Xmas Everybody",
+    "source": "radio_x_chilled",
+    "_v116_fifo_seq": 42864,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [
+        {
+          "title": "Merry Xmas Everybody",
+          "artists": [
+            "Slade"
+          ],
+          "id": "3noyDtJyrCdjFy2sPTqS8p",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Noel Gallagher Merry Xmas Everybody"
+      ],
+      "at": 1796115204,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796118804
   }
 ]
