@@ -155,3 +155,52 @@ def featured_remix_core(title):
     if not core or re.search(r"\b(?:live|acoustic|demo|instrumental|edit|remix|mix|session)\b", core, re.I):
         return None
     return core
+
+def semicolon_credits(value):
+    """Semicolons delimit credits; commas inside each credit remain intact."""
+    if ";" not in str(value):
+        return []
+    parts = [p.strip() for p in str(value).split(";")]
+    return parts if len(parts) >= 2 and all(parts) else []
+
+def credit_forms(value):
+    forms = {key(value)}
+    m = re.fullmatch(r"([\w'’-]+),\s*([\w'’-]+)", str(value).strip())
+    if m and m[2].casefold() not in {"the", "a", "an"}:
+        forms.add(key(m[2] + " " + m[1]))
+    return forms
+
+def exact_semicolon_collaboration(source, credits):
+    parts = semicolon_credits(source)
+    if not parts or len(credits) < len(parts):
+        return False
+    # Match each complete credit to a distinct artist; preserve primary order.
+    remaining = [key(c) for c in credits]
+    if remaining[0] not in credit_forms(parts[0]):
+        return False
+    remaining.pop(0)
+    for part in parts[1:]:
+        hits = [i for i,c in enumerate(remaining) if c in credit_forms(part)]
+        if len(hits) != 1:
+            return False
+        remaining.pop(hits[0])
+    return True
+
+def semicolon_query(artist,title,state,attempt):
+    parts = semicolon_credits(artist)
+    if not parts:
+        return None
+    primary = parts[0]
+    m = re.fullmatch(r"([\w'’-]+),\s*([\w'’-]+)", primary)
+    reversed_name = m[2]+" "+m[1] if m else primary
+    def q(v):
+        return '"' + str(v).replace('"',' ').strip() + '"'
+    options = [
+        f'artist:{q(reversed_name)} track:{q(title)}',
+        f'{q(primary)} {q(title)}',
+        f'{q(reversed_name)} {q(parts[1])} {q(title)}',
+        f'{q(title)} {q(reversed_name)}',
+    ]
+    seen = state.get("queries", [])
+    order = options[attempt % len(options):] + options[:attempt % len(options)]
+    return next((x for x in order if x not in seen), order[0])
