@@ -7800,7 +7800,7 @@ def v81_requeue_confirmed_catalog(cache, live_queue, radio_sources):
 # Geen bulkopschoning van oude mislukkingen; geen Spotify-verzoeken.
 def v83_clear_resolved_failures(cache, artist, title):
     key = _v47_key(artist, title)
-    v270.clear_miss(cache, key)
+    cache.get('__v270_attempted_misses', {}).pop(key, None)
     removed = 0
     for name in (
         '__v47_failed_tracks',
