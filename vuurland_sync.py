@@ -3852,6 +3852,7 @@ def find_spotify_track(
         protected_query = bool(v263_family or v261_requested or featured_bare_remix or trailing_feature_alias or v265.semicolon_credits(artist) or re.search(r"\b(?:remix|mix|live|acoustic|demo|instrumental|edit|version|session)\b", title, re.I))
         query = v268.plan_query(matcher_state, query, [
             ("known_isrc", v268.known_recording_query(load_cache(), artist, title)),
+            ("catalog_number", v268.catalog_number_query(spotify_search_artist, search_title)),
             ("artist_title", f'artist:"{spotify_search_artist}" track:"{search_title}"'),
             ("title_artist", f'"{search_title}" "{spotify_search_artist}"'),
             ("unquoted", f"{spotify_search_artist} {search_title}"),
@@ -9926,6 +9927,7 @@ def sync():
                          uri is not None, matcher_state.get("reason", "no_safe_match"),
                          matcher_state.get("request_kind", "unknown"))
             v268.record(cache, item.get("source", "duyster"), artist, title, matcher_state, uri is not None, int(item.get("_v34_search_variant", 0) or 0))
+            print("📊 V268 matcher metrics:", json.dumps(v268.report(cache), ensure_ascii=False))
             if uri is not None:
                 selected_track = matcher_state.pop("selected", None)
                 v264.learn_id(cache, artist, title, selected_track)
