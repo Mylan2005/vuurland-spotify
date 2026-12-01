@@ -32519,14 +32519,6 @@
     "_v116_fifo_seq": 20148
   },
   {
-    "artist": "Yann Tiersen",
-    "title": "Comptine d'un autre été (Klangkünstler Remix)",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 18220,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794771544
-  },
-  {
     "artist": "NIZLOPI",
     "title": "JCB Song",
     "source": "dark_edge",
@@ -154169,6 +154161,71 @@
       ],
       "at": 1796152543,
       "reason": "hoofdartiest_of_zoekranking"
+    }
+  },
+  {
+    "artist": "PIXX",
+    "title": "Disgrace",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 43276
+  },
+  {
+    "artist": "Yann Tiersen",
+    "title": "Comptine d'un autre été (Klangkünstler Remix)",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 18220,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796174265,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [
+        {
+          "title": "Comptine d'un autre été, l'après-midi",
+          "artists": [
+            "Yann Tiersen"
+          ],
+          "id": "14rZjW3RioG7WesZhYESso",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Comptine d'un autre été: la démarche",
+          "artists": [
+            "Yann Tiersen"
+          ],
+          "id": "6arVGEVti7SXdMJdA6Tk7I",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Comptine d'Un Autre Été (L'Après-Midi) - Portrait Version",
+          "artists": [
+            "Yann Tiersen"
+          ],
+          "id": "364AOT7txN7cwIblK5vNjx",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Comptine d`un autre ete, l`apres-midi",
+          "artists": [
+            "Yann Tiersen",
+            "Jean Baudin Clarke"
+          ],
+          "id": "6t26lJyF9QkbHzUMI5k3Fd",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Yann Tiersen \"Comptine d'un autre été\""
+      ],
+      "at": 1796152665,
+      "reason": "artiest_gevonden_titel_wijkt_af"
     }
   }
 ]
