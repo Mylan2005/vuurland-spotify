@@ -25,6 +25,7 @@ import v264_adaptive_matcher as v264
 import v265_credit_search as v265
 import v268_matcher_observability as v268
 import v269_candidate_pipeline as v269
+import v270_retry_isolation as v270
 from v258_matcher_triage import (classify_candidates as v258_classify, early_park_after_weak_results as v258_early_park, record_miss as v258_record_miss)
 from v250_cure_album_version import owner_approved_album_version
 from v252_unavailable_radio_x import skip_unavailable_radio_x_recording
@@ -7302,7 +7303,7 @@ def v96_collect_live_plays(radio_sources, cache, seen, live_queue,
                     # en globaal maximaal 1 nieuwe release per 24 uur.
                     if v195_release_parked_replay(cache, key, artist, title, sid):
                         live_queue.append({"artist": artist, "title": title, "source": sid,
-                                           "_v34_search_variant": 0})
+                                           "_v34_search_variant": 0, "_v270_retry": True})
                         known_queue.add(key)
                         accepted += 1
                         reason = f"v195 opnieuw uitgezonden: veilige FIFO-herkansing (positie {len(live_queue)})"
@@ -7607,7 +7608,7 @@ def v47_restore_retries(cache, seen, live_queue, now=None, cooldown=86400, max_p
         if now < last_failed + cooldown or count >= max_per_run:
             continue
         live_queue.append({"artist": entry["artist"], "title": entry["title"],
-                           "source": entry.get("source", "duyster")})
+                           "source": entry.get("source", "duyster"), "_v270_retry": True})
         known.add(key)
         del failed[key]
         count += 1
@@ -9285,6 +9286,7 @@ def sync():
         cache.get("__v224_last_spotify_opportunity_source",
                   cache.get("__v221_last_selected_source")),
     )
+    v270.label_retries(live_queue, cache, _v47_key)
     turn_source, ready_count = next_source_turn(
         live_queue, source_order, last_turn_source,
         lambda candidate: time.time() >= _v41_cooldown_until(candidate),
@@ -9316,6 +9318,7 @@ def sync():
         candidates = fair_source_candidates(
             live_queue, source_order, round_last_selected_source,
         )
+        candidates = sorted(candidates, key=lambda pair: bool(pair[1].get("_v270_retry")))
         for index, candidate in candidates:
             if str(candidate.get("source") or "vuurland").strip() != turn_source:
                 continue
@@ -9384,7 +9387,7 @@ def sync():
 
         # Reject even previously queued station jingles before any cache
         # reuse, archive linkage or Spotify request.
-        if v261_station_jingle(artist, title) or v263.jingle(artist, title):
+        if v261_station_jingle(artist, title) or v263.jingle(artist, title) or v256_non_music_fragment(item.get("source"), artist, title):
             print(f"⏭️ Stationjingle geblokkeerd: {artist} — {title}")
             live_queue.pop(0)
             atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
@@ -9909,6 +9912,7 @@ def sync():
             if uri is not None:
 
                 cache[match_cache_key] = uri
+                v270.clear_miss(cache, _v47_key(artist, title))
                 if LAST_SPOTIFY_MATCH_METADATA:
                     v263.learn_artist(cache, artist, title, *LAST_SPOTIFY_MATCH_METADATA)
                     v80_record_confirmed(cache, artist, title,
@@ -9932,6 +9936,7 @@ def sync():
         if uri is None:
 
             failed_source = item.get('source', 'duyster')
+            v270.mark_miss(item, cache, _v47_key)
             if failed_source in RADIO_SOURCE_ORDER:
                 key = v51_radio_failure_key(artist, title)
                 counts = cache.setdefault('__v51_radio_failed_searches', {})
