@@ -9318,7 +9318,6 @@ def sync():
         candidates = fair_source_candidates(
             live_queue, source_order, round_last_selected_source,
         )
-        candidates = sorted(candidates, key=lambda pair: bool(pair[1].get("_v270_retry")))
         for index, candidate in candidates:
             if str(candidate.get("source") or "vuurland").strip() != turn_source:
                 continue
