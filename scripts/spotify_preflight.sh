@@ -85,4 +85,5 @@ python3 test_v211_all_matcher_reports_offline.py
 python3 test_duyster_weekly_update_offline.py
 python3 test_v206_duyster_historische_audit_offline.py
 python3 -m unittest -v test_v263_matcher_core_offline.py test_v264_adaptive_matcher_offline.py
+python3 test_v265_credit_search_offline.py
 echo "✅ Volledige offline veiligheidstests geslaagd."

@@ -1,0 +1,41 @@
+from v265_credit_search import exact_collaboration, search_rescue, optional_article_title
+
+assert exact_collaboration("Alpha and Beta ft. Gamma", ["Alpha","Beta","Gamma","Delta"])
+assert exact_collaboration("Alpha; Beta", ["Alpha","Beta"])
+assert exact_collaboration("Alpha, Beta", ["Alpha","Beta"])
+assert not exact_collaboration("Alpha and Beta ft. Gamma", ["Alpha","Beta"])
+assert not exact_collaboration("Alpha and Beta", ["Beta","Alpha"])
+assert not exact_collaboration("Alpha & Beta", ["Alpha & Beta"])
+assert not exact_collaboration("Alpha, Beta", ["Alpha","Betamax"])
+assert search_rescue("Alpha; Beta","Long Song",{}, "original",0) == "original"
+q = search_rescue("Alpha; Beta","Long Song",{}, "original",1)
+assert q == '"Alpha" "Long Song"'
+assert search_rescue("Alpha; Beta","Long Song",{"queries":[q]}, "original",2) != q
+assert optional_article_title("The Long Road","Long Road")
+assert not optional_article_title("The One","One")
+assert not optional_article_title("Long Road","Long Road Again")
+print("V265 offline credit/search checks passed")
+
+from v265_credit_search import typo_title, diagnostics, learn_recording, learned_name, retry_relevant
+assert typo_title("Walking through the night","Walking through the nihgt")
+assert typo_title("Walking through the night","Walking through the nighht")
+assert not typo_title("Walking through the night","Walking through the light")
+assert not typo_title("Night","Nihgt")
+assert diagnostics("Alpha","Long Song",[]) == "no_results"
+track = {"name":"Long Song","artists":[{"name":"Alpha New","id":"A"*22}],"id":"B"*22,"external_ids":{"isrc":"USABC1234567"}}
+cache={}
+learn_recording(cache,"Alpha","Long Song",track,"exact title")
+assert learned_name(cache,"Alpha") is None
+learn_recording(cache,"Alpha","Second Song",dict(track,name="Second Song"),"exact title")
+assert learned_name(cache,"Alpha") == "Alpha New"
+learn_recording(cache,"Alpha","Third Song",dict(track,name="Third Song",artists=[{"name":"Other","id":"C"*22}]),"exact title")
+assert learned_name(cache,"Alpha") is None
+assert retry_relevant("Alpha; Beta","Song")
+assert not retry_relevant("Alpha","Song")
+
+# Historical retries must not infer errors from ordinary long titles or bands.
+assert not retry_relevant("Alpha", "All Things All At Once Remix")
+assert not retry_relevant("Alpha & Beta", "Herside Story")
+assert not retry_relevant("Alpha", "Walking Through The Night")
+assert not retry_relevant("Alpha feat. Beta", "Long Song (Live)")
+assert retry_relevant("Alpha feat. Beta", "Long Song")

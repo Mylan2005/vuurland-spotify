@@ -6,6 +6,7 @@ No network calls, no cache-wide resets, no fabricated source or song.
 """
 import time
 from v263_matcher_core import retry_relevant
+from v265_credit_search import retry_relevant as v265_retry_relevant
 
 
 from v194_matcher_metadata import canonical_artist, canonical_title
@@ -61,6 +62,7 @@ MATCHER_RETRY_RULES = (
     "v242_reported_source_retry",
     "v241_final_plural_title",
     "v263_general_metadata_version",
+    "v265_credit_title_search",
 )
 _RULE_HISTORY = "__v203_matcher_upgrade_retried_rules"
 _LAST_RELEASE = "__v203_matcher_upgrade_last_release"
@@ -153,6 +155,8 @@ def applicable_rules(artist, title):
         hits.append("v242_reported_source_retry")
     if retry_relevant(artist, title):
         hits.append("v263_general_metadata_version")
+    if v265_retry_relevant(artist, title):
+        hits.append("v265_credit_title_search")
     return tuple(rule for rule in MATCHER_RETRY_RULES if rule in hits)
 
 

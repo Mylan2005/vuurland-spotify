@@ -22,6 +22,7 @@ from v215_multi_version_guard import has_unrequested_performance_modifiers
 from v243_remix_fallback import safe_remix_original_fallback
 import v263_matcher_core as v263
 import v264_adaptive_matcher as v264
+import v265_credit_search as v265
 from v258_matcher_triage import (classify_candidates as v258_classify, early_park_after_weak_results as v258_early_park, record_miss as v258_record_miss)
 from v250_cure_album_version import owner_approved_album_version
 from v252_unavailable_radio_x import skip_unavailable_radio_x_recording
@@ -3822,7 +3823,7 @@ def find_spotify_track(
         query = v263.version_query(spotify_search_artist, v263_core, v263_label, search_variant) or query
 
     if not catalog_id and search_variant >= 1 and not v263_family:
-        hint = v264.artist_hint(load_cache(), primary_search_artist)
+        hint = v265.learned_name(load_cache(), primary_search_artist) or v264.artist_hint(load_cache(), primary_search_artist)
         query = v264.adaptive_query(matcher_state, hint or spotify_search_artist, title, query, search_variant)
     if not catalog_id and featured_bare_remix:
         query = f'{artist} {title}'
@@ -3834,6 +3835,8 @@ def find_spotify_track(
         prefix_words = search_title.split()
         if len(prefix_words) >= 4 and len("".join(prefix_words[:-1])) >= 10:
             query = f'{spotify_search_artist} {" ".join(prefix_words[:-1])}'
+    if not catalog_id and not v263_family and not v261_requested and not featured_bare_remix and not trailing_feature_alias and search_variant >= 1:
+        query = v265.search_rescue(hint or artist, search_title, matcher_state, query, search_variant)
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
         print(f"📀 {catalog_reason} cataloguscontrole: {artist} — {title} (geen Search nodig; volledige validatie)")
@@ -5047,6 +5050,7 @@ def find_spotify_track(
             spotify_primary_artist
         )
 
+        v265_collaboration = v265.exact_collaboration(artist, spotify_artists)
         primary_artist_score = SequenceMatcher(
             None,
             primary_wanted_artist,
@@ -5475,6 +5479,10 @@ def find_spotify_track(
 
         if album_as_artist_match:
             primary_artist_score = max(primary_artist_score, 0.97)
+
+        if v265_collaboration:
+            primary_artist_exact = True
+            primary_artist_score = 1.0
 
         if (
             not primary_artist_exact
@@ -6044,6 +6052,19 @@ def find_spotify_track(
                 and wanted_base_compact != spotify_base_compact):
             structural_title_match = True
 
+        if (primary_artist_exact and not missing_feature_count
+                and wanted_version == spotify_version
+                and v265.optional_article_title(wanted_title_base_for_match, spotify_title_base)):
+            structural_title_match = True
+        if (primary_artist_exact and not missing_feature_count and not guest_only_catalog_match
+                and not solo_collab_fallback and wanted_version is None and spotify_version is None
+                and v265.typo_title(wanted_title_base_for_match, spotify_title_base)):
+            structural_title_match = True
+        if v265_collaboration and (missing_feature_count or guest_only_catalog_match
+                or not (spotify_compact == wanted_compact or spotify_base_compact == wanted_base_compact
+                        or structural_title_match)):
+            continue
+
         # Confidence-klassen zijn belangrijker dan een klein scoreverschil.
         # Een fuzzy kandidaat mag zo nooit een structureel exactere match
         # voorbijsteken door toevallige artiest-/featurebonussen.
@@ -6471,6 +6492,8 @@ def find_spotify_track(
 
     # v258: diagnostic proximity only, never grants Spotify match approval.
     LAST_SPOTIFY_TRIAGE = v258_classify(artist, title, items)
+    matcher_state["reason"] = v265.diagnostics(artist, title, items)
+    print(f"🧭 V265 kandidaatbewijs: {matcher_state['reason']}")
     print(f"🧪 v258 matcher-triage: {LAST_SPOTIFY_TRIAGE[0]} | zoekstrategie={search_variant}")
     print(f"🧭 V263: {v263.diagnostic(items, artist, title)}")
     print(f"🧭 v80 matcher-diagnose: {v80_failure_reason(items, artist, title)} | zoekstrategie={search_variant}")
@@ -9826,7 +9849,9 @@ def sync():
                          uri is not None, matcher_state.get("reason", "no_safe_match"),
                          matcher_state.get("request_kind", "unknown"))
             if uri is not None:
-                v264.learn_id(cache, artist, title, matcher_state.pop("selected", None))
+                selected_track = matcher_state.pop("selected", None)
+                v264.learn_id(cache, artist, title, selected_track)
+                v265.learn_recording(cache, artist, title, selected_track, matcher_state.get("reason"))
                 item.pop("_v264_matcher", None)
                 print("📊 V264 matcher metrics:", json.dumps(v264.report(cache), ensure_ascii=False))
 
