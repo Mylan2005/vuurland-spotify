@@ -15,3 +15,20 @@ assert optional_article_title("The Long Road","Long Road")
 assert not optional_article_title("The One","One")
 assert not optional_article_title("Long Road","Long Road Again")
 print("V265 offline credit/search checks passed")
+
+from v265_credit_search import typo_title, diagnostics, learn_recording, learned_name, retry_relevant
+assert typo_title("Walking through the night","Walking through the nihgt")
+assert typo_title("Walking through the night","Walking through the nighht")
+assert not typo_title("Walking through the night","Walking through the light")
+assert not typo_title("Night","Nihgt")
+assert diagnostics("Alpha","Long Song",[]) == "no_results"
+track = {"name":"Long Song","artists":[{"name":"Alpha New","id":"A"*22}],"id":"B"*22,"external_ids":{"isrc":"USABC1234567"}}
+cache={}
+learn_recording(cache,"Alpha","Long Song",track,"exact title")
+assert learned_name(cache,"Alpha") is None
+learn_recording(cache,"Alpha","Second Song",dict(track,name="Second Song"),"exact title")
+assert learned_name(cache,"Alpha") == "Alpha New"
+learn_recording(cache,"Alpha","Third Song",dict(track,name="Third Song",artists=[{"name":"Other","id":"C"*22}]),"exact title")
+assert learned_name(cache,"Alpha") is None
+assert retry_relevant("Alpha; Beta","Song")
+assert not retry_relevant("Alpha","Song")
