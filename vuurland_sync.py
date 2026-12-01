@@ -3841,6 +3841,13 @@ def find_spotify_track(
         query = v265.search_rescue(hint or artist, search_title, matcher_state, query, search_variant)
     if not catalog_id and not featured_bare_remix and not trailing_feature_alias and not v263_family and not v261_requested:
         query = v265.semicolon_query(artist, search_title, matcher_state, search_variant) or query
+    # Reapply explicit named-remix search rescue after generic query layers.
+    # This is search-only: the existing complete-credit and version guards
+    # still decide whether the ordinary recording is safe.
+    if not catalog_id and search_variant >= 1 and not featured_bare_remix and not trailing_feature_alias and not v263_family and not v261_requested:
+        _v268_original_hint = original_search_hint(artist, title, spotify_search_artist)
+        if _v268_original_hint:
+            query = _v268_original_hint
     if not catalog_id:
         protected_query = bool(v263_family or v261_requested or featured_bare_remix or trailing_feature_alias or v265.semicolon_credits(artist) or re.search(r"\b(?:remix|mix|live|acoustic|demo|instrumental|edit|version|session)\b", title, re.I))
         query = v268.plan_query(matcher_state, query, [
