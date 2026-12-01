@@ -66,3 +66,33 @@ def record(cache, source, artist, title, state, matched, attempt):
             del misses[next(iter(misses))]
     else:
         cache.get("__v268_replay",{}).pop(identity(artist)+"|"+identity(title),None)
+
+
+def catalog_number_query(artist,title):
+    # Explicit catalogue/part formatting only; never strip a meaningful number.
+    raw = str(title or "")
+    expanded = re.sub(r"\b(?:pt|vol|no)\.\s*(?=\d)", lambda m: {"pt":"part ", "vol":"volume ", "no":"number "}[m[0].split(".")[0].lower()], raw, flags=re.I)
+    if expanded == raw: return None
+    a = str(artist).replace('"',' ').strip()
+    t = expanded.replace('"',' ').strip()
+    return f'artist:"{a}" track:"{t}"' if a and t else None
+
+def observed_retry_relevant(artist,title,entry):
+    """Only real misses with concrete, addressable candidate evidence."""
+    if not isinstance(entry,dict) or entry.get("artist")!=artist or entry.get("title")!=title:
+        return False
+    reasons = {x.get("reason") for x in entry.get("rejections",[]) if isinstance(x,dict)}
+    return bool(reasons & {"semicolon_credit_mismatch","featured_remix_identity","collaboration_title_mismatch","mandatory_guest_missing","named_variant_mismatch"}) and not bool(reasons & {"market_restricted","market_unplayable"})
+
+def report(cache):
+    totals={}
+    for day in cache.get("__v268_metrics",{}).values():
+        for version,sources in day.items():
+            for source,counts in sources.items():
+                target=totals.setdefault(version,{}).setdefault(source,{})
+                for k,v in counts.items():
+                    target[k]=target.get(k,0)+v
+    for sources in totals.values():
+        for counts in sources.values():
+            counts["match_rate"]=round(100*counts.get("matched",0)/max(1,counts.get("attempts",0)),2)
+    return totals
