@@ -58769,14 +58769,6 @@
     "_v116_fifo_seq": 26735
   },
   {
-    "artist": "Jon Batiste feat. Zazie Smith",
-    "title": "SHOW ME THE WAY",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 19297,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795064703
-  },
-  {
     "artist": "Circulation",
     "title": "Aqua",
     "source": "dj_neihtul",
@@ -151054,5 +151046,99 @@
     "title": "I Know The End",
     "source": "wbru",
     "_v116_fifo_seq": 42531
+  },
+  {
+    "artist": "DJ Boris",
+    "title": "iVAV Recordings, Get Ready (Original Mix), Original Mix",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 42532
+  },
+  {
+    "artist": "Crawlers",
+    "title": "Kiss Me",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 42533
+  },
+  {
+    "artist": "Jon Batiste feat. Zazie Smith",
+    "title": "SHOW ME THE WAY",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 19297,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796106079,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [
+        {
+          "title": "SHOW ME THE WAY",
+          "artists": [
+            "Jon Batiste",
+            "Zadie Smith"
+          ],
+          "id": "30Naxz6cEyiqGcv5MSVnuY",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "SHOW ME THE WAY",
+          "artists": [
+            "Jon Batiste",
+            "Zadie Smith"
+          ],
+          "id": "3eqOSlp3xCe6WVICvMxCPB",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "SHOW ME THE WAY",
+          "artists": [
+            "Jon Batiste",
+            "Zadie Smith"
+          ],
+          "id": "2h44XYUtTckAozdPm4XHvn",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Facile-Batiste",
+          "artists": [
+            "Jon Batiste"
+          ],
+          "id": "6uzw70lkJtUrkrC2VWQujf",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "I NEED YOU",
+          "artists": [
+            "Jon Batiste"
+          ],
+          "id": "0RDUnNaGubiseI1W9T3YTf",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "LEAN ON MY LOVE (feat. Andra Day)",
+          "artists": [
+            "Jon Batiste",
+            "Andra Day"
+          ],
+          "id": "6qPidYSSbSZigyZFD1sJee",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Jon Batiste SHOW ME THE WAY"
+      ],
+      "at": 1796084479,
+      "reason": "kerntitel_gevonden_credits_versie_of_guard"
+    }
   }
 ]
