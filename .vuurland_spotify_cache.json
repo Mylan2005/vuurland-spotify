@@ -3,7 +3,7 @@
     "1": "555lFTvdRswe9ukybmOM8T",
     "2": "1J52ZM86jB2PaTw8KjAGDH"
   },
-  "__v150_next_spotify_round_at": 1796098634.476026,
+  "__v150_next_spotify_round_at": 1796098785.5604575,
   "__three_radio_reset_token": "2026-11-01-three-radio-fresh-start",
   "__v69_radio_only_fresh_start": false,
   "__v69_bootstrap_complete": true,
@@ -117,6 +117,7 @@
       "regina spektor|||samson"
     ],
     "mellow_mix": [
+      "natalie merchant|||the man in the wilderness",
       "laura veirs|||ocean night song",
       "manchester orchestra|||the way",
       "morcheeba|||the sea",
@@ -215,10 +216,10 @@
       "patty griffin|||let him fly",
       "darlingside|||white horses",
       "enya|||orinoco flow",
-      "death cab for cutie|||lightness",
-      "amelia curran|||coming for you"
+      "death cab for cutie|||lightness"
     ],
     "big_sonic_heaven": [
+      "johnny marr|||that feeling",
       "the chameleons|||tears full arrangement",
       "bluhm|||double dream",
       "echo & the bunnymen|||brussels is haunted",
@@ -317,8 +318,7 @@
       "lush|||last night",
       "yumeia & tre flip|||eterno riposo",
       "actors|||exploded view",
-      "cocteau twins|||the spangle maker",
-      "the know|||just say it"
+      "cocteau twins|||the spangle maker"
     ],
     "radio_x_chilled": [
       "echo & the bunnymen|||the killing moon",
@@ -423,6 +423,7 @@
       "feeder|||just the way i'm feeling"
     ],
     "dreampop_radio": [
+      "tallest man on earth|||wind and walls",
       "elliott smith|||somebody that i used to know",
       "phantogram|||16 years",
       "the good morning diary|||the day i turned into a ghost",
@@ -521,8 +522,7 @@
       "charlie simpson|||cemetery",
       "azure ray|||sleep",
       "heather nova|||heart and shoulder",
-      "joshua radin|||underwater",
-      "kings of convenience|||parallel lines"
+      "joshua radin|||underwater"
     ],
     "indie_select": [
       "the high wire|||odds and evens",
@@ -1549,6 +1549,7 @@
       "chapterhouse|||more than i can take demo"
     ],
     "radio_britannia": [
+      "frank turner|||do one",
       "jake bugg|||in the event of my demise",
       "fat dog|||heart of darkness",
       "coldplay|||people of the pride",
@@ -1647,8 +1648,7 @@
       "two door cinema club|||sleep alone",
       "the slow readers club|||all i hear",
       "portishead|||glory box live",
-      "the sherlocks|||was it really worth it?",
-      "the charlatans|||we are love"
+      "the sherlocks|||was it really worth it?"
     ],
     "wbru": [
       "angine de poitrine|||fabienk",
@@ -1753,6 +1753,7 @@
       "charli xcx|||guess f billie eilish"
     ],
     "indie_x_fm": [
+      "band of horses|||the great salt lake",
       "westerman|||confirmation ssbd",
       "perfume genius|||without you",
       "brigitte calls me baby|||i can take the sun out of the sky",
@@ -1851,30 +1852,29 @@
       "husker du|||don't want to know if you are lonely",
       "animal collective|||brother sport",
       "chromatics|||you're no good",
-      "japan|||gentlemen take polaroids",
-      "polica|||lay your cards out"
+      "japan|||gentlemen take polaroids"
     ]
   },
   "__v174_radio_snapshot_times": {
-    "vuurland": 1796098600.1993368,
-    "mellow_mix": 1796098600.2048292,
-    "big_sonic_heaven": 1796098600.2142107,
-    "radio_x_chilled": 1796098600.2186642,
-    "dreampop_radio": 1796098600.2229989,
-    "indie_select": 1796098600.2305868,
-    "dkfm_edge": 1796098600.2357535,
+    "vuurland": 1796098645.2526774,
+    "mellow_mix": 1796098645.2582934,
+    "big_sonic_heaven": 1796098645.268393,
+    "radio_x_chilled": 1796098645.2728224,
+    "dreampop_radio": 1796098645.2773438,
+    "indie_select": 1796098645.2823853,
+    "dkfm_edge": 1796098645.2873814,
     "radio_x_main": 1793872191.321524,
-    "dark_edge": 1796098600.243097,
-    "dkfm_shoegaze": 1796098600.2487526,
-    "dkfm_classic": 1796098600.2536101,
-    "egofm_rnb": 1796098600.2584069,
-    "egofm_chillout": 1796098600.2631621,
-    "dj_neihtul": 1796098600.266829,
-    "gri_balkon": 1796098600.2699392,
-    "ignoreradio_shoegaze": 1796098600.6616824,
-    "radio_britannia": 1796098601.0455065,
-    "wbru": 1796098601.049172,
-    "indie_x_fm": 1796098601.0537248
+    "dark_edge": 1796098645.2946453,
+    "dkfm_shoegaze": 1796098645.3002656,
+    "dkfm_classic": 1796098645.3051207,
+    "egofm_rnb": 1796098645.3100133,
+    "egofm_chillout": 1796098645.3147025,
+    "dj_neihtul": 1796098645.3184175,
+    "gri_balkon": 1796098645.3214304,
+    "ignoreradio_shoegaze": 1796098645.3271165,
+    "radio_britannia": 1796098645.333104,
+    "wbru": 1796098645.3365889,
+    "indie_x_fm": 1796098645.3411222
   },
   "__v47_radio_discovered": {
     "vuurland": [
@@ -42753,6 +42753,12 @@
       "title": "Nata Alma ft. Sidsel Endresen & Bugge Wesseltoft (You Might Say)",
       "source": "gri_balkon",
       "failed_at": 1796082480
+    },
+    "terrace martin|||this morning feat arin ray & smino": {
+      "artist": "Terrace Martin",
+      "title": "This Morning (feat. Arin Ray & Smino)",
+      "source": "egofm_rnb",
+      "failed_at": 1796098670
     }
   },
   "__v51_radio_unmatched": {
@@ -44822,11 +44828,11 @@
   "__v95_archived_pre_live_failures": {},
   "__v95_live_fifo_initialized": true,
   "__last_radio_key_vuurland": "d4vd|||here with me",
-  "__last_radio_key_mellow_mix": "laura veirs|||ocean night song",
-  "__last_radio_key_big_sonic_heaven": "the chameleons|||tears full arrangement",
+  "__last_radio_key_mellow_mix": "natalie merchant|||the man in the wilderness",
+  "__last_radio_key_big_sonic_heaven": "johnny marr|||that feeling",
   "__v181_vuurland_two_missing_recovered": true,
   "__v116_fifo_next_sequence": 42712,
-  "__v146_spotify_budget_slot": 1796098516.9674015,
+  "__v146_spotify_budget_slot": 1796098668.0477552,
   "__vuurland_active_playlist_count": 8913,
   "__vuurland_active_volume": 2,
   "__vuurland_active_playlist_id": "1J52ZM86jB2PaTw8KjAGDH",
@@ -139689,7 +139695,7 @@
     "the avalanches|||can't get over losing you f portraits of tracy": 1,
     "stuart a staples|||willow tindersticks feat robert pattinson": 1,
     "bleach|||trip & slide": 1,
-    "terrace martin|||this morning feat arin ray & smino": 2,
+    "terrace martin|||this morning feat arin ray & smino": 3,
     "lana del rey/kamo & crooked|||west coast kamo & crooked remix": 1,
     "stomp talk modstone|||hello new world": 3,
     "darkside|||05 im the echo 16bit 1 11 21": 1,
@@ -140637,7 +140643,8 @@
     "easy life|||ocean view": 1,
     "daniel caesar feat koffee|||cyanide remix": 1,
     "klima project|||come with me ft jamie": 1,
-    "robag wruhme|||nata alma ft sidsel endresen & bugge wesseltoft you might say": 1
+    "robag wruhme|||nata alma ft sidsel endresen & bugge wesseltoft you might say": 1,
+    "terrace martin|||this morning feat arin ray & smino": 1
   },
   "__match_v35__hiqpy|||something": "spotify:track:2itsrOCyF6f1YvAEcIwhKR",
   "__match_v35__hammock|||deconstructing": "spotify:track:7KjUyowPDG3nNoZTNQP670",
@@ -177677,7 +177684,7 @@
   "__match_v35__hem|||reservoir": "spotify:track:0TNPPd9ox1RmLxlbF4U59Y",
   "__match_v35__mazzy star|||into dust": "spotify:track:7l5nkTZpoD93OkynN0gcon",
   "__match_v35__bruce cockburn|||creation dream": "spotify:track:32boHBQveR0MPyILldmayx",
-  "__last_radio_key_dreampop_radio": "elliott smith|||somebody that i used to know",
+  "__last_radio_key_dreampop_radio": "tallest man on earth|||wind and walls",
   "__match_v35__the byrds|||chestnut mare": "spotify:track:1I0M5Zx0IQ0iQDYhXABAg5",
   "__match_v35__j j cale|||city girls": "spotify:track:6tZF1isUvYNQviZjSlVPmr",
   "__match_v35__willie nelson|||blue eyes crying in the rain": "spotify:track:2uRVPeQbsEpRQD0DKr1WTo",
@@ -179907,7 +179914,7 @@
     "3547fcd27ff1ac39e03a66527a50c78d462f451c32be0e19d8aa6c96f8e88260"
   ],
   "__v192_duyster_archive_cursor": 8354,
-  "__v192_duyster_next_enqueue_at": 1796098633.9377332,
+  "__v192_duyster_next_enqueue_at": 1796098785.026473,
   "__match_v35__the rolling stones|||wild horses stripped": "spotify:track:1hsrmBpddP05q7XvJA8ehw",
   "__match_v35__yves paquet|||a decent man": "spotify:track:0ZlYE0j5xrGLUhNNauAgFO",
   "__match_v35__the pains of being pure at heart|||heart in your heartbreak": "spotify:track:5rBMXxgKhRRzkEG3m9DAfZ",
@@ -182840,7 +182847,7 @@
   "__match_v35__so totally|||doz roses": "spotify:track:5Oc2stWDIG3dVHdardJWNV",
   "__match_v35__james|||hey ma": "spotify:track:7JXdXNYOoREpLq9rXo3QyA",
   "__match_v35__suzanne vega|||calypso": "spotify:track:5AflA0BW53NMe3z5qLFidF",
-  "__v221_last_selected_source": "dkfm_classic",
+  "__v221_last_selected_source": "egofm_rnb",
   "__match_v35__eefje de visser|||onomkeerbaar": "spotify:track:32YAiVsFRvABOR2fVSYGty",
   "__match_v35__ziggy marley|||drive": "spotify:track:3uUBPCBs0ImFOnWnKy1SfH",
   "__match_v35__emma anderson|||taste the air": "spotify:track:0at1VzUT8rdqIaSp6nLUR7",
@@ -182852,7 +182859,7 @@
   "__match_v35__j bernardt|||wicked streets": "spotify:track:20hW80qQCtVEHIJgeBJsBW",
   "__match_v35__cat stevens|||blackness of the night": "spotify:track:4obCSDqXxraEBvuiO8O0pC",
   "__match_v35__bjork|||i've seen it all feat thom yorke": "spotify:track:4DXyc0dZSJex9pygvd9Qla",
-  "__v224_last_spotify_opportunity_source": "dkfm_classic",
+  "__v224_last_spotify_opportunity_source": "egofm_rnb",
   "__match_v35__the notwist|||kong": "spotify:track:6GZPK2ju2nk34EexrTCJzu",
   "__match_v35__nick cave & the bad seeds|||nature boy": "spotify:track:6pmDHODsAiR8PZtlJZnJmC",
   "__match_v35__reina republicana|||tarde o temprano": "spotify:track:3SuNSiQVnWMHC7Wh2FH6xC",
@@ -182885,7 +182892,7 @@
   "__match_v35__the radio dept|||four months in the shade": "spotify:track:4VVVrh6DCdnilzIyKcR3sa",
   "__match_v35__oasis|||half the world away": "spotify:track:14jz7rVR3zpczqFhpXe08T",
   "__not_found_v35__all get out|||time and place": 1794433271,
-  "__v227_last_source_turn": "dkfm_classic",
+  "__v227_last_source_turn": "egofm_rnb",
   "__not_found_v35__snow patrol|||how to be dead cla mix": 1794433670,
   "__not_found_v35__since always|||we still know how to dream": 1794433803,
   "__match_v35__the swords project|||shannon's wedding song": "spotify:track:3aRJQFDZwtIfRdebVKMUs7",
@@ -186147,7 +186154,7 @@
   "__match_v35__steve von till|||wild iron": "spotify:track:0cTv05cG65Y7v6dUGq69oq",
   "__match_v35__tracy chapman|||change": "spotify:track:4q83spgP5cU0MXMqrYsxau",
   "__v256_new_radio_baseline_20261117": true,
-  "__last_radio_key_radio_britannia": "jake bugg|||in the event of my demise",
+  "__last_radio_key_radio_britannia": "frank turner|||do one",
   "__last_radio_key_wbru": "angine de poitrine|||fabienk",
   "__match_v35__metric|||synthetica": "spotify:track:2rAMEH9r80J7vGtT2ZVuwn",
   "__match_v35__the fauns|||shake your hair": "spotify:track:6pkzfcZI7PsbC4nrMsfuIH",
@@ -191659,31 +191666,6 @@
       ],
       "status": "low_relevance"
     },
-    "terrace martin|||this morning feat arin ray & smino": {
-      "source": "egofm_rnb",
-      "artist": "Terrace Martin",
-      "title": "This Morning (feat. Arin Ray & Smino)",
-      "kind": "promising",
-      "variant": 1,
-      "candidates": [
-        {
-          "artist": "Terrace Martin, Arin Ray, Smino",
-          "title": "This Morning (feat. Arin Ray & Smino)",
-          "spotify_id": "4jpYCWEXF3tYlWrIEyVnxm"
-        },
-        {
-          "artist": "Leonard Cohen",
-          "title": "Recitation w/ N.L. - A Thousand Kisses Deep",
-          "spotify_id": "2XEaflDIwB6fcNuc6Nj4EA"
-        },
-        {
-          "artist": "Arno",
-          "title": "Take Me Back",
-          "spotify_id": "6rIXU5NueveGcKFvNncFVJ"
-        }
-      ],
-      "status": "review_guard"
-    },
     "a fine frenzy|||last of days": {
       "source": "mellow_mix",
       "artist": "A Fine Frenzy",
@@ -192504,6 +192486,31 @@
         }
       ],
       "status": "low_relevance"
+    },
+    "terrace martin|||this morning feat arin ray & smino": {
+      "source": "egofm_rnb",
+      "artist": "Terrace Martin",
+      "title": "This Morning (feat. Arin Ray & Smino)",
+      "kind": "promising",
+      "variant": 2,
+      "candidates": [
+        {
+          "artist": "Terrace Martin, Arin Ray, Smino",
+          "title": "This Morning (feat. Arin Ray & Smino)",
+          "spotify_id": "4jpYCWEXF3tYlWrIEyVnxm"
+        },
+        {
+          "artist": "Marble Sounds",
+          "title": "Hear Me Talking",
+          "spotify_id": "6JVUDd1x5IuDrfEtbLGmMZ"
+        },
+        {
+          "artist": "Girls In Hawaii",
+          "title": "Monday Mornings",
+          "spotify_id": "7t6PiXtldHUyVEguxaDT2y"
+        }
+      ],
+      "status": "review_guard"
     }
   },
   "__match_v35__polica|||alive": "spotify:track:4qyntCIJADgqiFnJVFVnVd",
@@ -196019,7 +196026,7 @@
   "__match_v35__teenage filmstars|||apple": "spotify:track:5L5w0wKThrfMfLt0caR0md",
   "__match_v35__wolf alice|||moaning lisa smile": "spotify:track:37XsaGX7crh4YJKv6k946u",
   "__new_indie_pinguin_baseline_20261124": true,
-  "__last_radio_key_indie_x_fm": "westerman|||confirmation ssbd",
+  "__last_radio_key_indie_x_fm": "band of horses|||the great salt lake",
   "__match_v35__still woozy|||goodie bag": "spotify:track:4vHNeBWDQpVCmGbaccrRzi",
   "__match_v35__melody gardot|||worrisome heart": "spotify:track:3zh5km8gPDYMiWvmLTsos0",
   "__match_v35__pinkshinyultrablast|||looming": "spotify:track:3Axu0ybSm9QoZJRSriXq4O",
@@ -198830,15 +198837,16 @@
         "reason_geen_resultaten": 1
       },
       "egofm_rnb": {
-        "attempts": 6,
-        "missed": 6,
+        "attempts": 7,
+        "missed": 7,
         "strategy_1": 5,
-        "request_search": 6,
-        "reason_kerntitel_gevonden_credits_versie_of_guard": 1,
+        "request_search": 7,
+        "reason_kerntitel_gevonden_credits_versie_of_guard": 2,
         "reason_hoofdartiest_of_zoekranking": 2,
         "reason_geen_resultaten": 1,
         "strategy_0": 1,
-        "reason_artiest_gevonden_titel_wijkt_af": 2
+        "reason_artiest_gevonden_titel_wijkt_af": 2,
+        "strategy_2": 1
       },
       "egofm_chillout": {
         "attempts": 6,
@@ -203865,5 +203873,6 @@
   "__match_v35__the weakerthans|||night windows": "spotify:track:0NdQuj8TFSEWubAWhGQ992",
   "__match_v35__stereophonics|||song for the summer": "spotify:track:6p9wCbYltbuYiJCkQj0WXp",
   "__match_v35__trpp|||coming after": "spotify:track:2XhjmCzbPYCB2v7a5UVg9e",
-  "__match_v35__catherine wheel|||judy staring at the sun": "spotify:track:6fRLrrBdeLToeH30d2aCfA"
+  "__match_v35__catherine wheel|||judy staring at the sun": "spotify:track:6fRLrrBdeLToeH30d2aCfA",
+  "__not_found_v35__terrace martin|||this morning feat arin ray & smino": 1796098670
 }
