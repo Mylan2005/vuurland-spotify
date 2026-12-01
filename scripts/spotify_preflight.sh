@@ -87,4 +87,6 @@ python3 test_v206_duyster_historische_audit_offline.py
 python3 -m unittest -v test_v263_matcher_core_offline.py test_v264_adaptive_matcher_offline.py
 python3 test_v265_credit_search_offline.py
 python3 test_v268_matcher_observability_offline.py
+python3 test_v269_candidate_pipeline_offline.py
+python3 v269_replay_offline.py --cache "${VUURLAND_DATA_DIR:-$HOME}/.vuurland_spotify_cache.json"
 echo "✅ Volledige offline veiligheidstests geslaagd."
