@@ -73797,14 +73797,6 @@
     "_v116_fifo_seq": 29821
   },
   {
-    "artist": "Jakob Ogawa feat. Clairo",
-    "title": "You Might Be Sleeping",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 19985,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795253447
-  },
-  {
     "artist": "KEATON HENSON",
     "title": "Beekeeper",
     "source": "dark_edge",
@@ -153240,5 +153232,22 @@
     },
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796134451
+  },
+  {
+    "artist": "Jakob Ogawa feat. Clairo",
+    "title": "You Might Be Sleeping",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 19985,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796152603,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "\"Jakob Ogawa\" \"You Might Be Sleepings\""
+      ],
+      "at": 1796131003,
+      "reason": "hoofdartiest_of_zoekranking"
+    }
   }
 ]
