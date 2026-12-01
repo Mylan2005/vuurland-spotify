@@ -52,3 +52,17 @@ for attempt in range(3):
     q=featured_remix_queries("Alpha feat. Beta","Long Song Remix",{"queries":queries},attempt)
     assert q not in queries and "remix" in q.lower()
     queries.append(q)
+
+from v265_credit_search import semicolon_credits, exact_semicolon_collaboration, semicolon_query
+assert semicolon_credits("Surname, Name; Beta; Gamma") == ["Surname, Name","Beta","Gamma"]
+assert exact_semicolon_collaboration("Surname, Name; Beta; Gamma", ["Name Surname","Beta","Gamma"])
+assert exact_semicolon_collaboration("Surname, Name; Beta; Gamma", ["Name Surname","Gamma","Beta","Delta"])
+assert not exact_semicolon_collaboration("Surname, Name; Beta; Gamma", ["Name Surname","Beta"])
+assert not exact_semicolon_collaboration("Surname, Name; Beta; Gamma", ["Beta","Name Surname","Gamma"])
+assert not exact_semicolon_collaboration("Surname, Name; Beta", ["Name Surname","Betamax"])
+assert not exact_semicolon_collaboration("Surname, Name; Beta", ["Surname","Name","Beta"])
+assert not semicolon_credits("Crosby, Stills & Nash")
+assert not semicolon_credits("Alpha;")
+q=semicolon_query("Surname, Name; Beta","Long Song",{},0)
+assert 'Name Surname' in q
+assert semicolon_query("Surname, Name; Beta","Long Song",{"queries":[q]},1) != q

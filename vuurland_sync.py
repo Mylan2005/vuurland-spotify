@@ -3837,6 +3837,8 @@ def find_spotify_track(
             query = f'{spotify_search_artist} {" ".join(prefix_words[:-1])}'
     if not catalog_id and not v263_family and not v261_requested and not featured_bare_remix and not trailing_feature_alias and search_variant >= 1:
         query = v265.search_rescue(hint or artist, search_title, matcher_state, query, search_variant)
+    if not catalog_id and not featured_bare_remix and not trailing_feature_alias and not v263_family and not v261_requested:
+        query = v265.semicolon_query(artist, search_title, matcher_state, search_variant) or query
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
         print(f"📀 {catalog_reason} cataloguscontrole: {artist} — {title} (geen Search nodig; volledige validatie)")
@@ -5050,7 +5052,12 @@ def find_spotify_track(
             spotify_primary_artist
         )
 
-        v265_collaboration = v265.exact_collaboration(artist, spotify_artists)
+        v267_semicolon_match = v265.exact_semicolon_collaboration(artist, [a.get("name", "") for a in spotify_artist_objects])
+        if v265.semicolon_credits(artist) and not v267_semicolon_match:
+            # Never silently drop a semicolon-delimited collaboration credit.
+            if not any(compact(artist) == compact(a) for a in spotify_artists):
+                continue
+        v265_collaboration = v267_semicolon_match or v265.exact_collaboration(artist, spotify_artists)
         primary_artist_score = SequenceMatcher(
             None,
             primary_wanted_artist,
@@ -5518,6 +5525,12 @@ def find_spotify_track(
         # v30: een soloversie is een fallback, nooit de eerste keuze.
         # Een ONJUISTE gastcredit is geen soloversie en blijft verboden.
         explicit_feature_count = max(0, len(wanted_artist_compact) - 1)
+        if v267_semicolon_match:
+            # Independently verified all full source credits. Additional
+            # title-supplied features still pass the original guest checks.
+            if not title_feature_artist:
+                explicit_feature_count = len(v265.semicolon_credits(artist)) - 1
+                matched_feature_count = explicit_feature_count
         missing_feature_count = max(0, explicit_feature_count - matched_feature_count)
         if guest_only_catalog_match:
             # De gast is de enige Spotify-hoofdartiest; de vermelde
@@ -6058,6 +6071,8 @@ def find_spotify_track(
                 and not solo_collab_fallback and wanted_version is None and spotify_version is None
                 and v265.typo_title(wanted_title_base_for_match, spotify_title_base)):
             structural_title_match = True
+        if v267_semicolon_match and spotify_compact != wanted_compact and spotify_base_compact != wanted_base_compact:
+            continue
         if v265_collaboration and (missing_feature_count or guest_only_catalog_match
                 or not (spotify_compact == wanted_compact or spotify_base_compact == wanted_base_compact
                         or structural_title_match)):
