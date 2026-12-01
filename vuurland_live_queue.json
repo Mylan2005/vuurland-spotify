@@ -152440,34 +152440,6 @@
     "_v116_fifo_seq": 42876
   },
   {
-    "artist": "Noel Gallagher",
-    "title": "Merry Xmas Everybody",
-    "source": "radio_x_chilled",
-    "_v116_fifo_seq": 42864,
-    "_v264_matcher": {
-      "request_kind": "search",
-      "hints": [
-        {
-          "title": "Merry Xmas Everybody",
-          "artists": [
-            "Slade"
-          ],
-          "id": "3noyDtJyrCdjFy2sPTqS8p",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Noel Gallagher Merry Xmas Everybody"
-      ],
-      "at": 1796115204,
-      "reason": "hoofdartiest_of_zoekranking"
-    },
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796118804
-  },
-  {
     "artist": "MORCHEEBA",
     "title": "Be Yourself",
     "source": "dark_edge",
@@ -153034,5 +153006,46 @@
     "source": "big_sonic_heaven",
     "_v116_fifo_seq": 11596,
     "_v34_retry_at": 1796122627
+  },
+  {
+    "artist": "Tiny Fireflies",
+    "title": "We Made a Pact",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 42921
+  },
+  {
+    "artist": "Stove",
+    "title": "Safe Guy",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 42922
+  },
+  {
+    "artist": "Noel Gallagher",
+    "title": "Merry Xmas Everybody",
+    "source": "radio_x_chilled",
+    "_v116_fifo_seq": 42864,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [
+        {
+          "title": "Merry Xmas Everybody",
+          "artists": [
+            "Slade"
+          ],
+          "id": "3noyDtJyrCdjFy2sPTqS8p",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Noel Gallagher Merry Xmas Everybody",
+        "\"Merry Xmas Everybody\" \"Noel Gallagher\""
+      ],
+      "at": 1796119158,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796140758
   }
 ]
