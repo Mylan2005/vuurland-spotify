@@ -152774,12 +152774,6 @@
     }
   },
   {
-    "artist": "We Invented Paris",
-    "title": "Silence (Tv Noir Version)",
-    "source": "dreampop_radio",
-    "_v116_fifo_seq": 43024
-  },
-  {
     "artist": "SPC ECO",
     "title": "The Whole Day Long",
     "source": "dkfm_shoegaze",
@@ -153641,5 +153635,28 @@
     "title": "Cum Bear",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 43108
+  },
+  {
+    "artist": "Joywave",
+    "title": "Scared",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 43109
+  },
+  {
+    "artist": "We Invented Paris",
+    "title": "Silence (Tv Noir Version)",
+    "source": "dreampop_radio",
+    "_v116_fifo_seq": 43024,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "Silence (Tv Noir Version) We Invented"
+      ],
+      "at": 1796137851,
+      "reason": "hoofdartiest_of_zoekranking"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796141451
   }
 ]
