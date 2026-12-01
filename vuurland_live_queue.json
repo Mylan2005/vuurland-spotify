@@ -66255,14 +66255,6 @@
     "_v116_fifo_seq": 28403
   },
   {
-    "artist": "Kaytranada feat. AlunaGeorge & GoldLink",
-    "title": "Together",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 19666,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795166762
-  },
-  {
     "artist": "Jean Michel Jarre/Edward Snowden",
     "title": "Exit",
     "source": "dj_neihtul",
@@ -152988,5 +152980,35 @@
     "title": "Cetacea",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 42941
+  },
+  {
+    "artist": "Kaytranada feat. AlunaGeorge & GoldLink",
+    "title": "Together",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 19666,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796143427,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [
+        {
+          "title": "TOGETHER",
+          "artists": [
+            "KAYTRANADA",
+            "AlunaGeorge",
+            "GoldLink"
+          ],
+          "id": "5TDErCJDnkz8iJkfR11tP8",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "track:\"Together\" Kaytranada"
+      ],
+      "at": 1796121827,
+      "reason": "kerntitel_gevonden_credits_versie_of_guard"
+    }
   }
 ]
