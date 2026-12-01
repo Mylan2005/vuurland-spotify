@@ -32,3 +32,10 @@ learn_recording(cache,"Alpha","Third Song",dict(track,name="Third Song",artists=
 assert learned_name(cache,"Alpha") is None
 assert retry_relevant("Alpha; Beta","Song")
 assert not retry_relevant("Alpha","Song")
+
+# Historical retries must not infer errors from ordinary long titles or bands.
+assert not retry_relevant("Alpha", "All Things All At Once Remix")
+assert not retry_relevant("Alpha & Beta", "Herside Story")
+assert not retry_relevant("Alpha", "Walking Through The Night")
+assert not retry_relevant("Alpha feat. Beta", "Long Song (Live)")
+assert retry_relevant("Alpha feat. Beta", "Long Song")
