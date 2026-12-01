@@ -48,7 +48,7 @@ assert applicable_rules("GoldLink & Hare Squead", "Herside Story") == ()
 k_spelling, spelling_cache = parked("Josh Rouse", "Streetlights")
 spelling_queue = []
 assert run(spelling_cache, spelling_queue) == (1, 0)
-assert spelling_queue[0] == {"artist": "Josh Rouse", "title": "Streetlights", "source": "indie_select", "_v34_search_variant": 0}
+assert spelling_queue[0] == {"artist": "Josh Rouse", "title": "Streetlights", "source": "indie_select", "_v34_search_variant": 0, "_v270_retry": True}
 assert k_spelling not in spelling_cache["__v51_radio_unmatched"]
 assert run(spelling_cache, spelling_queue, now=2000000000 + 7 * 3600) == (0, 0)
 
