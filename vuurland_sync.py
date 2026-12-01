@@ -22,6 +22,7 @@ from v215_multi_version_guard import has_unrequested_performance_modifiers
 from v243_remix_fallback import safe_remix_original_fallback
 import v263_matcher_core as v263
 import v264_adaptive_matcher as v264
+import v265_credit_search as v265
 from v258_matcher_triage import (classify_candidates as v258_classify, early_park_after_weak_results as v258_early_park, record_miss as v258_record_miss)
 from v250_cure_album_version import owner_approved_album_version
 from v252_unavailable_radio_x import skip_unavailable_radio_x_recording
@@ -3834,6 +3835,8 @@ def find_spotify_track(
         prefix_words = search_title.split()
         if len(prefix_words) >= 4 and len("".join(prefix_words[:-1])) >= 10:
             query = f'{spotify_search_artist} {" ".join(prefix_words[:-1])}'
+    if not catalog_id and not v263_family and not v261_requested and not featured_bare_remix and not trailing_feature_alias and search_variant >= 1:
+        query = v265.search_rescue(artist, search_title, matcher_state, query, search_variant)
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
         print(f"📀 {catalog_reason} cataloguscontrole: {artist} — {title} (geen Search nodig; volledige validatie)")
@@ -5047,6 +5050,7 @@ def find_spotify_track(
             spotify_primary_artist
         )
 
+        v265_collaboration = v265.exact_collaboration(artist, spotify_artists)
         primary_artist_score = SequenceMatcher(
             None,
             primary_wanted_artist,
@@ -5475,6 +5479,10 @@ def find_spotify_track(
 
         if album_as_artist_match:
             primary_artist_score = max(primary_artist_score, 0.97)
+
+        if v265_collaboration:
+            primary_artist_exact = True
+            primary_artist_score = 1.0
 
         if (
             not primary_artist_exact
@@ -6043,6 +6051,15 @@ def find_spotify_track(
                 v71_same_song_title(wanted_title_for_match, item.get('name', ''), artist)
                 and wanted_base_compact != spotify_base_compact):
             structural_title_match = True
+
+        if (primary_artist_exact and not missing_feature_count
+                and wanted_version == spotify_version
+                and v265.optional_article_title(wanted_title_base_for_match, spotify_title_base)):
+            structural_title_match = True
+        if v265_collaboration and (missing_feature_count or guest_only_catalog_match
+                or not (spotify_compact == wanted_compact or spotify_base_compact == wanted_base_compact
+                        or structural_title_match)):
+            continue
 
         # Confidence-klassen zijn belangrijker dan een klein scoreverschil.
         # Een fuzzy kandidaat mag zo nooit een structureel exactere match
