@@ -8079,7 +8079,7 @@ def sync():
     )
     if interviews_in_queue:
         live_queue = [x for x in live_queue if not (
-            isinstance(x, dict) and is_interview_fragment(x.get("title", ""))
+            isinstance(x, dict) and not v274.direct_uri(x) and is_interview_fragment(x.get("title", ""))
         )]
         print(f"⏭️ {interviews_in_queue} interviewfragment(en) uit wachtrij gehaald zonder Spotify Search.")
 
@@ -8626,7 +8626,7 @@ def sync():
     # ALS ER GEEN NUMMER TE VERWERKEN IS
     # ---------------------------------
 
-    if not live_queue:
+    if not live_queue and cache.get("__v274_vol3_complete") and not v274.personal_due(cache):
         # v120: geen bronbeurtrol, ook niet wanneer de wachtrij leeg is.
         atomic_save_json(live_queue_file, [], indent=2, ensure_ascii=False)
         save_cache(cache)
@@ -8662,6 +8662,7 @@ def sync():
     # ---------------------------------
 
     try:
+        v274.register_volume(cache)
         (
             playlist_id,
             active_volume_number,
@@ -8694,7 +8695,8 @@ def sync():
     v274.retire_old_duyster(live_queue, cache)
     atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
     save_cache(cache)
-    v274.personal_page(cache, live_queue, spotify_request, _v47_key)
+    if v274.personal_due(cache):
+        v274.personal_page(cache, live_queue, spotify_request, _v47_key)
     v116_stamp_fifo(live_queue, cache)
     atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
     save_cache(cache)
@@ -10111,7 +10113,7 @@ def sync():
             continue
 
         # Mobiele uitsluiting: ook bij bekende cachematches op Spotify-ID blokkeren.
-        if str(uri).split(":")[-1].split("/")[-1] in V155_EXCLUDED_SPOTIFY_IDS:
+        if not v274.direct_uri(item) and str(uri).split(":")[-1].split("/")[-1] in V155_EXCLUDED_SPOTIFY_IDS:
             print(f"⏭️ v155: expliciet uitgesloten Spotify-ID: {artist} — {title}")
             live_queue.pop(0)
             atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
