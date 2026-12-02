@@ -100089,15 +100089,6 @@
     "_v116_fifo_seq": 34695
   },
   {
-    "artist": "Colin Hay",
-    "title": "Hold On To My Hand",
-    "source": "mellow_mix",
-    "_v116_fifo_seq": 12000,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795606137,
-    "_v270_retry": true
-  },
-  {
     "artist": "Lucy Dacus",
     "title": "Thumbs Again",
     "source": "duyster",
@@ -157656,5 +157647,26 @@
     "title": "Better Days",
     "source": "radio_britannia",
     "_v116_fifo_seq": 43604
+  },
+  {
+    "artist": "Colin Hay",
+    "title": "Hold On To My Hand",
+    "source": "mellow_mix",
+    "_v116_fifo_seq": 12000,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796206045,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "planned",
+      "request_kind": "search",
+      "replay_query": "artist:\"Colin Hay\" track:\"Hold On To My Hand\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Colin Hay\" track:\"Hold On To My Hand\""
+      ],
+      "at": 1796184445,
+      "reason": "no_results"
+    }
   }
 ]
