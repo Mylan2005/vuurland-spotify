@@ -10915,12 +10915,6 @@
     "_v116_fifo_seq": 15092
   },
   {
-    "artist": "My Dark House",
-    "title": "I Hate How",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 15094
-  },
-  {
     "artist": "Piano Magic",
     "title": "No Closure",
     "source": "duyster",
@@ -156743,13 +156737,6 @@
     "_v116_fifo_seq": 43553
   },
   {
-    "artist": "CIEL",
-    "title": "Baby Don't You Know",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 12633,
-    "_v34_retry_at": 1796183333
-  },
-  {
     "artist": "Airiel",
     "title": "Airtight Angels",
     "source": "ignoreradio_shoegaze",
@@ -157680,5 +157667,128 @@
     "title": "Essex Dogs (Thurston Moore's Mix)",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 43609
+  },
+  {
+    "artist": "Pia Fraus",
+    "title": "Sweet Sunday Snow",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 43610
+  },
+  {
+    "artist": "Terrace Martin",
+    "title": "This Morning (feat. Arin Ray & Smino)",
+    "source": "egofm_rnb",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 43611
+  },
+  {
+    "artist": "CIEL",
+    "title": "Baby Don't You Know",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 12633,
+    "_v34_retry_at": 1796188737
+  },
+  {
+    "artist": "My Dark House",
+    "title": "I Hate How",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 15094,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4A0NgFrLkFrYktiPbmTmfQ",
+          "title": "I Hate Myself",
+          "artists": [
+            "The Darkness"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6gaWfLDoeG1eoiDAVBN4i8",
+          "title": "The Dark Of The Matinée",
+          "artists": [
+            "Franz Ferdinand"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qnVtoPICGVNKtXulx0HH4",
+          "title": "I Hate Myself For Missing You",
+          "artists": [
+            "How Eyes Adjust to Darkness"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4JLB0VDIuNsOrZrAIlNri2",
+          "title": "glitter in the night",
+          "artists": [
+            "panicbaby"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0ZoXNkUlfRfU4oVxOyq1lP",
+          "title": "I Hate Myself For Missing You",
+          "artists": [
+            "How Eyes Adjust to Darkness"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "32gvndNcAIAqchU7qNGipE",
+          "title": "i hate when i'm like this",
+          "artists": [
+            "Hani"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "50yu7t2MnVaF7P7MFiG19y",
+          "title": "I Hate Myself",
+          "artists": [
+            "Blu Samu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7hZzQFvkzTA5YZXB10ZcFk",
+          "title": "Oh Darkness",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Hpc3BZm3P42dGtnDMSwUk",
+          "title": "Circles (Runnin' in Circles)",
+          "artists": [
+            "Lil Brody"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "00O99zAKvvVkmpEAzmpmnD",
+          "title": "You're Mine",
+          "artists": [
+            "Anderson .Paak",
+            "Cordae"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "replay_query": "I Hate How My Dark",
+      "hints": [],
+      "queries": [
+        "I Hate How My Dark"
+      ],
+      "at": 1796185139,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796188739
   }
 ]
