@@ -29,6 +29,7 @@ import v270_retry_isolation as v270
 import v271_general_metadata as v271
 import v272_general_recovery as v272
 import v273_evidence_learning as v273
+import v274_playlist_source as v274
 from v258_matcher_triage import (classify_candidates as v258_classify, early_park_after_weak_results as v258_early_park, record_miss as v258_record_miss)
 from v250_cure_album_version import owner_approved_album_version
 from v252_unavailable_radio_x import skip_unavailable_radio_x_recording
@@ -193,7 +194,7 @@ DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?l
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
 RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm")  # Achttien live bronnen; Radio X main blijft uit.
 # Duyster is een archief, geen negende live radiofeed.
-FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
+FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",) + (v274.SOURCE,)
 
 CHECK_EVERY_SECONDS = 60  # 1 minuut; maximaal één Search en één toevoeging per ronde
 SPOTIFY_SEARCH_BLOCKED_UNTIL = 0
@@ -1044,6 +1045,8 @@ def v129_restore_volume_dedupe(cache, active_volume_number):
 def get_active_volume_playlist(cache):
     volume_playlists = dict(cache.get("__vuurland_volume_playlists", {}))
     volume_playlists.setdefault("1", PLAYLIST_ID)
+    if cache.get("__v274_vol3_complete"):
+        volume_playlists.setdefault("3", "6jN0iXwqaI1xvJmuuQ3Ocj")
 
     try:
         volume_number = int(cache.get("__vuurland_active_volume", 1))
@@ -8496,12 +8499,7 @@ def sync():
             "expliciet uitgesloten opname",
         )
 
-    duyster_added = enqueue_duyster_archive_one(
-        cache, live_queue, seen, data_dir=DATA_DIR,
-        key_func=_v47_key,
-        allowed=_duyster_song_allowed,
-        in_playlist=radio_matches_playlist,
-    )
+    duyster_added = v274.enqueue_recent(cache, live_queue, seen, data_dir=DATA_DIR, key_func=_v47_key, allowed=_duyster_song_allowed, in_playlist=radio_matches_playlist)
     if duyster_added:
         print("🎵 Duyster-archief toegevoegd aan de gewone Spotify-FIFO.")
     # Bewaar archiefcursor en FIFO vóór elke Spotify-cooldown/early return.
@@ -8690,6 +8688,15 @@ def sync():
     MAX_SEARCHES_PER_RUN = 1  # v66: één gedeelde Spotify Search per 120 seconden
     NOT_FOUND_COOLDOWN_SECONDS = 86400  # 24 uur
 
+    if not v274.inventory(cache, spotify_request, make_playlist_keys, save_cache):
+        return
+    v274.retire_old_duyster(live_queue, cache)
+    atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+    save_cache(cache)
+    v274.personal_page(cache, live_queue, spotify_request, _v47_key)
+    v116_stamp_fifo(live_queue, cache)
+    atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+    save_cache(cache)
     if AUTOMATIC_PLAYLIST_INVENTORY_ENABLED:
         v129_restore_volume_dedupe(cache, active_volume_number)
     # ---------------------------------
@@ -9263,6 +9270,8 @@ def sync():
         retry_at = int(candidate.get("_v34_retry_at", 0) or 0)
         key = (f"{normalize_match(candidate.get('artist', ''))}|||"
                f"{normalize_match(candidate.get('title', ''))}")
+        if v274.direct_uri(candidate):
+            return retry_at
         not_found = cache.get(f"__not_found_v{MATCHING_RULES_VERSION}__" + key)
         if not_found is None:
             return retry_at
@@ -9752,7 +9761,7 @@ def sync():
         # Een exacte historische artiest/titel-key blijft altijd uitgesloten,
         # zelfs voor de uitzonderingen die normaal een precieze URI-match vragen.
         # Zo komt een bewust verwijderd, eerder gekend nummer niet terug.
-        if (
+        if (not v274.direct_uri(item) and (
             cache_key in playlist_keys
             or (
                 not force_exact_uri_check
@@ -9762,7 +9771,7 @@ def sync():
                     playlist_keys
                 )
             )
-        ):
+        )):
 
             print(
                 f"⏭️ Al in Spotify: "
@@ -9812,6 +9821,7 @@ def sync():
 
         if (
             linked_duyster_match is None
+            and not v274.direct_uri(item)
             and not_found_time is not None
             and time.time() - not_found_time
             < NOT_FOUND_COOLDOWN_SECONDS
@@ -9867,7 +9877,12 @@ def sync():
         # CACHE SEARCH RESULT
         # ---------------------------------
 
-        if linked_duyster_match:
+        if v274.direct_uri(item):
+            uri = v274.direct_uri(item)
+            if item.get("_v274_isrc"):
+                spotify_uri_isrc[uri] = item["_v274_isrc"]
+            print(f"📀 Persoonlijke playlist (geen Search): {artist} — {title}")
+        elif linked_duyster_match:
             uri, known_isrc = linked_duyster_match
             # Local metadata is never a previous Search result.
             spotify_uri_isrc[uri] = known_isrc
