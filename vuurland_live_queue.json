@@ -94950,12 +94950,6 @@
     "_v116_fifo_seq": 33686
   },
   {
-    "artist": "Advertising",
-    "title": "Primestar satellite TV commercial 1995",
-    "source": "wbru",
-    "_v116_fifo_seq": 33688
-  },
-  {
     "artist": "NOUVELLE VAGUE",
     "title": "Mala Vida",
     "source": "dark_edge",
@@ -154339,18 +154333,6 @@
     "_v116_fifo_seq": 43358
   },
   {
-    "artist": "The Wombats",
-    "title": "Let's Dance to Joy Division",
-    "source": "wbru",
-    "_v116_fifo_seq": 43359
-  },
-  {
-    "artist": "Lana Del Rey",
-    "title": "Lies (with Zach Bryan)",
-    "source": "wbru",
-    "_v116_fifo_seq": 43360
-  },
-  {
     "artist": "HARPOOL",
     "title": "Mistakes",
     "source": "dark_edge",
@@ -157953,5 +157935,120 @@
     "source": "radio_britannia",
     "_v116_fifo_seq": 26536,
     "_v34_retry_at": 1796189870
+  },
+  {
+    "artist": "Tricor",
+    "title": "Once Again",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 43627
+  },
+  {
+    "artist": "Nothing But Thieves",
+    "title": "Keeping You Around",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 43628
+  },
+  {
+    "artist": "Advertising",
+    "title": "Primestar satellite TV commercial 1995",
+    "source": "wbru",
+    "_v116_fifo_seq": 33688,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0T5ab5cezk9MQAVRTBlC7C",
+          "title": "Tunnelvision",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0gECw3xcKp5bwaF2t5iwJp",
+          "title": "Simon Says",
+          "artists": [
+            "Jesca Hoop"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6lQfheUKVshHSXHNk6IHAp",
+          "title": "Dancing After All",
+          "artists": [
+            "Faces on TV"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0W3LwoVkRZEcyBxzZ2cs90",
+          "title": "April & June",
+          "artists": [
+            "The Sands",
+            "Guy Van Nueten"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1IyfTQa1McE2V1n8galFdn",
+          "title": "Ever Present",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ZBvXQcPrgBdAr2k8Ta2ih",
+          "title": "Satelliet Suzy",
+          "artists": [
+            "Noordkaap"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7hZzQFvkzTA5YZXB10ZcFk",
+          "title": "Oh Darkness",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ApkANBh71Odp6uxQ4lQHu",
+          "title": "Star Wash (Kane vs Viper Mix)",
+          "artists": [
+            "Dave Kane"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Eob4vmlBF2GBk6soMRfOc",
+          "title": "Producelast - Radio Edit",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "replay_query": "Primestar satellite TV commercial 1995 Advertising",
+      "hints": [],
+      "queries": [
+        "Primestar satellite TV commercial 1995 Advertising"
+      ],
+      "at": 1796186391,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796189991
   }
 ]
