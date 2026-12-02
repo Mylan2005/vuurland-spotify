@@ -9945,6 +9945,21 @@ def sync():
                     matcher_state=matcher_state,
                 )
 
+            except NameError as error:
+                # A matcher scope/name bug must not mark a track as missing.
+                # Preserve the queue item and defer this search, not Spotify writes.
+                import traceback
+                traceback.print_exc()
+                searches_used += 1
+                item["_v34_retry_at"] = int(time.time()) + 21600
+                item.pop("_v264_matcher", None)
+                live_queue.append(live_queue.pop(0))
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+                cache = load_cache()
+                save_cache(cache)
+                print(f"⚠️ Matcher-programmeerfout: {artist} — {title}; 6 uur uitgesteld: {error}")
+                continue
+
             except RuntimeError as error:
                 if v255_search_server_failure(error):
                     # v255: keep track and version identity. No false "miss",
