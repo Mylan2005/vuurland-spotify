@@ -17,7 +17,8 @@ def run(cache):
             "VUURLAND_DATA_DIR":tmp,"SPOTIFY_CLIENT_ID":"offline-replay"}):
         import vuurland_sync as sync
         reports=[]
-        for case in replay_cases(cache):
+        positives = list(cache.get("__v273_positive_replay", {}).values())[:100]
+        for case in replay_cases(cache) + positives:
             items=case["items"]
             def fake_request(method, path, **kwargs):
                 if method=="GET" and path=="/search":
@@ -33,6 +34,12 @@ def run(cache):
                 state={}
                 uri=sync.find_spotify_track(case["artist"],case["title"],
                     search_variant=int(case.get("attempt",0)),matcher_state=state)
+            if case.get("expected_uri"):
+                expected = next((x for x in items if x.get("uri")==case["expected_uri"]), {})
+                actual = next((x for x in items if x.get("uri")==uri), {})
+                code = (expected.get("external_ids") or {}).get("isrc")
+                same_recording = bool(code and code == (actual.get("external_ids") or {}).get("isrc"))
+                assert uri == case["expected_uri"] or same_recording, ("positive replay regression", case["artist"], case["title"], uri)
             if uri:
                 selected=next((x for x in items if x.get("uri")==uri),None)
                 # Known catalog mappings can bypass search; don't treat these
