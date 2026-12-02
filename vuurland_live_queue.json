@@ -50211,12 +50211,6 @@
     "_v116_fifo_seq": 24926
   },
   {
-    "artist": "Ben Klock; Marcel Dettman",
-    "title": "Dawning",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 24927
-  },
-  {
     "artist": "Julianna Barwick",
     "title": "One Half",
     "source": "ignoreradio_shoegaze",
@@ -157321,5 +157315,75 @@
     "source": "egofm_chillout",
     "_v116_fifo_seq": 19246,
     "_v34_retry_at": 1796183847
+  },
+  {
+    "artist": "Seasurfer",
+    "title": "Sad Song",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 43558
+  },
+  {
+    "artist": "Rollerskate Skinny",
+    "title": "One Thousand Couples",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 43559
+  },
+  {
+    "artist": "Legss",
+    "title": "See No Evil",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 43560
+  },
+  {
+    "artist": "Ben Klock; Marcel Dettman",
+    "title": "Dawning",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 24927,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2E6WTPlkw9uCQgZ9QzcSBg",
+          "title": "Dawning",
+          "artists": [
+            "Marcel Dettmann",
+            "Ben Klock"
+          ],
+          "reason": "semicolon_credit_mismatch"
+        },
+        {
+          "id": "717oS3MsrcXiJJh3cYXdO4",
+          "title": "Dawning Revisited",
+          "artists": [
+            "Marcel Dettmann",
+            "Ben Klock"
+          ],
+          "reason": "semicolon_credit_mismatch"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "replay_query": "artist:\"Ben Klock\" track:\"Dawning\"",
+      "hints": [
+        {
+          "title": "Dawning",
+          "artists": [
+            "Marcel Dettmann",
+            "Ben Klock"
+          ],
+          "id": "2E6WTPlkw9uCQgZ9QzcSBg",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Ben Klock\" track:\"Dawning\""
+      ],
+      "at": 1796180368,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796183968
   }
 ]
