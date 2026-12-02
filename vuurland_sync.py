@@ -27,6 +27,7 @@ import v268_matcher_observability as v268
 import v269_candidate_pipeline as v269
 import v270_retry_isolation as v270
 import v271_general_metadata as v271
+import v272_general_recovery as v272
 from v258_matcher_triage import (classify_candidates as v258_classify, early_park_after_weak_results as v258_early_park, record_miss as v258_record_miss)
 from v250_cure_album_version import owner_approved_album_version
 from v252_unavailable_radio_x import skip_unavailable_radio_x_recording
@@ -3852,7 +3853,9 @@ def find_spotify_track(
         if _v268_original_hint:
             query = _v268_original_hint
     if not catalog_id and not featured_bare_remix and not trailing_feature_alias and not v263_family and not v261_requested:
-        query = v271.search_hint(artist, title, matcher_state, search_variant) or query
+        query = (v272.retry_query(artist, title, matcher_state, search_variant)
+                 or v271.search_hint(artist, title, matcher_state, search_variant)
+                 or v272.plain_search(artist, title, matcher_state, search_variant) or query)
     if not catalog_id:
         protected_query = bool(v263_family or v261_requested or featured_bare_remix or trailing_feature_alias or v265.semicolon_credits(artist) or re.search(r"\b(?:remix|mix|live|acoustic|demo|instrumental|edit|version|session)\b", title, re.I))
         query = v268.plan_query(matcher_state, query, [
@@ -3864,6 +3867,8 @@ def find_spotify_track(
         ], search_variant, protected=protected_query)
     else:
         matcher_state["strategy"] = "locator"
+    if not catalog_id:
+        v272.remember_query(matcher_state, query)
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
         print(f"📀 {catalog_reason} cataloguscontrole: {artist} — {title} (geen Search nodig; volledige validatie)")
@@ -5091,7 +5096,8 @@ def find_spotify_track(
             if not any(compact(artist) == compact(a) for a in spotify_artists):
                 v268.reject(matcher_state, item, "semicolon_credit_mismatch")
                 continue
-        v271_complete_credit = v271.complete_credit(artist, [a.get("name", "") for a in spotify_artist_objects])
+        v272_unseparated = v272.complete_unseparated_guests(artist, [a.get("name", "") for a in spotify_artist_objects])
+        v271_complete_credit = v271.complete_credit(artist, [a.get("name", "") for a in spotify_artist_objects]) or v272_unseparated
         v265_collaboration = v267_semicolon_match or v265.exact_collaboration(artist, spotify_artists) or v271_complete_credit
         primary_artist_score = SequenceMatcher(
             None,
@@ -5522,6 +5528,9 @@ def find_spotify_track(
         if album_as_artist_match:
             primary_artist_score = max(primary_artist_score, 0.97)
 
+        if len(spotify_artist_objects) == 1 and v272.punctuation_artist(artist, spotify_artist_objects[0].get("name","")):
+            primary_artist_exact = True
+            primary_artist_score = 1.0
         if v265_collaboration:
             primary_artist_exact = True
             primary_artist_score = 1.0
@@ -5568,7 +5577,7 @@ def find_spotify_track(
                 explicit_feature_count = len(v265.semicolon_credits(artist)) - 1
                 matched_feature_count = explicit_feature_count
         if v271_complete_credit and not title_feature_artist and not with_credit:
-            explicit_feature_count = len(v271.credit_groups(artist)) - 1
+            explicit_feature_count = (len(spotify_artist_objects) - 1 if v272_unseparated else len(v271.credit_groups(artist)) - 1)
             matched_feature_count = explicit_feature_count
         missing_feature_count = max(0, explicit_feature_count - matched_feature_count)
         if guest_only_catalog_match:
@@ -5791,10 +5800,15 @@ def find_spotify_track(
                 return None
             return label or None
 
-        wanted_named_variant = named_variant_label(title)
+        wanted_named_variant = named_variant_label(v271.single_label(title))
         spotify_named_variant = named_variant_label(
-            item.get("name", "")
+            v271.single_label(item.get("name", ""))
         )
+        # Preserve the record size: a 7-inch and 12-inch are not interchangeable.
+        if v272.inch_form(title) and v272.inch_form(title) == v272.inch_form(item.get("name","")):
+            spotify_named_variant = wanted_named_variant
+            spotify_version = wanted_version
+            spotify_title_base = title_base(v271.single_label(item.get("name","")))
 
         v207_exact_castle = v207_castle_version(
             artist, title, spotify_primary_artist, item.get('name', '')
@@ -6129,6 +6143,12 @@ def find_spotify_track(
         if (primary_artist_exact and not missing_feature_count and not guest_only_catalog_match
                 and not solo_collab_fallback and wanted_version is None and spotify_version is None
                 and v271.exact_title_metadata(title, item.get("name", ""), [a.get("name", "") for a in spotify_artist_objects])):
+            structural_title_match = True
+        if (primary_artist_exact and not missing_feature_count and not guest_only_catalog_match
+                and not solo_collab_fallback and wanted_version is None and spotify_version is None
+                and (v272.connector_title(title, item.get("name","")) or
+                     (v272.numbered_duplicate(artist,title) and
+                      v263.identity(v272.numbered_duplicate(artist,title)) == v263.identity(item.get("name",""))))):
             structural_title_match = True
         if v267_semicolon_match and spotify_compact != wanted_compact and spotify_base_compact != wanted_base_compact:
             v268.reject(matcher_state, item, "semicolon_title_mismatch")
@@ -9398,7 +9418,7 @@ def sync():
 
         # Reject even previously queued station jingles before any cache
         # reuse, archive linkage or Spotify request.
-        if v261_station_jingle(artist, title) or v263.jingle(artist, title) or v256_non_music_fragment(item.get("source"), artist, title) or v271.radio_set(title):
+        if v261_station_jingle(artist, title) or v263.jingle(artist, title) or v256_non_music_fragment(item.get("source"), artist, title) or v271.radio_set(title) or v272.non_music(artist, title):
             print(f"⏭️ Stationjingle geblokkeerd: {artist} — {title}")
             live_queue.pop(0)
             atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
