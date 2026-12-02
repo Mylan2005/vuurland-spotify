@@ -78999,15 +78999,6 @@
     "_v116_fifo_seq": 30860
   },
   {
-    "artist": "Robert Glasper feat. Musiq Soulchild & Chrisette Michel",
-    "title": "Ah Yeah",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 20291,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795324196,
-    "_v270_retry": true
-  },
-  {
     "artist": "Amon Tobin",
     "title": "Keep Your Distance",
     "source": "dj_neihtul",
@@ -157130,5 +157121,223 @@
     "title": "Airtight Angels",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 43555
+  },
+  {
+    "artist": "Slowness",
+    "title": "Calm & Dispel",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 43556
+  },
+  {
+    "artist": "Robert Glasper feat. Musiq Soulchild & Chrisette Michel",
+    "title": "Ah Yeah",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 20291,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796201676,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6wIBZCIbbZh6ACDkWC5TX7",
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "3OV2SolsjW600mCR5WVGaC",
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "5YI8KZMEtM1Obc8Ix1VfPI",
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "6FoivbewKeuXs6OpwH7w5R",
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper Experiment",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3B5ThZXjhniuy1dh92SUpV",
+          "title": "Afro Blue - 9th Wonder's Blue Light Basement Remix",
+          "artists": [
+            "Robert Glasper",
+            "Erykah Badu",
+            "Phonte",
+            "9th Wonder"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "1kKLWkqyZEnrOd5tBYYCUn",
+          "title": "Afro Blue - 9th Wonder's Blue Light Basement Remix",
+          "artists": [
+            "Robert Glasper",
+            "Erykah Badu",
+            "Phonte",
+            "9th Wonder"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "3FKBmeJkKpyRrbXtZ6JBkZ",
+          "title": "Therapy pt. 2 [Feat. Mac Miller]",
+          "artists": [
+            "Robert Glasper",
+            "Mac Miller"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "1s2xf09pW5vkDPSYYe6zYE",
+          "title": "Ready To Play",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1MK5pRGoWNlexPyzvFscRq",
+          "title": "How Does It Feel ?",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5482Cv942KKiI9R6KsvvCu",
+          "title": "In a Minute",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "request_kind": "search",
+      "replay_query": "\"Robert Glasper\" \"Ah Yeah\"",
+      "hints": [
+        {
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "id": "6wIBZCIbbZh6ACDkWC5TX7",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "id": "3OV2SolsjW600mCR5WVGaC",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "id": "5YI8KZMEtM1Obc8Ix1VfPI",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper Experiment",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "id": "6FoivbewKeuXs6OpwH7w5R",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Afro Blue - 9th Wonder's Blue Light Basement Remix",
+          "artists": [
+            "Robert Glasper",
+            "Erykah Badu",
+            "Phonte",
+            "9th Wonder"
+          ],
+          "id": "3B5ThZXjhniuy1dh92SUpV",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Afro Blue - 9th Wonder's Blue Light Basement Remix",
+          "artists": [
+            "Robert Glasper",
+            "Erykah Badu",
+            "Phonte",
+            "9th Wonder"
+          ],
+          "id": "1kKLWkqyZEnrOd5tBYYCUn",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Therapy pt. 2 [Feat. Mac Miller]",
+          "artists": [
+            "Robert Glasper",
+            "Mac Miller"
+          ],
+          "id": "3FKBmeJkKpyRrbXtZ6JBkZ",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Robert Glasper\" \"Ah Yeah\""
+      ],
+      "at": 1796180076,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
