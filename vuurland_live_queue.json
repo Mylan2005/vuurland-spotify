@@ -83172,15 +83172,6 @@
     "_v116_fifo_seq": 31627
   },
   {
-    "artist": "Robert Glasper Experiment feat. Snoop Dogg Lupe Fiasco & Luke James",
-    "title": "Persevere",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 20617,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795379752,
-    "_v270_retry": true
-  },
-  {
     "artist": "CHRISTIAN LEAVE",
     "title": "Your Life Your Time",
     "source": "dark_edge",
@@ -158236,5 +158227,162 @@
     "title": "Coming Down",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 43671
+  },
+  {
+    "artist": "Drop Nineteens",
+    "title": "Mandy",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 43672
+  },
+  {
+    "artist": "Robert Glasper Experiment feat. Snoop Dogg Lupe Fiasco & Luke James",
+    "title": "Persevere",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 20617,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796212058,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7MVtM1Ux0gRlETNUoWis6p",
+          "title": "Persevere",
+          "artists": [
+            "Robert Glasper",
+            "Snoop Dogg",
+            "Lupe Fiasco",
+            "Luke James"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7fM71emZPT0uuzPDCdDfD1",
+          "title": "Persevere",
+          "artists": [
+            "Robert Glasper",
+            "Snoop Dogg",
+            "Lupe Fiasco",
+            "Luke James"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6GlmcXF1XCzSCeGrFgmAEF",
+          "title": "Lift Off / Mic Check",
+          "artists": [
+            "Robert Glasper",
+            "Shafiq Husayn"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "53rB1VRRNGeDisUPYlEpQp",
+          "title": "Lift Off / Mic Check",
+          "artists": [
+            "Robert Glasper",
+            "Shafiq Husayn"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1MK5pRGoWNlexPyzvFscRq",
+          "title": "How Does It Feel ?",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2BMGx5lhBxAU1dn38dykiG",
+          "title": "Robert Jones",
+          "artists": [
+            "Mat Najean Jazz Band",
+            "Mathieu Najean"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5482Cv942KKiI9R6KsvvCu",
+          "title": "In a Minute",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1s2xf09pW5vkDPSYYe6zYE",
+          "title": "Ready To Play",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1e8Fc1ShgQEtDPdnom8RvY",
+          "title": "Rise As One",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "55CQWEXrp7IUgKs028qy6N",
+          "title": "Sonneblijfstillestaen",
+          "artists": [
+            "Vitja Pauwels",
+            "Early Life Forms"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "request_kind": "search",
+      "replay_query": "\"Robert Glasper Experiment\" \"Persevere\"",
+      "hints": [
+        {
+          "title": "Persevere",
+          "artists": [
+            "Robert Glasper",
+            "Snoop Dogg",
+            "Lupe Fiasco",
+            "Luke James"
+          ],
+          "id": "7MVtM1Ux0gRlETNUoWis6p",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Persevere",
+          "artists": [
+            "Robert Glasper",
+            "Snoop Dogg",
+            "Lupe Fiasco",
+            "Luke James"
+          ],
+          "id": "7fM71emZPT0uuzPDCdDfD1",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Robert Glasper Experiment\" \"Persevere\""
+      ],
+      "at": 1796190458,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
