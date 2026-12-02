@@ -219,9 +219,9 @@ assert all(key(row["artist"], row["title"]) in all_keys for row in recent)
 assert 'FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)' in source
 assert 'for sid in RADIO_SOURCE_ORDER' in sync_text
 assert "source_order = FIFO_SOURCE_ORDER" in sync_text
-assert 'and str(item.get("source") or "vuurland").strip() in FIFO_SOURCE_ORDER' in sync_text
+assert 'str(item.get("source") or "vuurland").strip() in FIFO_SOURCE_ORDER' in sync_text
 assert 'x.get("source") in FIFO_SOURCE_ORDER and' in sync_text
-assert "duyster_added = enqueue_duyster_archive_one(" in sync_text
+assert "duyster_added = v274.enqueue_recent(" in sync_text
 assert 'v116_stamp_fifo(live_queue, cache)' in sync_text
 assert "Duyster permanently disabled" not in sync_text
 assert "AUTOMATIC_PLAYLIST_INVENTORY_ENABLED = False" in source
