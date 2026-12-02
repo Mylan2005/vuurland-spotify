@@ -1,0 +1,22 @@
+name: Post-Rock Nation live API test
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'v275_post_rock_nation.py'
+      - '.github/workflows/post-rock-nation-smoke.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  public-api:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install requests
+      - name: Fetch current and last played tracks (no Spotify calls)
+        run: python3 v275_post_rock_nation.py

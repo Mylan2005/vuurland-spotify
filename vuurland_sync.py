@@ -30,6 +30,7 @@ import v271_general_metadata as v271
 import v272_general_recovery as v272
 import v273_evidence_learning as v273
 import v274_playlist_source as v274
+import v275_post_rock_nation as v275
 from v258_matcher_triage import (classify_candidates as v258_classify, early_park_after_weak_results as v258_early_park, record_miss as v258_record_miss)
 from v250_cure_album_version import owner_approved_album_version
 from v252_unavailable_radio_x import skip_unavailable_radio_x_recording
@@ -192,7 +193,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm")  # Achttien live bronnen; Radio X main blijft uit.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation")  # Negentien live bronnen; Radio X main blijft uit.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",) + (v274.SOURCE,)
 
@@ -7252,7 +7253,9 @@ def v96_collect_live_plays(radio_sources, cache, seen, live_queue,
             continue
         current = [(_v47_key(a, t), a, t) for a, t in tracks]
         old = snapshots.get(sid)
-        if not isinstance(old, list):
+        if sid == "post_rock_nation":
+            arrivals = v275.new_arrivals(source["tracks"], current, cache)
+        elif not isinstance(old, list):
             if sid in RADIO_SOURCE_ORDER:
                 arrivals = []
                 print(f"🕒 {source['name']}: live-nulmeting; bestaande RadioBox-historiek niet ingehaald.")
@@ -8013,6 +8016,7 @@ def sync():
         "dark_edge": ("Dark Edge Radio", get_dark_edge_tracks, "__last_radio_key_dark_edge"),
         "dkfm_shoegaze": ("DKFM Shoegaze Radio", get_dkfm_shoegaze_tracks, "__last_radio_key_dkfm_shoegaze"),
         "dkfm_classic": ("DKFM Classic", get_dkfm_classic_tracks, "__last_radio_key_dkfm_classic"),
+        "post_rock_nation": ("Post-Rock Nation Radio", v275.fetch_tracks, "__last_radio_key_post_rock_nation"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
     radio_sources = [

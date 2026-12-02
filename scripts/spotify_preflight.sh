@@ -96,3 +96,5 @@ python3 test_v273_evidence_learning_offline.py
 echo "✅ Volledige offline veiligheidstests geslaagd."
 
 python3 test_v274_playlist_source_offline.py
+
+python3 test_v275_post_rock_nation_offline.py

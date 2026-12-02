@@ -10,6 +10,7 @@ SOURCE_NAMES = {
     'duyster': 'Duyster archief',
     'dkfm_classic': 'DKFM Classic',
     'indie_x_fm': 'INDIE X FM',
+    'post_rock_nation': 'Post-Rock Nation Radio',
     'vuurland': 'Studio Brussel Vuurland',
     'mellow_mix': 'Radio Paradise Mellow Mix',
     'big_sonic_heaven': 'Big Sonic Heaven Radio',
