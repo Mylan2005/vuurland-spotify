@@ -279,6 +279,7 @@ def save_cache(cache):
     atomic_save_json(os.path.join(DATA_DIR, "spotify_scan_status.json"), {
         "status": status, "ingelezen": scanned, "totaal": total,
         "bijgewerkt_op": int(time.time()),
+        "personal_playlist_audit": v274.audit_summary(cache),
     }, indent=2, ensure_ascii=False)
 
 
