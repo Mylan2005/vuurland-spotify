@@ -113781,15 +113781,6 @@
     "_v116_fifo_seq": 37050
   },
   {
-    "artist": "Musto & Rietze",
-    "title": "Visions",
-    "source": "gri_balkon",
-    "_v116_fifo_seq": 27122,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795720513,
-    "_v270_retry": true
-  },
-  {
     "artist": "Kasabian",
     "title": "GREAT PRETENDER",
     "source": "radio_britannia",
@@ -158393,5 +158384,144 @@
     "title": "Follow Baby",
     "source": "radio_britannia",
     "_v116_fifo_seq": 43678
+  },
+  {
+    "artist": "Belong",
+    "title": "Come See",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 43679
+  },
+  {
+    "artist": "Musto & Rietze",
+    "title": "Visions",
+    "source": "gri_balkon",
+    "_v116_fifo_seq": 27122,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796212526,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "25boQYyDJbktPUy41sdRxT",
+          "title": "Visions",
+          "artists": [
+            "Luca Musto",
+            "Florian Rietze"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ZOL8B4mneubfisGX5r9GH",
+          "title": "Visions of Light",
+          "artists": [
+            "Ishmael Ensemble"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2rnZ2jmPx7NudJ21YYPK1Z",
+          "title": "Visions - Original Mix",
+          "artists": [
+            "Kairos",
+            "Limitless"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2OXXolEOMXXcmBVWOzEjOg",
+          "title": "Kahana - Luca Musto Remix",
+          "artists": [
+            "Tunnelvisions",
+            "Luca Musto"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "32Wq2CkCjKzg5FOOp2AY84",
+          "title": "Visions Fugitives, Op. 22: 2. Andante",
+          "artists": [
+            "Sergei Prokofiev",
+            "Olli Mustonen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "13YkRgJKi5JxqWjUw5LSDM",
+          "title": "Visions Fugitives, Op. 22: 7. Pittoresco",
+          "artists": [
+            "Sergei Prokofiev",
+            "Olli Mustonen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1geP9TsytY4Ri9bOFsFaZQ",
+          "title": "Visions Fugitives, Op. 22: 8. Commodo",
+          "artists": [
+            "Sergei Prokofiev",
+            "Olli Mustonen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5QQlE0XUGHtFvq2Cbu4UN7",
+          "title": "vision",
+          "artists": [
+            "loopisms"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4SO1RGU85OcdkDwLE6NLgt",
+          "title": "Visions Fugitives, Op. 22: 9. Allegretto tranquillo",
+          "artists": [
+            "Sergei Prokofiev",
+            "Olli Mustonen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "55CQWEXrp7IUgKs028qy6N",
+          "title": "Sonneblijfstillestaen",
+          "artists": [
+            "Vitja Pauwels",
+            "Early Life Forms"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "request_kind": "search",
+      "replay_query": "\"Musto\" \"Visions\"",
+      "hints": [
+        {
+          "title": "Visions",
+          "artists": [
+            "Luca Musto",
+            "Florian Rietze"
+          ],
+          "id": "25boQYyDJbktPUy41sdRxT",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Visions - Original Mix",
+          "artists": [
+            "Kairos",
+            "Limitless"
+          ],
+          "id": "2rnZ2jmPx7NudJ21YYPK1Z",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Musto\" \"Visions\""
+      ],
+      "at": 1796190926,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
