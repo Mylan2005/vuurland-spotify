@@ -70293,12 +70293,6 @@
     "_v116_fifo_seq": 34689
   },
   {
-    "artist": "Hozier",
-    "title": "Someone",
-    "source": "wbru",
-    "_v116_fifo_seq": 34691
-  },
-  {
     "artist": "The Verve",
     "title": "Endless Life",
     "source": "ignoreradio_shoegaze",
@@ -105239,12 +105233,6 @@
     "_v116_fifo_seq": 42530
   },
   {
-    "artist": "Phoebe Bridgers",
-    "title": "I Know The End",
-    "source": "wbru",
-    "_v116_fifo_seq": 42531
-  },
-  {
     "artist": "DJ Boris",
     "title": "iVAV Recordings, Get Ready (Original Mix), Original Mix",
     "source": "dj_neihtul",
@@ -115132,12 +115120,6 @@
     "_v116_fifo_seq": 43728
   },
   {
-    "artist": "Lana Del Rey",
-    "title": "Lies (with Zach Bryan)",
-    "source": "wbru",
-    "_v116_fifo_seq": 43729
-  },
-  {
     "artist": "Ladytron",
     "title": "Deadzone",
     "source": "indie_x_fm",
@@ -118489,22 +118471,10 @@
     "_v116_fifo_seq": 44187
   },
   {
-    "artist": "The Clash",
-    "title": "Train in Vain (Stand by Me)",
-    "source": "wbru",
-    "_v116_fifo_seq": 44188
-  },
-  {
     "artist": "Advertising",
     "title": "Dr. Pepper \"I'm a Pepper\" commercial",
     "source": "wbru",
     "_v116_fifo_seq": 44189
-  },
-  {
-    "artist": "The Church",
-    "title": "Under the Milky Way",
-    "source": "wbru",
-    "_v116_fifo_seq": 44190
   },
   {
     "artist": "Demob Happy",
@@ -120146,5 +120116,175 @@
     "source": "radio_britannia",
     "_v116_fifo_seq": 26536,
     "_v34_retry_at": 1796256653
+  },
+  {
+    "artist": "ACES",
+    "title": "Just Cut It Out",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 44413
+  },
+  {
+    "artist": "Henry Saiz",
+    "title": "Hello, Infinite (oRg.Mix)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 44414
+  },
+  {
+    "artist": "FEET",
+    "title": "Sit Down",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 44415
+  },
+  {
+    "artist": "Hozier",
+    "title": "Someone",
+    "source": "wbru",
+    "_v116_fifo_seq": 34691,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "22sS7JkzeVeq4vOPCB6Fbj",
+          "title": "Someone New",
+          "artists": [
+            "Hozier"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "11nlkVIC4JHoJNxawNjbDa",
+          "title": "Someone New",
+          "artists": [
+            "Hozier"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "0R0zHeoFVJHi9QbGL7cSaD",
+          "title": "To Someone From A Warm Climate (Uiscefhuaraithe)",
+          "artists": [
+            "Hozier"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "2a3CYwwIEUrOJLHL3AE59A",
+          "title": "To Someone From A Warm Climate (Uiscefhuaraithe)",
+          "artists": [
+            "Hozier"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "4AdCrfU8coFxFpVT1r1Tsw",
+          "title": "Someone New - Live",
+          "artists": [
+            "Hozier"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "6mTKmes6F6zuToIB5wT6Hk",
+          "title": "To Someone From A Warm Climate (Uiscefhuaraithe)",
+          "artists": [
+            "Hozier"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "1YD3GeN5sshO273SO3BX2S",
+          "title": "Someone New",
+          "artists": [
+            "Hozier"
+          ],
+          "reason": "short_title_threshold"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Hozier\" track:\"Someone\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Hozier\" track:\"Someone\"",
+      "hints": [
+        {
+          "title": "Someone New",
+          "artists": [
+            "Hozier"
+          ],
+          "id": "22sS7JkzeVeq4vOPCB6Fbj",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Someone New",
+          "artists": [
+            "Hozier"
+          ],
+          "id": "11nlkVIC4JHoJNxawNjbDa",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "To Someone From A Warm Climate (Uiscefhuaraithe)",
+          "artists": [
+            "Hozier"
+          ],
+          "id": "0R0zHeoFVJHi9QbGL7cSaD",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "To Someone From A Warm Climate (Uiscefhuaraithe)",
+          "artists": [
+            "Hozier"
+          ],
+          "id": "2a3CYwwIEUrOJLHL3AE59A",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Someone New - Live",
+          "artists": [
+            "Hozier"
+          ],
+          "id": "4AdCrfU8coFxFpVT1r1Tsw",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "To Someone From A Warm Climate (Uiscefhuaraithe)",
+          "artists": [
+            "Hozier"
+          ],
+          "id": "6mTKmes6F6zuToIB5wT6Hk",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Someone New",
+          "artists": [
+            "Hozier"
+          ],
+          "id": "1YD3GeN5sshO273SO3BX2S",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Hozier\" track:\"Someone\""
+      ],
+      "at": 1796253199,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796256799
   }
 ]
