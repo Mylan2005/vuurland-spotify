@@ -42,9 +42,6 @@ def inventory(cache,request,make_keys,save,now=None):
     if "total" in stage and stage["total"]!=total:
         stage.clear(); stage["offset"]=0; save(cache); return False
     stage["total"]=total
-    if total<8743:
-        print("Volume 3: expected copy of 8743 entries not confirmed; no additions.")
-        save(cache); return False
     uris=set(cache.get("__playlist_uris",[]))
     keys=set(cache.get("__playlist_keys",[]))
     codes=set(cache.get("__playlist_isrcs",[]))
@@ -74,7 +71,7 @@ def retire_old_duyster(queue,cache):
     return len(removed)
 
 def personal_page(cache,queue,request,make_key,now=None):
-    """Read one bounded page per hour; initial copied prefix is already inventoried."""
+    """Read one bounded page per hour, periodically rescan for edits at any position."""
     now=time.time() if now is None else now
     state=cache.setdefault("__v274_personal",{"offset":0,"next_at":0})
     if now<state["next_at"]: return 0
@@ -97,7 +94,8 @@ def personal_page(cache,queue,request,make_key,now=None):
     state["offset"]+=len(rows)
     state["next_at"]=now+3600
     if state["offset"]>=total:
-        state["offset"]=max(0,total-50)
+        state["offset"]=0
+        state["next_at"]=now+3600
     return n
 
 def direct_uri(item):
