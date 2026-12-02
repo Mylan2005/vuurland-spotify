@@ -59,3 +59,28 @@ def avoid_repeat(state,preferred,alternatives,attempt):
     if attempt<1: return preferred
     seen=set(state.get("v272_queries",[])) | set(state.get("queries",[]))
     return next((q for q in [preferred,*alternatives] if q and q not in seen),preferred)
+
+def punctuation_identity(value):
+    # Slash versus space, and an isolated ampersand/and versus no connector.
+    return identity(re.sub(r"\s+(?:&|and)\s+"," ",str(value),flags=re.I))
+
+def connector_title(source,candidate):
+    if re.search(r"\b(?:live|remix|mix|edit|demo|acoustic|version|session)\b",str(source)+" "+str(candidate),re.I): return False
+    a,b=str(source).strip(),str(candidate).strip()
+    if not (re.search(r"\s+(?:&|and)\s+",a,re.I) or re.search(r"\s+(?:&|and)\s+",b,re.I)): return False
+    # Require exactly two complete words and the same order, not substring.
+    clean=lambda t: re.sub(r"\s+(?:&|and)\s+"," ",t,flags=re.I).split()
+    return len(clean(a))==len(clean(b))==2 and all(len(identity(w))>=3 for w in clean(a)) and punctuation_identity(a)==punctuation_identity(b)
+
+def punctuation_artist(source,candidate):
+    a,b=str(source).strip(),str(candidate).strip()
+    return bool(("/" in a or "/" in b) and " / " not in a and " / " not in b
+                and len(identity(a))>=8 and identity(a)==identity(b))
+
+def plain_search(artist,title,state,attempt):
+    if attempt<1 or re.search(r"\b(?:feat|featuring|ft|live|remix|mix|edit|demo|acoustic|version|session|instrumental)\b",artist+" "+title,re.I): return None
+    if len(identity(artist))<5 or len(identity(title))<5: return None
+    a=artist.replace('"',' ').strip()
+    t=title.replace('"',' ').strip()
+    options=[f'{a} {t}',f'{t} {a}',f'artist:"{a}" {t}',f'track:"{t}" {a}']
+    return next((q for q in options if q not in set(state.get("queries",[]))|set(state.get("v272_queries",[]))),None)
