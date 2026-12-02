@@ -3850,6 +3850,8 @@ def find_spotify_track(
     # still decide whether the ordinary recording is safe.
     if not catalog_id and search_variant >= 1 and not featured_bare_remix and not trailing_feature_alias and not v263_family and not v261_requested:
         _v268_original_hint = original_search_hint(artist, title, spotify_search_artist)
+        if not _v268_original_hint and v272.named_mix_core(title):
+            _v268_original_hint = f'{spotify_search_artist} "{v272.named_mix_core(title)}"'
         if _v268_original_hint:
             query = _v268_original_hint
     if not catalog_id and not featured_bare_remix and not trailing_feature_alias and not v263_family and not v261_requested:
@@ -3868,6 +3870,8 @@ def find_spotify_track(
     else:
         matcher_state["strategy"] = "locator"
     if not catalog_id:
+        if not protected_query:
+            query = v272.avoid_repeat(matcher_state, query, [f"{spotify_search_artist} {search_title}", f"{search_title} {spotify_search_artist}", f'track:"{search_title}" {spotify_search_artist}'], search_variant)
         v272.remember_query(matcher_state, query)
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
@@ -5678,7 +5682,7 @@ def find_spotify_track(
         # Require exact primary artist, complete featuring credits, and exact
         # base title; never substitute a different mix, cover or live take.
         v243_remix_original = safe_remix_original_fallback(
-            requested_version=wanted_version,
+            requested_version=("mix" if v272.named_mix_core(title) and wanted_version == "edit" else wanted_version),
             candidate_version=spotify_version,
             search_variant=search_variant,
             primary_artist_exact=primary_artist_exact,
@@ -6403,6 +6407,8 @@ def find_spotify_track(
             return family
 
         wanted_family = preferred_family(wanted_version)
+        if v243_remix_original and v272.named_mix_core(title) and wanted_version == "edit":
+            wanted_family = "mix"
         candidate_family = preferred_family(spotify_version)
         preferred_order = {
             "ordinary": ["ordinary", "remaster", "ep version", "edit", "edition", "acoustic", "unplugged", "stripped", "spotify singles", "session", "live", "demo", "alternate", "take", "re-recorded", "piano version", "orchestral version", "instrumental", "extended", "mono", "stereo", "mix", "remix", "named version"],
