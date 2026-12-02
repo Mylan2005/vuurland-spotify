@@ -1,11 +1,5 @@
 [
   {
-    "artist": "Final Fantasy",
-    "title": "Cockatrice",
-    "source": "duyster",
-    "_v116_fifo_seq": 10691
-  },
-  {
     "artist": "Afghan Whigs",
     "title": "The Temple",
     "source": "duyster",
@@ -158178,5 +158172,26 @@
     "title": "Lights Underground",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 43659
+  },
+  {
+    "artist": "Final Fantasy",
+    "title": "Cockatrice",
+    "source": "duyster",
+    "_v116_fifo_seq": 10691,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "initial",
+      "request_kind": "search",
+      "replay_query": "artist:\"Final Fantasy\" track:\"Cockatrice\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Final Fantasy\" track:\"Cockatrice\""
+      ],
+      "at": 1796189245,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796189845
   }
 ]
