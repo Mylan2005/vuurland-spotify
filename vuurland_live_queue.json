@@ -1,11 +1,5 @@
 [
   {
-    "artist": "The Polyphonic Spree",
-    "title": "Suitcase Calling",
-    "source": "duyster",
-    "_v116_fifo_seq": 10709
-  },
-  {
     "artist": "Boduf Songs",
     "title": "Long Divider",
     "source": "duyster",
@@ -159078,5 +159072,141 @@
     "title": "Hiding in Plain Sight",
     "source": "radio_britannia",
     "_v116_fifo_seq": 43814
+  },
+  {
+    "artist": "Norikazu Chiba",
+    "title": "Memories of the White Dwarf",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 43815
+  },
+  {
+    "artist": "Geoffrey Gurrumul Yunupingu",
+    "title": "Amazing Grace",
+    "source": "mellow_mix",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 43816
+  },
+  {
+    "artist": "The Polyphonic Spree",
+    "title": "Suitcase Calling",
+    "source": "duyster",
+    "_v116_fifo_seq": 10709,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2IHv35WFMcwdvKVMz550c7",
+          "title": "Section 17 (Suitcase Calling)",
+          "artists": [
+            "The Polyphonic Spree"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3fQJF57GbLDOvyObim8hNG",
+          "title": "Section 17 - Suitcase Calling",
+          "artists": [
+            "The Polyphonic Spree"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "49dFlcnwGSH9K3YgK12Wqx",
+          "title": "Suitcase Child",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6JVUDd1x5IuDrfEtbLGmMZ",
+          "title": "Hear Me Talking",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2nEqkD7AogFzSZOzhnXQrG",
+          "title": "Suspicion - Remastered",
+          "artists": [
+            "TOY"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6BtvyHYabaP6cfzktPaPsz",
+          "title": "Sensational",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "64cQVl6cqPhYRY24EYHejl",
+          "title": "kev's break",
+          "artists": [
+            "Little Stranger"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4tvn3faiMi73FZbYMm3JHV",
+          "title": "kev's break",
+          "artists": [
+            "Little Stranger"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "replay_query": "Polyphonic Spree Suitcase Calling",
+      "hints": [
+        {
+          "title": "Section 17 (Suitcase Calling)",
+          "artists": [
+            "The Polyphonic Spree"
+          ],
+          "id": "2IHv35WFMcwdvKVMz550c7",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Section 17 - Suitcase Calling",
+          "artists": [
+            "The Polyphonic Spree"
+          ],
+          "id": "3fQJF57GbLDOvyObim8hNG",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Polyphonic Spree Suitcase Calling"
+      ],
+      "at": 1796203548,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796204148
   }
 ]
