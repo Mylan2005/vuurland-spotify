@@ -1,0 +1,101 @@
+"""V274: resumable owner-playlist inventory, direct URI queue, recent Duyster."""
+import re
+import time
+
+VOLUME3="6jN0iXwqaI1xvJmuuQ3Ocj"
+PERSONAL="1rsnoOydiRqByY17iQRxUV"
+SOURCE="personal_playlist"
+FIRST_PID=838
+PAGE=50
+
+def register_volume(cache):
+    mapping=cache.setdefault("__vuurland_volume_playlists",{})
+    if mapping.get("3") not in (None,VOLUME3):
+        raise RuntimeError("Volume 3 ID conflict; no writes")
+    mapping["3"]=VOLUME3
+
+def page(request,pid,offset):
+    data=request("GET",f"/playlists/{pid}/items",params={"limit":PAGE,"offset":offset})
+    rows=data.get("items")
+    total=data.get("total")
+    if not isinstance(rows,list) or type(total) is not int or total<0 or (not rows and offset<total):
+        raise RuntimeError("Invalid source playlist pagination")
+    return rows,total
+
+def track(entry):
+    t=(entry or {}).get("item") or (entry or {}).get("track")
+    if not isinstance(t,dict) or t.get("is_local") or t.get("type","track")!="track": return None
+    uri=t.get("uri","")
+    if not re.fullmatch(r"spotify:track:[A-Za-z0-9]{22}",uri): return None
+    return t
+
+def inventory(cache,request,make_keys,save,now=None):
+    """Union only; never erase old duplicate history. One page per slot."""
+    register_volume(cache)
+    if cache.get("__v274_vol3_complete"): return True
+    now=time.time() if now is None else now
+    stage=cache.setdefault("__v274_vol3_scan",{"offset":0})
+    offset=stage["offset"]
+    rows,total=page(request,VOLUME3,offset)
+    if "total" in stage and stage["total"]!=total:
+        stage.clear(); stage["offset"]=0; save(cache); return False
+    stage["total"]=total
+    if total<8743:
+        print("Volume 3: expected copy of 8743 entries not confirmed; no additions.")
+        save(cache); return False
+    uris=set(cache.get("__playlist_uris",[]))
+    keys=set(cache.get("__playlist_keys",[]))
+    codes=set(cache.get("__playlist_isrcs",[]))
+    mapping=cache.setdefault("__spotify_uri_isrc",{})
+    for entry in rows:
+        t=track(entry)
+        if not t: continue
+        uri=t["uri"]; uris.add(uri); keys.update(make_keys(t))
+        code=str((t.get("external_ids") or {}).get("isrc") or "").upper()
+        if code: codes.add(code); mapping[uri]=code
+    cache["__playlist_uris"]=sorted(uris)
+    cache["__playlist_keys"]=sorted(keys)
+    cache["__playlist_isrcs"]=sorted(codes)
+    stage["offset"]=offset+len(rows)
+    complete=stage["offset"]>=total
+    if complete: cache["__v274_vol3_complete"]=True
+    save(cache)
+    print(f"Volume 3 inventory: {stage['offset']}/{total}")
+    return complete
+
+def retire_old_duyster(queue,cache):
+    if not cache.get("__v274_vol3_complete"): return 0
+    removed=[x for x in queue if x.get("source")=="duyster" and int(x.get("_v274_pid",0) or 0)<FIRST_PID]
+    if removed:
+        cache.setdefault("__v274_retired_duyster",[]).extend(removed)
+        queue[:]=[x for x in queue if not (x.get("source")=="duyster" and int(x.get("_v274_pid",0) or 0)<FIRST_PID)]
+    return len(removed)
+
+def personal_page(cache,queue,request,make_key,now=None):
+    """Read one bounded page per hour; initial copied prefix is already inventoried."""
+    now=time.time() if now is None else now
+    state=cache.setdefault("__v274_personal",{"offset":8743,"next_at":0})
+    if now<state["next_at"]: return 0
+    rows,total=page(request,PERSONAL,state["offset"])
+    if total<state["offset"]:
+        state["offset"]=0; state["next_at"]=now+3600; return 0
+    known=set(cache.get("__playlist_uris",[]))
+    codes=set(cache.get("__playlist_isrcs",[]))
+    queued={x.get("_v274_uri") for x in queue}
+    n=0
+    for entry in rows:
+        t=track(entry)
+        if not t or t.get("is_playable") is False or (t.get("restrictions") or {}).get("reason")=="market": continue
+        uri=t["uri"]; code=str((t.get("external_ids") or {}).get("isrc") or "").upper()
+        artists=[x.get("name","") for x in t.get("artists",[]) if x.get("name")]
+        title=t.get("name","")
+        if not artists or not title or uri in known or uri in queued or (code and code in codes): continue
+        queue.append({"source":SOURCE,"artist":artists[0],"title":title,"_v274_uri":uri,"_v274_isrc":code})
+        queued.add(uri); n+=1
+    state["offset"]+=len(rows)
+    state["next_at"]=now+3600
+    return n
+
+def direct_uri(item):
+    uri=item.get("_v274_uri","")
+    return uri if item.get("source")==SOURCE and re.fullmatch(r"spotify:track:[A-Za-z0-9]{22}",uri) else None
