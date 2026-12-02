@@ -195,7 +195,7 @@ DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?l
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
 RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation")  # Negentien live bronnen; Radio X main blijft uit.
 # Duyster is een archief, geen negende live radiofeed.
-FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",) + (v274.SOURCE,)
+FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
 CHECK_EVERY_SECONDS = 60  # 1 minuut; maximaal één Search en één toevoeging per ronde
 SPOTIFY_SEARCH_BLOCKED_UNTIL = 0
@@ -280,6 +280,8 @@ def save_cache(cache):
         "status": status, "ingelezen": scanned, "totaal": total,
         "bijgewerkt_op": int(time.time()),
         "personal_playlist_audit": v274.audit_summary(cache),
+        "volume3_inventory": {"status": "voltooid" if cache.get("__v274_vol3_complete") else "bezig",
+                              **cache.get("__v274_vol3_scan", {})},
     }, indent=2, ensure_ascii=False)
 
 
@@ -8631,7 +8633,10 @@ def sync():
     # ALS ER GEEN NUMMER TE VERWERKEN IS
     # ---------------------------------
 
-    if not live_queue and cache.get("__v274_vol3_complete") and not v274.personal_due(cache):
+    if v274.retire_personal_source(cache):
+        save_cache(cache)
+        print("Volume 3: eenmalige herinventaris na handmatig kopieren; persoonlijke bron uitgeschakeld.")
+    if not live_queue and cache.get("__v274_vol3_complete"):
         # v120: geen bronbeurtrol, ook niet wanneer de wachtrij leeg is.
         atomic_save_json(live_queue_file, [], indent=2, ensure_ascii=False)
         save_cache(cache)
@@ -8700,8 +8705,6 @@ def sync():
     v274.retire_old_duyster(live_queue, cache)
     atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
     save_cache(cache)
-    if v274.personal_due(cache):
-        v274.personal_page(cache, live_queue, spotify_request, _v47_key)
     v116_stamp_fifo(live_queue, cache)
     atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
     save_cache(cache)
