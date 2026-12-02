@@ -121878,15 +121878,6 @@
     "_v116_fifo_seq": 38444
   },
   {
-    "artist": "Bremer McCoy",
-    "title": "Alpha Omega",
-    "source": "gri_balkon",
-    "_v116_fifo_seq": 29330,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795790073,
-    "_v270_retry": true
-  },
-  {
     "artist": "Mogwai",
     "title": "Two Rights Make One Wrong",
     "source": "ignoreradio_shoegaze",
@@ -159193,5 +159184,46 @@
     "title": "Payday",
     "source": "radio_britannia",
     "_v116_fifo_seq": 43830
+  },
+  {
+    "artist": "Bremer McCoy",
+    "title": "Alpha Omega",
+    "source": "gri_balkon",
+    "_v116_fifo_seq": 29330,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796226951,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1yYFIuEC1qp4h6iKdFtME5",
+          "title": "Alpha & Omega",
+          "artists": [
+            "Bremer/McCoy"
+          ],
+          "reason": "short_title_threshold"
+        }
+      ],
+      "strategy": "planned",
+      "request_kind": "search",
+      "replay_query": "artist:\"Bremer McCoy\" track:\"Alpha Omega\"",
+      "hints": [
+        {
+          "title": "Alpha & Omega",
+          "artists": [
+            "Bremer/McCoy"
+          ],
+          "id": "1yYFIuEC1qp4h6iKdFtME5",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Bremer McCoy\" track:\"Alpha Omega\""
+      ],
+      "at": 1796205351,
+      "reason": "identity_found_other_guard"
+    }
   }
 ]
