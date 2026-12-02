@@ -48,6 +48,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- duyster_archief_uniek.csv duyster_archief_import_state.json
+          if [ -f duyster_recent_episodes.json ]; then git add -- duyster_recent_episodes.json; fi
           if git diff --cached --quiet; then
             echo "Geen nieuwe Duyster-afleveringen, niets te committen."
             exit 0
