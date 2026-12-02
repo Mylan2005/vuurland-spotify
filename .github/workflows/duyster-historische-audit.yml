@@ -1,16 +1,6 @@
 name: Duyster volledige historische afleveringscontrole
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/duyster-historische-audit.yml'
-      - 'duyster_historische_audit.py'
-  schedule:
-    # Vier rustige broncontroles per dag; 60 pagina's per ronde.
-    # UTC: 02:23, 08:23, 14:23 en 20:23 (DST-onafhankelijk).
-    # Behoud de gedeelde lock met de woensdagimport.
-    - cron: '23 2,8,14,20 * * *'
 
 permissions:
   contents: write
@@ -22,6 +12,7 @@ concurrency:
 
 jobs:
   alle-afleveringen-vergelijken:
+    if: ${{ false }} # Historical intake retired by owner; keep audit files for reference.
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:

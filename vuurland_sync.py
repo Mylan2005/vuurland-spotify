@@ -29,6 +29,7 @@ import v270_retry_isolation as v270
 import v271_general_metadata as v271
 import v272_general_recovery as v272
 import v273_evidence_learning as v273
+import v274_playlist_source as v274
 from v258_matcher_triage import (classify_candidates as v258_classify, early_park_after_weak_results as v258_early_park, record_miss as v258_record_miss)
 from v250_cure_album_version import owner_approved_album_version
 from v252_unavailable_radio_x import skip_unavailable_radio_x_recording
@@ -193,7 +194,7 @@ DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?l
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
 RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm")  # Achttien live bronnen; Radio X main blijft uit.
 # Duyster is een archief, geen negende live radiofeed.
-FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
+FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",) + (v274.SOURCE,)
 
 CHECK_EVERY_SECONDS = 60  # 1 minuut; maximaal één Search en één toevoeging per ronde
 SPOTIFY_SEARCH_BLOCKED_UNTIL = 0
@@ -1044,6 +1045,8 @@ def v129_restore_volume_dedupe(cache, active_volume_number):
 def get_active_volume_playlist(cache):
     volume_playlists = dict(cache.get("__vuurland_volume_playlists", {}))
     volume_playlists.setdefault("1", PLAYLIST_ID)
+    if cache.get("__v274_vol3_complete"):
+        volume_playlists.setdefault("3", "6jN0iXwqaI1xvJmuuQ3Ocj")
 
     try:
         volume_number = int(cache.get("__vuurland_active_volume", 1))
@@ -8052,8 +8055,8 @@ def sync():
     # Andere uitgeschakelde radiozenders blijven geweerd.
     before_source_filter = len(live_queue)
     live_queue = [item for item in live_queue if (
-        isinstance(item, dict)
-        and str(item.get("source") or "vuurland").strip() in FIFO_SOURCE_ORDER
+        isinstance(item, dict) and (v274.direct_uri(item) or (
+        str(item.get("source") or "vuurland").strip() in FIFO_SOURCE_ORDER
         and not skip_unavailable_radio_x_recording(
             item.get("source"), item.get("artist"), item.get("title"))
         and not skip_unavailable_dkfm_edge_recording(
@@ -8062,6 +8065,7 @@ def sync():
             item.get("artist", ""), item.get("title", "")))
         and (item.get("source") != "dark_edge" or dark_edge_track_allowed(
             item.get("artist", ""), item.get("title", "")))
+        ))
     )]
     if len(live_queue) != before_source_filter:
         removed_count = before_source_filter - len(live_queue)
@@ -8070,12 +8074,12 @@ def sync():
 
     # v48: interviews uit reeds bestaande wachtrij filteren vóór de scheduler.
     interviews_in_queue = sum(
-        isinstance(x, dict) and is_interview_fragment(x.get("title", ""))
+        isinstance(x, dict) and not v274.direct_uri(x) and is_interview_fragment(x.get("title", ""))
         for x in live_queue
     )
     if interviews_in_queue:
         live_queue = [x for x in live_queue if not (
-            isinstance(x, dict) and is_interview_fragment(x.get("title", ""))
+            isinstance(x, dict) and not v274.direct_uri(x) and is_interview_fragment(x.get("title", ""))
         )]
         print(f"⏭️ {interviews_in_queue} interviewfragment(en) uit wachtrij gehaald zonder Spotify Search.")
 
@@ -8496,12 +8500,7 @@ def sync():
             "expliciet uitgesloten opname",
         )
 
-    duyster_added = enqueue_duyster_archive_one(
-        cache, live_queue, seen, data_dir=DATA_DIR,
-        key_func=_v47_key,
-        allowed=_duyster_song_allowed,
-        in_playlist=radio_matches_playlist,
-    )
+    duyster_added = v274.enqueue_recent(cache, live_queue, seen, data_dir=DATA_DIR, key_func=_v47_key, allowed=_duyster_song_allowed, in_playlist=radio_matches_playlist)
     if duyster_added:
         print("🎵 Duyster-archief toegevoegd aan de gewone Spotify-FIFO.")
     # Bewaar archiefcursor en FIFO vóór elke Spotify-cooldown/early return.
@@ -8599,7 +8598,7 @@ def sync():
     # v131: bestaande en nieuw toegevoegde FIFO-items vóór Spotify opschonen.
     _v131_before = len(live_queue)
     live_queue = [x for x in live_queue if not (
-        isinstance(x, dict) and x.get("source") != "dark_edge"
+        isinstance(x, dict) and not v274.direct_uri(x) and x.get("source") != "dark_edge"
         and v131_block_nonlatin_east_asian(
             x.get("artist", ""), x.get("title", "")))]
     if len(live_queue) != _v131_before:
@@ -8607,7 +8606,7 @@ def sync():
     _v119_before = len(live_queue)
     live_queue = [x for x in live_queue if isinstance(x, dict) and
                   x.get("source") in FIFO_SOURCE_ORDER and
-                  (x.get("source") == "dark_edge" or
+                  (v274.direct_uri(x) or x.get("source") == "dark_edge" or
                     (not v140_is_unwanted_language_title(x.get("title", ""), x.get("artist", ""))
                      and not is_confirmed_german_vocal(x.get("artist", ""), x.get("title", "")))) and
                   not (x.get("source") == "indie_select" and indie_select_blocks_german(x.get("artist", ""), x.get("title", "")))]
@@ -8627,7 +8626,7 @@ def sync():
     # ALS ER GEEN NUMMER TE VERWERKEN IS
     # ---------------------------------
 
-    if not live_queue:
+    if not live_queue and cache.get("__v274_vol3_complete") and not v274.personal_due(cache):
         # v120: geen bronbeurtrol, ook niet wanneer de wachtrij leeg is.
         atomic_save_json(live_queue_file, [], indent=2, ensure_ascii=False)
         save_cache(cache)
@@ -8663,6 +8662,7 @@ def sync():
     # ---------------------------------
 
     try:
+        v274.register_volume(cache)
         (
             playlist_id,
             active_volume_number,
@@ -8690,6 +8690,16 @@ def sync():
     MAX_SEARCHES_PER_RUN = 1  # v66: één gedeelde Spotify Search per 120 seconden
     NOT_FOUND_COOLDOWN_SECONDS = 86400  # 24 uur
 
+    if not v274.inventory(cache, spotify_request, make_playlist_keys, save_cache):
+        return
+    v274.retire_old_duyster(live_queue, cache)
+    atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+    save_cache(cache)
+    if v274.personal_due(cache):
+        v274.personal_page(cache, live_queue, spotify_request, _v47_key)
+    v116_stamp_fifo(live_queue, cache)
+    atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+    save_cache(cache)
     if AUTOMATIC_PLAYLIST_INVENTORY_ENABLED:
         v129_restore_volume_dedupe(cache, active_volume_number)
     # ---------------------------------
@@ -9263,6 +9273,8 @@ def sync():
         retry_at = int(candidate.get("_v34_retry_at", 0) or 0)
         key = (f"{normalize_match(candidate.get('artist', ''))}|||"
                f"{normalize_match(candidate.get('title', ''))}")
+        if v274.direct_uri(candidate):
+            return retry_at
         not_found = cache.get(f"__not_found_v{MATCHING_RULES_VERSION}__" + key)
         if not_found is None:
             return retry_at
@@ -9417,192 +9429,195 @@ def sync():
             print("⏳ Alternatieve Spotify-zoekpoging wacht tot later.")
             continue
 
-        artist = v110_correct_radio_artist(item["artist"], item.get("source", ""))
-        if artist != item["artist"]:
-            print(f"🛠️ RadioBox-artiest gecorrigeerd: {item['artist']} → {artist}")
-            item["artist"] = artist
-            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-        title = item["title"]
+        if v274.direct_uri(item):
+            artist, title = item["artist"], item["title"]
+        else:
+            artist = v110_correct_radio_artist(item["artist"], item.get("source", ""))
+            if artist != item["artist"]:
+                print(f"🛠️ RadioBox-artiest gecorrigeerd: {item['artist']} → {artist}")
+                item["artist"] = artist
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+            title = item["title"]
 
-        # Reject even previously queued station jingles before any cache
-        # reuse, archive linkage or Spotify request.
-        if v261_station_jingle(artist, title) or v263.jingle(artist, title) or v256_non_music_fragment(item.get("source"), artist, title) or v271.radio_set(title) or v272.non_music(artist, title):
-            print(f"⏭️ Stationjingle geblokkeerd: {artist} — {title}")
-            live_queue.pop(0)
-            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-            save_cache(cache)
-            continue
+            # Reject even previously queued station jingles before any cache
+            # reuse, archive linkage or Spotify request.
+            if v261_station_jingle(artist, title) or v263.jingle(artist, title) or v256_non_music_fragment(item.get("source"), artist, title) or v271.radio_set(title) or v272.non_music(artist, title):
+                print(f"⏭️ Stationjingle geblokkeerd: {artist} — {title}")
+                live_queue.pop(0)
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+                save_cache(cache)
+                continue
 
-        # v252: also guard items restored by older retry/cache logic.
-        if (skip_unavailable_radio_x_recording(item.get("source"), artist, title)
-                or skip_unavailable_dkfm_edge_recording(item.get("source"), artist, title)):
-            live_queue.pop(0)
-            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-            save_cache(cache)
-            print(f"⏭️ v253 {item.get('source')}: definitief overgeslagen (niet op Spotify): {artist} — {title}")
-            continue
+            # v252: also guard items restored by older retry/cache logic.
+            if (skip_unavailable_radio_x_recording(item.get("source"), artist, title)
+                    or skip_unavailable_dkfm_edge_recording(item.get("source"), artist, title)):
+                live_queue.pop(0)
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+                save_cache(cache)
+                print(f"⏭️ v253 {item.get('source')}: definitief overgeslagen (niet op Spotify): {artist} — {title}")
+                continue
 
-        # Tweede Dark Edge-controle direct vóór mogelijke Spotify-actie,
-        # ook voor herstelde/in het verleden opgeslagen queue-items.
-        if item.get("source") == "dark_edge" and not dark_edge_track_allowed(artist, title):
-            print(f"⛔ Dark Edge-filter: {artist} — {title}")
-            live_queue.pop(0)
-            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-            save_cache(cache)
-            continue
+            # Tweede Dark Edge-controle direct vóór mogelijke Spotify-actie,
+            # ook voor herstelde/in het verleden opgeslagen queue-items.
+            if item.get("source") == "dark_edge" and not dark_edge_track_allowed(artist, title):
+                print(f"⛔ Dark Edge-filter: {artist} — {title}")
+                live_queue.pop(0)
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+                save_cache(cache)
+                continue
 
-        # Slotfilter, ook voor items die eerder in de wachtrij stonden.
-        if item.get("source") == "indie_select" and indie_select_blocks_german(artist, title):
-            print(f"⛔ Indie Select Duitstalig: {artist} — {title}")
-            live_queue.pop(0)
-            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-            save_cache(cache)
-            continue
+            # Slotfilter, ook voor items die eerder in de wachtrij stonden.
+            if item.get("source") == "indie_select" and indie_select_blocks_german(artist, title):
+                print(f"⛔ Indie Select Duitstalig: {artist} — {title}")
+                live_queue.pop(0)
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+                save_cache(cache)
+                continue
 
-        # Bronoverstijgend: bekende ongewenste acts nooit aan Spotify doorgeven.
-        rejection = (None if item.get("source") == "dark_edge" else
-                     global_music_reject_reason(artist, title))
-        if rejection:
-            print(f"⛔ Muziekvoorkeur: {artist} — {title} ({rejection})")
-            live_queue.pop(0)
-            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-            save_cache(cache)
-            continue
+            # Bronoverstijgend: bekende ongewenste acts nooit aan Spotify doorgeven.
+            rejection = (None if item.get("source") == "dark_edge" else
+                         global_music_reject_reason(artist, title))
+            if rejection:
+                print(f"⛔ Muziekvoorkeur: {artist} — {title} ({rejection})")
+                live_queue.pop(0)
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+                save_cache(cache)
+                continue
 
-        # v131: extra veiligheidscontrole vóór iedere Spotify-zoekactie/toevoeging.
-        if item.get("source") != "dark_edge" and v131_block_nonlatin_east_asian(artist, title):
-            print(f"⏭️ v131: Japanse/Chinese/Koreaanse tekens overgeslagen: {artist} — {title}")
-            live_queue.pop(0)
-            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-            save_cache(cache)
-            continue
+            # v131: extra veiligheidscontrole vóór iedere Spotify-zoekactie/toevoeging.
+            if item.get("source") != "dark_edge" and v131_block_nonlatin_east_asian(artist, title):
+                print(f"⏭️ v131: Japanse/Chinese/Koreaanse tekens overgeslagen: {artist} — {title}")
+                live_queue.pop(0)
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+                save_cache(cache)
+                continue
 
 
-        # v119: titelcheck vóór elke Spotify Search, onafhankelijk van artiestenland.
-        if item.get("source") != "dark_edge" and v140_is_unwanted_language_title(title, artist):
-            print(f"⛔ v148 ongewenste taal geblokkeerd: {artist} — {title}")
-            live_queue.pop(0)
-            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-            save_cache(cache)
-            continue
+            # v119: titelcheck vóór elke Spotify Search, onafhankelijk van artiestenland.
+            if item.get("source") != "dark_edge" and v140_is_unwanted_language_title(title, artist):
+                print(f"⛔ v148 ongewenste taal geblokkeerd: {artist} — {title}")
+                live_queue.pop(0)
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+                save_cache(cache)
+                continue
 
-        language_decision = ("allow" if item.get("source") == "dark_edge" else
-                             v106_language_decision(artist, title))
-        if language_decision == "review":
-            # v107: onbekende taal registreren, maar sync niet stilleggen.
-            # Alleen expliciet bevestigde Duitse zang wordt geblokkeerd.
-            print(f"📝 Taal nog niet beoordeeld (sync gaat door): {artist} — {title}")
-        if language_decision == "block":
-            print(f"⏭️ Duitstalige zang geblokkeerd: {artist} — {title}")
-            live_queue.pop(0)
-            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-            save_cache(cache)
-            continue
+            language_decision = ("allow" if item.get("source") == "dark_edge" else
+                                 v106_language_decision(artist, title))
+            if language_decision == "review":
+                # v107: onbekende taal registreren, maar sync niet stilleggen.
+                # Alleen expliciet bevestigde Duitse zang wordt geblokkeerd.
+                print(f"📝 Taal nog niet beoordeeld (sync gaat door): {artist} — {title}")
+            if language_decision == "block":
+                print(f"⏭️ Duitstalige zang geblokkeerd: {artist} — {title}")
+                live_queue.pop(0)
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+                save_cache(cache)
+                continue
 
-        # v119: artiestenland speelt GEEN rol meer. Geen MusicBrainz-calls,
-        # geen land-cooldown en geen Duitse-artiestenblokkering.
-        # Bevestigde Duitse zang blijft wel geblokkeerd.
+            # v119: artiestenland speelt GEEN rol meer. Geen MusicBrainz-calls,
+            # geen land-cooldown en geen Duitse-artiestenblokkering.
+            # Bevestigde Duitse zang blijft wel geblokkeerd.
 
-        if item.get("source") != "dark_edge" and is_confirmed_german_vocal(artist, title):
-            print(f"⏭️ Bevestigde Duitse zang overgeslagen: {artist} — {title}")
-            live_queue.pop(0)
-            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-            save_cache(cache)
-            continue
+            if item.get("source") != "dark_edge" and is_confirmed_german_vocal(artist, title):
+                print(f"⏭️ Bevestigde Duitse zang overgeslagen: {artist} — {title}")
+                live_queue.pop(0)
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+                save_cache(cache)
+                continue
 
-        # Bronregel extra beveiliging.
-        if (
-            artist.strip().lower() == "oud"
-            and title.strip().lower()
-            == "vrt studio brussel vuurland"
-        ):
+            # Bronregel extra beveiliging.
+            if (
+                artist.strip().lower() == "oud"
+                and title.strip().lower()
+                == "vrt studio brussel vuurland"
+            ):
 
-            print(
-                f"⏭️ Bronregel verwijderd: "
-                f"{artist} - {title}"
+                print(
+                    f"⏭️ Bronregel verwijderd: "
+                    f"{artist} - {title}"
+                )
+
+                live_queue.pop(0)
+
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+
+                save_cache(cache)
+                continue
+
+            # Door Mylan gecontroleerd: deze tracks zijn niet
+            # beschikbaar op Spotify.
+            #
+            # Geen Search gebruiken en geen vervangende opname raden.
+            permanent_skip_tracks = {
+                (
+                    "1 giant leap",
+                    "the way you dream",
+                ),
+                (
+                    "vision thing",
+                    "barcode",
+                ),
+                (
+                    "elliot easton",
+                    "walk on walden",
+                ),
+                (
+                    "tracy chapman",
+                    "three little birds live",
+                ),
+                (
+                    "alison krauss & union station",
+                    "lie awake",
+                ),
+                (
+                    "golden smog",
+                    "love & mercy live on vin scelsa's idiot's delight 4/14/96",
+                ),
+                # Door gebruiker als niet beschikbaar op Spotify bevestigd.
+                ("michael penn", "no myth (acoustic)"),
+                ("ray lamontagne", "achin all the time"),
+                ("jerry douglas", "the hymn of ordinary motion"),
+                ("suzanne vega", "cassidy"),
+            }
+
+            normalized_skip_key = (
+                normalize_match(artist),
+                normalize_match(title),
             )
 
-            live_queue.pop(0)
+            if normalized_skip_key in permanent_skip_tracks:
+                print(
+                    f"⏭️ Bewust overgeslagen "
+                    f"(niet op Spotify): "
+                    f"{artist} - {title}"
+                )
 
-            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+                live_queue.pop(0)
 
-            save_cache(cache)
-            continue
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
 
-        # Door Mylan gecontroleerd: deze tracks zijn niet
-        # beschikbaar op Spotify.
-        #
-        # Geen Search gebruiken en geen vervangende opname raden.
-        permanent_skip_tracks = {
-            (
-                "1 giant leap",
-                "the way you dream",
-            ),
-            (
-                "vision thing",
-                "barcode",
-            ),
-            (
-                "elliot easton",
-                "walk on walden",
-            ),
-            (
-                "tracy chapman",
-                "three little birds live",
-            ),
-            (
-                "alison krauss & union station",
-                "lie awake",
-            ),
-            (
-                "golden smog",
-                "love & mercy live on vin scelsa's idiot's delight 4/14/96",
-            ),
-            # Door gebruiker als niet beschikbaar op Spotify bevestigd.
-            ("michael penn", "no myth (acoustic)"),
-            ("ray lamontagne", "achin all the time"),
-            ("jerry douglas", "the hymn of ordinary motion"),
-            ("suzanne vega", "cassidy"),
-        }
+                save_cache(cache)
+                continue
 
-        normalized_skip_key = (
-            normalize_match(artist),
-            normalize_match(title),
-        )
+            # Expliciet overslaan:
+            # RadioBox levert deze klassieke titel afgekapt/ambigu aan.
+            # Niet zoeken, om geen willekeurige uitvoering toe te voegen.
+            if (
+                normalize_match(artist) == "edvard grieg"
+                and normalize_match(title).startswith(
+                    "morning mood allegretto pas"
+                )
+            ):
+                print(
+                    f"⏭️ Bewust overgeslagen: {artist} - {title}"
+                )
 
-        if normalized_skip_key in permanent_skip_tracks:
-            print(
-                f"⏭️ Bewust overgeslagen "
-                f"(niet op Spotify): "
-                f"{artist} - {title}"
-            )
+                live_queue.pop(0)
 
-            live_queue.pop(0)
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
 
-            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-
-            save_cache(cache)
-            continue
-
-        # Expliciet overslaan:
-        # RadioBox levert deze klassieke titel afgekapt/ambigu aan.
-        # Niet zoeken, om geen willekeurige uitvoering toe te voegen.
-        if (
-            normalize_match(artist) == "edvard grieg"
-            and normalize_match(title).startswith(
-                "morning mood allegretto pas"
-            )
-        ):
-            print(
-                f"⏭️ Bewust overgeslagen: {artist} - {title}"
-            )
-
-            live_queue.pop(0)
-
-            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-
-            save_cache(cache)
-            continue
+                save_cache(cache)
+                continue
 
         cache_key = (
             f"{normalize_match(artist)}|||"
@@ -9752,7 +9767,7 @@ def sync():
         # Een exacte historische artiest/titel-key blijft altijd uitgesloten,
         # zelfs voor de uitzonderingen die normaal een precieze URI-match vragen.
         # Zo komt een bewust verwijderd, eerder gekend nummer niet terug.
-        if (
+        if (not v274.direct_uri(item) and (
             cache_key in playlist_keys
             or (
                 not force_exact_uri_check
@@ -9762,7 +9777,7 @@ def sync():
                     playlist_keys
                 )
             )
-        ):
+        )):
 
             print(
                 f"⏭️ Al in Spotify: "
@@ -9812,6 +9827,7 @@ def sync():
 
         if (
             linked_duyster_match is None
+            and not v274.direct_uri(item)
             and not_found_time is not None
             and time.time() - not_found_time
             < NOT_FOUND_COOLDOWN_SECONDS
@@ -9854,7 +9870,7 @@ def sync():
 
         # v101: harde uitsluiting vóór cache, archiefkoppeling en Spotify Search.
         # Ook oudere positieve cachevermeldingen mogen dit niet omzeilen.
-        if v101_radio_key(artist, title) in V101_EXCLUDED_RADIO_TRACKS:
+        if not v274.direct_uri(item) and v101_radio_key(artist, title) in V101_EXCLUDED_RADIO_TRACKS:
             print(f"⏭️ v101: expliciet uitgesloten: {artist} - {title}")
             live_queue.pop(0)
             seen.add(cache_key)
@@ -9867,7 +9883,12 @@ def sync():
         # CACHE SEARCH RESULT
         # ---------------------------------
 
-        if linked_duyster_match:
+        if v274.direct_uri(item):
+            uri = v274.direct_uri(item)
+            if item.get("_v274_isrc"):
+                spotify_uri_isrc[uri] = item["_v274_isrc"]
+            print(f"📀 Persoonlijke playlist (geen Search): {artist} — {title}")
+        elif linked_duyster_match:
             uri, known_isrc = linked_duyster_match
             # Local metadata is never a previous Search result.
             spotify_uri_isrc[uri] = known_isrc
@@ -10092,7 +10113,7 @@ def sync():
             continue
 
         # Mobiele uitsluiting: ook bij bekende cachematches op Spotify-ID blokkeren.
-        if str(uri).split(":")[-1].split("/")[-1] in V155_EXCLUDED_SPOTIFY_IDS:
+        if not v274.direct_uri(item) and str(uri).split(":")[-1].split("/")[-1] in V155_EXCLUDED_SPOTIFY_IDS:
             print(f"⏭️ v155: expliciet uitgesloten Spotify-ID: {artist} — {title}")
             live_queue.pop(0)
             atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
@@ -10100,7 +10121,7 @@ def sync():
             continue
 
         # v102: voorkom toevoegen via Spotify-cache of een cataloguslocator.
-        if is_blocked_german_spotify_uri(uri):
+        if not v274.direct_uri(item) and is_blocked_german_spotify_uri(uri):
             print(f"⏭️ v102: Duitstalige Spotify-opname geblokkeerd: {artist} — {title}")
             live_queue.pop(0)
             atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)

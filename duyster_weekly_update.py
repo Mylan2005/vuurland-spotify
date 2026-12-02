@@ -193,6 +193,8 @@ def update_archive(*, archive=ARCHIVE, state_file=STATE, get_page=get_episode):
     state = read_state(state_file)
     rows, lookup = read_archive(archive)
     next_pid = state["next_pid"]
+    if archive == ARCHIVE and state_file == STATE:
+        next_pid = max(838, next_pid)
     episodes = []
     for pid in range(next_pid, next_pid + MAX_EPISODES_PER_CHECK):
         episode = get_page(pid)
@@ -234,6 +236,14 @@ def update_archive(*, archive=ARCHIVE, state_file=STATE, get_page=get_episode):
     writer.writeheader()
     writer.writerows(rows)
 
+    # Separate complete episode manifests retain repeated historical songs too.
+    if archive == ARCHIVE and state_file == STATE:
+        recent = ROOT / "duyster_recent_episodes.json"
+        existing = json.loads(recent.read_text(encoding="utf-8")) if recent.exists() else {}
+        for episode in episodes:
+            if episode["pid"] >= 838:
+                existing[str(episode["pid"])] = episode["songs"]
+        atomic_write(recent, json.dumps(existing, ensure_ascii=False, indent=2) + "\n")
     state["last_imported_pid"] = episodes[-1]["pid"]
     state["next_pid"] = episodes[-1]["pid"] + 1
     state["last_imported_at_utc"] = datetime.now(timezone.utc).isoformat()

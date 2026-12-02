@@ -94,3 +94,5 @@ python3 test_v271_general_metadata_offline.py
 python3 test_v272_general_recovery_offline.py
 python3 test_v273_evidence_learning_offline.py
 echo "✅ Volledige offline veiligheidstests geslaagd."
+
+python3 test_v274_playlist_source_offline.py
