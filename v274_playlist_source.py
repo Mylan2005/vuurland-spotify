@@ -108,12 +108,12 @@ def audit_summary(cache):
     return {"status": "uitgeschakeld"}
 
 def retire_personal_source(cache):
-    # Discard only the retired source's scan state. Preserve all dedupe history.
+    # Owner explicitly accepts the existing inventory and cancels the rescan.
     cache.pop("__v274_personal", None)
     cache.pop("__v276_personal_audit", None)
-    if not cache.get("__v277_vol3_recopy_refresh"):
+    if not cache.get("__v278_vol3_rescan_disabled"):
+        cache["__v278_vol3_rescan_disabled"] = True
         cache["__v277_vol3_recopy_refresh"] = True
-        cache.pop("__v274_vol3_complete", None)
-        cache.pop("__v274_vol3_scan", None)
+        cache["__v274_vol3_complete"] = True
         return True
     return False

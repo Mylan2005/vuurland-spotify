@@ -27,13 +27,14 @@ with tempfile.TemporaryDirectory() as d:
     v.__file__=old
 print("V274 tests OK")
 
-# V277: retired source never calls Spotify or queues tracks; Volume 3 refreshed once.
+# V277: retired source never calls Spotify or queues tracks; Volume 3 existing inventory retained.
 c = {"__v274_personal":{"offset":100},"__v276_personal_audit":{"phase":1},
      "__v274_vol3_complete":True,"__v274_vol3_scan":{"offset":7227},
      "__playlist_uris":["preserve"],"__playlist_isrcs":["preserve"]}
 assert v.retire_personal_source(c)
 assert "__v274_personal" not in c and "__v276_personal_audit" not in c
-assert "__v274_vol3_complete" not in c and "__v274_vol3_scan" not in c
+assert c["__v274_vol3_complete"] and c["__v274_vol3_scan"]["offset"] == 7227
+assert c["__v278_vol3_rescan_disabled"]
 assert c["__playlist_uris"] == ["preserve"] and c["__playlist_isrcs"] == ["preserve"]
 assert not v.retire_personal_source(c)
 assert not v.personal_due(c)
@@ -44,3 +45,9 @@ assert v.personal_page(c,q,forbidden,forbidden) == 0 and not q
 assert v.direct_uri({"source":v.SOURCE,"_v274_uri":"spotify:track:"+"a"*22}) is None
 assert v.audit_summary(c)["status"] == "uitgeschakeld"
 print("V277 retirement tests OK")
+
+# An already started rescan must not call Spotify or block the FIFO.
+c = {"__v277_vol3_recopy_refresh": True, "__v274_vol3_scan": {"offset": 1000, "total": 7226}, "__playlist_uris": ["preserve"]}
+assert v.retire_personal_source(c)
+assert v.inventory(c, forbidden, forbidden, forbidden)
+assert c["__v274_vol3_scan"]["offset"] == 1000 and c["__playlist_uris"] == ["preserve"]
