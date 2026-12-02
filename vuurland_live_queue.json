@@ -22053,12 +22053,6 @@
     "_v116_fifo_seq": 25031
   },
   {
-    "artist": "Autotune",
-    "title": "Dirty",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25032
-  },
-  {
     "artist": "BATHS",
     "title": "Aminals",
     "source": "dark_edge",
@@ -22726,12 +22720,6 @@
     "title": "I'm On Fire",
     "source": "dark_edge",
     "_v116_fifo_seq": 25199
-  },
-  {
-    "artist": "Helios",
-    "title": "Halving the Compass",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25201
   },
   {
     "artist": "WIDOWSPEAK",
@@ -49170,12 +49158,6 @@
     "_v116_fifo_seq": 30685
   },
   {
-    "artist": "Sebastien Tellier",
-    "title": "La Ritournelle",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 30686
-  },
-  {
     "artist": "Lockstep",
     "title": "Weave",
     "source": "ignoreradio_shoegaze",
@@ -50961,12 +50943,6 @@
     "_v116_fifo_seq": 30994
   },
   {
-    "artist": "Thomas Newman",
-    "title": "Any Other Name",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 30995
-  },
-  {
     "artist": "Florence The Machine",
     "title": "Just A Girl",
     "source": "radio_britannia",
@@ -52390,12 +52366,6 @@
     "_v34_search_variant": 1,
     "_v34_retry_at": 1795353139,
     "_v270_retry": true
-  },
-  {
-    "artist": "Air",
-    "title": "Modular Mix",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 31241
   },
   {
     "artist": "Kasabian",
@@ -119154,5 +119124,79 @@
     "source": "egofm_chillout",
     "_v116_fifo_seq": 19246,
     "_v34_retry_at": 1796234837
+  },
+  {
+    "artist": "ifwhen",
+    "title": "Just Fine Today",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 44121
+  },
+  {
+    "artist": "Collective Soul",
+    "title": "The World I Know",
+    "source": "wbru",
+    "_v116_fifo_seq": 44122
+  },
+  {
+    "artist": "Always The Runner",
+    "title": "Make Like A Tree",
+    "source": "post_rock_nation",
+    "_v116_fifo_seq": 44123
+  },
+  {
+    "artist": "Autotune",
+    "title": "Dirty",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 25032,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5n0QH2Kp8Vvinv1mP7HTfX",
+          "title": "A Try (feat. Dirty Paul) - Autotune Remix",
+          "artists": [
+            "Toby Dreher",
+            "Dirty Paul",
+            "Autotune"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "7uiMhXgxEepCqyAby6lJFN",
+          "title": "dirty my shoes",
+          "artists": [
+            "autotuneabuse"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Autotune\" track:\"Dirty\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Autotune\" track:\"Dirty\"",
+      "hints": [
+        {
+          "title": "A Try (feat. Dirty Paul) - Autotune Remix",
+          "artists": [
+            "Toby Dreher",
+            "Dirty Paul",
+            "Autotune"
+          ],
+          "id": "5n0QH2Kp8Vvinv1mP7HTfX",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Autotune\" track:\"Dirty\""
+      ],
+      "at": 1796231370,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796234970
   }
 ]
