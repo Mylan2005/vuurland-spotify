@@ -156609,115 +156609,6 @@
     "_v116_fifo_seq": 43503
   },
   {
-    "artist": "John Lennon / Plastic Ono Band",
-    "title": "Happy Xmas (War Is Over)",
-    "source": "radio_x_chilled",
-    "_v116_fifo_seq": 43489,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "27RYrbL6S02LNVhDWVl38b",
-          "title": "Happy Xmas (War Is Over) - Remastered 2010",
-          "artists": [
-            "John Lennon",
-            "Yoko Ono"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0asgUXDrY7oWmFSllqoTo8",
-          "title": "Happy Xmas (War Is Over) - Ultimate Mix",
-          "artists": [
-            "John Lennon",
-            "Yoko Ono"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5uyij3UbVMQYsqPusvPf1B",
-          "title": "Happy Xmas (War Is Over) - Ultimate Mix",
-          "artists": [
-            "John Lennon",
-            "Yoko Ono"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5WclivMCrmFDo3wIKTFUIU",
-          "title": "Happy Xmas (War Is Over) - Ultimate Mix",
-          "artists": [
-            "John Lennon",
-            "Yoko Ono"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7feGQXn49nJQRNXgstmMmB",
-          "title": "You Were Right",
-          "artists": [
-            "Badly Drawn Boy"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5VFpXmBvtx1rAuXanag2sA",
-          "title": "Want",
-          "artists": [
-            "Rufus Wainwright"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3k3MI0oueRWQNmt4VFRm4k",
-          "title": "Lena - Remastered",
-          "artists": [
-            "2 Belgen"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3TVqRXUeqGdghlJLWgXtAu",
-          "title": "My Life",
-          "artists": [
-            "The Game",
-            "Lil Wayne"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5nJS7pqeZlPQioI9F135sO",
-          "title": "Lena - Remastered",
-          "artists": [
-            "2 Belgen"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6dy2TuzagV5pmEJ2D6L0H5",
-          "title": "Don't Let Me Down - Live",
-          "artists": [
-            "Sheryl Crow",
-            "Brandon Flowers",
-            "Chris Stapleton"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "request_kind": "search",
-      "replay_query": "Happy Xmas John Lennon",
-      "hints": [],
-      "queries": [
-        "Happy Xmas John Lennon"
-      ],
-      "at": 1796173818,
-      "reason": "neither_identity_found"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796177418
-  },
-  {
     "artist": "SIA",
     "title": "I Go To Sleep",
     "source": "dark_edge",
@@ -157181,5 +157072,51 @@
     "title": "Outdoor Excursion",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 43549
+  },
+  {
+    "artist": "John Lennon / Plastic Ono Band",
+    "title": "Happy Xmas (War Is Over)",
+    "source": "radio_x_chilled",
+    "_v116_fifo_seq": 43489,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4hAkwE0k1MlzDoOIf9J8ty",
+          "title": "Happy Xmas (War Is Over)",
+          "artists": [
+            "John Lennon",
+            "The Plastic Ono Band",
+            "The Harlem Community Choir"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "request_kind": "search",
+      "replay_query": "artist:\"John Lennon / Plastic Ono Band\" track:\"Happy Xmas (War Is Over)\"",
+      "hints": [
+        {
+          "title": "Happy Xmas (War Is Over)",
+          "artists": [
+            "John Lennon",
+            "The Plastic Ono Band",
+            "The Harlem Community Choir"
+          ],
+          "id": "4hAkwE0k1MlzDoOIf9J8ty",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Happy Xmas John Lennon",
+        "artist:\"John Lennon / Plastic Ono Band\" track:\"Happy Xmas (War Is Over)\""
+      ],
+      "at": 1796179222,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796200822
   }
 ]
