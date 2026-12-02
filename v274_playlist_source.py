@@ -1,6 +1,8 @@
 """V274: resumable owner-playlist inventory, direct URI queue, recent Duyster."""
 import re
 import time
+import json
+from pathlib import Path
 
 VOLUME3="6jN0iXwqaI1xvJmuuQ3Ocj"
 PERSONAL="1rsnoOydiRqByY17iQRxUV"
@@ -74,7 +76,7 @@ def retire_old_duyster(queue,cache):
 def personal_page(cache,queue,request,make_key,now=None):
     """Read one bounded page per hour; initial copied prefix is already inventoried."""
     now=time.time() if now is None else now
-    state=cache.setdefault("__v274_personal",{"offset":8743,"next_at":0})
+    state=cache.setdefault("__v274_personal",{"offset":0,"next_at":0})
     if now<state["next_at"]: return 0
     rows,total=page(request,PERSONAL,state["offset"])
     if total<state["offset"]:
@@ -94,8 +96,32 @@ def personal_page(cache,queue,request,make_key,now=None):
         queued.add(uri); n+=1
     state["offset"]+=len(rows)
     state["next_at"]=now+3600
+    if state["offset"]>=total:
+        state["offset"]=max(0,total-50)
     return n
 
 def direct_uri(item):
     uri=item.get("_v274_uri","")
     return uri if item.get("source")==SOURCE and re.fullmatch(r"spotify:track:[A-Za-z0-9]{22}",uri) else None
+
+def enqueue_recent(cache,queue,seen,*,data_dir,key_func,allowed,in_playlist):
+    if not cache.get("__v274_vol3_complete"): return None
+    path=Path(__file__).resolve().parent / "duyster_recent_episodes.json"
+    if not path.exists(): return None
+    episodes=json.loads(path.read_text(encoding="utf-8"))
+    done=set(cache.get("__v274_recent_done",[]))
+    queued={key_func(x.get("artist",""),x.get("title","")) for x in queue}
+    known=set(cache.get("__playlist_keys",[]))
+    for pid,songs in sorted(episodes.items(),key=lambda x:int(x[0])):
+        if int(pid)<FIRST_PID: continue
+        for artist,title in songs:
+            key=key_func(artist,title)
+            marker=pid+"|"+key
+            if marker in done: continue
+            done.add(marker)
+            cache["__v274_recent_done"]=sorted(done)
+            if key in queued or key in known or key in seen or in_playlist(artist,title,known) or not allowed(artist,title): continue
+            item={"artist":artist,"title":title,"source":"duyster","_v274_pid":int(pid)}
+            queue.append(item)
+            return item
+    return None
