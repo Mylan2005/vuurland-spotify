@@ -155429,52 +155429,6 @@
     "_v116_fifo_seq": 43549
   },
   {
-    "artist": "John Lennon / Plastic Ono Band",
-    "title": "Happy Xmas (War Is Over)",
-    "source": "radio_x_chilled",
-    "_v116_fifo_seq": 43489,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "4hAkwE0k1MlzDoOIf9J8ty",
-          "title": "Happy Xmas (War Is Over)",
-          "artists": [
-            "John Lennon",
-            "The Plastic Ono Band",
-            "The Harlem Community Choir"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "planned",
-      "request_kind": "search",
-      "replay_query": "artist:\"John Lennon / Plastic Ono Band\" track:\"Happy Xmas (War Is Over)\"",
-      "hints": [
-        {
-          "title": "Happy Xmas (War Is Over)",
-          "artists": [
-            "John Lennon",
-            "The Plastic Ono Band",
-            "The Harlem Community Choir"
-          ],
-          "id": "4hAkwE0k1MlzDoOIf9J8ty",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Happy Xmas John Lennon",
-        "artist:\"John Lennon / Plastic Ono Band\" track:\"Happy Xmas (War Is Over)\""
-      ],
-      "at": 1796179222,
-      "reason": "title_found_credit_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 2,
-    "_v34_retry_at": 1796200822
-  },
-  {
     "artist": "MUMFORD & SONS",
     "title": "Devil in Your Eye",
     "source": "dark_edge",
@@ -159219,5 +159173,29 @@
     "source": "big_sonic_heaven",
     "_v116_fifo_seq": 11596,
     "_v34_retry_at": 1796204872
+  },
+  {
+    "artist": "PORT O'BRIEN",
+    "title": "I Woke up Today",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 43787
+  },
+  {
+    "artist": "Bellavista",
+    "title": "8:88 A.M.",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 43788
+  },
+  {
+    "artist": "Manual & Icebreaker International",
+    "title": "Now Forever",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 43789
+  },
+  {
+    "artist": "The Joy Formidable",
+    "title": "Sevier",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 43790
   }
 ]
