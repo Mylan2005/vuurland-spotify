@@ -369,12 +369,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Bleach",
-    "title": "Friends",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 14475
-  },
-  {
     "artist": "Moonshake",
     "title": "Coming",
     "source": "dkfm_classic",
@@ -5812,12 +5806,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Bowery Electric",
-    "title": "Black Light",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 16973
-  },
-  {
     "artist": "sphere",
     "title": "Qualia",
     "source": "dkfm_shoegaze",
@@ -10325,12 +10313,6 @@
     "title": "HEROIST",
     "source": "dark_edge",
     "_v116_fifo_seq": 18964
-  },
-  {
-    "artist": "Galaxie 500",
-    "title": "Decomposing Trees",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 18969
   },
   {
     "artist": "TOLEDO",
@@ -114774,12 +114756,6 @@
     "_v116_fifo_seq": 43674
   },
   {
-    "artist": "The Verve",
-    "title": "Slide Away",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 43675
-  },
-  {
     "artist": "Broadcast",
     "title": "Goodbye Girls",
     "source": "ignoreradio_shoegaze",
@@ -119983,5 +119959,121 @@
     "title": "Ahkab",
     "source": "post_rock_nation",
     "_v116_fifo_seq": 44255
+  },
+  {
+    "artist": "Bleach",
+    "title": "Friends",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 14475,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3ZbVfPtP9mzWj8MW84sOZ4",
+          "title": "Friends",
+          "artists": [
+            "Bleach Bones"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4zvZXklypWMO7fVfEwYIHY",
+          "title": "Kill My Friends",
+          "artists": [
+            "bleach.bath"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "51S3zcE3Sv2yjsxtRV2suE",
+          "title": "Kill My Friends, Pt. 2",
+          "artists": [
+            "bleach.bath"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "06hHavdBPiXh2aK304Xeyf",
+          "title": "Best Friends",
+          "artists": [
+            "Bleach Sweets"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "65INXYlDckKMIgnMpFCPdj",
+          "title": "Just Friends",
+          "artists": [
+            "BLEACHER BABE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6oURP0SpAVTFPFNgbLETJe",
+          "title": "Best Friends",
+          "artists": [
+            "Bleach Sweets"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1IkeOkbO0hP35etxOYSejG",
+          "title": "Friend's Again",
+          "artists": [
+            "Bleach Boyz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6VFtmw5BLtU4NN6WnqzqmG",
+          "title": "It's Cool, We Can Still Be Friends",
+          "artists": [
+            "bleachpuppet"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5NsAVEPBJhY0cPCLtlSwls",
+          "title": "just friends",
+          "artists": [
+            "bleachclub"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2wPjJmZrzaRkNXa1vWJWVS",
+          "title": "My Friends Are a mEsS",
+          "artists": [
+            "BLEACHx"
+          ],
+          "reason": "short_title_threshold"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Bleach\" track:\"Friends\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Bleach\" track:\"Friends\"",
+      "hints": [
+        {
+          "title": "Friends",
+          "artists": [
+            "Bleach Bones"
+          ],
+          "id": "3ZbVfPtP9mzWj8MW84sOZ4",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Bleach\" track:\"Friends\""
+      ],
+      "at": 1796242031,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796245631
   }
 ]
