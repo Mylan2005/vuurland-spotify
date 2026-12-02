@@ -42069,15 +42069,6 @@
     "_v116_fifo_seq": 23091
   },
   {
-    "artist": "David's Lyre",
-    "title": "In Arms (Bombay Bicycle Club Remix)",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 18710,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794886835,
-    "_v270_retry": true
-  },
-  {
     "artist": "Limp",
     "title": "Silent Running",
     "source": "duyster",
@@ -158519,13 +158510,6 @@
     "_v116_fifo_seq": 43767
   },
   {
-    "artist": "Loop Schrauber & dennisivnvc",
-    "title": "Reversed",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 19246,
-    "_v34_retry_at": 1796203421
-  },
-  {
     "artist": "XO",
     "title": "Fault",
     "source": "dkfm_shoegaze",
@@ -159081,5 +159065,115 @@
     "title": "Melancholia",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 43826
+  },
+  {
+    "artist": "Loop Schrauber & dennisivnvc",
+    "title": "Reversed",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 19246,
+    "_v34_retry_at": 1796208603
+  },
+  {
+    "artist": "David's Lyre",
+    "title": "In Arms (Bombay Bicycle Club Remix)",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 18710,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796226605,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5cTPQ8y8SG3DJOHFtE4chQ",
+          "title": "Mark Of Caine",
+          "artists": [
+            "Billy Idol"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0UIMyHH9G5Gw7EvDRLflGy",
+          "title": "Daijokay",
+          "artists": [
+            "Pacific Purgatory"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7hZzQFvkzTA5YZXB10ZcFk",
+          "title": "Oh Darkness",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Me8qiJo2j9CZDMM2UxAJm",
+          "title": "The Architect",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "16of4ixTYvWgVDyEtT3d2u",
+          "title": "As the Bottle Runs Dry - 1994 Remaster",
+          "artists": [
+            "The Wolf Banes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2E0o5xtX9761teG4kH7BcN",
+          "title": "Mitchell: Chant II (Live)",
+          "artists": [
+            "Original Cast of Hadestown"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7cd3rgERUqogpZrXqTCKMX",
+          "title": "Myth of Me",
+          "artists": [
+            "Daniel Conley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ElTU4WCDsqabDrwUsEyv6",
+          "title": "Beneath an Uncut Moon",
+          "artists": [
+            "Steven Gobat"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6TCIEosYjYtWbSf2y88jm1",
+          "title": "Logoz Pt. 1",
+          "artists": [
+            "2Experience",
+            "JIANING YU"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "replay_query": "David's Lyre \"In Arms\"",
+      "hints": [],
+      "queries": [
+        "David's Lyre \"In Arms\""
+      ],
+      "at": 1796205005,
+      "reason": "neither_identity_found"
+    }
   }
 ]
