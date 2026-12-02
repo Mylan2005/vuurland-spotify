@@ -44070,12 +44070,6 @@
     "_v116_fifo_seq": 23545
   },
   {
-    "artist": "nourushi",
-    "title": "the girl is insomnia",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 23546
-  },
-  {
     "artist": "Alabaster Deplume",
     "title": "Mrs Calamari",
     "source": "duyster",
@@ -157529,13 +157523,6 @@
     "_v116_fifo_seq": 43624
   },
   {
-    "artist": "Rocketship",
-    "title": "I Just Can't Get Enough of You",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 20407,
-    "_v34_retry_at": 1796189750
-  },
-  {
     "artist": "Brighter",
     "title": "Christmas",
     "source": "dkfm_shoegaze",
@@ -158523,5 +158510,129 @@
       "at": 1796190926,
       "reason": "title_found_credit_differs"
     }
+  },
+  {
+    "artist": "Rocketship",
+    "title": "I Just Can't Get Enough of You",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 20407,
+    "_v34_retry_at": 1796194700
+  },
+  {
+    "artist": "nourushi",
+    "title": "the girl is insomnia",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 23546,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3MmRfG64qt04Efx9gK9Ec8",
+          "title": "Dagger",
+          "artists": [
+            "Slowdive"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2EUyEKs9yxKGrbT3rwvgwu",
+          "title": "the girl is insomnia",
+          "artists": [
+            "ノウルシ"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4IT6vDuKprKl6jyVndlY8V",
+          "title": "The Girl Is Mine (with Paul McCartney)",
+          "artists": [
+            "Michael Jackson",
+            "Paul McCartney"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Qh10T7u43YciJsJa99R3v",
+          "title": "Dance In The Dark",
+          "artists": [
+            "Lady Gaga"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4X2k7dfG4gWM0M6ZI4D0JQ",
+          "title": "The Girl Is Mine (with Paul McCartney)",
+          "artists": [
+            "Michael Jackson",
+            "Paul McCartney"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "46bcHfciO740CEABQrvLrR",
+          "title": "The Girl Is Mine (with Paul McCartney)",
+          "artists": [
+            "Michael Jackson",
+            "Paul McCartney"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1iaTJl9hntAmATs8gKryNn",
+          "title": "Is It Happening Right Now?",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3NyNhCNfk1r1fC03T4VSDE",
+          "title": "Mars Needs Woman",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5Fq5CHM2WbiHQZPR8CrqW9",
+          "title": "Goddess",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5JKaqtnEhwIbbHPC2GrVKD",
+          "title": "(Not A) Housewife",
+          "artists": [
+            "Glints",
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "replay_query": "the girl is insomnia nourushi",
+      "hints": [
+        {
+          "title": "the girl is insomnia",
+          "artists": [
+            "ノウルシ"
+          ],
+          "id": "2EUyEKs9yxKGrbT3rwvgwu",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "the girl is insomnia nourushi"
+      ],
+      "at": 1796191102,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796194702
   }
 ]
