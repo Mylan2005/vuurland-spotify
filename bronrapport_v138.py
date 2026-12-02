@@ -23,6 +23,7 @@ ACTIVE_SOURCES = {
  'radio_britannia':'Radio Britannia',
  'wbru':'WBRU',
  'indie_x_fm':'INDIE X FM',
+ 'post_rock_nation':'Post-Rock Nation Radio',
 }
 # Duyster is a separate archive workflow, not a live RadioBox feed.
 ARCHIVE_SOURCES = {
