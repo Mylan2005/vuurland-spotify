@@ -14053,12 +14053,6 @@
     "_v116_fifo_seq": 15831
   },
   {
-    "artist": "Heaven 17",
-    "title": "Temptation (Special Dance Mix)",
-    "source": "indie_select",
-    "_v116_fifo_seq": 15832
-  },
-  {
     "artist": "Dermot Henry",
     "title": "Little Rib",
     "source": "duyster",
@@ -158984,5 +158978,156 @@
     "source": "gri_balkon",
     "_v270_retry": true,
     "_v116_fifo_seq": 43755
+  },
+  {
+    "artist": "Heaven 17",
+    "title": "Temptation (Special Dance Mix)",
+    "source": "indie_select",
+    "_v116_fifo_seq": 15832,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5RzO0q6RbN9gMwgwTw8d37",
+          "title": "Temptation - Orchestral Theme From Temptation",
+          "artists": [
+            "Heaven 17"
+          ],
+          "reason": "version_not_allowed"
+        },
+        {
+          "id": "3TpBCL1ikqiWSuBmO7ULIP",
+          "title": "Temptation - Brothers In Rhythm Remix",
+          "artists": [
+            "Heaven 17",
+            "Brothers In Rhythm"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "5YJNsc0sNnxG4VERP0ZAqi",
+          "title": "Temptation - Brothers In Rhythm Instrumental",
+          "artists": [
+            "Heaven 17",
+            "Brothers In Rhythm"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "294bivKL6rATzyU11SWj9O",
+          "title": "Temptation - 7'' Backing Track",
+          "artists": [
+            "Heaven 17"
+          ],
+          "reason": "version_not_allowed"
+        },
+        {
+          "id": "7fJfjy8oXK9f5IGbmmUP3s",
+          "title": "Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6KUQJO3VZSC0MZXUpdEQDR",
+          "title": "Heaven - Club Mix",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1VX1QffUtlmtsYMsd6JxQm",
+          "title": "Original Lyrics (feat. Special K)",
+          "artists": [
+            "Boogie Down Productions",
+            "Special K"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5cBz7FUrf9Z2edLq7URPF4",
+          "title": "money & sex",
+          "artists": [
+            "Destroy Lonely",
+            "Ken Carson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2cQxzcGw5eUJtqIdYuRoLq",
+          "title": "money & sex",
+          "artists": [
+            "Destroy Lonely",
+            "Ken Carson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1R18mVuZKb1uikVSFq9c5C",
+          "title": "money & sex",
+          "artists": [
+            "Destroy Lonely",
+            "Ken Carson"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "replay_query": "Heaven 17 Temptation (Special Dance Mix)",
+      "hints": [
+        {
+          "title": "Temptation - Orchestral Theme From Temptation",
+          "artists": [
+            "Heaven 17"
+          ],
+          "id": "5RzO0q6RbN9gMwgwTw8d37",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Temptation - Brothers In Rhythm Remix",
+          "artists": [
+            "Heaven 17",
+            "Brothers In Rhythm"
+          ],
+          "id": "3TpBCL1ikqiWSuBmO7ULIP",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Temptation - Brothers In Rhythm Instrumental",
+          "artists": [
+            "Heaven 17",
+            "Brothers In Rhythm"
+          ],
+          "id": "5YJNsc0sNnxG4VERP0ZAqi",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Temptation - 7'' Backing Track",
+          "artists": [
+            "Heaven 17"
+          ],
+          "id": "294bivKL6rATzyU11SWj9O",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Heaven 17 Temptation (Special Dance Mix)"
+      ],
+      "at": 1796199011,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796202611
   }
 ]
