@@ -28,6 +28,7 @@ import v269_candidate_pipeline as v269
 import v270_retry_isolation as v270
 import v271_general_metadata as v271
 import v272_general_recovery as v272
+import v273_evidence_learning as v273
 from v258_matcher_triage import (classify_candidates as v258_classify, early_park_after_weak_results as v258_early_park, record_miss as v258_record_miss)
 from v250_cure_album_version import owner_approved_album_version
 from v252_unavailable_radio_x import skip_unavailable_radio_x_recording
@@ -3871,6 +3872,7 @@ def find_spotify_track(
         matcher_state["strategy"] = "locator"
     if not catalog_id:
         if not protected_query:
+            query = v273.plan(load_cache(), artist, title, matcher_state, search_variant) or query
             query = v272.avoid_repeat(matcher_state, query, [f"{spotify_search_artist} {search_title}", f"{search_title} {spotify_search_artist}", f'track:"{search_title}" {spotify_search_artist}'], search_variant)
         v272.remember_query(matcher_state, query)
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
@@ -9937,12 +9939,15 @@ def sync():
                          matcher_state.get("request_kind", "unknown"))
             v268.record(cache, item.get("source", "duyster"), artist, title, matcher_state, uri is not None, int(item.get("_v34_search_variant", 0) or 0))
             v269.capture(cache, artist, title, matcher_state, uri is not None, int(item.get("_v34_search_variant", 0) or 0), item.get("source", "duyster"))
+            v273_category = v273.record(cache, artist, title, matcher_state, uri is not None, int(item.get("_v34_search_variant", 0) or 0), item.get("source", "duyster"))
+            print("🧭 V273 diagnose:", v273_category)
             matcher_state.pop("replay_items", None)
             print("📊 V268 matcher metrics:", json.dumps(v268.report(cache), ensure_ascii=False))
             if uri is not None:
                 selected_track = matcher_state.pop("selected", None)
                 v264.learn_id(cache, artist, title, selected_track)
                 v265.learn_recording(cache, artist, title, selected_track, matcher_state.get("reason"))
+                v273.learn(cache, artist, title, selected_track, matcher_state.get("reason"))
                 item.pop("_v264_matcher", None)
                 print("📊 V264 matcher metrics:", json.dumps(v264.report(cache), ensure_ascii=False))
 
