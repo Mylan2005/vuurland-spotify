@@ -20,6 +20,7 @@ from v256_station_hygiene import non_music_fragment as v256_non_music_fragment, 
 from v214_processed_history import preserve_processed_playlist_history
 from v215_multi_version_guard import has_unrequested_performance_modifiers
 from v243_remix_fallback import safe_remix_original_fallback
+from v260_named_remix_search import original_search_hint
 import v263_matcher_core as v263
 import v264_adaptive_matcher as v264
 import v265_credit_search as v265
@@ -3817,7 +3818,6 @@ def find_spotify_track(
         # The existing v243 artist/credits/base-title/edition guards still
         # determine whether any ordinary recording is acceptable.
         if search_variant >= 1:
-            from v260_named_remix_search import original_search_hint
             _v260_hint = original_search_hint(artist, title, spotify_search_artist)
             if _v260_hint:
                 query = _v260_hint
