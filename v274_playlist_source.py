@@ -71,7 +71,7 @@ def retire_old_duyster(queue,cache):
     return len(removed)
 
 def personal_page(cache,queue,request,make_key,now=None):
-    """Read one bounded page per hour, periodically rescan for edits at any position."""
+    """Read one bounded page per hour, then poll the append-only tail."""
     now=time.time() if now is None else now
     state=cache.setdefault("__v274_personal",{"offset":0,"next_at":0})
     if now<state["next_at"]: return 0
@@ -94,7 +94,7 @@ def personal_page(cache,queue,request,make_key,now=None):
     state["offset"]+=len(rows)
     state["next_at"]=now+3600
     if state["offset"]>=total:
-        state["offset"]=0
+        state["offset"]=max(0,total-50)
         state["next_at"]=now+3600
     return n
 
@@ -125,3 +125,8 @@ def enqueue_recent(cache,queue,seen,*,data_dir,key_func,allowed,in_playlist):
             queued.add(key)
             added += 1
     return added
+
+
+def personal_due(cache,now=None):
+    now=time.time() if now is None else now
+    return now>=cache.get("__v274_personal",{}).get("next_at",0)
