@@ -59274,12 +59274,6 @@
     "_v116_fifo_seq": 27205
   },
   {
-    "artist": "Spiritualized",
-    "title": "The Mainline Song",
-    "source": "radio_britannia",
-    "_v116_fifo_seq": 27206
-  },
-  {
     "artist": "The Verve",
     "title": "Slide Away (live)",
     "source": "ignoreradio_shoegaze",
@@ -154056,12 +154050,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Biffy Clyro",
-    "title": "Tiny Indoor Fireworks",
-    "source": "radio_britannia",
-    "_v116_fifo_seq": 43259
-  },
-  {
     "artist": "Dan Deacon",
     "title": "Arp III: Far From Shore",
     "source": "ignoreradio_shoegaze",
@@ -155798,13 +155786,6 @@
     "_v116_fifo_seq": 43402
   },
   {
-    "artist": "The Charlatans",
-    "title": "Oh! Vanity",
-    "source": "radio_britannia",
-    "_v116_fifo_seq": 26536,
-    "_v34_retry_at": 1796168312
-  },
-  {
     "artist": "Hysterical Love Project",
     "title": "Psychic Nausea",
     "source": "ignoreradio_shoegaze",
@@ -156057,12 +156038,6 @@
     "title": "Secuencia Inicial",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 43423
-  },
-  {
-    "artist": "Editors",
-    "title": "You Dont Know Love",
-    "source": "radio_britannia",
-    "_v116_fifo_seq": 43424
   },
   {
     "artist": "MARVIN GAYE",
@@ -156697,5 +156672,151 @@
     "title": "Everything",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 43465
+  },
+  {
+    "artist": "Suede",
+    "title": "The Drowners",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 43466
+  },
+  {
+    "artist": "The Charlatans",
+    "title": "Oh! Vanity",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 26536,
+    "_v34_retry_at": 1796173519
+  },
+  {
+    "artist": "Spiritualized",
+    "title": "The Mainline Song",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 27206,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2CYtnt7euMvZxJTE6fAlvk",
+          "title": "The Mainline Song / The Lockdown Song",
+          "artists": [
+            "Spiritualized"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "6nSNqflsnd83CsuIfk40MU",
+          "title": "The Mainline Song / The Lockdown Song",
+          "artists": [
+            "Spiritualized"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "3Jd5oUJg7gH5BC0B6cEEuE",
+          "title": "Electric Mainline - Live",
+          "artists": [
+            "Spiritualized"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "6XNmUmRJhNaxe3n3To3efw",
+          "title": "Tonight's the Night - 2016 Remaster",
+          "artists": [
+            "Neil Young"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1oBBjEKKMOb05bC8oDbB4s",
+          "title": "Tonight's the Night (Pt. 1) - 2017 Remaster",
+          "artists": [
+            "Neil Young"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0B63hz9TGDH7wkq3J2Kz58",
+          "title": "Driving Death Valley Blues",
+          "artists": [
+            "Mark Lanegan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6BtvyHYabaP6cfzktPaPsz",
+          "title": "Sensational",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "58Dc3Osn3EulmDBpMde1va",
+          "title": "Monkey and the Engineer - Live",
+          "artists": [
+            "Grateful Dead"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "replay_query": "The Mainline Song Spiritualized",
+      "hints": [
+        {
+          "title": "The Mainline Song / The Lockdown Song",
+          "artists": [
+            "Spiritualized"
+          ],
+          "id": "2CYtnt7euMvZxJTE6fAlvk",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "The Mainline Song / The Lockdown Song",
+          "artists": [
+            "Spiritualized"
+          ],
+          "id": "6nSNqflsnd83CsuIfk40MU",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Electric Mainline - Live",
+          "artists": [
+            "Spiritualized"
+          ],
+          "id": "3Jd5oUJg7gH5BC0B6cEEuE",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "The Mainline Song Spiritualized"
+      ],
+      "at": 1796169921,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796173521
   }
 ]
