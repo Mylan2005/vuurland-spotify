@@ -110,6 +110,7 @@ def enqueue_recent(cache,queue,seen,*,data_dir,key_func,allowed,in_playlist):
     done=set(cache.get("__v274_recent_done",[]))
     queued={key_func(x.get("artist",""),x.get("title","")) for x in queue}
     known=set(cache.get("__playlist_keys",[]))
+    added = 0
     for pid,songs in sorted(episodes.items(),key=lambda x:int(x[0])):
         if int(pid)<FIRST_PID: continue
         for artist,title in songs:
@@ -118,8 +119,9 @@ def enqueue_recent(cache,queue,seen,*,data_dir,key_func,allowed,in_playlist):
             if marker in done: continue
             done.add(marker)
             cache["__v274_recent_done"]=sorted(done)
-            if key in queued or key in known or key in seen or in_playlist(artist,title,known) or not allowed(artist,title): continue
+            if key in queued or key in known or in_playlist(artist,title,known) or not allowed(artist,title): continue
             item={"artist":artist,"title":title,"source":"duyster","_v274_pid":int(pid)}
             queue.append(item)
-            return item
-    return None
+            queued.add(key)
+            added += 1
+    return added
