@@ -2830,12 +2830,6 @@
     "_v116_fifo_seq": 16207
   },
   {
-    "artist": "ASTR",
-    "title": "R U With Me",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 16209
-  },
-  {
     "artist": "DEER EYES",
     "title": "All I Wanna Do",
     "source": "dark_edge",
@@ -123208,5 +123202,126 @@
     "title": "Hey You",
     "source": "indie_x_fm",
     "_v116_fifo_seq": 44927
+  },
+  {
+    "artist": "Ruby Haunt",
+    "title": "Roman Candle",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 44928
+  },
+  {
+    "artist": "ASTR",
+    "title": "R U With Me",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 16209,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3NyNhCNfk1r1fC03T4VSDE",
+          "title": "Mars Needs Woman",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0LrYXbcWsPPHZi6BISNpXJ",
+          "title": "Wrong",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7sg9ToL94GAiksETi5GZGz",
+          "title": "Ur",
+          "artists": [
+            "SZA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Q6wZlZhrwVVmGhJtmGUtG",
+          "title": "Sing It With Me",
+          "artists": [
+            "JP Cooper",
+            "Astrid S"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6bUPnKH7vqFKydPd10H8SI",
+          "title": "Requiem: IIa. Dies irae",
+          "artists": [
+            "Giuseppe Verdi",
+            "Wiener Philharmoniker",
+            "Herbert von Karajan",
+            "Wiener Staatsopernchor",
+            "Chorus of the Sofia National Opera",
+            "Walter Hagen-Groll"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "13XpAgKxxBWAc2GfO3KXjl",
+          "title": "Sadness",
+          "artists": [
+            "Stash"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5dAtKXyrQoQW054LZqJ5dP",
+          "title": "Feel Something (With I Prevail)",
+          "artists": [
+            "ILLENIUM",
+            "Excision",
+            "I Prevail"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "51joDrjVsC00Y46BG5Ypss",
+          "title": "Do You Miss Me?",
+          "artists": [
+            "PinkPantheress"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1D3z6HTiQsNmZxjl7F7eoG",
+          "title": "m y . l i f e (with 21 Savage & Morray)",
+          "artists": [
+            "J. Cole",
+            "21 Savage",
+            "Morray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ja7yjosaHgplEObc4571v",
+          "title": "Bury Me",
+          "artists": [
+            "Moon Fever"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "R U With Me ASTR"
+      ],
+      "request_kind": "search",
+      "replay_query": "R U With Me ASTR",
+      "hints": [],
+      "queries": [
+        "R U With Me ASTR"
+      ],
+      "at": 1796296594,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796300194
   }
 ]
