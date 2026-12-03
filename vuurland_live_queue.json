@@ -70350,15 +70350,6 @@
     "_v116_fifo_seq": 34746
   },
   {
-    "artist": "BOO SEEKA",
-    "title": "Fools",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 22043,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795608825,
-    "_v270_retry": true
-  },
-  {
     "artist": "DEAD PREZ",
     "title": "Hip-Hop",
     "source": "dark_edge",
@@ -120610,5 +120601,132 @@
     "title": "woohoo (\"what if\" mix)",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 44504
+  },
+  {
+    "artist": "HEAR HUMS",
+    "title": "Woo",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 44505
+  },
+  {
+    "artist": "Black Nite Crash",
+    "title": "Heart of Stone",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 44506
+  },
+  {
+    "artist": "The Cush",
+    "title": "Summer's Gone",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 44507
+  },
+  {
+    "artist": "BOO SEEKA",
+    "title": "Fools",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 22043,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796280982,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3VkyKA0iCT1ABwaSjb0kpf",
+          "title": "Peek-A-Boo",
+          "artists": [
+            "Siouxsie and the Banshees"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4SD5ttMTZP2HF3EP9bWe4W",
+          "title": "Synrise",
+          "artists": [
+            "GOOSE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6KWbzTJPYfUYEYnYMKeA32",
+          "title": "Words",
+          "artists": [
+            "GOOSE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1MK5pRGoWNlexPyzvFscRq",
+          "title": "How Does It Feel ?",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4PAR4MzM3nWu3UfysspLfm",
+          "title": "Fools Parade",
+          "artists": [
+            "Channel Zero"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5GatVZi0kf7iazinJzNHRl",
+          "title": "Peek-A-Boo",
+          "artists": [
+            "Siouxsie and the Banshees"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0Sizq91V0brNa9RBpMfeOB",
+          "title": "Here I Go",
+          "artists": [
+            "Mystikal"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0KxU9wjCedUxSGdjuFdBDu",
+          "title": "Shut Up",
+          "artists": [
+            "Black Eyed Peas"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "54JrGlVitUJxdVZanI23cW",
+          "title": "N.O.V.A",
+          "artists": [
+            "Nova Twins"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5J1hv6booIvMeutURCBoN2",
+          "title": "Fools At First",
+          "artists": [
+            "Saco",
+            "Zaza"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "BOO SEEKA Fools"
+      ],
+      "request_kind": "search",
+      "replay_query": "BOO SEEKA Fools",
+      "hints": [],
+      "queries": [
+        "BOO SEEKA Fools"
+      ],
+      "at": 1796259382,
+      "reason": "neither_identity_found"
+    }
   }
 ]
