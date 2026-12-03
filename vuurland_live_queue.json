@@ -21723,12 +21723,6 @@
     "_v116_fifo_seq": 25254
   },
   {
-    "artist": "Groovecatcher",
-    "title": "Cafe De La Plage",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25255
-  },
-  {
     "artist": "L I P S",
     "title": "Walls",
     "source": "dkfm_shoegaze",
@@ -124917,5 +124911,124 @@
     "source": "egofm_chillout",
     "_v116_fifo_seq": 19246,
     "_v34_retry_at": 1796325742
+  },
+  {
+    "artist": "Groovecatcher",
+    "title": "Cafe De La Plage",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 25255,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7Mepgiyzk6VHEk6JfXMCC0",
+          "title": "Café De Plage",
+          "artists": [
+            "Groovecatcher"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "0KDhsCUi9k35hFqwvLUz3i",
+          "title": "Paradis bleu",
+          "artists": [
+            "Revers Gagnant",
+            "Matild"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1d9FpFGMESI1I73miZlg56",
+          "title": "Oh la la amour",
+          "artists": [
+            "Julio Iglesias"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "46DKV91bUEcpX1touuRL1Z",
+          "title": "La vague",
+          "artists": [
+            "Izïa"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1XgUJkV0j5Ahy8nXbcERlh",
+          "title": "Plage Coquillage (First Kiss Song)",
+          "artists": [
+            "Tao"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7BWSatpcodZUHSwFVm0kCc",
+          "title": "Tailler la zone",
+          "artists": [
+            "Alain Souchon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1KXw0NvisIAcuA4pbnS5gN",
+          "title": "CASINO",
+          "artists": [
+            "disiz",
+            "LUCASV"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4HlcgEL4LzAPTULjdotvqJ",
+          "title": "Cactus Rhythm - Mike Ferlin Mix",
+          "artists": [
+            "Plexus",
+            "Mike Ferlin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0E4rdzKGOOVrk0blU7iDHo",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Cafe De La Plage Groovecatcher"
+      ],
+      "request_kind": "search",
+      "replay_query": "Cafe De La Plage Groovecatcher",
+      "hints": [
+        {
+          "title": "Café De Plage",
+          "artists": [
+            "Groovecatcher"
+          ],
+          "id": "7Mepgiyzk6VHEk6JfXMCC0",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Cafe De La Plage Groovecatcher"
+      ],
+      "at": 1796322291,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796325891
   }
 ]
