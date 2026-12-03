@@ -117,6 +117,7 @@ assert q == []
 print("✅ v171: vier radiofeeds: nulmeting, enkel nieuwe plays, zonder dubbels")
 
 # Real integration: spoken clips never enter the FIFO, normal tracks do.
+ns["RADIO_SOURCE_ORDER"] += ("wbru",)
 cache, q = {}, []
 src = [{"id": "wbru", "name": "WBRU", "tracks": [("Artist", "Anchor")]}]
 assert collect(src, cache, set(), q) == 0
