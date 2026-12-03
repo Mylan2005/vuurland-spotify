@@ -1219,12 +1219,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "The Sofas",
-    "title": "Keep Pass Turn Again",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 15393
-  },
-  {
     "artist": "Loop",
     "title": "From Centre to Wave",
     "source": "dkfm_classic",
@@ -123867,20 +123861,6 @@
     "_v116_fifo_seq": 45144
   },
   {
-    "artist": "CIEL",
-    "title": "Baby Don't You Know",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 12633,
-    "_v34_retry_at": 1796320384
-  },
-  {
-    "artist": "Momma",
-    "title": "Motorbike",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 14951,
-    "_v34_retry_at": 1796320387
-  },
-  {
     "artist": "Sleep Dealer",
     "title": "The Way Home",
     "source": "ignoreradio_shoegaze",
@@ -124874,5 +124854,133 @@
     "title": "E. Zann",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 45193
+  },
+  {
+    "artist": "The Russian Futurists",
+    "title": "2 Dots on a Map",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 45194
+  },
+  {
+    "artist": "CIEL",
+    "title": "Baby Don't You Know",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 12633,
+    "_v34_retry_at": 1796325024
+  },
+  {
+    "artist": "Momma",
+    "title": "Motorbike",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 14951,
+    "_v34_retry_at": 1796325027
+  },
+  {
+    "artist": "The Sofas",
+    "title": "Keep Pass Turn Again",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 15393,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1pB3Ev17XfALe8GEDvv4nq",
+          "title": "Suds & Soda",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7vwqHw9jXr87uOSjwXMd5V",
+          "title": "Soft Spot",
+          "artists": [
+            "Lenny Lenny"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1OWGLpptXlHLw1yibeHiHa",
+          "title": "SHINE",
+          "artists": [
+            "Aminé"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6vxBaWGZ1dtFF4U9L7MZC9",
+          "title": "Half Doin Dope (with BabyTron feat. Lil Yachty)",
+          "artists": [
+            "JID",
+            "BabyTron",
+            "Lil Yachty"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0McOOEVI11ks2PPOVZLou8",
+          "title": "Hey Mista",
+          "artists": [
+            "Isaiah Rashad"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5UjAigWQv52RGMBIvFei66",
+          "title": "Hey Mista",
+          "artists": [
+            "Isaiah Rashad"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0Klw5s6B39zML4znXPvVRC",
+          "title": "Human (re-release)",
+          "artists": [
+            "Abati"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0UEoLoYjqwdEBOSfu7z4bw",
+          "title": "Pass That Torch",
+          "artists": [
+            "River Eckert",
+            "Ivan Neville"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1KCC7Uk6BkKfaiJ6U1peE7",
+          "title": "Grandma's Joyful Tears",
+          "artists": [
+            "Tiny Voices of Joy"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Keep Pass Turn Again Sofas"
+      ],
+      "request_kind": "search",
+      "replay_query": "Keep Pass Turn Again Sofas",
+      "hints": [],
+      "queries": [
+        "Keep Pass Turn Again Sofas"
+      ],
+      "at": 1796321431,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796325031
   }
 ]
