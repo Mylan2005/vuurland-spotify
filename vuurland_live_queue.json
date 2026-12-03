@@ -86268,15 +86268,6 @@
     "_v116_fifo_seq": 39109
   },
   {
-    "artist": "Jesse Bru",
-    "title": "Searchinn",
-    "source": "gri_balkon",
-    "_v116_fifo_seq": 32051,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795824393,
-    "_v270_retry": true
-  },
-  {
     "artist": "Flyying Colours",
     "title": "I Live In A Small Town",
     "source": "dkfm_shoegaze",
@@ -122110,5 +122101,128 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796270349
+  },
+  {
+    "artist": "HD Substance",
+    "title": "Store In A Cool Place - Pablo Bolivar Remake",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 44596
+  },
+  {
+    "artist": "Launder",
+    "title": "Blue Collar",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 44597
+  },
+  {
+    "artist": "Jesse Bru",
+    "title": "Searchinn",
+    "source": "gri_balkon",
+    "_v116_fifo_seq": 32051,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796288489,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2XqiX8baSbKSMCeYVwy5Mp",
+          "title": "Waiting Like a Dog",
+          "artists": [
+            "Jasper Erkens"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "11HCX4cHe0MPtF0ZA34F66",
+          "title": "Jessie",
+          "artists": [
+            "Dries"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3c1DQEvFPTwFmoLjmsZNyX",
+          "title": "Seaside",
+          "artists": [
+            "Buscemi",
+            "Isabelle Antena"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2x9sSaWVwkJV8EhLoifpd2",
+          "title": "I Am Free",
+          "artists": [
+            "The Mackenzie",
+            "Jessy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4LjxWt9shlQcaQS27j1VhP",
+          "title": "Look at me now - Radio Edit",
+          "artists": [
+            "Jessy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3AT2sxObYNCWgQBJE1mmDG",
+          "title": "Falling In Love",
+          "artists": [
+            "The Mackenzie",
+            "Jessy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0OHZwPWgJBh8H1t77f8FBr",
+          "title": "Einstein Brain",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3E4FllRvNtpA0X3QmGeIPY",
+          "title": "Dear Life",
+          "artists": [
+            "Jasper Steverlinck"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "62IkB5T2MhTFnXR43z3KsN",
+          "title": "Service",
+          "artists": [
+            "Het Zesde Metaal"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7Ldw9v0j8k6CkBeUYlNxsX",
+          "title": "Dans le vaisseau",
+          "artists": [
+            "Jrem",
+            "Kaïzo KM",
+            "VNZ",
+            "Maystro"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Jesse Bru Searchinn"
+      ],
+      "request_kind": "search",
+      "replay_query": "Jesse Bru Searchinn",
+      "hints": [],
+      "queries": [
+        "Jesse Bru Searchinn"
+      ],
+      "at": 1796266889,
+      "reason": "neither_identity_found"
+    }
   }
 ]
