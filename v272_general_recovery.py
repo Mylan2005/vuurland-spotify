@@ -84,3 +84,27 @@ def plain_search(artist,title,state,attempt):
     t=title.replace('"',' ').strip()
     options=[f'{a} {t}',f'{t} {a}',f'artist:"{a}" {t}',f'track:"{t}" {a}']
     return next((q for q in options if q not in set(state.get("queries",[]))|set(state.get("v272_queries",[]))),None)
+
+
+def typography_queries(artist, title, state, attempt):
+    """Search hints only: retain all numeric groups and meaningful words."""
+    import unicodedata
+    if attempt < 1:
+        return None
+    a, t = str(artist).strip(), str(title).strip()
+    if re.search(r"\b(?:live|remix|mix|edit|demo|acoustic|version|session|instrumental)\b", t, re.I):
+        return None
+    def clean(x):
+        return "".join(c for c in unicodedata.normalize("NFKD", x) if not unicodedata.combining(c))
+    plain = clean(t)
+    joined = re.sub(r"(?<=\d)\s*[-–—]\s*(?=\d)", "-", plain)
+    spaced = re.sub(r"(?<=\d)\s*[-–—]\s*(?=\d)", " ", plain)
+    primary = re.split(r"\s+(?:&|and|feat\.?|ft\.?|featuring)\s+", a, maxsplit=1, flags=re.I)[0]
+    def q(x):
+        return '"' + x.replace('"', ' ').strip() + '"'
+    options = []
+    if joined != t or spaced != t or primary != a or clean(a) != a:
+        options = [f'artist:{q(primary)} track:{q(joined)}',
+                   f'{q(primary)} {spaced}', f'{q(joined)} {clean(a)}']
+    seen = set(state.get("queries", [])) | set(state.get("v272_queries", []))
+    return next((x for x in options if x not in seen), None)
