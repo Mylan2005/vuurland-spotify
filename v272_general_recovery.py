@@ -99,12 +99,24 @@ def typography_queries(artist, title, state, attempt):
     plain = clean(t)
     joined = re.sub(r"(?<=\d)\s*[-–—]\s*(?=\d)", "-", plain)
     spaced = re.sub(r"(?<=\d)\s*[-–—]\s*(?=\d)", " ", plain)
-    primary = re.split(r"\s+(?:&|and|feat\.?|ft\.?|featuring)\s+", a, maxsplit=1, flags=re.I)[0]
+    primary = re.split(r"\s+(?:&|and|feat\.?|ft\.?|featuring)\s+|\s*[,;]\s*", a, maxsplit=1, flags=re.I)[0]
+    # Dotted artist initialisms and compact catalog typography are search
+    # alternatives only; never change the candidate identity checks.
+    compact_artist = re.sub(r"(?<![\w.])(?:[A-Za-z]\.){2,}[A-Za-z]\.?(?![\w.])",
+                            lambda m: m[0].replace(".", ""), primary)
+    connector_title = re.sub(r"\s+and\s+", " & ", joined, flags=re.I) if re.search(r"\s+and\s+", joined, re.I) else re.sub(r"\s+&\s+", " and ", joined)
+
     def q(x):
         return '"' + x.replace('"', ' ').strip() + '"'
     options = []
     if joined != t or spaced != t or primary != a or clean(a) != a:
         options = [f'artist:{q(primary)} track:{q(joined)}',
                    f'{q(primary)} {spaced}', f'{q(joined)} {clean(a)}']
+    if compact_artist != primary:
+        options.extend([f'artist:{q(compact_artist)} track:{q(joined)}', f'{compact_artist} {joined}'])
+    if connector_title != joined:
+        options.extend([f'artist:{q(primary)} track:{q(connector_title)}', f'{primary} {connector_title}'])
+    if primary != a:
+        options.extend([f'{primary} {joined}', f'track:{q(joined)} {primary}'])
     seen = set(state.get("queries", [])) | set(state.get("v272_queries", []))
     return next((x for x in options if x not in seen), None)
