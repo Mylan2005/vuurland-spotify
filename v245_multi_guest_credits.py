@@ -20,3 +20,33 @@ def split_explicit_multiword_guests(guest_text):
                     for p in parts)):
         return parts
     return [raw]
+
+
+def complete_guest_credit(guest_text, spotify_guests):
+    """Match the entire explicit credit using distinct catalog artist objects."""
+    import unicodedata
+    def key(value):
+        return "".join(c for c in unicodedata.normalize("NFKC", str(value)).casefold() if c.isalnum())
+    raw = str(guest_text or "").strip()
+    parts = re.split(r"\s+(?:&|and)\s+|\s*;\s*|\s*,\s*", raw, flags=re.I)
+    available = [key(x) for x in spotify_guests if key(x)]
+    if not raw or not all(key(p) for p in parts):
+        return False
+    if key(raw) in available:
+        return True
+    if len(parts) > 12:
+        return False
+    def match(start, remaining):
+        if start == len(parts):
+            return True
+        for end in range(start + 1, len(parts) + 1):
+            # Preserve the original separator semantics for compound names.
+            segment = re.split(r"(\s+(?:&|and)\s+|\s*;\s*|\s*,\s*)", raw, flags=re.I)
+            wanted = key("".join(segment[2*start:2*end-1]))
+            if wanted in remaining:
+                rest = list(remaining)
+                rest.remove(wanted)
+                if match(end, rest):
+                    return True
+        return False
+    return match(0, available)
