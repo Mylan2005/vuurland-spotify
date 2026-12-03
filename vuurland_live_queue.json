@@ -430,12 +430,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Cocteau Twins",
-    "title": "Sugar Hiccup (12 version)",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 14703
-  },
-  {
     "artist": "Swallow",
     "title": "Head in a Cave",
     "source": "dkfm_classic",
@@ -123713,5 +123707,110 @@
     "title": "Lonely, Some Quietly Wander In The Hall Of Stars",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 45339
+  },
+  {
+    "artist": "Cocteau Twins",
+    "title": "Sugar Hiccup (12 version)",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 14703,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3OgI1DUfkV8QowivL3pPlj",
+          "title": "The Real Sugar",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1cYY4JdIS0Mmx7ea9rjt38",
+          "title": "Kittysuck",
+          "artists": [
+            "Tigerhorse"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7G2j3lR0cJgwjVgh4xOBDj",
+          "title": "Hot Hotter Hottest",
+          "artists": [
+            "Zita Swoon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3e3ISiskXj35sSe7pivgAF",
+          "title": "Future Words",
+          "artists": [
+            "The Hickey Underworld"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7t6PiXtldHUyVEguxaDT2y",
+          "title": "Monday Mornings",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "49dFlcnwGSH9K3YgK12Wqx",
+          "title": "Suitcase Child",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "Cocteau Twins Sugar Hiccup (12 version)"
+      ],
+      "request_kind": "search",
+      "replay_query": "Cocteau Twins Sugar Hiccup (12 version)",
+      "hints": [],
+      "queries": [
+        "Cocteau Twins Sugar Hiccup (12 version)"
+      ],
+      "at": 1796334602,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796338202
   }
 ]
