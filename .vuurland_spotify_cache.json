@@ -4,7 +4,7 @@
     "2": "1J52ZM86jB2PaTw8KjAGDH",
     "3": "6jN0iXwqaI1xvJmuuQ3Ocj"
   },
-  "__v150_next_spotify_round_at": 1796310062.3884213,
+  "__v150_next_spotify_round_at": 1796310201.1147072,
   "__three_radio_reset_token": "2026-11-01-three-radio-fresh-start",
   "__v69_radio_only_fresh_start": false,
   "__v69_bootstrap_complete": true,
@@ -118,6 +118,7 @@
       "regina spektor|||samson"
     ],
     "mellow_mix": [
+      "alice costelloe|||feet on the sand",
       "bruce cockburn|||closer to the light",
       "the sundays|||summertime",
       "eric clapton|||my father's eyes",
@@ -216,10 +217,10 @@
       "david gray|||babylon",
       "pat metheny group|||last train home",
       "stevie wonder|||love's in need of love today",
-      "tom waits|||long way home",
-      "paul simon|||love & blessings"
+      "tom waits|||long way home"
     ],
     "big_sonic_heaven": [
+      "nightbus|||angles mortz",
       "chromatics|||yes love theme from lost river",
       "she shone|||slivered kisses feat danella hocevar",
       "this mortal coil|||late night",
@@ -318,8 +319,7 @@
       "ulrich schnauss|||on my own",
       "stefano guzzetti|||northern sky w/ anne garner",
       "bathe alone|||blue days",
-      "trentemøller|||terrified",
-      "massive attack & azekel|||ritual spirit"
+      "trentemøller|||terrified"
     ],
     "radio_x_chilled": [
       "kings of leon|||revelry",
@@ -424,6 +424,7 @@
       "jimi hendrix|||the wind cries mary"
     ],
     "dreampop_radio": [
+      "the jezabels|||rosebud",
       "dear reader|||way of the world",
       "camera obscura|||tougher than the rest",
       "aurora|||runaway",
@@ -522,8 +523,7 @@
       "decemberists the|||the engine driver",
       "bombay bicycle club|||sixteen",
       "the late call|||pickpocket",
-      "wye oak|||civilian",
-      "boy|||hit my heart"
+      "wye oak|||civilian"
     ],
     "indie_select": [
       "the national|||fake empire",
@@ -1142,6 +1142,7 @@
       "tash sultana|||cigarettes"
     ],
     "egofm_chillout": [
+      "chief|||be here now",
       "james vincent mcmorrow|||we don't eat nisse nilson edit",
       "coma|||lora",
       "low|||fly",
@@ -1240,8 +1241,7 @@
       "g mills & arbour|||sandy shores",
       "juan rios|||cascada",
       "atlas bound|||landed on mars",
-      "youth lagoon|||afternoon",
-      "yann tiersen|||comptine d'un autre ete klangkunstler remix"
+      "youth lagoon|||afternoon"
     ],
     "dj_neihtul": [
       "royksopp & robyn|||monument",
@@ -1754,6 +1754,7 @@
       "angine de poitrine|||fabienk"
     ],
     "indie_x_fm": [
+      "the human league|||the lebanon",
       "alexsucks|||echo design",
       "star moles|||born again",
       "cure for youth|||braindead",
@@ -1852,8 +1853,7 @@
       "the alarm|||rain in the summertime",
       "the smiths|||some girls are bigger than others",
       "human tetris|||separated",
-      "bloodworm|||still you",
-      "lifeguard|||alarm"
+      "bloodworm|||still you"
     ],
     "post_rock_nation": [
       "the seven mile journey|||the murderer victim monologues",
@@ -1878,26 +1878,26 @@
   },
   "__v174_radio_snapshot_times": {
     "vuurland": 1796101194.8123996,
-    "mellow_mix": 1796309895.4066803,
-    "big_sonic_heaven": 1796309895.4093716,
-    "radio_x_chilled": 1796309895.4116526,
-    "dreampop_radio": 1796309895.413891,
-    "indie_select": 1796309895.4164264,
-    "dkfm_edge": 1796309895.4187546,
+    "mellow_mix": 1796310036.9155428,
+    "big_sonic_heaven": 1796310036.9181023,
+    "radio_x_chilled": 1796310036.9202814,
+    "dreampop_radio": 1796310036.9225998,
+    "indie_select": 1796310036.9251382,
+    "dkfm_edge": 1796310036.9274957,
     "radio_x_main": 1793872191.321524,
-    "dark_edge": 1796309896.0598752,
-    "dkfm_shoegaze": 1796309896.063298,
-    "dkfm_classic": 1796309896.065719,
-    "egofm_rnb": 1796309896.068202,
-    "egofm_chillout": 1796309896.7399607,
-    "dj_neihtul": 1796309896.742555,
-    "gri_balkon": 1796309896.7444131,
-    "ignoreradio_shoegaze": 1796309897.223494,
-    "radio_britannia": 1796309897.2269914,
-    "wbru": 1796309897.22931,
-    "indie_x_fm": 1796309897.2318234,
-    "post_rock_nation": 1796309897.2321599,
-    "laut_fm_post_rock": 1796309897.752551
+    "dark_edge": 1796310036.9318237,
+    "dkfm_shoegaze": 1796310036.9350457,
+    "dkfm_classic": 1796310036.9374135,
+    "egofm_rnb": 1796310036.9397774,
+    "egofm_chillout": 1796310036.9421084,
+    "dj_neihtul": 1796310036.9444585,
+    "gri_balkon": 1796310036.9461203,
+    "ignoreradio_shoegaze": 1796310036.949615,
+    "radio_britannia": 1796310036.95275,
+    "wbru": 1796310036.9548378,
+    "indie_x_fm": 1796310036.9574206,
+    "post_rock_nation": 1796310036.9577584,
+    "laut_fm_post_rock": 1796310036.9580643
   },
   "__v47_radio_discovered": {
     "vuurland": [
@@ -47723,6 +47723,14 @@
       "matching_version": 35,
       "failed_searches": 3,
       "v258_reason": "two_low_relevance_searches"
+    },
+    "fkj|||greener feat santana": {
+      "artist": "FKJ",
+      "title": "Greener feat. Santana",
+      "source": "egofm_rnb",
+      "failed_at": 1796310089,
+      "matching_version": 35,
+      "failed_searches": 5
     }
   },
   "__v71_six_matcher_retries_released": true,
@@ -47730,11 +47738,11 @@
   "__v95_archived_pre_live_failures": {},
   "__v95_live_fifo_initialized": true,
   "__last_radio_key_vuurland": "d4vd|||here with me",
-  "__last_radio_key_mellow_mix": "bruce cockburn|||closer to the light",
-  "__last_radio_key_big_sonic_heaven": "chromatics|||yes love theme from lost river",
+  "__last_radio_key_mellow_mix": "alice costelloe|||feet on the sand",
+  "__last_radio_key_big_sonic_heaven": "nightbus|||angles mortz",
   "__v181_vuurland_two_missing_recovered": true,
   "__v116_fifo_next_sequence": 45071,
-  "__v146_spotify_budget_slot": 1796309944.7555814,
+  "__v146_spotify_budget_slot": 1796310083.4807062,
   "__vuurland_active_playlist_count": 9672,
   "__vuurland_active_volume": 2,
   "__vuurland_active_playlist_id": "1J52ZM86jB2PaTw8KjAGDH",
@@ -176594,7 +176602,7 @@
     "childhood|||as i am": 1,
     "frank & tony|||bring the sun ft gry": 5,
     "new order|||hellbent original mix": 1,
-    "fkj|||greener feat santana": 4,
+    "fkj|||greener feat santana": 5,
     "stomp talk modstone|||sunflower": 3,
     "the federation|||rusty james portishead remix": 1,
     "yann tiersen|||comptine d'un autre ete klangkunstler remix": 3,
@@ -214860,7 +214868,7 @@
   "__match_v35__hem|||reservoir": "spotify:track:0TNPPd9ox1RmLxlbF4U59Y",
   "__match_v35__mazzy star|||into dust": "spotify:track:7l5nkTZpoD93OkynN0gcon",
   "__match_v35__bruce cockburn|||creation dream": "spotify:track:32boHBQveR0MPyILldmayx",
-  "__last_radio_key_dreampop_radio": "dear reader|||way of the world",
+  "__last_radio_key_dreampop_radio": "the jezabels|||rosebud",
   "__match_v35__the byrds|||chestnut mare": "spotify:track:1I0M5Zx0IQ0iQDYhXABAg5",
   "__match_v35__j j cale|||city girls": "spotify:track:6tZF1isUvYNQviZjSlVPmr",
   "__match_v35__willie nelson|||blue eyes crying in the rain": "spotify:track:2uRVPeQbsEpRQD0DKr1WTo",
@@ -220022,7 +220030,7 @@
   "__match_v35__so totally|||doz roses": "spotify:track:5Oc2stWDIG3dVHdardJWNV",
   "__match_v35__james|||hey ma": "spotify:track:7JXdXNYOoREpLq9rXo3QyA",
   "__match_v35__suzanne vega|||calypso": "spotify:track:5AflA0BW53NMe3z5qLFidF",
-  "__v221_last_selected_source": "dkfm_classic",
+  "__v221_last_selected_source": "egofm_rnb",
   "__match_v35__eefje de visser|||onomkeerbaar": "spotify:track:32YAiVsFRvABOR2fVSYGty",
   "__match_v35__ziggy marley|||drive": "spotify:track:3uUBPCBs0ImFOnWnKy1SfH",
   "__match_v35__emma anderson|||taste the air": "spotify:track:0at1VzUT8rdqIaSp6nLUR7",
@@ -220034,7 +220042,7 @@
   "__match_v35__j bernardt|||wicked streets": "spotify:track:20hW80qQCtVEHIJgeBJsBW",
   "__match_v35__cat stevens|||blackness of the night": "spotify:track:4obCSDqXxraEBvuiO8O0pC",
   "__match_v35__bjork|||i've seen it all feat thom yorke": "spotify:track:4DXyc0dZSJex9pygvd9Qla",
-  "__v224_last_spotify_opportunity_source": "dkfm_classic",
+  "__v224_last_spotify_opportunity_source": "egofm_rnb",
   "__match_v35__the notwist|||kong": "spotify:track:6GZPK2ju2nk34EexrTCJzu",
   "__match_v35__nick cave & the bad seeds|||nature boy": "spotify:track:6pmDHODsAiR8PZtlJZnJmC",
   "__match_v35__reina republicana|||tarde o temprano": "spotify:track:3SuNSiQVnWMHC7Wh2FH6xC",
@@ -220067,7 +220075,7 @@
   "__match_v35__the radio dept|||four months in the shade": "spotify:track:4VVVrh6DCdnilzIyKcR3sa",
   "__match_v35__oasis|||half the world away": "spotify:track:14jz7rVR3zpczqFhpXe08T",
   "__not_found_v35__all get out|||time and place": 1794433271,
-  "__v227_last_source_turn": "dkfm_classic",
+  "__v227_last_source_turn": "egofm_rnb",
   "__not_found_v35__snow patrol|||how to be dead cla mix": 1794433670,
   "__not_found_v35__since always|||we still know how to dream": 1794433803,
   "__match_v35__the swords project|||shannon's wedding song": "spotify:track:3aRJQFDZwtIfRdebVKMUs7",
@@ -221752,7 +221760,7 @@
   "__match_v35__brian jonestown massacre|||records": "spotify:track:7t0rAxYBpygIFFCalJ04qL",
   "__match_v35__vessels|||a hundred times in every direction": "spotify:track:78M6lQlv8WoFIvQKV7mBBy",
   "__last_radio_key_egofm_rnb": "tei shi|||go slow",
-  "__last_radio_key_egofm_chillout": "james vincent mcmorrow|||we don't eat nisse nilson edit",
+  "__last_radio_key_egofm_chillout": "chief|||be here now",
   "__match_v35__the cactus blossoms|||got a lotta love": "spotify:track:0MIFQg8ak1p21EeHK2JrJg",
   "__match_v35__the hope blister|||dagger": "spotify:track:3SeuDFdVyoxg8kPEPGl3Q2",
   "__match_v35__jordan klassen|||on your collarbone": "spotify:track:0ZM0xUhVGEwL5sAsdjrQ1S",
@@ -224288,31 +224296,6 @@
       "variant": 0,
       "candidates": [],
       "status": "low_relevance"
-    },
-    "fkj|||greener feat santana": {
-      "source": "egofm_rnb",
-      "artist": "FKJ",
-      "title": "Greener feat. Santana",
-      "kind": "uncertain",
-      "variant": 0,
-      "candidates": [
-        {
-          "artist": "FKJ, Carlos Santana",
-          "title": "Greener",
-          "spotify_id": "1PZQtsLX6FKzqJ0jtFt7oO"
-        },
-        {
-          "artist": "FKJ, Carlos Santana",
-          "title": "Greener",
-          "spotify_id": "3F5CIIzzBbvvZmM66arNhy"
-        },
-        {
-          "artist": "FKJ, Carlos Santana, Toro y Moi",
-          "title": "Greener",
-          "spotify_id": "4kqbYPQSeYj8vG2zv7JcHT"
-        }
-      ],
-      "status": "uncertain"
     },
     "lee van dowski|||go bowling the glitz remix": {
       "source": "dj_neihtul",
@@ -229397,6 +229380,31 @@
       "variant": 2,
       "candidates": [],
       "status": "low_relevance"
+    },
+    "fkj|||greener feat santana": {
+      "source": "egofm_rnb",
+      "artist": "FKJ",
+      "title": "Greener feat. Santana",
+      "kind": "uncertain",
+      "variant": 1,
+      "candidates": [
+        {
+          "artist": "FKJ, Carlos Santana",
+          "title": "Greener",
+          "spotify_id": "1PZQtsLX6FKzqJ0jtFt7oO"
+        },
+        {
+          "artist": "FKJ, Carlos Santana",
+          "title": "Greener",
+          "spotify_id": "3F5CIIzzBbvvZmM66arNhy"
+        },
+        {
+          "artist": "FKJ, Carlos Santana",
+          "title": "Greener",
+          "spotify_id": "66c8oBrbYprHeHY3Sf1ehh"
+        }
+      ],
+      "status": "uncertain"
     }
   },
   "__match_v35__polica|||alive": "spotify:track:4qyntCIJADgqiFnJVFVnVd",
@@ -232907,7 +232915,7 @@
   "__match_v35__teenage filmstars|||apple": "spotify:track:5L5w0wKThrfMfLt0caR0md",
   "__match_v35__wolf alice|||moaning lisa smile": "spotify:track:37XsaGX7crh4YJKv6k946u",
   "__new_indie_pinguin_baseline_20261124": true,
-  "__last_radio_key_indie_x_fm": "alexsucks|||echo design",
+  "__last_radio_key_indie_x_fm": "the human league|||the lebanon",
   "__match_v35__still woozy|||goodie bag": "spotify:track:4vHNeBWDQpVCmGbaccrRzi",
   "__match_v35__melody gardot|||worrisome heart": "spotify:track:3zh5km8gPDYMiWvmLTsos0",
   "__match_v35__pinkshinyultrablast|||looming": "spotify:track:3Axu0ybSm9QoZJRSriXq4O",
@@ -236169,13 +236177,13 @@
         "reason_no_results": 1
       },
       "egofm_rnb": {
-        "attempts": 21,
-        "missed": 19,
-        "strategy_1": 12,
-        "request_search": 21,
+        "attempts": 22,
+        "missed": 20,
+        "strategy_1": 13,
+        "request_search": 22,
         "reason_title_found_credit_differs": 9,
         "reason_neither_identity_found": 4,
-        "reason_artist_found_title_differs": 3,
+        "reason_artist_found_title_differs": 4,
         "matched": 2,
         "reason_exact title": 2,
         "matched_strategy_1": 1,
@@ -250455,12 +250463,12 @@
           "strategy_initial_missed": 2
         },
         "egofm_rnb": {
-          "attempts": 21,
-          "missed": 19,
-          "attempt_1": 12,
-          "strategy_planned": 18,
-          "strategy_planned_missed": 17,
-          "rejected_primary_artist_score": 17,
+          "attempts": 22,
+          "missed": 20,
+          "attempt_1": 13,
+          "strategy_planned": 19,
+          "strategy_planned_missed": 18,
+          "rejected_primary_artist_score": 18,
           "rejected_three_word_title_threshold": 1,
           "matched": 2,
           "strategy_specialized": 3,
@@ -250470,7 +250478,8 @@
           "rejected_named_variant_mismatch": 1,
           "rejected_short_title_threshold": 2,
           "attempt_2": 9,
-          "strategy_planned_matched": 1
+          "strategy_planned_matched": 1,
+          "rejected_guest_credit_mismatch": 1
         },
         "egofm_chillout": {
           "attempts": 21,
@@ -306171,6 +306180,490 @@
       ],
       "query": "\"Kill Emil\" 62 Moments",
       "expected": "unconfirmed"
+    },
+    "fkj|greenerfeatsantana": {
+      "artist": "FKJ",
+      "title": "Greener feat. Santana",
+      "attempt": 1,
+      "source": "egofm_rnb",
+      "items": [
+        {
+          "id": "1PZQtsLX6FKzqJ0jtFt7oO",
+          "uri": "spotify:track:1PZQtsLX6FKzqJ0jtFt7oO",
+          "name": "Greener",
+          "duration_ms": 234213,
+          "explicit": false,
+          "is_playable": true,
+          "external_ids": {
+            "isrc": "USQE92100288"
+          },
+          "type": "track",
+          "is_local": false,
+          "artists": [
+            {
+              "id": "2FwDTncULUnmANIh7qKa5z",
+              "name": "FKJ",
+              "uri": "spotify:artist:2FwDTncULUnmANIh7qKa5z",
+              "type": "artist"
+            },
+            {
+              "id": "0MsXN56oNCyqorqEPViWgQ",
+              "name": "Carlos Santana",
+              "uri": "spotify:artist:0MsXN56oNCyqorqEPViWgQ",
+              "type": "artist"
+            }
+          ],
+          "album": {
+            "id": "7HiLx59YGgJT4zh5j6UIli",
+            "name": "V I N C E N T",
+            "album_type": "album",
+            "release_date": "2022-06-10",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/2FwDTncULUnmANIh7qKa5z"
+                },
+                "href": "https://api.spotify.com/v1/artists/2FwDTncULUnmANIh7qKa5z",
+                "id": "2FwDTncULUnmANIh7qKa5z",
+                "name": "FKJ",
+                "type": "artist",
+                "uri": "spotify:artist:2FwDTncULUnmANIh7qKa5z"
+              }
+            ],
+            "total_tracks": 14
+          }
+        },
+        {
+          "id": "3F5CIIzzBbvvZmM66arNhy",
+          "uri": "spotify:track:3F5CIIzzBbvvZmM66arNhy",
+          "name": "Greener",
+          "duration_ms": 234213,
+          "explicit": false,
+          "is_playable": true,
+          "external_ids": {
+            "isrc": "USQE92100288"
+          },
+          "type": "track",
+          "is_local": false,
+          "artists": [
+            {
+              "id": "2FwDTncULUnmANIh7qKa5z",
+              "name": "FKJ",
+              "uri": "spotify:artist:2FwDTncULUnmANIh7qKa5z",
+              "type": "artist"
+            },
+            {
+              "id": "0MsXN56oNCyqorqEPViWgQ",
+              "name": "Carlos Santana",
+              "uri": "spotify:artist:0MsXN56oNCyqorqEPViWgQ",
+              "type": "artist"
+            }
+          ],
+          "album": {
+            "id": "70UczE3bLcRVJ51Bv7lRKe",
+            "name": "V I N C E N T",
+            "album_type": "album",
+            "release_date": "2022-06-10",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/2FwDTncULUnmANIh7qKa5z"
+                },
+                "href": "https://api.spotify.com/v1/artists/2FwDTncULUnmANIh7qKa5z",
+                "id": "2FwDTncULUnmANIh7qKa5z",
+                "name": "FKJ",
+                "type": "artist",
+                "uri": "spotify:artist:2FwDTncULUnmANIh7qKa5z"
+              }
+            ],
+            "total_tracks": 14
+          }
+        },
+        {
+          "id": "66c8oBrbYprHeHY3Sf1ehh",
+          "uri": "spotify:track:66c8oBrbYprHeHY3Sf1ehh",
+          "name": "Greener",
+          "duration_ms": 234213,
+          "explicit": false,
+          "is_playable": true,
+          "external_ids": {
+            "isrc": "USQE92100288"
+          },
+          "type": "track",
+          "is_local": false,
+          "artists": [
+            {
+              "id": "2FwDTncULUnmANIh7qKa5z",
+              "name": "FKJ",
+              "uri": "spotify:artist:2FwDTncULUnmANIh7qKa5z",
+              "type": "artist"
+            },
+            {
+              "id": "0MsXN56oNCyqorqEPViWgQ",
+              "name": "Carlos Santana",
+              "uri": "spotify:artist:0MsXN56oNCyqorqEPViWgQ",
+              "type": "artist"
+            }
+          ],
+          "album": {
+            "id": "4kHdi2Ml58bXRDrulOdITo",
+            "name": "Greener",
+            "album_type": "single",
+            "release_date": "2022-04-07",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/2FwDTncULUnmANIh7qKa5z"
+                },
+                "href": "https://api.spotify.com/v1/artists/2FwDTncULUnmANIh7qKa5z",
+                "id": "2FwDTncULUnmANIh7qKa5z",
+                "name": "FKJ",
+                "type": "artist",
+                "uri": "spotify:artist:2FwDTncULUnmANIh7qKa5z"
+              },
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/0MsXN56oNCyqorqEPViWgQ"
+                },
+                "href": "https://api.spotify.com/v1/artists/0MsXN56oNCyqorqEPViWgQ",
+                "id": "0MsXN56oNCyqorqEPViWgQ",
+                "name": "Carlos Santana",
+                "type": "artist",
+                "uri": "spotify:artist:0MsXN56oNCyqorqEPViWgQ"
+              }
+            ],
+            "total_tracks": 1
+          }
+        },
+        {
+          "id": "4kqbYPQSeYj8vG2zv7JcHT",
+          "uri": "spotify:track:4kqbYPQSeYj8vG2zv7JcHT",
+          "name": "Greener",
+          "duration_ms": 234213,
+          "explicit": false,
+          "is_playable": true,
+          "external_ids": {
+            "isrc": "USQE92100288"
+          },
+          "type": "track",
+          "is_local": false,
+          "artists": [
+            {
+              "id": "2FwDTncULUnmANIh7qKa5z",
+              "name": "FKJ",
+              "uri": "spotify:artist:2FwDTncULUnmANIh7qKa5z",
+              "type": "artist"
+            },
+            {
+              "id": "0MsXN56oNCyqorqEPViWgQ",
+              "name": "Carlos Santana",
+              "uri": "spotify:artist:0MsXN56oNCyqorqEPViWgQ",
+              "type": "artist"
+            },
+            {
+              "id": "6O4EGCCb6DoIiR6B1QCQgp",
+              "name": "Toro y Moi",
+              "uri": "spotify:artist:6O4EGCCb6DoIiR6B1QCQgp",
+              "type": "artist"
+            }
+          ],
+          "album": {
+            "id": "0xL38OsRyFwDOqfiWzTJMR",
+            "name": "A Moment Of Mystery (feat. Toro y Moi)",
+            "album_type": "single",
+            "release_date": "2022-05-19",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/2FwDTncULUnmANIh7qKa5z"
+                },
+                "href": "https://api.spotify.com/v1/artists/2FwDTncULUnmANIh7qKa5z",
+                "id": "2FwDTncULUnmANIh7qKa5z",
+                "name": "FKJ",
+                "type": "artist",
+                "uri": "spotify:artist:2FwDTncULUnmANIh7qKa5z"
+              }
+            ],
+            "total_tracks": 3
+          }
+        },
+        {
+          "id": "4pcIo03WLUA9TtjLDcbiZU",
+          "uri": "spotify:track:4pcIo03WLUA9TtjLDcbiZU",
+          "name": "Greener",
+          "duration_ms": 234213,
+          "explicit": false,
+          "is_playable": true,
+          "external_ids": {
+            "isrc": "USQE92100288"
+          },
+          "type": "track",
+          "is_local": false,
+          "artists": [
+            {
+              "id": "2FwDTncULUnmANIh7qKa5z",
+              "name": "FKJ",
+              "uri": "spotify:artist:2FwDTncULUnmANIh7qKa5z",
+              "type": "artist"
+            },
+            {
+              "id": "0MsXN56oNCyqorqEPViWgQ",
+              "name": "Carlos Santana",
+              "uri": "spotify:artist:0MsXN56oNCyqorqEPViWgQ",
+              "type": "artist"
+            }
+          ],
+          "album": {
+            "id": "5Vnonp4gWu667PWf8YbKZS",
+            "name": "Way Out",
+            "album_type": "single",
+            "release_date": "2022-04-29",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/2FwDTncULUnmANIh7qKa5z"
+                },
+                "href": "https://api.spotify.com/v1/artists/2FwDTncULUnmANIh7qKa5z",
+                "id": "2FwDTncULUnmANIh7qKa5z",
+                "name": "FKJ",
+                "type": "artist",
+                "uri": "spotify:artist:2FwDTncULUnmANIh7qKa5z"
+              }
+            ],
+            "total_tracks": 2
+          }
+        },
+        {
+          "id": "4ZxE2cHNMimN6473ROtyVA",
+          "uri": "spotify:track:4ZxE2cHNMimN6473ROtyVA",
+          "name": "Greener",
+          "duration_ms": 234213,
+          "explicit": false,
+          "is_playable": true,
+          "external_ids": {
+            "isrc": "USQE92100288"
+          },
+          "type": "track",
+          "is_local": false,
+          "artists": [
+            {
+              "id": "2FwDTncULUnmANIh7qKa5z",
+              "name": "FKJ",
+              "uri": "spotify:artist:2FwDTncULUnmANIh7qKa5z",
+              "type": "artist"
+            },
+            {
+              "id": "0MsXN56oNCyqorqEPViWgQ",
+              "name": "Carlos Santana",
+              "uri": "spotify:artist:0MsXN56oNCyqorqEPViWgQ",
+              "type": "artist"
+            }
+          ],
+          "album": {
+            "id": "4e5pqtJNeaUYy2p2i77wTu",
+            "name": "Let's Live",
+            "album_type": "single",
+            "release_date": "2022-06-09",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/2FwDTncULUnmANIh7qKa5z"
+                },
+                "href": "https://api.spotify.com/v1/artists/2FwDTncULUnmANIh7qKa5z",
+                "id": "2FwDTncULUnmANIh7qKa5z",
+                "name": "FKJ",
+                "type": "artist",
+                "uri": "spotify:artist:2FwDTncULUnmANIh7qKa5z"
+              }
+            ],
+            "total_tracks": 4
+          }
+        },
+        {
+          "id": "3QxO00jXb9pniGPE5hODde",
+          "uri": "spotify:track:3QxO00jXb9pniGPE5hODde",
+          "name": "Green Grass",
+          "duration_ms": 206280,
+          "explicit": false,
+          "is_playable": true,
+          "external_ids": {
+            "isrc": "BEP012430004"
+          },
+          "type": "track",
+          "is_local": false,
+          "artists": [
+            {
+              "id": "3eSHHprsyLcEwQUYwAAWmw",
+              "name": "Naima Joris",
+              "uri": "spotify:artist:3eSHHprsyLcEwQUYwAAWmw",
+              "type": "artist"
+            },
+            {
+              "id": "6LEYR493QnjdHasbFcwdFh",
+              "name": "Vitja Pauwels",
+              "uri": "spotify:artist:6LEYR493QnjdHasbFcwdFh",
+              "type": "artist"
+            }
+          ],
+          "album": {
+            "id": "1qwPnUNlpUgibH7Vzgb2Bv",
+            "name": "Enjoy The Silence",
+            "album_type": "album",
+            "release_date": "2025-02-21",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/3eSHHprsyLcEwQUYwAAWmw"
+                },
+                "href": "https://api.spotify.com/v1/artists/3eSHHprsyLcEwQUYwAAWmw",
+                "id": "3eSHHprsyLcEwQUYwAAWmw",
+                "name": "Naima Joris",
+                "type": "artist",
+                "uri": "spotify:artist:3eSHHprsyLcEwQUYwAAWmw"
+              }
+            ],
+            "total_tracks": 8
+          }
+        },
+        {
+          "id": "4iM5W1fYEzqynaeApCVtzu",
+          "uri": "spotify:track:4iM5W1fYEzqynaeApCVtzu",
+          "name": "FKF",
+          "duration_ms": 196100,
+          "explicit": true,
+          "is_playable": true,
+          "external_ids": {
+            "isrc": "BEEV31700002"
+          },
+          "type": "track",
+          "is_local": false,
+          "artists": [
+            {
+              "id": "6NunsZ8S1tAZeXgkSaKz8Z",
+              "name": "Robert.",
+              "uri": "spotify:artist:6NunsZ8S1tAZeXgkSaKz8Z",
+              "type": "artist"
+            }
+          ],
+          "album": {
+            "id": "0eSx3ulByIIvYrdDvKF7mM",
+            "name": "Robert.",
+            "album_type": "single",
+            "release_date": "2017-12-12",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/6NunsZ8S1tAZeXgkSaKz8Z"
+                },
+                "href": "https://api.spotify.com/v1/artists/6NunsZ8S1tAZeXgkSaKz8Z",
+                "id": "6NunsZ8S1tAZeXgkSaKz8Z",
+                "name": "Robert.",
+                "type": "artist",
+                "uri": "spotify:artist:6NunsZ8S1tAZeXgkSaKz8Z"
+              }
+            ],
+            "total_tracks": 3
+          }
+        },
+        {
+          "id": "1pB3Ev17XfALe8GEDvv4nq",
+          "uri": "spotify:track:1pB3Ev17XfALe8GEDvv4nq",
+          "name": "Suds & Soda",
+          "duration_ms": 314200,
+          "explicit": true,
+          "is_playable": true,
+          "external_ids": {
+            "isrc": "GBAAN9400056"
+          },
+          "type": "track",
+          "is_local": false,
+          "artists": [
+            {
+              "id": "3zMir00BoCKhwNTjlT61KN",
+              "name": "dEUS",
+              "uri": "spotify:artist:3zMir00BoCKhwNTjlT61KN",
+              "type": "artist"
+            }
+          ],
+          "album": {
+            "id": "2BRr7xUlb7qNTaGuyOccMh",
+            "name": "Worst Case Scenario",
+            "album_type": "album",
+            "release_date": "1994-01-01",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/3zMir00BoCKhwNTjlT61KN"
+                },
+                "href": "https://api.spotify.com/v1/artists/3zMir00BoCKhwNTjlT61KN",
+                "id": "3zMir00BoCKhwNTjlT61KN",
+                "name": "dEUS",
+                "type": "artist",
+                "uri": "spotify:artist:3zMir00BoCKhwNTjlT61KN"
+              }
+            ],
+            "total_tracks": 14
+          }
+        },
+        {
+          "id": "3JJumTt4xjXr29i2G9Bzcn",
+          "uri": "spotify:track:3JJumTt4xjXr29i2G9Bzcn",
+          "name": "FKD UP WERELD",
+          "duration_ms": 185071,
+          "explicit": true,
+          "is_playable": true,
+          "external_ids": {
+            "isrc": "QZNWQ2584243"
+          },
+          "type": "track",
+          "is_local": false,
+          "artists": [
+            {
+              "id": "3nlA8oiwhpvkZ2GkozXcaU",
+              "name": "Yung Mutte",
+              "uri": "spotify:artist:3nlA8oiwhpvkZ2GkozXcaU",
+              "type": "artist"
+            },
+            {
+              "id": "7GFXTYcnBR9iRXZjDLz3RX",
+              "name": "ADJUA Official",
+              "uri": "spotify:artist:7GFXTYcnBR9iRXZjDLz3RX",
+              "type": "artist"
+            }
+          ],
+          "album": {
+            "id": "27Rmck3K8SOn0Q7jhXHROv",
+            "name": "FKD UP WERELD",
+            "album_type": "single",
+            "release_date": "2025-05-09",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/3nlA8oiwhpvkZ2GkozXcaU"
+                },
+                "href": "https://api.spotify.com/v1/artists/3nlA8oiwhpvkZ2GkozXcaU",
+                "id": "3nlA8oiwhpvkZ2GkozXcaU",
+                "name": "Yung Mutte",
+                "type": "artist",
+                "uri": "spotify:artist:3nlA8oiwhpvkZ2GkozXcaU"
+              },
+              {
+                "external_urls": {
+                  "spotify": "https://open.spotify.com/artist/7GFXTYcnBR9iRXZjDLz3RX"
+                },
+                "href": "https://api.spotify.com/v1/artists/7GFXTYcnBR9iRXZjDLz3RX",
+                "id": "7GFXTYcnBR9iRXZjDLz3RX",
+                "name": "ADJUA Official",
+                "type": "artist",
+                "uri": "spotify:artist:7GFXTYcnBR9iRXZjDLz3RX"
+              }
+            ],
+            "total_tracks": 1
+          }
+        }
+      ],
+      "query": "\"FKJ\" Greener",
+      "expected": "unconfirmed"
     }
   },
   "__match_v35__all about eve|||mine": "spotify:track:5nnorvw2FFQ0q505iJwxr5",
@@ -316945,6 +317438,108 @@
         "artist:\"Shriekback\" The Underwaterboys"
       ],
       "rejections": []
+    },
+    "fkj|greenerfeatsantana": {
+      "artist": "FKJ",
+      "title": "Greener feat. Santana",
+      "source": "egofm_rnb",
+      "attempt": 1,
+      "version": "268",
+      "queries": [
+        "artist:\"FKJ\" track:\"Greener\"",
+        "\"FKJ\" Greener"
+      ],
+      "rejections": [
+        {
+          "id": "1PZQtsLX6FKzqJ0jtFt7oO",
+          "title": "Greener",
+          "artists": [
+            "FKJ",
+            "Carlos Santana"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "3F5CIIzzBbvvZmM66arNhy",
+          "title": "Greener",
+          "artists": [
+            "FKJ",
+            "Carlos Santana"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "66c8oBrbYprHeHY3Sf1ehh",
+          "title": "Greener",
+          "artists": [
+            "FKJ",
+            "Carlos Santana"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "4kqbYPQSeYj8vG2zv7JcHT",
+          "title": "Greener",
+          "artists": [
+            "FKJ",
+            "Carlos Santana",
+            "Toro y Moi"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "4pcIo03WLUA9TtjLDcbiZU",
+          "title": "Greener",
+          "artists": [
+            "FKJ",
+            "Carlos Santana"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "4ZxE2cHNMimN6473ROtyVA",
+          "title": "Greener",
+          "artists": [
+            "FKJ",
+            "Carlos Santana"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "3QxO00jXb9pniGPE5hODde",
+          "title": "Green Grass",
+          "artists": [
+            "Naima Joris",
+            "Vitja Pauwels"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4iM5W1fYEzqynaeApCVtzu",
+          "title": "FKF",
+          "artists": [
+            "Robert."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1pB3Ev17XfALe8GEDvv4nq",
+          "title": "Suds & Soda",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JJumTt4xjXr29i2G9Bzcn",
+          "title": "FKD UP WERELD",
+          "artists": [
+            "Yung Mutte",
+            "ADJUA Official"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ]
     }
   },
   "__not_found_v35__jakob ogawa feat clairo|||you might be sleeping": 1796158780,
@@ -317129,7 +317724,8 @@
     "eugenius|||breakfast": true,
     "bernhoft|||stop/shut up": true,
     "ah! kosmos & busra kayıkcı|||bluet single": true,
-    "kill emil|||62 moments ft ettin & manu": true
+    "kill emil|||62 moments ft ettin & manu": true,
+    "fkj|||greener feat santana": true
   },
   "__match_v35__debo|||empathy": "spotify:track:24vMLWSgdITCmiFyi1Wrh7",
   "__match_v35__bloody knives|||afterimage": "spotify:track:6FyhsHEuPwO53H78NbxKCM",
@@ -317329,7 +317925,7 @@
       "no_search_results": 1
     },
     "egofm_rnb": {
-      "no_confirmed_identity_in_results": 22,
+      "no_confirmed_identity_in_results": 23,
       "matched": 2,
       "no_search_results": 3
     },
