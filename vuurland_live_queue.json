@@ -119042,143 +119042,6 @@
     "_v116_fifo_seq": 44431
   },
   {
-    "artist": "Tom Liwa",
-    "title": "Gib ihnen was sie wollen",
-    "source": "dreampop_radio",
-    "_v116_fifo_seq": 44404,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "56i7vrcN77TKJpVQVGv5tA",
-          "title": "Leute",
-          "artists": [
-            "Tom Liwa"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "2NsPmWj8Lkw8gDs3xFQm3j",
-          "title": "Norbert Liebefeld",
-          "artists": [
-            "Tom Liwa"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "6pXKSo89ne9mbPInCWk8dw",
-          "title": "Götterdämmerung",
-          "artists": [
-            "Zeal & Ardor"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "65fafGAKhqGQjrF52fgZPe",
-          "title": "Die I Threes singen",
-          "artists": [
-            "Tom Liwa"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "3NIDOSThELMihLSOMZcL4k",
-          "title": "Hurra die Welt geht unter",
-          "artists": [
-            "K.I.Z",
-            "Henning May"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1Syhm4vkn6n2DYuFnyI60s",
-          "title": "Scheiß auf eure Party",
-          "artists": [
-            "Ufo361"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6YGWaDnrwrswrvbQ9ispsm",
-          "title": "Ein Antrag auf Erteilung eines Antragformulars",
-          "artists": [
-            "Reinhard Mey"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0jllXz9kf2EBvjIp8f5a7Z",
-          "title": "Stimme des Löwen",
-          "artists": [
-            "Pikayzo"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5kOloY6D9aLrWZ5aEjOyT6",
-          "title": "Was ich mir am meisten wünsch",
-          "artists": [
-            "Tom Gaebel"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "77Dy8k8eaC1ftYjc5mLVUb",
-          "title": "Komm wir geh'n zusammen",
-          "artists": [
-            "Tom Gaebel"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "v272_queries": [
-        "Tom Liwa Gib ihnen was sie wollen"
-      ],
-      "request_kind": "search",
-      "replay_query": "Tom Liwa Gib ihnen was sie wollen",
-      "hints": [
-        {
-          "title": "Leute",
-          "artists": [
-            "Tom Liwa"
-          ],
-          "id": "56i7vrcN77TKJpVQVGv5tA",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "Norbert Liebefeld",
-          "artists": [
-            "Tom Liwa"
-          ],
-          "id": "2NsPmWj8Lkw8gDs3xFQm3j",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "Die I Threes singen",
-          "artists": [
-            "Tom Liwa"
-          ],
-          "id": "65fafGAKhqGQjrF52fgZPe",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Tom Liwa Gib ihnen was sie wollen"
-      ],
-      "at": 1796253914,
-      "reason": "artist_found_title_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796257514
-  },
-  {
     "artist": "MELBY",
     "title": "Music Should Feel",
     "source": "dark_edge",
@@ -121839,5 +121702,37 @@
     "source": "big_sonic_heaven",
     "_v116_fifo_seq": 11596,
     "_v34_retry_at": 1796269192
+  },
+  {
+    "artist": "Fleeting Joys",
+    "title": "Luminous LA",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 44583
+  },
+  {
+    "artist": "Tom Liwa",
+    "title": "Gib ihnen was sie wollen",
+    "source": "dreampop_radio",
+    "_v116_fifo_seq": 44404,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "planned",
+      "v272_queries": [
+        "Tom Liwa Gib ihnen was sie wollen",
+        "artist:\"Tom Liwa\" Gib ihnen was sie wollen"
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Tom Liwa\" Gib ihnen was sie wollen",
+      "hints": [],
+      "queries": [
+        "Tom Liwa Gib ihnen was sie wollen",
+        "artist:\"Tom Liwa\" Gib ihnen was sie wollen"
+      ],
+      "at": 1796265739,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796287339
   }
 ]
