@@ -69450,15 +69450,6 @@
     "_v116_fifo_seq": 34444
   },
   {
-    "artist": "Yaya Bay",
-    "title": "Alright",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 21962,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795594552,
-    "_v270_retry": true
-  },
-  {
     "artist": "THE RASMUS",
     "title": "In The Shadows",
     "source": "dark_edge",
@@ -120399,5 +120390,155 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796260377
+  },
+  {
+    "artist": "KELLY CLARKSON",
+    "title": "Since U Been Gone",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 44475
+  },
+  {
+    "artist": "Miserable",
+    "title": "Violet",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 44476
+  },
+  {
+    "artist": "Sven Weisemann",
+    "title": "Slices (Lars Behrenroth Remix)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 44477
+  },
+  {
+    "artist": "Million Moons",
+    "title": "Black sun rising",
+    "source": "post_rock_nation",
+    "_v116_fifo_seq": 44478
+  },
+  {
+    "artist": "Yaya Bay",
+    "title": "Alright",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 21962,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796278662,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5jjhDIxoYVuH7R8zvdzRpn",
+          "title": "alright",
+          "artists": [
+            "Yaya Bey"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0fL9hbSDBBJERfAj4VmRnN",
+          "title": "Bay of Skaill",
+          "artists": [
+            "The Magnetic North"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7bPu9dgSyx0lTFm4iecxI2",
+          "title": "Alright",
+          "artists": [
+            "Janet Jackson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1xBM7FvxHejGUVlIb3Z3g9",
+          "title": "Wrong",
+          "artists": [
+            "Hopebliss"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "734PUXqvOiLZScnfeg73JB",
+          "title": "Over My Dead Body",
+          "artists": [
+            "Drake"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0mm2W0QVwt4Tenr2PwFJn1",
+          "title": "California Sober",
+          "artists": [
+            "Twin Fin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6k8jlEH1WssLwzXHfZGq3j",
+          "title": "Sad Dream",
+          "artists": [
+            "EchoWave"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4QPKr64AT71UyyNkufE7VQ",
+          "title": "Bliss",
+          "artists": [
+            "Wouter van der List"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6jQq9FWx2hLLbCfErW6xzZ",
+          "title": "Lavish",
+          "artists": [
+            "Kelly Marley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2osN0ZNmgodL3jH8zuBpm9",
+          "title": "De Nothing",
+          "artists": [
+            "Lazaro Mauris"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Yaya Bay Alright"
+      ],
+      "request_kind": "search",
+      "replay_query": "Yaya Bay Alright",
+      "hints": [
+        {
+          "title": "alright",
+          "artists": [
+            "Yaya Bey"
+          ],
+          "id": "5jjhDIxoYVuH7R8zvdzRpn",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Alright",
+          "artists": [
+            "Janet Jackson"
+          ],
+          "id": "7bPu9dgSyx0lTFm4iecxI2",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Yaya Bay Alright"
+      ],
+      "at": 1796257062,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
