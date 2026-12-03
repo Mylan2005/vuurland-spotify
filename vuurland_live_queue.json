@@ -71454,12 +71454,6 @@
     "_v116_fifo_seq": 35145
   },
   {
-    "artist": "TV",
-    "title": "The Rick Pitino Show open 1987",
-    "source": "wbru",
-    "_v116_fifo_seq": 35147
-  },
-  {
     "artist": "Windsor for the Derby",
     "title": "Stasis",
     "source": "ignoreradio_shoegaze",
@@ -119110,12 +119104,6 @@
     "_v116_fifo_seq": 44417
   },
   {
-    "artist": "Lana Del Rey",
-    "title": "Lies (with Zach Bryan)",
-    "source": "wbru",
-    "_v116_fifo_seq": 44418
-  },
-  {
     "artist": "Lost in Kyiv",
     "title": "Squaring the Circle",
     "source": "post_rock_nation",
@@ -121072,5 +121060,113 @@
     "source": "radio_britannia",
     "_v116_fifo_seq": 26536,
     "_v34_retry_at": 1796266035
+  },
+  {
+    "artist": "TV",
+    "title": "The Rick Pitino Show open 1987",
+    "source": "wbru",
+    "_v116_fifo_seq": 35147,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3vkQ5DAB1qQMYO4Mr9zJN6",
+          "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+          "artists": [
+            "ABBA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "32E2aUxf0qRVRFlAPXUXVE",
+          "title": "Poor, Stupid & Ugly",
+          "artists": [
+            "Pitti Polak"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6cblRiEGDRNZgowcm951R3",
+          "title": "Sandra’s Rose",
+          "artists": [
+            "Drake"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1QNWh7Iwe2dcc2NzEalJ14",
+          "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+          "artists": [
+            "ABBA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5XBJS5fkwY4ZakIJ3l7Rir",
+          "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+          "artists": [
+            "ABBA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1UecT4gdr4JwMUZMGxES4p",
+          "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+          "artists": [
+            "ABBA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6xoqgoRLbHFzsFJSRl355m",
+          "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+          "artists": [
+            "ABBA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7LKWkqqOYGiM9NEhLLDEOY",
+          "title": "Rocky",
+          "artists": [
+            "Paul Severs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "31jKrLpsPE30B6BILlsCIG",
+          "title": "Toekomst En Geluk",
+          "artists": [
+            "Cast Napoleon, de musical",
+            "Piek van der Kaaden",
+            "Karin Jacobs",
+            "Jelle Cleymans"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3zhBugPUpw2zRu2PRXJCMW",
+          "title": "Permanent Tijdelijk",
+          "artists": [
+            "Michael Van Peel"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "The Rick Pitino Show open 1987 TV"
+      ],
+      "request_kind": "search",
+      "replay_query": "The Rick Pitino Show open 1987 TV",
+      "hints": [],
+      "queries": [
+        "The Rick Pitino Show open 1987 TV"
+      ],
+      "at": 1796262587,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796266187
   }
 ]
