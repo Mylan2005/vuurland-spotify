@@ -122720,90 +122720,6 @@
     "_v116_fifo_seq": 45283
   },
   {
-    "artist": "Deadbeat",
-    "title": "Argenis and Cristobal",
-    "source": "gri_balkon",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 43987,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "3pSkRsuZv57a1yCxJPiBiT",
-          "title": "Deadbeat Gospel",
-          "artists": [
-            "Barry Can't Swim",
-            "somedeadbeat"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6mBYIvlhEaNaullLg2wm4q",
-          "title": "Deadbeat Gospel",
-          "artists": [
-            "Barry Can't Swim",
-            "somedeadbeat"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6rNjLoNBHPzOvRp6A3COkK",
-          "title": "Deadlock Eyes",
-          "artists": [
-            "STAKE"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2LyzHe0mBVKLwYsoY334Ex",
-          "title": "Dead On My Feet",
-          "artists": [
-            "Absynthe Minded"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2tmwv6kSPVijKfKgMWN6hP",
-          "title": "De Aarde",
-          "artists": [
-            "Sarah Bettens",
-            "Jan De Wilde"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5ZB3qsntETxLxm4bSoZJd7",
-          "title": "AIRGUN",
-          "artists": [
-            "Bonakar"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2BsWhMgbY47SeWAsyDYQcB",
-          "title": "Deadbeat",
-          "artists": [
-            "Mathias Julin"
-          ],
-          "reason": "three_word_title_threshold"
-        }
-      ],
-      "strategy": "initial",
-      "v272_queries": [
-        "Argenis and Cristobal Deadbeat"
-      ],
-      "request_kind": "search",
-      "replay_query": "Argenis and Cristobal Deadbeat",
-      "hints": [],
-      "queries": [
-        "Argenis and Cristobal Deadbeat"
-      ],
-      "at": 1796329769,
-      "reason": "neither_identity_found"
-    },
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796333369
-  },
-  {
     "artist": "PROTOMARTYR",
     "title": "Why Does It Shake",
     "source": "dark_edge",
@@ -124053,5 +123969,29 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796338684
+  },
+  {
+    "artist": "The Fauns",
+    "title": "Rise",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 45351
+  },
+  {
+    "artist": "Jupiter",
+    "title": "Carefully",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 45352
+  },
+  {
+    "artist": "I Hear Sirens",
+    "title": "Illuminating Frequencies",
+    "source": "post_rock_nation",
+    "_v116_fifo_seq": 45353
+  },
+  {
+    "artist": "If These Trees Could Talk",
+    "title": "Thirty-Six Silos",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 45354
   }
 ]
