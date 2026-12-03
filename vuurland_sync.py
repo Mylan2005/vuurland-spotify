@@ -8090,23 +8090,6 @@ def sync():
     if not isinstance(live_queue, list):
         raise ValueError("Live queue is geen JSON-lijst; niet overschrijven")
 
-    # One-time recovery of legacy laut.fm language-review deferrals.
-    # Do not reset Spotify retry/candidate strategy cooldowns.
-    if not cache.get("__laut_fm_shared_language_filter_v1"):
-        recovered = 0
-        for item in live_queue:
-            if (isinstance(item, dict) and item.get("source") == "laut_fm_post_rock"
-                    and item.get("_v34_retry_at") and not item.get("_v34_search_variant")
-                    and not item.get("_v270_retry")
-                    and v106_language_decision(item.get("artist", ""), item.get("title", "")) == "review"):
-                item.pop("_v34_retry_at", None)
-                recovered += 1
-        if recovered:
-            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-        cache["__laut_fm_shared_language_filter_v1"] = True
-        save_cache(cache)
-        print(f"laut.fm: {recovered} oude taalwachttijden verwijderd.")
-
     # De acht livebronnen én het Duyster-archief mogen in deze FIFO blijven.
     # Andere uitgeschakelde radiozenders blijven geweerd.
     before_source_filter = len(live_queue)
@@ -8145,6 +8128,24 @@ def sync():
 
     seen = load_seen()
     cache = load_cache()
+
+    # One-time recovery of legacy laut.fm language-review deferrals.
+    # Do not reset Spotify retry/candidate strategy cooldowns.
+    if not cache.get("__laut_fm_shared_language_filter_v1"):
+        recovered = 0
+        for item in live_queue:
+            if (isinstance(item, dict) and item.get("source") == "laut_fm_post_rock"
+                    and item.get("_v34_retry_at") and not item.get("_v34_search_variant")
+                    and not item.get("_v270_retry")
+                    and v106_language_decision(item.get("artist", ""), item.get("title", "")) == "review"):
+                item.pop("_v34_retry_at", None)
+                recovered += 1
+        if recovered:
+            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+        cache["__laut_fm_shared_language_filter_v1"] = True
+        save_cache(cache)
+        print(f"laut.fm: {recovered} oude taalwachttijden verwijderd.")
+
     # Nieuwe start november 2026: bewaar Spotify playlist-volume-ID's en API
     # cooldowns, maar vergeet oude radioplays, FIFO en oude playlistinventaris.
     # De bestaande Spotify-playlists en likes worden NOOIT verwijderd.
