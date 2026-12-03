@@ -3912,6 +3912,8 @@ def find_spotify_track(
         if not protected_query:
             query = v273.plan(load_cache(), artist, title, matcher_state, search_variant) or query
             query = v272.avoid_repeat(matcher_state, query, [f"{spotify_search_artist} {search_title}", f"{search_title} {spotify_search_artist}", f'track:"{search_title}" {spotify_search_artist}'], search_variant)
+        if not protected_query:
+            query = v272.typography_queries(artist, search_title, matcher_state, search_variant) or query
         v272.remember_query(matcher_state, query)
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
