@@ -85782,15 +85782,6 @@
     "_v116_fifo_seq": 38939
   },
   {
-    "artist": "Tor",
-    "title": "Let Me Down",
-    "source": "gri_balkon",
-    "_v116_fifo_seq": 31922,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795816184,
-    "_v270_retry": true
-  },
-  {
     "artist": "THE FIN.",
     "title": "Veil",
     "source": "dark_edge",
@@ -120947,5 +120938,121 @@
     "title": "Psycho Popsong",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 44539
+  },
+  {
+    "artist": "Tor",
+    "title": "Let Me Down",
+    "source": "gri_balkon",
+    "_v116_fifo_seq": 31922,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796283745,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3evG0BIqEFMMP7lVJh1cSf",
+          "title": "Don't Let Me Down - Remastered 2009",
+          "artists": [
+            "The Beatles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1oafHNjk9StvgY99AzGFwV",
+          "title": "Let Me Down",
+          "artists": [
+            "Alice on the roof"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7hWXUcVZ7H3vJq39Xe9HVt",
+          "title": "Let Me See",
+          "artists": [
+            "Morcheeba"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1tfZtA15BfJHQTUy3dqTKC",
+          "title": "Build Me Up Buttercup - Mono",
+          "artists": [
+            "The Foundations"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2YIIDMcF9zWJ2xcFSA99lH",
+          "title": "Charge It",
+          "artists": [
+            "ENNY"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7oVEtyuv9NBmnytsCIsY5I",
+          "title": "BURN IT DOWN",
+          "artists": [
+            "Linkin Park"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4kNo11vdrnyVkBkuc1dQTT",
+          "title": "Melvin",
+          "artists": [
+            "Arsenal"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3IGmkbXx3aPhbmalsWZIS9",
+          "title": "A Little Bitty Tear",
+          "artists": [
+            "Skeeter Davis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4nQW4YGzLMfuJzMLtnScen",
+          "title": "A Little Bitty Tear",
+          "artists": [
+            "Don Gibson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Hy4Hkod6L5hEfX4y4AxvL",
+          "title": "A Little Bitty Tear",
+          "artists": [
+            "Cliff Adams Singers"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Tor Let Me Down"
+      ],
+      "request_kind": "search",
+      "replay_query": "Tor Let Me Down",
+      "hints": [
+        {
+          "title": "Let Me Down",
+          "artists": [
+            "Alice on the roof"
+          ],
+          "id": "1oafHNjk9StvgY99AzGFwV",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Tor Let Me Down"
+      ],
+      "at": 1796262145,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
