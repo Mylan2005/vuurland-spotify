@@ -96987,65 +96987,6 @@
     "_v116_fifo_seq": 41455
   },
   {
-    "artist": "Eagles",
-    "title": "Hotel California (live acoustic)",
-    "source": "mellow_mix",
-    "_v116_fifo_seq": 15729,
-    "_v264_matcher": {
-      "request_kind": "search",
-      "hints": [
-        {
-          "title": "Hotel California - Live On MTV, 1994",
-          "artists": [
-            "Eagles"
-          ],
-          "id": "2GpBrAoCwt48fxjgjlzMd4",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "Hotel California - Live From The Forum, Inglewood, CA, 9/12, 14, 15/2018",
-          "artists": [
-            "Eagles"
-          ],
-          "id": "3Tu7tYAgL3ypN4J5OJqyX9",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "Hotel California - 2013 Remaster",
-          "artists": [
-            "Eagles"
-          ],
-          "id": "40riOy7x9W7GXjyGp4pjAv",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "Hotel California - Live at The Forum, Los Angeles, CA, 10/20-22/1976",
-          "artists": [
-            "Eagles"
-          ],
-          "id": "0cNwyA4Qiyr29I90ezhr0X",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Hotel California (live acoustic) Eagles"
-      ],
-      "at": 1795987764,
-      "reason": "artiest_gevonden_titel_wijkt_af"
-    },
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795988364,
-    "_v270_retry": true
-  },
-  {
     "artist": "BEBE",
     "title": "Siempre me quedará",
     "source": "dark_edge",
@@ -124010,5 +123951,49 @@
     "title": "Portals",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 44829
+  },
+  {
+    "artist": "Bend",
+    "title": "Waiting",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 44830
+  },
+  {
+    "artist": "Longingsky",
+    "title": "Stay (Brighton Road mix)",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 44831
+  },
+  {
+    "artist": "John Lennon / Plastic Ono Band",
+    "title": "Happy Xmas (War Is Over)",
+    "source": "radio_x_chilled",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 44832
+  },
+  {
+    "artist": "Eagles",
+    "title": "Hotel California (live acoustic)",
+    "source": "mellow_mix",
+    "_v116_fifo_seq": 15729,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "Hotel California (live acoustic) Eagles",
+        "artist:\"Eagles\" track:\"Hotel California (live acoustic)\""
+      ],
+      "at": 1796287878,
+      "reason": "no_results",
+      "rejections": [],
+      "strategy": "specialized",
+      "v272_queries": [
+        "artist:\"Eagles\" track:\"Hotel California (live acoustic)\""
+      ],
+      "replay_query": "artist:\"Eagles\" track:\"Hotel California (live acoustic)\""
+    },
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796309478,
+    "_v270_retry": true
   }
 ]
