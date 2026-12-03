@@ -120527,138 +120527,6 @@
     "_v116_fifo_seq": 44557
   },
   {
-    "artist": "Spaceman Spiff",
-    "title": "Zeit Zu Bleiben",
-    "source": "dreampop_radio",
-    "_v116_fifo_seq": 44438,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "5VJpgrMYL1cz82k2ikke6Z",
-          "title": "Zeit Zu Bleiben",
-          "artists": [
-            "Hannes Wittmer // Spaceman Spiff"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6YT2kztocIFmJXlIfCY6em",
-          "title": "Zeit zu bleiben",
-          "artists": [
-            "Hannes Wittmer // Spaceman Spiff"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2TTXOjntCIepJNboJtpbbD",
-          "title": "Heute hier, morgen dort",
-          "artists": [
-            "Hannes Wader"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5RKvst7SDOCTWGlLcF6kSE",
-          "title": "Anders",
-          "artists": [
-            "01099",
-            "Paul",
-            "Ski Aggu"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5TYmnScjaRecWuBqEaA7S5",
-          "title": "Anders",
-          "artists": [
-            "01099",
-            "Paul",
-            "Ski Aggu"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "00G4JuYB9JVpMtHBulnd1y",
-          "title": "& Jay-Z singt uns ein Lied",
-          "artists": [
-            "Thees Uhlmann",
-            "Casper"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "630taJK9lus7jr3LPjKLlx",
-          "title": "Elk Einde Is Een Nieuw Begin",
-          "artists": [
-            "Buurman"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1l9bkq0chrHMU2B5GCh4pT",
-          "title": "Heute hier, morgen dort - Live",
-          "artists": [
-            "Hannes Wader"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7DMU42WuSuC4nPspSJwW8v",
-          "title": "Scared of Yourself",
-          "artists": [
-            "Zornik"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3ntgBmbCmFYu3hGpUscH7i",
-          "title": "Spiegel",
-          "artists": [
-            "Tourist LeMC",
-            "Raymond Van Het Groenewoud"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "v272_queries": [
-        "Spaceman Spiff Zeit Zu Bleiben"
-      ],
-      "request_kind": "search",
-      "replay_query": "Spaceman Spiff Zeit Zu Bleiben",
-      "hints": [
-        {
-          "title": "Zeit Zu Bleiben",
-          "artists": [
-            "Hannes Wittmer // Spaceman Spiff"
-          ],
-          "id": "5VJpgrMYL1cz82k2ikke6Z",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "Zeit zu bleiben",
-          "artists": [
-            "Hannes Wittmer // Spaceman Spiff"
-          ],
-          "id": "6YT2kztocIFmJXlIfCY6em",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Spaceman Spiff Zeit Zu Bleiben"
-      ],
-      "at": 1796263442,
-      "reason": "title_found_credit_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796267042
-  },
-  {
     "artist": "Paul Ritch",
     "title": "Shake It (Daniel Stefanik Berghain Edit)",
     "source": "dj_neihtul",
@@ -122597,5 +122465,87 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796273816
+  },
+  {
+    "artist": "Sungaze",
+    "title": "Always Looking Behind",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 44650
+  },
+  {
+    "artist": "Tropic of Cancer",
+    "title": "More Alone",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 44651
+  },
+  {
+    "artist": "Blak",
+    "title": "Contra nosaltres quan siguem fort",
+    "source": "post_rock_nation",
+    "_v116_fifo_seq": 44652
+  },
+  {
+    "artist": "Spaceman Spiff",
+    "title": "Zeit Zu Bleiben",
+    "source": "dreampop_radio",
+    "_v116_fifo_seq": 44438,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5VJpgrMYL1cz82k2ikke6Z",
+          "title": "Zeit Zu Bleiben",
+          "artists": [
+            "Hannes Wittmer // Spaceman Spiff"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6YT2kztocIFmJXlIfCY6em",
+          "title": "Zeit zu bleiben",
+          "artists": [
+            "Hannes Wittmer // Spaceman Spiff"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Spaceman Spiff Zeit Zu Bleiben",
+        "artist:\"Spaceman Spiff\" Zeit Zu Bleiben"
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Spaceman Spiff\" Zeit Zu Bleiben",
+      "hints": [
+        {
+          "title": "Zeit Zu Bleiben",
+          "artists": [
+            "Hannes Wittmer // Spaceman Spiff"
+          ],
+          "id": "5VJpgrMYL1cz82k2ikke6Z",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Zeit zu bleiben",
+          "artists": [
+            "Hannes Wittmer // Spaceman Spiff"
+          ],
+          "id": "6YT2kztocIFmJXlIfCY6em",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Spaceman Spiff Zeit Zu Bleiben",
+        "artist:\"Spaceman Spiff\" Zeit Zu Bleiben"
+      ],
+      "at": 1796270381,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796291981
   }
 ]
