@@ -71532,15 +71532,6 @@
     "_v116_fifo_seq": 35176
   },
   {
-    "artist": "Prince & The Revolution",
-    "title": "Purple Rain",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 22187,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795628683,
-    "_v270_retry": true
-  },
-  {
     "artist": "THE DUST BROTHERS",
     "title": "This Is Your Life",
     "source": "dark_edge",
@@ -121358,5 +121349,132 @@
     "title": "Spirit Of Your Friend",
     "source": "indie_x_fm",
     "_v116_fifo_seq": 44565
+  },
+  {
+    "artist": "Prince & The Revolution",
+    "title": "Purple Rain",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 22187,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796285759,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1uvyZBs4IZYRebHIB1747m",
+          "title": "Purple Rain",
+          "artists": [
+            "Prince"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3FnP3j1TyiTwbJb5AR2ynT",
+          "title": "Purple Rain - 7\" Single Edit; 2017 Remaster",
+          "artists": [
+            "Prince"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6P8EQDBxrHmBWJgnN9lL8g",
+          "title": "Purple Rain - Live In Syracuse, March 30, 1985 - 2022 Remaster",
+          "artists": [
+            "Prince"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6sby78fghipoXHQLeeZFFH",
+          "title": "When Doves Cry",
+          "artists": [
+            "Prince"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1gxdWpeOUBpvB908fiZs4D",
+          "title": "Let Me Love You Like A Woman",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1vfvy1Of0iJLDjh5eMfVyI",
+          "title": "Purple Rain - 2015 Paisley Park Remaster",
+          "artists": [
+            "Prince"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "55EelrA8250jCznurTC1Jb",
+          "title": "Purple Rain",
+          "artists": [
+            "Prince"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4IU1RL4BKvFyXtbTwaHAvW",
+          "title": "Ventura Highway",
+          "artists": [
+            "America",
+            "George Martin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5DHvZxNj1Yg3NgUpKFMFE6",
+          "title": "Rex",
+          "artists": [
+            "Customs"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Prince & The Revolution Purple Rain"
+      ],
+      "request_kind": "search",
+      "replay_query": "Prince & The Revolution Purple Rain",
+      "hints": [
+        {
+          "title": "Purple Rain",
+          "artists": [
+            "Prince"
+          ],
+          "id": "1uvyZBs4IZYRebHIB1747m",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Purple Rain",
+          "artists": [
+            "Prince"
+          ],
+          "id": "55EelrA8250jCznurTC1Jb",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Prince & The Revolution Purple Rain"
+      ],
+      "at": 1796264159,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
