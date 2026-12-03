@@ -112425,13 +112425,6 @@
     "_v116_fifo_seq": 43986
   },
   {
-    "artist": "Deadbeat",
-    "title": "Argenis and Cristobal",
-    "source": "gri_balkon",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 43987
-  },
-  {
     "artist": "BREATHE.",
     "title": "Home",
     "source": "dark_edge",
@@ -123307,5 +123300,107 @@
     "title": "Red Right Hand",
     "source": "indie_x_fm",
     "_v116_fifo_seq": 45280
+  },
+  {
+    "artist": "Snow Patrol",
+    "title": "Starfighter Pilot",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 45281
+  },
+  {
+    "artist": "Sleigh Bells",
+    "title": "True Seekers",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 45282
+  },
+  {
+    "artist": "UpcDowncLeftcRightcAbc + Start",
+    "title": "Stand shadowless like silence (2015)",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 45283
+  },
+  {
+    "artist": "Deadbeat",
+    "title": "Argenis and Cristobal",
+    "source": "gri_balkon",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 43987,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3pSkRsuZv57a1yCxJPiBiT",
+          "title": "Deadbeat Gospel",
+          "artists": [
+            "Barry Can't Swim",
+            "somedeadbeat"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6mBYIvlhEaNaullLg2wm4q",
+          "title": "Deadbeat Gospel",
+          "artists": [
+            "Barry Can't Swim",
+            "somedeadbeat"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6rNjLoNBHPzOvRp6A3COkK",
+          "title": "Deadlock Eyes",
+          "artists": [
+            "STAKE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2LyzHe0mBVKLwYsoY334Ex",
+          "title": "Dead On My Feet",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2tmwv6kSPVijKfKgMWN6hP",
+          "title": "De Aarde",
+          "artists": [
+            "Sarah Bettens",
+            "Jan De Wilde"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ZB3qsntETxLxm4bSoZJd7",
+          "title": "AIRGUN",
+          "artists": [
+            "Bonakar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2BsWhMgbY47SeWAsyDYQcB",
+          "title": "Deadbeat",
+          "artists": [
+            "Mathias Julin"
+          ],
+          "reason": "three_word_title_threshold"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Argenis and Cristobal Deadbeat"
+      ],
+      "request_kind": "search",
+      "replay_query": "Argenis and Cristobal Deadbeat",
+      "hints": [],
+      "queries": [
+        "Argenis and Cristobal Deadbeat"
+      ],
+      "at": 1796329769,
+      "reason": "neither_identity_found"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796333369
   }
 ]
