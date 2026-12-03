@@ -76710,12 +76710,6 @@
     "_v116_fifo_seq": 36945
   },
   {
-    "artist": "Simpsons",
-    "title": "Patty and Selma bring food",
-    "source": "wbru",
-    "_v116_fifo_seq": 36949
-  },
-  {
     "artist": "Carpool",
     "title": "Tommy's Car",
     "source": "ignoreradio_shoegaze",
@@ -123103,12 +123097,6 @@
     "_v116_fifo_seq": 45028
   },
   {
-    "artist": "Lana Del Rey",
-    "title": "Lies (with Zach Bryan)",
-    "source": "wbru",
-    "_v116_fifo_seq": 45029
-  },
-  {
     "artist": "Halocraft",
     "title": "New Beginnings",
     "source": "post_rock_nation",
@@ -124143,5 +124131,138 @@
     "source": "radio_britannia",
     "_v116_fifo_seq": 26536,
     "_v34_retry_at": 1796316662
+  },
+  {
+    "artist": "THE SMASHING PUMPKINS",
+    "title": "Silvery Sometimes (Ghosts)",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 45103
+  },
+  {
+    "artist": "Slowdive",
+    "title": "Sleep",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 45104
+  },
+  {
+    "artist": "Antennas to Heaven",
+    "title": "Twisted Innards",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 45105
+  },
+  {
+    "artist": "Simpsons",
+    "title": "Patty and Selma bring food",
+    "source": "wbru",
+    "_v116_fifo_seq": 36949,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3qSEKPVXx7NukDovhpL2H0",
+          "title": "Wedding in Leipzig",
+          "artists": [
+            "Jens Lekman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1JlrnS4a8lc0nDlMAGVlCR",
+          "title": "'t Smidje",
+          "artists": [
+            "Laïs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1tLr54Cp98brvecX9qUyMy",
+          "title": "Hiep hoera voor Sinterklaas",
+          "artists": [
+            "K3",
+            "De Grote Sinterklaasfilm"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6whg3nXJrGnCfJwsc5eKBc",
+          "title": "Dag Sinterklaasje",
+          "artists": [
+            "Samson & Gert",
+            "Kabouter Plop",
+            "Piet Piraat",
+            "Mega Mindy",
+            "Sinterklaasliedjes",
+            "Studio 100",
+            "Liedjestuin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1H2bOkKp3CFoi8MlbthJLy",
+          "title": "De Zak Van Sinterklaas",
+          "artists": [
+            "Mega Mindy",
+            "Sinterklaasliedjes",
+            "Studio 100",
+            "Liedjestuin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4MJCWJToenwRwNSEYM3yH3",
+          "title": "House Fire",
+          "artists": [
+            "DYG"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1SiaemblLOKRcvMzZ8eORN",
+          "title": "Sinterklaas Kapoentje",
+          "artists": [
+            "Sinterklaasmuziek"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0djL4rVhQbhbwxihSezQt0",
+          "title": "Self Sabotage",
+          "artists": [
+            "Tony Cota"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "45EsEbA9MNFRXou6ivQh0e",
+          "title": "ADVENTURE TIME",
+          "artists": [
+            "Rk Lakez"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4x7L8zYikyCLbVS2fashO0",
+          "title": "David Dinkins",
+          "artists": [
+            "Darius Dior"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Patty and Selma bring food Simpsons"
+      ],
+      "request_kind": "search",
+      "replay_query": "Patty and Selma bring food Simpsons",
+      "hints": [],
+      "queries": [
+        "Patty and Selma bring food Simpsons"
+      ],
+      "at": 1796313209,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796316809
   }
 ]
