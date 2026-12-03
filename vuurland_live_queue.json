@@ -1198,12 +1198,6 @@
     "_v116_fifo_seq": 15191
   },
   {
-    "artist": "cat in the case.",
-    "title": "Summer",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 15196
-  },
-  {
     "artist": "Yucky Bangs",
     "title": "Fire Season",
     "source": "dkfm_shoegaze",
@@ -119363,20 +119357,6 @@
     "_v116_fifo_seq": 44393
   },
   {
-    "artist": "CIEL",
-    "title": "Baby Don't You Know",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 12633,
-    "_v34_retry_at": 1796255658
-  },
-  {
-    "artist": "Momma",
-    "title": "Motorbike",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 14951,
-    "_v34_retry_at": 1796255662
-  },
-  {
     "artist": "Observer",
     "title": "Plastic",
     "source": "dkfm_shoegaze",
@@ -120381,5 +120361,49 @@
     "title": "Collect",
     "source": "indie_x_fm",
     "_v116_fifo_seq": 44473
+  },
+  {
+    "artist": "Xeno & Oaklander",
+    "title": "Magic of the Manifold",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 44474
+  },
+  {
+    "artist": "CIEL",
+    "title": "Baby Don't You Know",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 12633,
+    "_v34_retry_at": 1796260370
+  },
+  {
+    "artist": "Momma",
+    "title": "Motorbike",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 14951,
+    "_v34_retry_at": 1796260374
+  },
+  {
+    "artist": "cat in the case.",
+    "title": "Summer",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 15196,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"cat in the case.\" track:\"Summer\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"cat in the case.\" track:\"Summer\"",
+      "hints": [],
+      "queries": [
+        "artist:\"cat in the case.\" track:\"Summer\""
+      ],
+      "at": 1796256777,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796260377
   }
 ]
