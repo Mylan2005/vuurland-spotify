@@ -1245,6 +1245,25 @@ def v261_station_jingle(artist, title):
     return bool(a and re.fullmatch(re.escape(a) + r"jingles?\d*", compact))
 
 
+def v276_non_music(source, artist, title):
+    """Single conservative gate for radio ingestion, FIFO and Spotify matching."""
+    return bool(v261_station_jingle(artist, title) or v263.jingle(artist, title)
+                or v256_non_music_fragment(source, artist, title)
+                or v271.radio_set(title) or v272.non_music(artist, title)
+                or is_interview_fragment(title))
+
+
+def v276_clean_radio_queue(live_queue):
+    before = len(live_queue)
+    live_queue[:] = [item for item in live_queue if not (
+        isinstance(item, dict) and not v274.direct_uri(item)
+        and v276_non_music(item.get("source"), item.get("artist", ""), item.get("title", "")))]
+    removed = before - len(live_queue)
+    if removed:
+        print(f"🧹 v276: {removed} jingles/reclames/spraakfragmenten uit FIFO verwijderd.")
+    return removed
+
+
 def v261_version_parts(value):
     """Peel only explicit trailing Instrumental/Original Mix labels."""
     raw = str(value or "").strip()
@@ -2815,7 +2834,7 @@ def find_spotify_track(
         print(f"⏭️ v101: gebruiker heeft deze opname uitgesloten: {artist} — {title}")
         return None
 
-    if v261_station_jingle(artist, title) or v263.jingle(artist, title):
+    if v276_non_music(None, artist, title):
         return None
 
     # Canonicalize repeated/comma/bracket version metadata without changing
@@ -7361,7 +7380,9 @@ def v96_collect_live_plays(radio_sources, cache, seen, live_queue,
         reasons = {}
         seen_this_scan = set()
         for key, artist, title in reversed(arrivals):
-            if (skip_unavailable_radio_x_recording(sid, artist, title)
+            if v276_non_music(sid, artist, title):
+                reason = "v276: jingle/reclame/spraakfragment"
+            elif (skip_unavailable_radio_x_recording(sid, artist, title)
                     or skip_unavailable_dkfm_edge_recording(sid, artist, title)):
                 reason = "v253: door gebruiker bevestigd niet beschikbaar op Spotify"
             elif v101_radio_key(artist, title) in V101_EXCLUDED_RADIO_TRACKS:
@@ -8124,6 +8145,10 @@ def sync():
         print(f"🧹 {removed_count} wachtende nummers van uitgeschakelde bronnen verwijderd.")
         atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
 
+    # v276: purge the entire existing radio FIFO before any Spotify request.
+    if v276_clean_radio_queue(live_queue):
+        atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+
     # v48: interviews uit reeds bestaande wachtrij filteren vóór de scheduler.
     interviews_in_queue = sum(
         isinstance(x, dict) and not v274.direct_uri(x) and is_interview_fragment(x.get("title", ""))
@@ -8520,8 +8545,7 @@ def sync():
     # geen extra Spotify-call, geen reset en bestaande queue-volgorde intact.
     def _v194_eligible(artist, title):
         return not (
-            is_interview_fragment(title)
-            or v263.jingle(artist, title)
+            v276_non_music(None, artist, title)
             or v191_is_german_vocal_risk(artist, title)
             or v140_is_unwanted_language_title(title, artist)
             or v131_block_nonlatin_east_asian(artist, title)
@@ -8685,6 +8709,9 @@ def sync():
         print(f"🧹 v119: {_v119_removed} Duitstalige titel(s)/bevestigde Duitse zang uit live queue verwijderd.")
     atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
     save_cache(cache)
+
+    if v276_clean_radio_queue(live_queue):
+        atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
 
     _v116_restored = v116_stamp_fifo(live_queue, cache)
     if _v116_restored:
@@ -9512,7 +9539,7 @@ def sync():
 
             # Reject even previously queued station jingles before any cache
             # reuse, archive linkage or Spotify request.
-            if v261_station_jingle(artist, title) or v263.jingle(artist, title) or v256_non_music_fragment(item.get("source"), artist, title) or v271.radio_set(title) or v272.non_music(artist, title):
+            if v276_non_music(item.get("source"), artist, title):
                 print(f"⏭️ Stationjingle geblokkeerd: {artist} — {title}")
                 live_queue.pop(0)
                 atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)

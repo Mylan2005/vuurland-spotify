@@ -51,3 +51,30 @@ assert global_music_reject_reason("Fall Out Boy","Sugar, We're Goin' Down")
 assert not global_music_reject_reason("Muse","Unravelling")
 assert not global_music_reject_reason("Bleech 9:3","Tourniquet")
 print("✅ v256: twee livebronnen, verse nulmeting, jingles buiten FIFO, zware uitgesloten bands geweerd.")
+
+# v276 regression: actual leaked radio metadata and legitimate music.
+for station, artist, title in (
+    ("dkfm_classic", "Swirlies -", "DKFM - DKFM Classic Ident 7"),
+    ("indie_select", "Indieselect", "Indieselect-Jingle-"),
+    ("wbru", "Advertising", "Energizer bunny keeps going and going"),
+    ("wbru", "Movies", "The Shawshank Redemption - Hope is a dangerous thing"),
+    ("wbru", "Technology", "Super Mario Bros for NES world clear"),
+    ("wbru", "News", "Buddy Cianci resigns as mayor"),
+    ("wbru", "Gabriella", "@iamwbru on Instagram - check us out"),
+    ("wbru", "Possibly Podcast", "How do data centers affect your electricity bill?"),
+    ("mellow_mix", "Station", "Station ID 2"),
+):
+    assert skip(station, artist, title), (station, artist, title)
+for station, artist, title in (
+    ("dark_edge", "PLACEBO", "Commercial for Levi"),
+    ("dark_edge", "GURR", "Fake News"),
+    ("indie_select", "Sophia", "Technology Won't Save Us"),
+    ("ignoreradio_shoegaze", "Sleep Movies", "Dunk"),
+    ("wbru", "R.E.M.", "Radio Free Europe"),
+    ("wbru", "DJ Shadow", "Midnight in a Perfect World"),
+):
+    assert not skip(station, artist, title), (station, artist, title)
+assert 'if v276_non_music(sid, artist, title):' in s
+assert s.count('if v276_clean_radio_queue(live_queue):') >= 2
+assert 'if v276_non_music(item.get("source"), artist, title):' in s
+print("v276: globale jinglefilter en FIFO-opruiming gecontroleerd.")
