@@ -1,5 +1,10 @@
 """v171: live-nulmeting en oude seen-status blokkeren nieuwe uitzendingen niet."""
 import ast
+import re
+import v263_matcher_core as v263
+import v271_general_metadata as v271
+import v272_general_recovery as v272
+from v256_station_hygiene import non_music_fragment as v256_non_music_fragment
 from pathlib import Path
 from vuurland_music_policy import global_music_reject_reason
 from v252_unavailable_radio_x import skip_unavailable_radio_x_recording
@@ -15,6 +20,8 @@ def key(a, t):
     return a.lower() + "|||" + t.lower()
 
 ns = {
+    "re": re, "v263": v263, "v271": v271, "v272": v272,
+    "v256_non_music_fragment": v256_non_music_fragment,
     "RADIO_SOURCE_ORDER": ("vuurland", "mellow_mix", "radio_britannia", "big_sonic_heaven"),
     "_v47_key": key,
     "v101_radio_key": lambda a, t: (" ".join(a.casefold().split()), " ".join(t.casefold().split())),
@@ -29,7 +36,10 @@ ns = {
     "radio_matches_playlist": lambda a, t, keys: key(a, t) in keys,
     "time": __import__("time"),
 }
-exec(compile(ast.Module(body=[node], type_ignores=[]), "<v96>", "exec"), ns)
+helpers = [n for n in tree.body if isinstance(n, ast.FunctionDef)
+           and n.name in {"v261_station_jingle", "v276_non_music"}]
+assert len(helpers) == 2
+exec(compile(ast.Module(body=helpers + [node], type_ignores=[]), "<v96>", "exec"), ns)
 collect = ns["v96_collect_live_plays"]
 
 for sid in ns["RADIO_SOURCE_ORDER"]:
@@ -105,3 +115,11 @@ assert q == []
 
 # Oude snapshots van uitgeschakelde bronnen krijgen geen toegang tot de FIFO.
 print("✅ v171: vier radiofeeds: nulmeting, enkel nieuwe plays, zonder dubbels")
+
+# Real integration: spoken clips never enter the FIFO, normal tracks do.
+cache, q = {}, []
+src = [{"id": "wbru", "name": "WBRU", "tracks": [("Artist", "Anchor")]}]
+assert collect(src, cache, set(), q) == 0
+src[0]["tracks"] = [("R.E.M.", "Radio Free Europe"), ("Advertising", "Energizer bunny keeps going and going"), ("Artist", "Anchor")]
+assert collect(src, cache, set(), q) == 1
+assert [x["artist"] for x in q] == ["R.E.M."]
