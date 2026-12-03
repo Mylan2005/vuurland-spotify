@@ -7363,8 +7363,6 @@ def v96_collect_live_plays(radio_sources, cache, seen, live_queue,
                 seen_this_scan.add(key)
                 if sid == "indie_select" and indie_select_blocks_german(artist, title):
                     reason = "Indie Select: Duitstalig geblokkeerd"
-                elif sid == "laut_fm_post_rock" and v191_is_german_vocal_risk(artist, title):
-                    reason = "laut.fm Post Rock: Duitse zang of sterk Duits titelsignaal"
                 elif sid != "dark_edge" and is_confirmed_german_vocal(artist, title):
                     reason = "bevestigde Duitse zang"
                 elif is_interview_fragment(title):
@@ -8091,6 +8089,23 @@ def sync():
 
     if not isinstance(live_queue, list):
         raise ValueError("Live queue is geen JSON-lijst; niet overschrijven")
+
+    # One-time recovery of legacy laut.fm language-review deferrals.
+    # Do not reset Spotify retry/candidate strategy cooldowns.
+    if not cache.get("__laut_fm_shared_language_filter_v1"):
+        recovered = 0
+        for item in live_queue:
+            if (isinstance(item, dict) and item.get("source") == "laut_fm_post_rock"
+                    and item.get("_v34_retry_at") and not item.get("_v34_search_variant")
+                    and not item.get("_v270_retry")
+                    and v106_language_decision(item.get("artist", ""), item.get("title", "")) == "review"):
+                item.pop("_v34_retry_at", None)
+                recovered += 1
+        if recovered:
+            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+        cache["__laut_fm_shared_language_filter_v1"] = True
+        save_cache(cache)
+        print(f"laut.fm: {recovered} oude taalwachttijden verwijderd.")
 
     # De acht livebronnen én het Duyster-archief mogen in deze FIFO blijven.
     # Andere uitgeschakelde radiozenders blijven geweerd.
@@ -9545,15 +9560,6 @@ def sync():
 
             language_decision = ("allow" if item.get("source") == "dark_edge" else
                                  v106_language_decision(artist, title))
-            if item.get("source") == "laut_fm_post_rock" and language_decision == "review":
-                # Radio metadata cannot prove vocal language. Retain the item
-                # for explicit track approval in vuurland_taalbeslissingen.csv.
-                item["_v34_retry_at"] = int(time.time()) + 86400
-                live_queue.append(live_queue.pop(0))
-                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-                save_cache(cache)
-                print(f"⏳ laut.fm Post Rock: zangtaal onbevestigd; wacht op taalcontrole: {artist} — {title}")
-                continue
             if language_decision == "review":
                 # v107: onbekende taal registreren, maar sync niet stilleggen.
                 # Alleen expliciet bevestigde Duitse zang wordt geblokkeerd.
