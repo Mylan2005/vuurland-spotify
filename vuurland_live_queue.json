@@ -1225,12 +1225,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Nothing",
-    "title": "B&E",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 15390
-  },
-  {
     "artist": "The Sofas",
     "title": "Keep Pass Turn Again",
     "source": "dkfm_shoegaze",
@@ -124465,5 +124459,76 @@
     "title": "The Flames of Herostratus",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 45164
+  },
+  {
+    "artist": "Leech",
+    "title": "Nearly There (Remaster)",
+    "source": "post_rock_nation",
+    "_v116_fifo_seq": 45165
+  },
+  {
+    "artist": "Nothing",
+    "title": "B&E",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 15390,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2uPY68Mxt9CqEc7i3o4BTy",
+          "title": "Baby Kool (Evelyn)",
+          "artists": [
+            "Nothing But Thieves"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1Ym6oqqYntzeY820Wct7yZ",
+          "title": "Baby Kool (Evelyn)",
+          "artists": [
+            "Nothing But Thieves"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "75yY1Ghs6E32WC4kSikXRJ",
+          "title": "Is Everybody Going Crazy?",
+          "artists": [
+            "Nothing But Thieves"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3CauBZqN2EuHTJo4sSpjbS",
+          "title": "Is Everybody Going Crazy?",
+          "artists": [
+            "Nothing But Thieves"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "09nk3S3QrRfD7MCNpxwia9",
+          "title": "Baby Kool (Evelyn)",
+          "artists": [
+            "Nothing But Thieves"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Nothing\" track:\"B&E\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Nothing\" track:\"B&E\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Nothing\" track:\"B&E\""
+      ],
+      "at": 1796319079,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796322679
   }
 ]
