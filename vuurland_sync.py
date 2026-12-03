@@ -4965,15 +4965,15 @@ def find_spotify_track(
 
     # Een feature die achter de RadioBox-titel staat,
     # hoort bij de Spotify-artiesten en moet aanwezig zijn.
+    # Title guests are validated against each candidate's actual artist objects.
+    # Do not pre-split a potentially compound artist name.
     if title_feature_artist:
-        # v245: RadioBox can group TWO fully named guests in one suffix,
-        # e.g. 'ft. Tom Hodge & Kathrin deBoer'. Spotify stores each as
-        # a distinct artist object. Require BOTH, never silently drop one.
         for title_guest in split_explicit_multiword_guests(title_feature_artist):
             normalized_title_feature = normalize(title_guest)
-            if (normalized_title_feature
-                    and normalized_title_feature not in wanted_artists):
-                wanted_artists.append(normalized_title_feature)
+            # Retain this legacy parsing only as a diagnostic; candidate evidence
+            # below decides whether the credit is one artist or several.
+
+    # Legacy rule replaced: wanted_artists.append(normalized_title_feature)
 
     # RadioBox vermeldt bij "Never Back Down":
     # "Novastar & Piet Goddaer".
@@ -5590,6 +5590,15 @@ def find_spotify_track(
             v268.reject(matcher_state, item, "primary_artist_score")
             continue
 
+        # Explicit title guests: accept a complete group name OR a partition
+        # into independently credited Spotify artists, never infer from word count.
+        if title_feature_artist:
+            from v245_multi_guest_credits import complete_guest_credit
+            if not complete_guest_credit(title_feature_artist, [
+                    a.get("name", "") for a in spotify_artist_objects[1:]]):
+                v268.reject(matcher_state, item, "mandatory_guest_missing")
+                continue
+
         # Featured artiesten moeten aanwezig zijn wanneer
         # RadioBox ze expliciet vermeldt.
         matched_feature_count = 0
@@ -5640,6 +5649,8 @@ def find_spotify_track(
                 v268.reject(matcher_state, item, "guest_credit_mismatch")
                 continue
         feature_tier = 1 if explicit_feature_count and not missing_feature_count else 0
+        if title_feature_artist and not missing_feature_count:
+            feature_tier = 1
         # Spotify kan A & B ook als één gezamenlijke artiestnaam bewaren.
         # Deze exacte credit moet dan boven de A-solo-fallback staan.
         if (len(wanted_artists) == 1 and not missing_feature_count
