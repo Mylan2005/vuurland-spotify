@@ -71394,12 +71394,6 @@
     "_v116_fifo_seq": 35193
   },
   {
-    "artist": "Advertising",
-    "title": "Apple \"Here's to the crazy ones\"/Think Different",
-    "source": "wbru",
-    "_v116_fifo_seq": 35195
-  },
-  {
     "artist": "YAST",
     "title": "Strangelife",
     "source": "dkfm_shoegaze",
@@ -120470,12 +120464,6 @@
     "_v116_fifo_seq": 44559
   },
   {
-    "artist": "Lana Del Rey",
-    "title": "Lies (with Zach Bryan)",
-    "source": "wbru",
-    "_v116_fifo_seq": 44560
-  },
-  {
     "artist": "LEISURE",
     "title": "All Over You",
     "source": "dark_edge",
@@ -123061,5 +123049,113 @@
     "source": "radio_britannia",
     "_v116_fifo_seq": 26536,
     "_v34_retry_at": 1796275425
+  },
+  {
+    "artist": "Advertising",
+    "title": "Apple \"Here's to the crazy ones\"/Think Different",
+    "source": "wbru",
+    "_v116_fifo_seq": 35195,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "69VGrVONL2NOevTX37rhGY",
+          "title": "The Crazy Ones",
+          "artists": [
+            "Paloma Faith"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5Z10YWrfpP2UAUwmmHIR8y",
+          "title": "Apple Blossom",
+          "artists": [
+            "The White Stripes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0W3LwoVkRZEcyBxzZ2cs90",
+          "title": "April & June",
+          "artists": [
+            "The Sands",
+            "Guy Van Nueten"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3gTq1WoOHWfyuCkIaCgjYS",
+          "title": "Last Man On Earth",
+          "artists": [
+            "Anna Bates"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ikQWoaMOYK0NztKM1MM0R",
+          "title": "This Place",
+          "artists": [
+            "JAMIE WEBSTER"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7hZzQFvkzTA5YZXB10ZcFk",
+          "title": "Oh Darkness",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6lwrXY2HMpgLmT5guSmev1",
+          "title": "Ones I Used To Love",
+          "artists": [
+            "Seven Lions",
+            "Dabin",
+            "JIM"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Apple \"Here's to the crazy ones\" Think Different Advertising"
+      ],
+      "request_kind": "search",
+      "replay_query": "Apple \"Here's to the crazy ones\" Think Different Advertising",
+      "hints": [],
+      "queries": [
+        "Apple \"Here's to the crazy ones\" Think Different Advertising"
+      ],
+      "at": 1796271950,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796275550
   }
 ]
