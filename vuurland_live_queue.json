@@ -2827,12 +2827,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Koishii & Hush",
-    "title": "C'est Tour Est Noir (Featuring John Taylor) (Black Night Remix)",
-    "source": "indie_select",
-    "_v116_fifo_seq": 16168
-  },
-  {
     "artist": "Creature in The Spiral",
     "title": "the color orange",
     "source": "dkfm_shoegaze",
@@ -2978,12 +2972,6 @@
     "title": "Straight Jacket",
     "source": "dark_edge",
     "_v116_fifo_seq": 16220
-  },
-  {
-    "artist": "Nine Inch Nails",
-    "title": "Hurt",
-    "source": "indie_select",
-    "_v116_fifo_seq": 16221
   },
   {
     "artist": "Hartfield",
@@ -4894,12 +4882,6 @@
     "_v116_fifo_seq": 16806
   },
   {
-    "artist": "The Notwist",
-    "title": "Good Lies",
-    "source": "indie_select",
-    "_v116_fifo_seq": 16808
-  },
-  {
     "artist": "STEPHEN MALKMUS",
     "title": "Rushing the Acid Frat",
     "source": "dark_edge",
@@ -6029,12 +6011,6 @@
     "title": "Nap League",
     "source": "dark_edge",
     "_v116_fifo_seq": 17163
-  },
-  {
-    "artist": "Penelope Trappes",
-    "title": "Eel Drip",
-    "source": "indie_select",
-    "_v116_fifo_seq": 17164
   },
   {
     "artist": "Elephant Stone",
@@ -114549,12 +114525,6 @@
     "_v116_fifo_seq": 43855
   },
   {
-    "artist": "The Wombats",
-    "title": "Let's Dance To Joy Division",
-    "source": "indie_select",
-    "_v116_fifo_seq": 43856
-  },
-  {
     "artist": "DAY WAVE",
     "title": "Potions",
     "source": "dark_edge",
@@ -124250,5 +124220,119 @@
     "title": "Obsessed",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 44792
+  },
+  {
+    "artist": "KINGS OF LEON",
+    "title": "Talihina Sky (Alternate Version)",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 44793
+  },
+  {
+    "artist": "topographies",
+    "title": "Rose of Sharon",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 44794
+  },
+  {
+    "artist": "Koishii & Hush",
+    "title": "C'est Tour Est Noir (Featuring John Taylor) (Black Night Remix)",
+    "source": "indie_select",
+    "_v116_fifo_seq": 16168,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6nSXuyfhrWkgR56biiL1sj",
+          "title": "Tomorrow",
+          "artists": [
+            "KOWARI"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2mq8sgBhi6IaUjcxix7rJI",
+          "title": "Black Is The Night",
+          "artists": [
+            "DJ Vadim",
+            "Kathrin deBoer",
+            "Belleruche"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1MK5pRGoWNlexPyzvFscRq",
+          "title": "How Does It Feel ?",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5GyTCEDF8nSywTlL56Ypoc",
+          "title": "White Line - Original Mix",
+          "artists": [
+            "Krid Snero"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Z69GPef2LrSC8wrDSGAoI",
+          "title": "Villains",
+          "artists": [
+            "blackwave."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0E4rdzKGOOVrk0blU7iDHo",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4tkMwxliBXRusiNjwHFpd1",
+          "title": "Stronger",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6cCEmYRUrjcBi7PcnH7vRP",
+          "title": "Brotherhood",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "\"Koishii\" C'est Tour Est Noir (Featuring John Taylor) (Black Night Remix)"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"Koishii\" C'est Tour Est Noir (Featuring John Taylor) (Black Night Remix)",
+      "hints": [],
+      "queries": [
+        "\"Koishii\" C'est Tour Est Noir (Featuring John Taylor) (Black Night Remix)"
+      ],
+      "at": 1796283163,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796286763
   }
 ]
