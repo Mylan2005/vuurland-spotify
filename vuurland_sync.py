@@ -194,7 +194,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation")  # Negentien live bronnen; Radio X main blijft uit.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock")  # Twintig live bronnen; Radio X main blijft uit.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -1702,6 +1702,37 @@ def get_indie_select_tracks():
             continue
         clean.append((artist, title))
     return clean
+
+
+def get_laut_fm_post_rock_tracks():
+    """Official laut.fm public history; fail safely on network/schema errors."""
+    url = "https://api.laut.fm/station/post-rock/last_songs"
+    try:
+        response = requests.get(url, timeout=(5, 12), headers={"Accept": "application/json"})
+        response.raise_for_status()
+        payload = response.json()
+        if not isinstance(payload, list):
+            return []
+        rows = []
+        for entry in payload:
+            if not isinstance(entry, dict):
+                continue
+            artist = entry.get("artist")
+            if isinstance(artist, dict):
+                artist = artist.get("name")
+            title = entry.get("title")
+            if not isinstance(artist, str) or not isinstance(title, str):
+                continue
+            artist, title = artist.strip(), title.strip()
+            if not artist or not title or len(artist) > 150 or len(title) > 300:
+                continue
+            rows.append((str(entry.get("started_at") or ""), artist, title))
+        if rows and all(row[0] for row in rows):
+            rows.sort(key=lambda row: row[0], reverse=True)
+        return [(artist, title) for _, artist, title in rows]
+    except (requests.RequestException, ValueError) as error:
+        print(f"⚠️ laut.fm Post Rock: API niet beschikbaar ({type(error).__name__}); vorige stand behouden.")
+        return []
 
 
 def get_championship_vinyl_tracks():
@@ -7332,6 +7363,8 @@ def v96_collect_live_plays(radio_sources, cache, seen, live_queue,
                 seen_this_scan.add(key)
                 if sid == "indie_select" and indie_select_blocks_german(artist, title):
                     reason = "Indie Select: Duitstalig geblokkeerd"
+                elif sid == "laut_fm_post_rock" and v191_is_german_vocal_risk(artist, title):
+                    reason = "laut.fm Post Rock: Duitse zang of sterk Duits titelsignaal"
                 elif sid != "dark_edge" and is_confirmed_german_vocal(artist, title):
                     reason = "bevestigde Duitse zang"
                 elif is_interview_fragment(title):
@@ -8020,6 +8053,7 @@ def sync():
         "dkfm_shoegaze": ("DKFM Shoegaze Radio", get_dkfm_shoegaze_tracks, "__last_radio_key_dkfm_shoegaze"),
         "dkfm_classic": ("DKFM Classic", get_dkfm_classic_tracks, "__last_radio_key_dkfm_classic"),
         "post_rock_nation": ("Post-Rock Nation Radio", v275.fetch_tracks, "__last_radio_key_post_rock_nation"),
+        "laut_fm_post_rock": ("laut.fm Post Rock", get_laut_fm_post_rock_tracks, "__last_radio_key_laut_fm_post_rock"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
     radio_sources = [
@@ -9511,6 +9545,15 @@ def sync():
 
             language_decision = ("allow" if item.get("source") == "dark_edge" else
                                  v106_language_decision(artist, title))
+            if item.get("source") == "laut_fm_post_rock" and language_decision == "review":
+                # Radio metadata cannot prove vocal language. Retain the item
+                # for explicit track approval in vuurland_taalbeslissingen.csv.
+                item["_v34_retry_at"] = int(time.time()) + 86400
+                live_queue.append(live_queue.pop(0))
+                atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+                save_cache(cache)
+                print(f"⏳ laut.fm Post Rock: zangtaal onbevestigd; wacht op taalcontrole: {artist} — {title}")
+                continue
             if language_decision == "review":
                 # v107: onbekende taal registreren, maar sync niet stilleggen.
                 # Alleen expliciet bevestigde Duitse zang wordt geblokkeerd.
