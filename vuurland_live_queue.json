@@ -20016,15 +20016,6 @@
     "_v116_fifo_seq": 24383
   },
   {
-    "artist": "Damian Marhulets",
-    "title": "Less than a Year",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 19021,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794945721,
-    "_v270_retry": true
-  },
-  {
     "artist": "Lacquer",
     "title": "Vacation from Myself",
     "source": "dkfm_shoegaze",
@@ -119408,13 +119399,6 @@
     "_v116_fifo_seq": 44400
   },
   {
-    "artist": "Loop Schrauber & dennisivnvc",
-    "title": "Reversed",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 19246,
-    "_v34_retry_at": 1796256084
-  },
-  {
     "artist": "Covenant",
     "title": "Pulse",
     "source": "dj_neihtul",
@@ -120539,6 +120523,141 @@
       ],
       "at": 1796257062,
       "reason": "title_found_credit_differs"
+    }
+  },
+  {
+    "artist": "The Leaf Library",
+    "title": "The Circular",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 44479
+  },
+  {
+    "artist": "Loop Schrauber & dennisivnvc",
+    "title": "Reversed",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 19246,
+    "_v34_retry_at": 1796260803
+  },
+  {
+    "artist": "Damian Marhulets",
+    "title": "Less than a Year",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 19021,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796278807,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5su3HmfnFlFVwnR7Ap2tkU",
+          "title": "Ecartele: Less than a Year",
+          "artists": [
+            "Damian Marhulets",
+            "Szymanowski Quartet",
+            "Marina Baranova"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "1QDzlqxjANVqrPdXjKBfhi",
+          "title": "The Ghost I Used to Be",
+          "artists": [
+            "Vinnie Paz",
+            "Eamon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3SJbebaJkjDISKkFW8l8JS",
+          "title": "25 Hundred Friends",
+          "artists": [
+            "Coeo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "18LVholyBYlPc743cRgqOj",
+          "title": "Damn Shame",
+          "artists": [
+            "Nathan Bess"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6fD9YB7H673ZgE7IHLjfHT",
+          "title": "GUN",
+          "artists": [
+            "Kellan Christopher Cragg"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Zom0cHy98xMHYtSFu64yX",
+          "title": "Life of a Boss",
+          "artists": [
+            "BigXthaPlug"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6l3wRiPxnb2YJs97ygzNrl",
+          "title": "The Reeling",
+          "artists": [
+            "Compact Disk Dummies"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6JVUDd1x5IuDrfEtbLGmMZ",
+          "title": "Hear Me Talking",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3TuITweXB29YB1Uo9O4KEZ",
+          "title": "Through the Barricades",
+          "artists": [
+            "Oscar van der Veer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1eLoKPr2Wiv3a4REttbKgh",
+          "title": "Summer's Eve",
+          "artists": [
+            "Nicholas Craven",
+            "Boldy James"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Damian Marhulets Less than a Year"
+      ],
+      "request_kind": "search",
+      "replay_query": "Damian Marhulets Less than a Year",
+      "hints": [
+        {
+          "title": "Ecartele: Less than a Year",
+          "artists": [
+            "Damian Marhulets",
+            "Szymanowski Quartet",
+            "Marina Baranova"
+          ],
+          "id": "5su3HmfnFlFVwnR7Ap2tkU",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Damian Marhulets Less than a Year"
+      ],
+      "at": 1796257207,
+      "reason": "artist_found_title_differs"
     }
   }
 ]
