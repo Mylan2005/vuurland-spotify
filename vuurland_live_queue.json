@@ -21777,12 +21777,6 @@
     "_v116_fifo_seq": 25327
   },
   {
-    "artist": "Kraftwerk",
-    "title": "Elektrisches Roulette",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25328
-  },
-  {
     "artist": "CHAIN WALLET",
     "title": "No Ritual",
     "source": "dark_edge",
@@ -41596,12 +41590,6 @@
     "title": "Take My Time/Rifles",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 29660
-  },
-  {
-    "artist": "Jam & Spoon",
-    "title": "mirror lover",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 29661
   },
   {
     "artist": "Depeche Mode",
@@ -124133,5 +124121,136 @@
     "source": "mellow_mix",
     "_v270_retry": true,
     "_v116_fifo_seq": 45426
+  },
+  {
+    "artist": "Frankie Rose",
+    "title": "I'll Be Your Lightning",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 45427
+  },
+  {
+    "artist": "The Vines",
+    "title": "Ride",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 45428
+  },
+  {
+    "artist": "Kraftwerk",
+    "title": "Elektrisches Roulette",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 25328,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "57vPdmnkl8sXyNsfnvRbSW",
+          "title": "Elektro Kardiogramm - 2009 Remaster",
+          "artists": [
+            "Kraftwerk"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3kwql90R2gmkK12R8uGHCs",
+          "title": "Radioactivity - 2009 Remaster",
+          "artists": [
+            "Kraftwerk"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "7cdwpCxOGUBeQCtvONVzFP",
+          "title": "Electricity - Hannett/Cargo Studios Version / Remastered",
+          "artists": [
+            "Orchestral Manoeuvres In The Dark"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2F1ePU7nY8hrd9WreoJQWz",
+          "title": "Electric Voodoo - Club Attack",
+          "artists": [
+            "Tyrome"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "54yHqgnTTmKVIu9DoGMoR8",
+          "title": "Allez Allez",
+          "artists": [
+            "Allez Allez"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4HlcgEL4LzAPTULjdotvqJ",
+          "title": "Cactus Rhythm - Mike Ferlin Mix",
+          "artists": [
+            "Plexus",
+            "Mike Ferlin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ApkANBh71Odp6uxQ4lQHu",
+          "title": "Star Wash (Kane vs Viper Mix)",
+          "artists": [
+            "Dave Kane"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6QlyNa3xrgWymTe7svcIWJ",
+          "title": "Electric Heart",
+          "artists": [
+            "AT NIGHT"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Elektrisches Roulette Kraftwerk"
+      ],
+      "request_kind": "search",
+      "replay_query": "Elektrisches Roulette Kraftwerk",
+      "hints": [
+        {
+          "title": "Elektro Kardiogramm - 2009 Remaster",
+          "artists": [
+            "Kraftwerk"
+          ],
+          "id": "57vPdmnkl8sXyNsfnvRbSW",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Radioactivity - 2009 Remaster",
+          "artists": [
+            "Kraftwerk"
+          ],
+          "id": "3kwql90R2gmkK12R8uGHCs",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Elektrisches Roulette Kraftwerk"
+      ],
+      "at": 1796340286,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796343886
   }
 ]
