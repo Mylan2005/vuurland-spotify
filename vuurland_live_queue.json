@@ -21699,12 +21699,6 @@
     "_v116_fifo_seq": 25296
   },
   {
-    "artist": "Jon Hopkins",
-    "title": "Cold out here",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25299
-  },
-  {
     "artist": "The Depreciation Guild",
     "title": "The Depreciation Guild - Spirit Youth",
     "source": "ignoreradio_shoegaze",
@@ -123887,5 +123881,177 @@
     "title": "It has Awaken",
     "source": "post_rock_nation",
     "_v116_fifo_seq": 45346
+  },
+  {
+    "artist": "Michael Brook& Pieter Nooten",
+    "title": "Searching",
+    "source": "indie_select",
+    "_v116_fifo_seq": 45347
+  },
+  {
+    "artist": "HALA",
+    "title": "Ghost in You",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 45348
+  },
+  {
+    "artist": "ifwhen",
+    "title": "Fantastic Maneuver",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 45349
+  },
+  {
+    "artist": "Kerretta",
+    "title": "The Square Outside",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 45350
+  },
+  {
+    "artist": "Jon Hopkins",
+    "title": "Cold out here",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 25299,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0c9MTfnssGoNXUgmsaE5XU",
+          "title": "Open Eye Signal - Remaster 2023",
+          "artists": [
+            "Jon Hopkins"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "69TZeRi1BYt4J712MvrIHC",
+          "title": "Immunity - Remaster 2023",
+          "artists": [
+            "Jon Hopkins"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "2a1liMR4IUpRsPs9QLN9k1",
+          "title": "Breathe This Air - Remaster 2023",
+          "artists": [
+            "Jon Hopkins"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "5lFNqg3eMNMuJsnFRKB460",
+          "title": "Open Eye Signal (under the fabric)",
+          "artists": [
+            "Jon Hopkins"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "1b8rH8VpZGf2wRVGw7WhOe",
+          "title": "Left Outside Alone - US Album Version",
+          "artists": [
+            "Anastacia"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1C7WjtCq0K1XNMZIzsGsTm",
+          "title": "Say You'll Do",
+          "artists": [
+            "The Teskey Brothers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3cYaW9pyyOeiIHfNTSxGso",
+          "title": "Sick Dogs",
+          "artists": [
+            "hey, nothing"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4k5Ia5brcMlOe8hJzog9YT",
+          "title": "Left Outside Alone - Symphonic Revolution",
+          "artists": [
+            "Anastacia"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1oERlssLrpssCAY6Yqqs6c",
+          "title": "Smokin Out The Window",
+          "artists": [
+            "Bruno Mars",
+            "Anderson .Paak",
+            "Silk Sonic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4LDpOJkDGGyuxvXyLFYSSN",
+          "title": "Broken Cowboy",
+          "artists": [
+            "The Dead South"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Jon Hopkins Cold out here"
+      ],
+      "request_kind": "search",
+      "replay_query": "Jon Hopkins Cold out here",
+      "hints": [
+        {
+          "title": "Open Eye Signal - Remaster 2023",
+          "artists": [
+            "Jon Hopkins"
+          ],
+          "id": "0c9MTfnssGoNXUgmsaE5XU",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Immunity - Remaster 2023",
+          "artists": [
+            "Jon Hopkins"
+          ],
+          "id": "69TZeRi1BYt4J712MvrIHC",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Breathe This Air - Remaster 2023",
+          "artists": [
+            "Jon Hopkins"
+          ],
+          "id": "2a1liMR4IUpRsPs9QLN9k1",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Open Eye Signal (under the fabric)",
+          "artists": [
+            "Jon Hopkins"
+          ],
+          "id": "5lFNqg3eMNMuJsnFRKB460",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Jon Hopkins Cold out here"
+      ],
+      "at": 1796335084,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796338684
   }
 ]
