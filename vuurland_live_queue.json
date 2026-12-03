@@ -1201,12 +1201,6 @@
     "_v116_fifo_seq": 15315
   },
   {
-    "artist": "Jaimee Fryer",
-    "title": "Shooting star",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 15319
-  },
-  {
     "artist": "The Bilinda Butchers",
     "title": "Rie",
     "source": "dkfm_shoegaze",
@@ -122787,20 +122781,6 @@
     "_v116_fifo_seq": 44874
   },
   {
-    "artist": "CIEL",
-    "title": "Baby Don't You Know",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 12633,
-    "_v34_retry_at": 1796294984
-  },
-  {
-    "artist": "Momma",
-    "title": "Motorbike",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 14951,
-    "_v34_retry_at": 1796294988
-  },
-  {
     "artist": "Flower Face",
     "title": "Bad Dream",
     "source": "big_sonic_heaven",
@@ -123323,5 +123303,163 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796300194
+  },
+  {
+    "artist": "THE SISTERS OF MERCY",
+    "title": "Lucretia My Reflection",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 44929
+  },
+  {
+    "artist": "Arctic Lights",
+    "title": "King of America",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 44930
+  },
+  {
+    "artist": "Depeche Mode",
+    "title": "Route 66",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 44931
+  },
+  {
+    "artist": "CIEL",
+    "title": "Baby Don't You Know",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 12633,
+    "_v34_retry_at": 1796300361
+  },
+  {
+    "artist": "Momma",
+    "title": "Motorbike",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 14951,
+    "_v34_retry_at": 1796300366
+  },
+  {
+    "artist": "Jaimee Fryer",
+    "title": "Shooting star",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 15319,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7qWgCgThAwXXcpwoNbYERw",
+          "title": "Shooting Star",
+          "artists": [
+            "Mud Flow"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3AcJjOuTb0Uhk9JPAf4TLe",
+          "title": "Shooting Star",
+          "artists": [
+            "Air Traffic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0UeYCHOETPfai02uskjJ3x",
+          "title": "Shooting Stars",
+          "artists": [
+            "Bag Raiders"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "00kbL0ei9bVKAp9I23vF1l",
+          "title": "Shooting Stars",
+          "artists": [
+            "Rival Sons"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "08twlX0G9SbnMUUcZQ9XOX",
+          "title": "And Now It Shows",
+          "artists": [
+            "Eosine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2gdpQ4K3qDjj2Ty64C3uTN",
+          "title": "Shooting Stars",
+          "artists": [
+            "Mecdoux"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3gQ3VmfxYGAzoO6pdvwvMk",
+          "title": "Shooting Stars",
+          "artists": [
+            "Tobago"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4oaKU4KsfFsdVcMmhhr8Mu",
+          "title": "Chop-Shoy Fighting",
+          "artists": [
+            "De Strangers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0qQNR3qBeDhIdi0uxxFqOY",
+          "title": "Chop-Shoy Fighting (Kung-Fu Fighting)",
+          "artists": [
+            "De Strangers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0vSUqaR3cLCwajcRNbNFTa",
+          "title": "Wendy's at closing time",
+          "artists": [
+            "SourPookie"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Jaimee Fryer Shooting star"
+      ],
+      "request_kind": "search",
+      "replay_query": "Jaimee Fryer Shooting star",
+      "hints": [
+        {
+          "title": "Shooting Star",
+          "artists": [
+            "Mud Flow"
+          ],
+          "id": "7qWgCgThAwXXcpwoNbYERw",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Shooting Star",
+          "artists": [
+            "Air Traffic"
+          ],
+          "id": "3AcJjOuTb0Uhk9JPAf4TLe",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Jaimee Fryer Shooting star"
+      ],
+      "at": 1796296771,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796300371
   }
 ]
