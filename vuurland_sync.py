@@ -2845,6 +2845,8 @@ def find_spotify_track(
 
     artist, title = v262_metadata(artist, title)
     artist, title = v263.metadata(artist, title)
+    # v277: preserve explicit abbreviated guest credits and original queue key.
+    artist, title = v271.short_feature(artist), v271.short_feature(title)
     # Explicit guest plus bare Remix suffix is a recording request.
     featured_bare_remix = bool(
         re.search(r"\s+(?:feat\.?|ft\.?|featuring|w/)\s+\S", artist, re.I)
@@ -5059,6 +5061,17 @@ def find_spotify_track(
             v268.reject(matcher_state, item, "missing_artist_metadata")
             continue
 
+        # v277: neutral catalog bonus annotation, exact primary and exact
+        # complete source title only. Keep the actual catalog item immutable.
+        v277_raw_name = item.get("name", "")
+        v277_bonus = None
+        if not title_feature_artist and requested_version(title) is None:
+            v277_bonus = v271.bonus_match_core(
+                artist, title, v277_raw_name,
+                [a.get("name", "") for a in spotify_artist_objects])
+        if v277_bonus:
+            item = dict(item, name=v277_bonus)
+
         # v238: bij A x B moet Spotify precies de twee VOLLEDIGE artiesten
         # als afzonderlijke artist objects hebben. Geen solo-fallback en
         # geen ontbrekende featuring-credits, ongeacht de titelscore.
@@ -5727,6 +5740,8 @@ def find_spotify_track(
         )
 
         spotify_version = spotify_candidate_version(item)
+        if v277_bonus and spotify_version is None:
+            spotify_version = "bonus track"
         if featured_bare_remix:
             candidate_remix_core = v265.featured_remix_core(item.get("name", ""))
             requested_remix_core = v265.featured_remix_core(title)
@@ -6416,6 +6431,8 @@ def find_spotify_track(
             candidate_score += 0.08
 
         candidate_score -= missing_feature_count * 0.12
+        if v277_bonus:
+            candidate_score -= 0.05  # ordinary exact release wins a tie
 
         # =============================================
         # VERSIEVOORKEUR
@@ -6608,7 +6625,7 @@ def find_spotify_track(
                 -len(candidates),
                 item.get("uri"),
                 candidate_isrc,
-                item.get("name", ""),
+                v277_raw_name,
                 ", ".join(a.get("name", "") for a in spotify_artist_objects),
                 match_reason,
                 spotify_version or "ordinary",
@@ -6934,7 +6951,8 @@ def v71_core_song_title(value):
 
 
 def v71_same_song_title(a, b, artist=''):
-    left, right = v71_core_song_title(a), v71_core_song_title(b)
+    left, right = (v71_core_song_title(v271.bonus_core(x, artist) or v271.short_feature(x))
+                   for x in (a, b))
     if left == right:
         return bool(left)
     # Eén expliciet bevestigde RadioBox-verkorting; niet generiek
@@ -7021,7 +7039,9 @@ def make_playlist_keys(track):
 
     # v71: een nummer mag maar één versie in de playlist hebben.
     # De bestaande volledige metadata-keys blijven behouden.
-    core_title = v71_core_song_title(track.get('name', ''))
+    raw_title = track.get('name', '')
+    primary = (track.get('artists') or [{}])[0].get('name', '')
+    core_title = v71_core_song_title(v271.bonus_core(raw_title, primary) or v271.short_feature(raw_title))
     if core_title and artists:
         keys.add(f"{artists[0]}|||{core_title}")
     return keys
@@ -7088,6 +7108,8 @@ def radio_matches_playlist(
             normalized.split()
         )
 
+    title = v271.short_feature(title)
+    artist_text = v271.short_feature(artist_text)
     title_feature_match = re.search(
         r"\s*\(?(?:feat\.?|ft\.?|featuring|w/)\s+"
         r"([^\(\)\[\]]+?)\)?\s*$",

@@ -9,6 +9,7 @@ from v263_matcher_core import retry_relevant
 from v265_credit_search import retry_relevant as v265_retry_relevant
 from v268_matcher_observability import observed_retry_relevant
 from v263_matcher_core import identity
+from v271_general_metadata import short_feature
 
 
 from v194_matcher_metadata import canonical_artist, canonical_title
@@ -66,6 +67,7 @@ MATCHER_RETRY_RULES = (
     "v263_general_metadata_version",
     "v265_credit_title_search",
     "v268_observed_candidate_retry",
+    "v277_short_feature_credit",
 )
 _RULE_HISTORY = "__v203_matcher_upgrade_retried_rules"
 _LAST_RELEASE = "__v203_matcher_upgrade_last_release"
@@ -156,6 +158,8 @@ def applicable_rules(artist, title):
         hits.append("v239_reported_source_retry")
     if reported_v242_track(artist, title):
         hits.append("v242_reported_source_retry")
+    if short_feature(artist) != artist or short_feature(title) != title:
+        hits.append("v277_short_feature_credit")
     if retry_relevant(artist, title):
         hits.append("v263_general_metadata_version")
     if v265_retry_relevant(artist, title):

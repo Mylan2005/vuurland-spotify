@@ -58,3 +58,50 @@ def search_hint(artist,title,state,attempt):
     if groups or t!=title: choices.append(f"artist:{q(a)} track:{q(t)}")
     if t.lower().startswith("the ") and len(key(t[4:]))>=6: choices.append(f"artist:{q(a)} track:{q(t[4:])}")
     return next((x for x in choices if x not in state.get("queries",[])),None)
+
+
+def short_feature(value):
+    """Expand only an explicitly bracketed, complete short feature credit."""
+    raw = str(value or "")
+    def expand(m):
+        guest = m.group(1).strip()
+        if not guest or re.fullmatch(r"(?:major|minor|sharp|flat)(?:\s+.*)?", guest, re.I):
+            return m.group(0)
+        if re.search(r"\.{3}|…|\b(?:live|remix|mix|demo|acoustic|version|instrumental|edit|session)\b", guest, re.I):
+            return m.group(0)
+        return " (feat. " + guest + ")"
+    return re.sub(r"\s*\(\s*f\.?\s+([^()]+?)\s*\)\s*$", expand, raw, flags=re.I)
+
+
+def bonus_core(title, primary_artist):
+    """Only explicit terminal bonus labels and self-attributed ensemble credits.
+
+    No arbitrary brackets, version words or title prefixes are discarded.
+    A bracket must begin with the complete primary artist and a connector.
+    """
+    raw = str(title or "").strip()
+    m = re.fullmatch(r"(.+?)\s*(?:\(\s*bonus\s+(?:track(?:\s+version)?|version)\s*\)|\[\s*bonus\s+(?:track(?:\s+version)?|version)\s*\]|\s+[-–—]\s+bonus\s+(?:track(?:\s+version)?|version))", raw, re.I)
+    if not m:
+        return None
+    core = m[1].strip()
+    bracket = re.fullmatch(r"(.+?)\s*\[([^\[\]]+)\]", core)
+    if bracket:
+        credit = bracket[2].strip()
+        parts = re.split(r"\s+(?:&|and|with)\s+", credit, maxsplit=1, flags=re.I)
+        if (len(parts) != 2 or not key(primary_artist) or key(parts[0]) != key(primary_artist)
+                or not key(parts[1]) or re.search(r"\b(?:live|remix|mix|demo|acoustic|version|instrumental|edit|session|karaoke|cover|take|bootleg)\b", parts[1], re.I)):
+            return None
+        core = bracket[1].strip()
+    if not core or "[" in core or "]" in core:
+        return None
+    return core
+
+
+def bonus_match_core(source_artist, source_title, candidate_title, candidate_credits):
+    """Exact title and exact primary catalog credit are mandatory."""
+    if not candidate_credits or key(source_artist) != key(candidate_credits[0]):
+        return None
+    core = bonus_core(candidate_title, candidate_credits[0])
+    if not core or key(core) != key(source_title):
+        return None
+    return core

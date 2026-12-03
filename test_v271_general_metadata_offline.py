@@ -16,3 +16,41 @@ assert not search_hint("Band / Ensemble","A Long Track Name (Live)",{},1)
 assert radio_set("live @ Example Radio 1")
 assert not radio_set("Live Forever")
 print("V271 general metadata and strict credit tests passed")
+
+assert short_feature("Margaret (f Bleachers)") == "Margaret (feat. Bleachers)"
+assert short_feature("Track (f. Guest One & Guest Two)") == "Track (feat. Guest One & Guest Two)"
+assert short_feature("Sonata (F minor)") == "Sonata (F minor)"
+assert short_feature("Track (f Guest...)") == "Track (f Guest...)"
+assert bonus_match_core("Serena Ryder", "The Funeral",
+    "the funeral [Serena Ryder & The Beauties] - Bonus Version", ["Serena Ryder"]) == "the funeral"
+assert bonus_match_core("Band", "A Song", "A Song (Bonus Track)", ["Band"]) == "A Song"
+assert not bonus_match_core("Band", "A Song", "A Song [Other Artist] - Bonus Version", ["Band"])
+assert not bonus_match_core("Band", "A Song", "A Song [Band & Live Session] - Bonus Version", ["Band"])
+assert not bonus_match_core("Band", "A Song", "A Song (Live) - Bonus Track", ["Band"])
+assert not bonus_match_core("Band", "A Song", "A Different Song - Bonus Track", ["Band"])
+assert not bonus_match_core("Band", "A Song", "A Song - Bonus Track", ["Other Band"])
+
+# Real production matcher against mocked catalog, no live API or state writes.
+import os
+from unittest.mock import patch
+os.environ.setdefault("SPOTIFY_CLIENT_ID", "offline_test")
+os.environ.setdefault("SPOTIFY_CLIENT_SECRET", "offline_test")
+os.environ.setdefault("SPOTIFY_REFRESH_TOKEN", "offline_test")
+import vuurland_sync as sync
+def row(title, names, tag):
+    return {"name":title,"artists":[{"name":n} for n in names],
+            "uri":"spotify:track:V277"+tag,"id":"V277"+tag,
+            "external_ids":{"isrc":"BEAAA26000"+tag},
+            "album":{"name":"Test Deluxe"},"is_playable":True}
+def check(a,t,items,expected):
+    with patch.object(sync,"spotify_request",return_value={"tracks":{"items":items}}), patch.object(sync,"load_cache",return_value={}):
+        assert sync.find_spotify_track(a,t) == expected, (a,t,expected)
+good=row("Margaret (feat. Bleachers)",["Lana Del Rey","Bleachers"],"1")
+wrong=row("Margaret",["Lana Del Rey"],"2")
+check("Lana Del Rey","Margaret (f Bleachers)",[wrong,good],good["uri"])
+check("Lana Del Rey","Margaret (f Bleachers)",[wrong],None)
+bonus=row("the funeral [Serena Ryder & The Beauties] - Bonus Version",["Serena Ryder"],"3")
+check("Serena Ryder","The Funeral",[bonus],bonus["uri"])
+assert sync.radio_matches_playlist("Serena Ryder","The Funeral",sync.make_playlist_keys(bonus))
+assert sync.radio_matches_playlist("Lana Del Rey","Margaret (f Bleachers)",sync.make_playlist_keys(good))
+print("V277: short guest credits, exact bonus metadata, negative controls and dedupe passed")
