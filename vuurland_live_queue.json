@@ -86835,15 +86835,6 @@
     "_v116_fifo_seq": 39318
   },
   {
-    "artist": "DAB",
-    "title": "Secret Name",
-    "source": "gri_balkon",
-    "_v116_fifo_seq": 34261,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795836277,
-    "_v270_retry": true
-  },
-  {
     "artist": "Fanfarlo",
     "title": "The Walls Are Coming Down",
     "source": "radio_britannia",
@@ -122906,5 +122897,133 @@
     "title": "Touch",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 44663
+  },
+  {
+    "artist": "DAB",
+    "title": "Secret Name",
+    "source": "gri_balkon",
+    "_v116_fifo_seq": 34261,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796293132,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4qo3U2ZAn1mu0jXmZgpc7D",
+          "title": "Secret Name",
+          "artists": [
+            "DAB - Digital Analog Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4keFjzzZ06aX75dFpIPQcw",
+          "title": "Secret Name",
+          "artists": [
+            "DAB - Digital Analog Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7l2u8BDDY5z0zRIuuzDWa7",
+          "title": "Could Never Be Heaven",
+          "artists": [
+            "Brand New"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2fCMHodt9CikCTCTIYyX6d",
+          "title": "Which Way Will the Sun Set Now?",
+          "artists": [
+            "Unessential Oils"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5kziWQ9rWz5qP0TJv9HTAU",
+          "title": "Dauphine",
+          "artists": [
+            "Gabriel Rios"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "76FZM38RC8XaAjJ77CVTNe",
+          "title": "Into You",
+          "artists": [
+            "Ariana Grande"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0uBW2Tfq0eWV0Mq15O0hrN",
+          "title": "Drama King",
+          "artists": [
+            "Sports"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0X1Bz7NKvIh90nIptl5tlG",
+          "title": "Good Ol' Days",
+          "artists": [
+            "Hayley Williams"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "72isHTzdTf3GcFkBcsT0i4",
+          "title": "Secrets",
+          "artists": [
+            "DAWSON",
+            "Nathan Haines"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0S9f4Q3EpMzK7oqJRgLER1",
+          "title": "Sacred Oath (Defqon.1 2026 Anthem)",
+          "artists": [
+            "D-Sturb",
+            "E-Life"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "DAB Secret Name"
+      ],
+      "request_kind": "search",
+      "replay_query": "DAB Secret Name",
+      "hints": [
+        {
+          "title": "Secret Name",
+          "artists": [
+            "DAB - Digital Analog Band"
+          ],
+          "id": "4qo3U2ZAn1mu0jXmZgpc7D",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Secret Name",
+          "artists": [
+            "DAB - Digital Analog Band"
+          ],
+          "id": "4keFjzzZ06aX75dFpIPQcw",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "DAB Secret Name"
+      ],
+      "at": 1796271532,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
