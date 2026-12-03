@@ -17601,12 +17601,6 @@
     "_v116_fifo_seq": 23671
   },
   {
-    "artist": "January",
-    "title": "The Square Is Closing",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 23673
-  },
-  {
     "artist": "Soot Sprite",
     "title": "Cool Cadaver",
     "source": "dkfm_shoegaze",
@@ -123335,13 +123329,6 @@
     "_v116_fifo_seq": 44728
   },
   {
-    "artist": "Rocketship",
-    "title": "I Just Can't Get Enough of You",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 20407,
-    "_v34_retry_at": 1796280369
-  },
-  {
     "artist": "transient stellar",
     "title": "phae",
     "source": "ignoreradio_shoegaze",
@@ -124018,5 +124005,130 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796285277
+  },
+  {
+    "artist": "JAI PAUL",
+    "title": "BTSTU - Edit",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 44781
+  },
+  {
+    "artist": "Kwiaty",
+    "title": "Chleb, igrzyska",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 44782
+  },
+  {
+    "artist": "Rocketship",
+    "title": "I Just Can't Get Enough of You",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 20407,
+    "_v34_retry_at": 1796285601
+  },
+  {
+    "artist": "January",
+    "title": "The Square Is Closing",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 23673,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "71A3OuPIX9RKx6kaXZyLPc",
+          "title": "Mistake",
+          "artists": [
+            "Moby"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1WyEXbMQLt9szrhDos1uz8",
+          "title": "On The Square",
+          "artists": [
+            "Mac DeMarco"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0W3LwoVkRZEcyBxzZ2cs90",
+          "title": "April & June",
+          "artists": [
+            "The Sands",
+            "Guy Van Nueten"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ovjw5HZZv43SxTwApooCM",
+          "title": "Wind Of Change",
+          "artists": [
+            "Scorpions"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6LBpGdlukUARutol7VgWIS",
+          "title": "January 28th",
+          "artists": [
+            "J. Cole"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1QGVy7iVqFrb45SKBWt6e9",
+          "title": "Saturday Silence",
+          "artists": [
+            "Iskander Moon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7rtOkjhCGYXpneBhU9x2YC",
+          "title": "22 Weeks",
+          "artists": [
+            "Few Bits"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1f5lYd5DBWV5PqHQ3TCI1m",
+          "title": "Wind Of Change",
+          "artists": [
+            "Scorpions"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "The Square Is Closing January"
+      ],
+      "request_kind": "search",
+      "replay_query": "The Square Is Closing January",
+      "hints": [],
+      "queries": [
+        "The Square Is Closing January"
+      ],
+      "at": 1796282005,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796285605
   }
 ]
