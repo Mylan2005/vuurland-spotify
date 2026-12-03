@@ -119171,143 +119171,6 @@
     "_v116_fifo_seq": 44592
   },
   {
-    "artist": "Lany",
-    "title": "Bad, Bad, Bad",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 22306,
-    "_v34_search_variant": 2,
-    "_v34_retry_at": 1796288064,
-    "_v270_retry": true,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "3Dkvp3L4w0uJFYfIPa8E9H",
-          "title": "ILYSB - STRIPPED",
-          "artists": [
-            "LANY"
-          ],
-          "reason": "three_word_title_threshold"
-        },
-        {
-          "id": "3BwR5psKNxcyqWoc80eOuq",
-          "title": "ILYSB",
-          "artists": [
-            "LANY"
-          ],
-          "reason": "three_word_title_threshold"
-        },
-        {
-          "id": "26v8Oqvrztt4DyhhsBjVQ7",
-          "title": "Her Eyes",
-          "artists": [
-            "Charlie Jeer"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2btKtacOXuMtC9WjcNRvAA",
-          "title": "ILYSB",
-          "artists": [
-            "LANY"
-          ],
-          "reason": "three_word_title_threshold"
-        },
-        {
-          "id": "6hwQ69v7VbPhTTR2fOtYX7",
-          "title": "Want You Bad",
-          "artists": [
-            "The Offspring"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7hfRrdFJgFKK3cJ4rmkecE",
-          "title": "Feel so Good",
-          "artists": [
-            "Mase"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "25TJfp2zuxl4r2hMEYIKtT",
-          "title": "L'agnello vide il sole",
-          "artists": [
-            "Iosonouncane"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7p8NtALa4YVWYp6L4uY8uI",
-          "title": "BAD ain't that BAD",
-          "artists": [
-            "Laura Tesoro"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5YHHKmrMGrgPK1rnHS9Oag",
-          "title": "BADBAD",
-          "artists": [
-            "Noano",
-            "KM"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2pQGh6j6IYj5EMc7fpLLDv",
-          "title": "In Bad",
-          "artists": [
-            "Kabouter Plop"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "planned",
-      "v272_queries": [
-        "Lany Bad, Bad, Bad"
-      ],
-      "request_kind": "search",
-      "replay_query": "Lany Bad, Bad, Bad",
-      "hints": [
-        {
-          "title": "ILYSB - STRIPPED",
-          "artists": [
-            "LANY"
-          ],
-          "id": "3Dkvp3L4w0uJFYfIPa8E9H",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "ILYSB",
-          "artists": [
-            "LANY"
-          ],
-          "id": "3BwR5psKNxcyqWoc80eOuq",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "ILYSB",
-          "artists": [
-            "LANY"
-          ],
-          "id": "2btKtacOXuMtC9WjcNRvAA",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Lany Bad, Bad, Bad"
-      ],
-      "at": 1796266464,
-      "reason": "artist_found_title_differs"
-    }
-  },
-  {
     "artist": "Hater",
     "title": "Mental Haven",
     "source": "dkfm_shoegaze",
@@ -123941,5 +123804,29 @@
     "title": "Bad Dream",
     "source": "big_sonic_heaven",
     "_v116_fifo_seq": 44875
+  },
+  {
+    "artist": "ZIGGY ALBERTS",
+    "title": "Tell Me (The Hoddevik Song)",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 44876
+  },
+  {
+    "artist": "BYSTS",
+    "title": "Taste",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 44877
+  },
+  {
+    "artist": "Flavor Crystals",
+    "title": "Diamond Mine",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 44878
+  },
+  {
+    "artist": "the abyss inside us",
+    "title": "whale song",
+    "source": "post_rock_nation",
+    "_v116_fifo_seq": 44879
   }
 ]
