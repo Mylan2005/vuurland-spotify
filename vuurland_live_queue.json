@@ -21771,12 +21771,6 @@
     "_v116_fifo_seq": 25119
   },
   {
-    "artist": "Dominik Eulberg",
-    "title": "07. Goldregenpfeifer",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25120
-  },
-  {
     "artist": "Manual",
     "title": "Baja Nights",
     "source": "ignoreradio_shoegaze",
@@ -123908,5 +123902,145 @@
     "source": "egofm_chillout",
     "_v116_fifo_seq": 19246,
     "_v34_retry_at": 1796285112
+  },
+  {
+    "artist": "Silent Whale Becomes a Dream",
+    "title": "Panacea",
+    "source": "post_rock_nation",
+    "_v116_fifo_seq": 44780
+  },
+  {
+    "artist": "Dominik Eulberg",
+    "title": "07. Goldregenpfeifer",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 25120,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5hU669Iqo0ga2pHNogAlPW",
+          "title": "Goldregenpfeifer",
+          "artists": [
+            "Dominik Eulberg"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "6XGGVqdwaMUL6ck7WmdOV5",
+          "title": "Goldene Acht",
+          "artists": [
+            "Dominik Eulberg"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "6UADfXAcWB0kvxATznFjlq",
+          "title": "Hornissenjagd",
+          "artists": [
+            "Dominik Eulberg",
+            "Hannes Kretzer"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "1qbWjlXHQkBLXRgxb4oaRT",
+          "title": "Goldammer",
+          "artists": [
+            "Dominik Eulberg"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "5na58yd36ypQIEmcaRINoY",
+          "title": "Grosser Schillerfalter",
+          "artists": [
+            "Dominik Eulberg"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "7gwB872zS8guMxYTyQSwxY",
+          "title": "Goldfisch",
+          "artists": [
+            "Kölsch"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Dominik Eulberg 07. Goldregenpfeifer"
+      ],
+      "request_kind": "search",
+      "replay_query": "Dominik Eulberg 07. Goldregenpfeifer",
+      "hints": [
+        {
+          "title": "Goldregenpfeifer",
+          "artists": [
+            "Dominik Eulberg"
+          ],
+          "id": "5hU669Iqo0ga2pHNogAlPW",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Goldene Acht",
+          "artists": [
+            "Dominik Eulberg"
+          ],
+          "id": "6XGGVqdwaMUL6ck7WmdOV5",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Hornissenjagd",
+          "artists": [
+            "Dominik Eulberg",
+            "Hannes Kretzer"
+          ],
+          "id": "6UADfXAcWB0kvxATznFjlq",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Goldammer",
+          "artists": [
+            "Dominik Eulberg"
+          ],
+          "id": "1qbWjlXHQkBLXRgxb4oaRT",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Grosser Schillerfalter",
+          "artists": [
+            "Dominik Eulberg"
+          ],
+          "id": "5na58yd36ypQIEmcaRINoY",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Dominik Eulberg 07. Goldregenpfeifer"
+      ],
+      "at": 1796281677,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796285277
   }
 ]
