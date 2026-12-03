@@ -29364,15 +29364,6 @@
     "_v116_fifo_seq": 27159
   },
   {
-    "artist": "Sundreamer & edapollo",
-    "title": "Vhs Tapes 1993 - 1996",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 19658,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795089991,
-    "_v270_retry": true
-  },
-  {
     "artist": "Panda Riot",
     "title": "White Elephants",
     "source": "dkfm_shoegaze",
@@ -123156,5 +123147,123 @@
     "title": "Lies (with Zach Bryan)",
     "source": "wbru",
     "_v116_fifo_seq": 44964
+  },
+  {
+    "artist": "Sundreamer & edapollo",
+    "title": "Vhs Tapes 1993 - 1996",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 19658,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796321449,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7fbHO2RRk2NFiYGlkVqWHD",
+          "title": "vhs tapes 1993-1996",
+          "artists": [
+            "Sundreamer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Eob4vmlBF2GBk6soMRfOc",
+          "title": "Producelast - Radio Edit",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2x9sSaWVwkJV8EhLoifpd2",
+          "title": "I Am Free",
+          "artists": [
+            "The Mackenzie",
+            "Jessy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4HlcgEL4LzAPTULjdotvqJ",
+          "title": "Cactus Rhythm - Mike Ferlin Mix",
+          "artists": [
+            "Plexus",
+            "Mike Ferlin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7fJfjy8oXK9f5IGbmmUP3s",
+          "title": "Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6jV43ES7D2tE58YFBnS9Ed",
+          "title": "Into Temptation",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0E4rdzKGOOVrk0blU7iDHo",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Sundreamer & edapollo Vhs Tapes 1993 - 1996"
+      ],
+      "request_kind": "search",
+      "replay_query": "Sundreamer & edapollo Vhs Tapes 1993 - 1996",
+      "hints": [
+        {
+          "title": "vhs tapes 1993-1996",
+          "artists": [
+            "Sundreamer"
+          ],
+          "id": "7fbHO2RRk2NFiYGlkVqWHD",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Sundreamer & edapollo Vhs Tapes 1993 - 1996"
+      ],
+      "at": 1796299849,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
