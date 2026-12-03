@@ -21873,12 +21873,6 @@
     "_v116_fifo_seq": 25085
   },
   {
-    "artist": "Pheek",
-    "title": "Magda Had a Little Troll",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25086
-  },
-  {
     "artist": "THE TEMPER TRAP",
     "title": "Trembling Hands",
     "source": "dark_edge",
@@ -121999,5 +121993,122 @@
       "at": 1796266608,
       "reason": "neither_identity_found"
     }
+  },
+  {
+    "artist": "DOT HACKER",
+    "title": "C Section",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 44594
+  },
+  {
+    "artist": "Songs: Ohia",
+    "title": "Farewell Transmission",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 44595
+  },
+  {
+    "artist": "Pheek",
+    "title": "Magda Had a Little Troll",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 25086,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "520fkoz7YAPnqZNvZ21UfP",
+          "title": "I Don't Believe You Want To Get Up And Dance (Oops Up Side Your Head)",
+          "artists": [
+            "The Gap Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5g8Y7A59mieVCXZDVTJKJf",
+          "title": "Oops Up Side Your Head - 12\" Single Version",
+          "artists": [
+            "The Gap Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6KXmRMqkUikE9Sui7v8iKN",
+          "title": "Friend",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6kQRcX7r4QvG9xSSxI69PJ",
+          "title": "Magie",
+          "artists": [
+            "Philippe Robrecht"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4MuHZsFjoWrzDQuopJ2SLc",
+          "title": "I Don't Believe You Want To Get Up And Dance (Oops Up Side Your Head)",
+          "artists": [
+            "The Gap Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3CvGkm0fLByQJqnUdPZG1M",
+          "title": "I Don't Believe You Want To Get Up And Dance (Oops Up Side Your Head)",
+          "artists": [
+            "The Gap Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2M8aKQ9T3PRhk6TId0Lcrd",
+          "title": "I Don't Believe You Want To Get Up And Dance (Oops Up Side Your Head)",
+          "artists": [
+            "The Gap Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "54X7VeCF3qgapvH8IcV15o",
+          "title": "De Ebbenhout blues",
+          "artists": [
+            "Wigbert"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1QvaxwsQvlIGLgbWQkdcOg",
+          "title": "Mag niet dit, mag niet dat",
+          "artists": [
+            "#LikeMe Cast"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Magda Had a Little Troll Pheek"
+      ],
+      "request_kind": "search",
+      "replay_query": "Magda Had a Little Troll Pheek",
+      "hints": [],
+      "queries": [
+        "Magda Had a Little Troll Pheek"
+      ],
+      "at": 1796266749,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796270349
   }
 ]
