@@ -76833,12 +76833,6 @@
     "_v116_fifo_seq": 36924
   },
   {
-    "artist": "WKRP Thanksgiving",
-    "title": "Turkeys Away live report",
-    "source": "wbru",
-    "_v116_fifo_seq": 36927
-  },
-  {
     "artist": "BALTHAZAR",
     "title": "Passing Through",
     "source": "dark_edge",
@@ -122550,12 +122544,6 @@
     "_v116_fifo_seq": 44952
   },
   {
-    "artist": "HAIM",
-    "title": "Summer Girl",
-    "source": "wbru",
-    "_v116_fifo_seq": 44953
-  },
-  {
     "artist": "Halocraft",
     "title": "Through The Caverns",
     "source": "post_rock_nation",
@@ -122614,12 +122602,6 @@
     "title": "Eleni",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 44963
-  },
-  {
-    "artist": "Lana Del Rey",
-    "title": "Lies (with Zach Bryan)",
-    "source": "wbru",
-    "_v116_fifo_seq": 44964
   },
   {
     "artist": "Sundreamer & edapollo",
@@ -123739,5 +123721,111 @@
     "title": "Control",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 45016
+  },
+  {
+    "artist": "WKRP Thanksgiving",
+    "title": "Turkeys Away live report",
+    "source": "wbru",
+    "_v116_fifo_seq": 36927,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1TY8GLN78HHFa8hRWDWnEJ",
+          "title": "Oorlogsgeleerden",
+          "artists": [
+            "Roland & Wannes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6232xLWbjvnASCCnIQKphH",
+          "title": "k Wou Da'k Het Kon Zeggen uit Live Live Live",
+          "artists": [
+            "The Atomic Orchestra",
+            "Brihang"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2CMoJqFa1pkHQZ89O0FN0M",
+          "title": "Wakker Worre",
+          "artists": [
+            "Belgian Asociality"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6HSGMOYAFEARFbVdBAbh8i",
+          "title": "Het Kan Niet Zijn",
+          "artists": [
+            "Will Tura"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2VviyAQ5MS2RqiN2AV2oJI",
+          "title": "Welkom",
+          "artists": [
+            "Tourist LeMC"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ivFy5sEB28IBZc2gBA3Jm",
+          "title": "Power",
+          "artists": [
+            "Royce Da 5'9\""
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5cSlmcEBxCyJn4NW9U09fm",
+          "title": "Power",
+          "artists": [
+            "Royce Da 5'9\""
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6eAdJBqOa7jDNFyK4oYowT",
+          "title": "Torch Me",
+          "artists": [
+            "The Hebrew"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "WKRP Thanksgiving Turkeys Away live report"
+      ],
+      "request_kind": "search",
+      "replay_query": "WKRP Thanksgiving Turkeys Away live report",
+      "hints": [],
+      "queries": [
+        "WKRP Thanksgiving Turkeys Away live report"
+      ],
+      "at": 1796305886,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796309486
   }
 ]
