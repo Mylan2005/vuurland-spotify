@@ -2890,12 +2890,6 @@
     "_v116_fifo_seq": 16213
   },
   {
-    "artist": "Chvrches",
-    "title": "The Mother We Share - Errors RMX",
-    "source": "indie_select",
-    "_v116_fifo_seq": 16215
-  },
-  {
     "artist": "CHAIRLIFT",
     "title": "I Belong In Your Arms",
     "source": "dark_edge",
@@ -123760,5 +123754,167 @@
     "source": "big_sonic_heaven",
     "_v116_fifo_seq": 11596,
     "_v34_retry_at": 1796294475
+  },
+  {
+    "artist": "SHALLOU.",
+    "title": "Begin (Feat. Wales)",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 44867
+  },
+  {
+    "artist": "Sweet Tooth",
+    "title": "Slab Fork",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 44868
+  },
+  {
+    "artist": "Chvrches",
+    "title": "The Mother We Share - Errors RMX",
+    "source": "indie_select",
+    "_v116_fifo_seq": 16215,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "31AyUvMRDvZjyQI1N05lsT",
+          "title": "The Mother We Share",
+          "artists": [
+            "CHVRCHES"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "6C4NY6hLojgqb6FZMK5qU7",
+          "title": "The Mother We Share - We Were Promised Jetpacks Remix / Bonus Track",
+          "artists": [
+            "CHVRCHES",
+            "We Were Promised Jetpacks"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "3bwa5WVj0A7IqsYZjOCtvw",
+          "title": "The Mother We Share - Remastered 2023",
+          "artists": [
+            "CHVRCHES"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "3NxwkFf6FJbQXEktkn5N2M",
+          "title": "The Mother We Share",
+          "artists": [
+            "CHVRCHES"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "3zNFFDW3eBEQXwyreBODoj",
+          "title": "My Mother & I",
+          "artists": [
+            "Lucy Dacus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1kG6r8UcvaByJL5kIWPtL9",
+          "title": "Changes",
+          "artists": [
+            "Balthazar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "00i2HU7TEzzftShjRrDSEF",
+          "title": "Changes",
+          "artists": [
+            "2Pac",
+            "Talent"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6CdgkSWJyGUCJMgfwFAG05",
+          "title": "Blow Up the Speakers - Vocal Radio Edit",
+          "artists": [
+            "The Moon",
+            "DJ Ghost"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6cCEmYRUrjcBi7PcnH7vRP",
+          "title": "Brotherhood",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "The Mother We Share Errors RMX Chvrches"
+      ],
+      "request_kind": "search",
+      "replay_query": "The Mother We Share Errors RMX Chvrches",
+      "hints": [
+        {
+          "title": "The Mother We Share",
+          "artists": [
+            "CHVRCHES"
+          ],
+          "id": "31AyUvMRDvZjyQI1N05lsT",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "The Mother We Share - We Were Promised Jetpacks Remix / Bonus Track",
+          "artists": [
+            "CHVRCHES",
+            "We Were Promised Jetpacks"
+          ],
+          "id": "6C4NY6hLojgqb6FZMK5qU7",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "The Mother We Share - Remastered 2023",
+          "artists": [
+            "CHVRCHES"
+          ],
+          "id": "3bwa5WVj0A7IqsYZjOCtvw",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "The Mother We Share",
+          "artists": [
+            "CHVRCHES"
+          ],
+          "id": "3NxwkFf6FJbQXEktkn5N2M",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "The Mother We Share Errors RMX Chvrches"
+      ],
+      "at": 1796291048,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796294648
   }
 ]
