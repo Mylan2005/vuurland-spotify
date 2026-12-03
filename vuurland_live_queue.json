@@ -79722,15 +79722,6 @@
     "_v116_fifo_seq": 37496
   },
   {
-    "artist": "Frank Ocean",
-    "title": "Wiseman",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 23435,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795742793,
-    "_v270_retry": true
-  },
-  {
     "artist": "Extrawelt",
     "title": "Soopertrack (Fino Attack Mix)",
     "source": "dj_neihtul",
@@ -123952,5 +123943,181 @@
     "title": "Wisdom",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 44747
+  },
+  {
+    "artist": "The Horrors",
+    "title": "Changing The Rain",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 44748
+  },
+  {
+    "artist": "Frank Ocean",
+    "title": "Wiseman",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 23435,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796300250,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1pFkil6UwrquYS55cyhSvK",
+          "title": "Wiseman",
+          "artists": [
+            "dopuu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2LMkwUfqC6S6s6qDVlEuzV",
+          "title": "White Ferrari",
+          "artists": [
+            "Frank Ocean"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "5ONKWdejVwdbaXWqfI8Trq",
+          "title": "wiseman",
+          "artists": [
+            "osore"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GZD6HmiNUhxXYf8Gch723",
+          "title": "Lost",
+          "artists": [
+            "Frank Ocean"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3xKsf9qdS1CyvXSMEid6g8",
+          "title": "Pink + White",
+          "artists": [
+            "Frank Ocean"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "4osgfFTICMkcGbbigdsa53",
+          "title": "Novacane",
+          "artists": [
+            "Frank Ocean"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "1YmF9PvLhIISIANoMLIYGq",
+          "title": "A$AP Forever (feat. Moby)",
+          "artists": [
+            "A$AP Rocky",
+            "Moby"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3oHkMCVJyOcjg5FhfLc2Rq",
+          "title": "A$AP Forever REMIX (feat. Moby, T.I. & Kid Cudi)",
+          "artists": [
+            "A$AP Rocky",
+            "Moby",
+            "T.I.",
+            "Kid Cudi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "10vDX9vpFk4VZEFczgqoOg",
+          "title": "Chain Smoker",
+          "artists": [
+            "Chance the Rapper"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6SNMdTNKeGwIuiSKex6WMK",
+          "title": "Nothing at All",
+          "artists": [
+            "Cardboard People"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Frank Ocean Wiseman"
+      ],
+      "request_kind": "search",
+      "replay_query": "Frank Ocean Wiseman",
+      "hints": [
+        {
+          "title": "Wiseman",
+          "artists": [
+            "dopuu"
+          ],
+          "id": "1pFkil6UwrquYS55cyhSvK",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "White Ferrari",
+          "artists": [
+            "Frank Ocean"
+          ],
+          "id": "2LMkwUfqC6S6s6qDVlEuzV",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "wiseman",
+          "artists": [
+            "osore"
+          ],
+          "id": "5ONKWdejVwdbaXWqfI8Trq",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Lost",
+          "artists": [
+            "Frank Ocean"
+          ],
+          "id": "3GZD6HmiNUhxXYf8Gch723",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Pink + White",
+          "artists": [
+            "Frank Ocean"
+          ],
+          "id": "3xKsf9qdS1CyvXSMEid6g8",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Novacane",
+          "artists": [
+            "Frank Ocean"
+          ],
+          "id": "4osgfFTICMkcGbbigdsa53",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Frank Ocean Wiseman"
+      ],
+      "at": 1796278650,
+      "reason": "artist_found_title_differs"
+    }
   }
 ]
