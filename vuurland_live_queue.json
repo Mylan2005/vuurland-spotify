@@ -123134,172 +123134,6 @@
     "_v116_fifo_seq": 45342
   },
   {
-    "artist": "Jon Batiste feat. Zazie Smith",
-    "title": "SHOW ME THE WAY",
-    "source": "egofm_rnb",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 43714,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "30Naxz6cEyiqGcv5MSVnuY",
-          "title": "SHOW ME THE WAY",
-          "artists": [
-            "Jon Batiste",
-            "Zadie Smith"
-          ],
-          "reason": "guest_credit_mismatch"
-        },
-        {
-          "id": "3eqOSlp3xCe6WVICvMxCPB",
-          "title": "SHOW ME THE WAY",
-          "artists": [
-            "Jon Batiste",
-            "Zadie Smith"
-          ],
-          "reason": "guest_credit_mismatch"
-        },
-        {
-          "id": "7aZKaw7frLOlIYJ1lzyIZk",
-          "title": "My Finest Hour",
-          "artists": [
-            "The Sundays"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2h44XYUtTckAozdPm4XHvn",
-          "title": "SHOW ME THE WAY",
-          "artists": [
-            "Jon Batiste",
-            "Zadie Smith"
-          ],
-          "reason": "guest_credit_mismatch"
-        },
-        {
-          "id": "2suwcmJtyWrVOTI7o0x144",
-          "title": "Always Know",
-          "artists": [
-            "Jon Batiste"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "0RDUnNaGubiseI1W9T3YTf",
-          "title": "I NEED YOU",
-          "artists": [
-            "Jon Batiste"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "1fkueXwUl6gNDaroZ6YmXI",
-          "title": "Show Me The Way You Love",
-          "artists": [
-            "LEAP"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "26AYR77170U49cMcXB7aRV",
-          "title": "Feeling This",
-          "artists": [
-            "blink-182"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6xX6zmaXeKzB4u9TiM1XgU",
-          "title": "WE PRAY",
-          "artists": [
-            "Coldplay",
-            "Little Simz",
-            "Burna Boy",
-            "Elyanna",
-            "TINI"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1DdlPvE1hGbhI4NFH5Szod",
-          "title": "When the Lights Go Down on the Broken Hearted",
-          "artists": [
-            "Novastar"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "v272_queries": [
-        "Jon Batiste SHOW ME THE WAY"
-      ],
-      "request_kind": "search",
-      "replay_query": "Jon Batiste SHOW ME THE WAY",
-      "hints": [
-        {
-          "title": "SHOW ME THE WAY",
-          "artists": [
-            "Jon Batiste",
-            "Zadie Smith"
-          ],
-          "id": "30Naxz6cEyiqGcv5MSVnuY",
-          "artist_hit": true,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "SHOW ME THE WAY",
-          "artists": [
-            "Jon Batiste",
-            "Zadie Smith"
-          ],
-          "id": "3eqOSlp3xCe6WVICvMxCPB",
-          "artist_hit": true,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "SHOW ME THE WAY",
-          "artists": [
-            "Jon Batiste",
-            "Zadie Smith"
-          ],
-          "id": "2h44XYUtTckAozdPm4XHvn",
-          "artist_hit": true,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "Always Know",
-          "artists": [
-            "Jon Batiste"
-          ],
-          "id": "2suwcmJtyWrVOTI7o0x144",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "I NEED YOU",
-          "artists": [
-            "Jon Batiste"
-          ],
-          "id": "0RDUnNaGubiseI1W9T3YTf",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Jon Batiste SHOW ME THE WAY"
-      ],
-      "at": 1796334762,
-      "reason": "title_found_credit_differs"
-    },
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796338362
-  },
-  {
     "artist": "THE SIGIT",
     "title": "Midnight Mosque Song",
     "source": "dark_edge",
@@ -124381,5 +124215,17 @@
     "title": "Barren Lands Of The Modern Dinosaur",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 45421
+  },
+  {
+    "artist": "The Smashing Pumpkins",
+    "title": "Beautiful",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 45422
+  },
+  {
+    "artist": "A Country Western",
+    "title": "Comma",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 45423
   }
 ]
