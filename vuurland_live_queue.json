@@ -76905,15 +76905,6 @@
     "_v116_fifo_seq": 36719
   },
   {
-    "artist": "Q",
-    "title": "Wonder",
-    "source": "egofm_rnb",
-    "_v116_fifo_seq": 22805,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795703004,
-    "_v270_retry": true
-  },
-  {
     "artist": "The Flaming Lips",
     "title": "Will You Return / When You Come Down",
     "source": "indie_x_fm",
@@ -123454,5 +123445,143 @@
     "title": "Lies (with Zach Bryan)",
     "source": "wbru",
     "_v116_fifo_seq": 44694
+  },
+  {
+    "artist": "SWISS PORTRAIT",
+    "title": "Cassette",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 44695
+  },
+  {
+    "artist": "Silent Towns",
+    "title": "Nora",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 44696
+  },
+  {
+    "artist": "THE MISTYS",
+    "title": "BLADES AND BOARDWALKS",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 44697
+  },
+  {
+    "artist": "Q",
+    "title": "Wonder",
+    "source": "egofm_rnb",
+    "_v116_fifo_seq": 22805,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796295046,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2zrtp9krR2IyT9mi2PaIBC",
+          "title": "I Wonder",
+          "artists": [
+            "Rodríguez"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5VioxXeyAjH8OYPo6kY3bB",
+          "title": "Wonderyear 3",
+          "artists": [
+            "Floris Francis Arthur",
+            "Team William"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0IWtEFQBwRHaMXZQtGEVcM",
+          "title": "Wonderful Life",
+          "artists": [
+            "Black"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0R8WdtJwbmvEY60Wv21Eh4",
+          "title": "Geen Wonder Dat Ik Ween",
+          "artists": [
+            "Paul Severs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3BgxCB5x7sa3uAYB8OllTW",
+          "title": "Wonderwoud - Droomvlucht",
+          "artists": [
+            "Efteling"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0J1P4EF3LvP3br9u9CjsxJ",
+          "title": "Wonder",
+          "artists": [
+            "IBE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2rwfaDEdVSaAJTEfcVbkCX",
+          "title": "Een Wonder Van Een Vrouw",
+          "artists": [
+            "Willy Sommers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2hzV2LDWfR8MmnZWAWWROy",
+          "title": "Wonder Why",
+          "artists": [
+            "Julian Perretta"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5UgmsCPpT18bEJK2iS5pBB",
+          "title": "Clarinet Quintet in A Major, K. 581: I. Allegro",
+          "artists": [
+            "Wolfgang Amadeus Mozart",
+            "Antoine De Bavier",
+            "Quartetto Italiano"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4DJenw7BDJgySuqtgiXLYl",
+          "title": "Pas de quatre. Dance of the 4 Swans (Arr. Wild)",
+          "artists": [
+            "Pyotr Ilyich Tchaikovsky",
+            "Stephen Hough"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Q Wonder"
+      ],
+      "request_kind": "search",
+      "replay_query": "Q Wonder",
+      "hints": [
+        {
+          "title": "Wonder",
+          "artists": [
+            "IBE"
+          ],
+          "id": "0J1P4EF3LvP3br9u9CjsxJ",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Q Wonder"
+      ],
+      "at": 1796273446,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
