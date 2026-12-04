@@ -63705,15 +63705,6 @@
     "_v116_fifo_seq": 33807
   },
   {
-    "artist": "Ólafur Arnalds & Nanna Bryndís Hilmarsdóttir",
-    "title": "Particles",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 21854,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795551936,
-    "_v270_retry": true
-  },
-  {
     "artist": "VACATIONS",
     "title": "MOVING OUT",
     "source": "dkfm_shoegaze",
@@ -128490,5 +128481,77 @@
     },
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796409491
+  },
+  {
+    "artist": "Ólafur Arnalds & Nanna Bryndís Hilmarsdóttir",
+    "title": "Particles",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 21854,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796427635,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6bcjo4kEC3bS46YbKjdywg",
+          "title": "Particles - Island Songs VI",
+          "artists": [
+            "Ólafur Arnalds",
+            "Nanna"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0n2qhvjMWb2N4FayrmN6gt",
+          "title": "Particles - Island Songs VI",
+          "artists": [
+            "Ólafur Arnalds",
+            "Nanna Bryndís Hilmarsdóttir",
+            "Nanna"
+          ],
+          "reason": "collaboration_title_mismatch"
+        },
+        {
+          "id": "2lGA17TuL87P53qWI4CErQ",
+          "title": "Particles - Island Songs VI",
+          "artists": [
+            "Ólafur Arnalds",
+            "Nanna Bryndís Hilmarsdóttir",
+            "Nanna"
+          ],
+          "reason": "collaboration_title_mismatch"
+        },
+        {
+          "id": "7zN1rNme4BEWatAO1vzuAb",
+          "title": "Particles - Island Songs VI",
+          "artists": [
+            "Ólafur Arnalds",
+            "Nanna"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5vwtqhy5e2rIYHTT6RwG3w",
+          "title": "Particles - Island Songs VI",
+          "artists": [
+            "Ólafur Arnalds",
+            "Nanna"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "artist:\"Ólafur Arnalds\" track:\"Particles\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Ólafur Arnalds\" track:\"Particles\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Ólafur Arnalds\" track:\"Particles\""
+      ],
+      "at": 1796406035,
+      "reason": "artist_found_title_differs"
+    }
   }
 ]
