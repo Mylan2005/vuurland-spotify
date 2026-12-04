@@ -5177,6 +5177,8 @@ def find_spotify_track(
         v272_unseparated = v272.complete_unseparated_guests(artist, [a.get("name", "") for a in spotify_artist_objects])
         v271_complete_credit = v271.complete_credit(artist, [a.get("name", "") for a in spotify_artist_objects]) or v272_unseparated
         v265_collaboration = v267_semicolon_match or v265.exact_collaboration(artist, spotify_artists) or v271_complete_credit
+        v_cross_credit = v265.explicit_cross_credit(artist, [a.get("name", "") for a in spotify_artist_objects], title, item.get("name", ""))
+        v265_collaboration = v265_collaboration or v_cross_credit
         primary_artist_score = SequenceMatcher(
             None,
             primary_wanted_artist,
@@ -5665,6 +5667,9 @@ def find_spotify_track(
                 matched_feature_count = explicit_feature_count
         if v271_complete_credit and not title_feature_artist and not with_credit:
             explicit_feature_count = (len(spotify_artist_objects) - 1 if v272_unseparated else len(v271.credit_groups(artist)) - 1)
+            matched_feature_count = explicit_feature_count
+        if v_cross_credit and not title_feature_artist and not with_credit:
+            explicit_feature_count = len(v265.credit_parts(artist)) - 1
             matched_feature_count = explicit_feature_count
         missing_feature_count = max(0, explicit_feature_count - matched_feature_count)
         if guest_only_catalog_match:
