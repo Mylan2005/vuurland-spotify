@@ -117330,13 +117330,6 @@
     "_v116_fifo_seq": 44873
   },
   {
-    "artist": "Silk Sonic (Anderson .Paak & Bruno Mars)",
-    "title": "Leave The Door Open",
-    "source": "egofm_rnb",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 44874
-  },
-  {
     "artist": "ZIGGY ALBERTS",
     "title": "Tell Me (The Hoddevik Song)",
     "source": "dark_edge",
@@ -128103,5 +128096,175 @@
     "title": "Lily",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 46142
+  },
+  {
+    "artist": "Lubec",
+    "title": "Many Worlds",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 46143
+  },
+  {
+    "artist": "Silk Sonic (Anderson .Paak & Bruno Mars)",
+    "title": "Leave The Door Open",
+    "source": "egofm_rnb",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 44874,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1MSv4JBbIOz6hs8shXyYUZ",
+          "title": "wont open the door - demo",
+          "artists": [
+            "Redbear"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "02VBYrHfVwfEWXk5DXyf0T",
+          "title": "Leave The Door Open",
+          "artists": [
+            "Bruno Mars",
+            "Anderson .Paak",
+            "Silk Sonic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3XFY3bKOme4E3QhJqHS1Pi",
+          "title": "Leave The Door Open - Live",
+          "artists": [
+            "Bruno Mars",
+            "Anderson .Paak",
+            "Silk Sonic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4SaGaLbcshvQ4admgCkYdP",
+          "title": "Leave The Door Open",
+          "artists": [
+            "Bruno Mars",
+            "Anderson .Paak",
+            "Silk Sonic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7dTIsyFZ6GFDRNxilprPXg",
+          "title": "Moody Wind",
+          "artists": [
+            "Anthony Lazaro"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1w5fRHX3CdfyXResdOcxvM",
+          "title": "Leave the Door Open",
+          "artists": [
+            "Bruno Mars",
+            "Anderson .Paak",
+            "Silk Sonic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2dA3wgsAjrfGDrE5gpzIXN",
+          "title": "Leave the Door Open",
+          "artists": [
+            "Bruno Mars",
+            "Anderson .Paak",
+            "Silk Sonic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7ixmDPmKbs1GrfzmkaezVV",
+          "title": "Eclipse",
+          "artists": [
+            "Shye"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2pAYOcThq21U9PMCPaVHjv",
+          "title": "Silk Club",
+          "artists": [
+            "Faux Facet"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Silk Sonic Leave The Door Open"
+      ],
+      "request_kind": "search",
+      "replay_query": "Silk Sonic Leave The Door Open",
+      "hints": [
+        {
+          "title": "Leave The Door Open",
+          "artists": [
+            "Bruno Mars",
+            "Anderson .Paak",
+            "Silk Sonic"
+          ],
+          "id": "02VBYrHfVwfEWXk5DXyf0T",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Leave The Door Open",
+          "artists": [
+            "Bruno Mars",
+            "Anderson .Paak",
+            "Silk Sonic"
+          ],
+          "id": "4SaGaLbcshvQ4admgCkYdP",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Leave the Door Open",
+          "artists": [
+            "Bruno Mars",
+            "Anderson .Paak",
+            "Silk Sonic"
+          ],
+          "id": "1w5fRHX3CdfyXResdOcxvM",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Leave the Door Open",
+          "artists": [
+            "Bruno Mars",
+            "Anderson .Paak",
+            "Silk Sonic"
+          ],
+          "id": "2dA3wgsAjrfGDrE5gpzIXN",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Silk Sonic Leave The Door Open"
+      ],
+      "at": 1796403860,
+      "reason": "title_found_credit_differs"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796407460
   }
 ]
