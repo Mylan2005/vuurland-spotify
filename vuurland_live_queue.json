@@ -117201,13 +117201,6 @@
     "_v116_fifo_seq": 44841
   },
   {
-    "artist": "Robert Glasper feat. Musiq Soulchild & Chrisette Michel",
-    "title": "Ah Yeah",
-    "source": "egofm_rnb",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 44842
-  },
-  {
     "artist": "NEWVILLAGER",
     "title": "Black Rain",
     "source": "dark_edge",
@@ -128166,5 +128159,147 @@
     "title": "Heavenly Day",
     "source": "dark_edge",
     "_v116_fifo_seq": 46088
+  },
+  {
+    "artist": "Biffy Clyro",
+    "title": "Tiny Indoor Fireworks",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 46089
+  },
+  {
+    "artist": "Robert Glasper feat. Musiq Soulchild & Chrisette Michel",
+    "title": "Ah Yeah",
+    "source": "egofm_rnb",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 44842,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6wIBZCIbbZh6ACDkWC5TX7",
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "3OV2SolsjW600mCR5WVGaC",
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "02ISn9VkiBzngfUFp7PGpo",
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "5YI8KZMEtM1Obc8Ix1VfPI",
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "6FoivbewKeuXs6OpwH7w5R",
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper Experiment",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Robert Glasper\" track:\"Ah Yeah\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Robert Glasper\" track:\"Ah Yeah\"",
+      "hints": [
+        {
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "id": "6wIBZCIbbZh6ACDkWC5TX7",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "id": "3OV2SolsjW600mCR5WVGaC",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "id": "02ISn9VkiBzngfUFp7PGpo",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "id": "5YI8KZMEtM1Obc8Ix1VfPI",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Ah Yeah",
+          "artists": [
+            "Robert Glasper Experiment",
+            "Musiq Soulchild",
+            "Chrisette Michele"
+          ],
+          "id": "6FoivbewKeuXs6OpwH7w5R",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Robert Glasper\" track:\"Ah Yeah\""
+      ],
+      "at": 1796397351,
+      "reason": "title_found_credit_differs"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796400951
   }
 ]
