@@ -119629,12 +119629,6 @@
     "_v116_fifo_seq": 45160
   },
   {
-    "artist": "Godspeed You! Black Emperor",
-    "title": "Rockets Fall on Rocket Falls",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 45143
-  },
-  {
     "artist": "I Hear Sirens",
     "title": "Everything Was Black And White Except The City Lights",
     "source": "laut_fm_post_rock",
@@ -127783,5 +127777,122 @@
     "source": "egofm_rnb",
     "_v270_retry": true,
     "_v116_fifo_seq": 46047
+  },
+  {
+    "artist": "Hammock",
+    "title": "Dissonance",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 46048
+  },
+  {
+    "artist": "Ef",
+    "title": "Ett",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 46049
+  },
+  {
+    "artist": "Godspeed You! Black Emperor",
+    "title": "Rockets Fall on Rocket Falls",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 45143,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2TNyNqT3RBXhtNV7OiAgiC",
+          "title": "The Narcissist",
+          "artists": [
+            "Blur"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "71xBm8pCXkLS6AistQ6nXH",
+          "title": "Rocket Falls",
+          "artists": [
+            "ENDEZ"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2B95vGdG4kkGNYDK4eZzc2",
+          "title": "Godspeed - Unplugged",
+          "artists": [
+            "SX"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6bhs4IsdCiZ3MkHEvSCKfk",
+          "title": "This River Is Wild",
+          "artists": [
+            "The Killers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4SD5ttMTZP2HF3EP9bWe4W",
+          "title": "Synrise",
+          "artists": [
+            "GOOSE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5Fq5CHM2WbiHQZPR8CrqW9",
+          "title": "Goddess",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0OK6TEihml1o9am0a5a21H",
+          "title": "So Much Things to Say - Live",
+          "artists": [
+            "Ms. Lauryn Hill"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5hB2xjgcWoeEnK9EcWsxNj",
+          "title": "Black Friday",
+          "artists": [
+            "Steely Dan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "688jBNoRy4GRGWOpSzMrqw",
+          "title": "That Don't Impress Me Much - International Mix",
+          "artists": [
+            "Shania Twain"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Rockets Fall on Rocket Falls Godspeed You!"
+      ],
+      "request_kind": "search",
+      "replay_query": "Rockets Fall on Rocket Falls Godspeed You!",
+      "hints": [],
+      "queries": [
+        "Rockets Fall on Rocket Falls Godspeed You!"
+      ],
+      "at": 1796393490,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796397090
   }
 ]
