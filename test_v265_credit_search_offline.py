@@ -66,3 +66,19 @@ assert not semicolon_credits("Alpha;")
 q=semicolon_query("Surname, Name; Beta","Long Song",{},0)
 assert 'Name Surname' in q
 assert semicolon_query("Surname, Name; Beta","Long Song",{"queries":[q]},1) != q
+
+from v265_credit_search import explicit_cross_credit
+from v272_general_recovery import bare_live_fallback, long_title_reordered
+assert exact_collaboration("Alpha x Beta × Gamma", ["Alpha","Beta","Gamma"])
+assert not exact_collaboration("Alpha x Beta", ["Alpha","Other"])
+assert explicit_cross_credit("Alpha x Beta x Patrick Page", ["Alpha","Beta","Patrick Paige II"], "Supply", "Supply")
+assert not explicit_cross_credit("Alpha x Beta x Patrick Page", ["Alpha","Other","Patrick Paige II"], "Supply", "Supply")
+assert not explicit_cross_credit("Alpha x Beta x Patrick Page", ["Alpha","Beta","Patrick Paige II"], "Supply", "Demand")
+assert long_title_reordered("Happiness: We're In This Together", "Happiness: We're All in It Together")
+assert not long_title_reordered("Happiness: We're In This Together", "Happiness: We're Not In This Together")
+assert not long_title_reordered("Happiness: We're In This Together", "Happiness: We're In This Forever")
+assert bare_live_fallback("All in the Mind (live)", "remaster", 1, True, True, "All in the Mind")
+assert not bare_live_fallback("All in the Mind (live)", "remaster", 0, True, True, "All in the Mind")
+assert not bare_live_fallback("All in the Mind (live at London)", "remaster", 1, True, True, "All in the Mind")
+assert not bare_live_fallback("All in the Mind (live)", "remix", 1, True, True, "All in the Mind")
+assert not bare_live_fallback("All in the Mind (live)", "remaster", 1, False, True, "All in the Mind")
