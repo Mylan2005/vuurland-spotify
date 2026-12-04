@@ -126715,13 +126715,6 @@
     "_v116_fifo_seq": 45903
   },
   {
-    "artist": "FEATHERED SUN",
-    "title": "Miraflores ft. Raz Ohara & Nu & Christopher Schwarzwalder",
-    "source": "gri_balkon",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 45904
-  },
-  {
     "artist": "Kraftwerk 1",
     "title": "Europa Endlos",
     "source": "dj_neihtul",
@@ -126825,5 +126818,59 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796382330
+  },
+  {
+    "artist": "Glasswalls",
+    "title": "Etude No. 6",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 45905
+  },
+  {
+    "artist": "FEATHERED SUN",
+    "title": "Miraflores ft. Raz Ohara & Nu & Christopher Schwarzwalder",
+    "source": "gri_balkon",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 45904,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4hPyFHQOssnfT5NRi37JiN",
+          "title": "Miraflores",
+          "artists": [
+            "FEATHERED SUN",
+            "Jo.Ke",
+            "Chris Schwarzwalder"
+          ],
+          "reason": "mandatory_guest_missing"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"FEATHERED SUN\" track:\"Miraflores\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"FEATHERED SUN\" track:\"Miraflores\"",
+      "hints": [
+        {
+          "title": "Miraflores",
+          "artists": [
+            "FEATHERED SUN",
+            "Jo.Ke",
+            "Chris Schwarzwalder"
+          ],
+          "id": "4hPyFHQOssnfT5NRi37JiN",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"FEATHERED SUN\" track:\"Miraflores\""
+      ],
+      "at": 1796378892,
+      "reason": "artist_found_title_differs"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796382492
   }
 ]
