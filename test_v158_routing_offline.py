@@ -14,8 +14,15 @@ assert 'if uri in playlist_uris:' in body
 assert 'candidate_isrc in playlist_isrcs' in body
 assert '"vuurland": ("Studio Brussel Vuurland", get_vuurland_tracks,' in body
 assert '"mellow_mix": ("Radio Paradise Mellow Mix", get_mellow_mix_tracks,' in body
-assert '"tracks": source_catalog[sid][1]()' in body
-assert 'for sid in RADIO_SOURCE_ORDER' in body
+# The parallel collector must use the configured source order and each source's own getter.
+assert 'radio_sources = v277_fetch_sources(source_catalog, RADIO_SOURCE_ORDER)' in body
+collector = next(n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name == "v277_fetch_sources")
+collector_body = ast.get_source_segment(source, collector)
+assert 'name, getter, cache_key = source_catalog[sid]' in collector_body
+assert 'tracks = getter()' in collector_body
+assert '"tracks": tracks' in collector_body
+assert 'pool.map(fetch, source_order)' in collector_body
+# Runtime order and failure isolation are additionally covered by test_v277_parallel_sources_offline.py.
 assert '"tracks": get_radio_x_chilled_tracks()' not in body
 assert '"tracks": get_dreampop_radio_tracks()' not in body
 assert '"big_sonic_heaven": ("Big Sonic Heaven Radio", get_big_sonic_heaven_tracks,' in body
