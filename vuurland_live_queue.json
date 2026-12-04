@@ -3271,12 +3271,6 @@
     "_v116_fifo_seq": 16519
   },
   {
-    "artist": "Hot Hot Heat",
-    "title": "Goodnight Goodnight",
-    "source": "indie_select",
-    "_v116_fifo_seq": 16522
-  },
-  {
     "artist": "SOPHIE HUNGER",
     "title": "Bad Medication",
     "source": "dark_edge",
@@ -124929,12 +124923,6 @@
     "_v34_retry_at": 1796363028
   },
   {
-    "artist": "Blink 182",
-    "title": "I Miss You",
-    "source": "indie_select",
-    "_v116_fifo_seq": 45683
-  },
-  {
     "artist": "Robert Babicz",
     "title": "Engage",
     "source": "dj_neihtul",
@@ -125388,5 +125376,123 @@
     "title": "People Like People Like Them",
     "source": "post_rock_nation",
     "_v116_fifo_seq": 45711
+  },
+  {
+    "artist": "Muted Color",
+    "title": "Vanity",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 45712
+  },
+  {
+    "artist": "Violent Femmes",
+    "title": "Add It Up",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 45713
+  },
+  {
+    "artist": "Hot Hot Heat",
+    "title": "Goodnight Goodnight",
+    "source": "indie_select",
+    "_v116_fifo_seq": 16522,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4u4hjSzHMv0BwsWvaxF2pF",
+          "title": "No",
+          "artists": [
+            "Moodymann"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7G2j3lR0cJgwjVgh4xOBDj",
+          "title": "Hot Hotter Hottest",
+          "artists": [
+            "Zita Swoon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5c67uy73Faq4PX3MwlA8hD",
+          "title": "No",
+          "artists": [
+            "Moodymann"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6c2iIs0MxxC2EZTp1X7GhS",
+          "title": "GOODNIGHT",
+          "artists": [
+            "Captain Kaiser"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6OvymCZ4OgIYA7MSXvPIsM",
+          "title": "Bright Green Vibrant Gray",
+          "artists": [
+            "Helena Deland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3cfjTnB0fUB1V0GVmNAmdi",
+          "title": "Goodbye",
+          "artists": [
+            "Zornik"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "448X4iq0yaKRScWLNxR7gj",
+          "title": "Dirty Old Town",
+          "artists": [
+            "Craig Cardiff"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6gyFUd6uC0VjjKAX2OjHmR",
+          "title": "GOODNIGHT",
+          "artists": [
+            "Marian Hill"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2BEVzznc1lXJ5f4eLN6xwe",
+          "title": "No",
+          "artists": [
+            "Moodymann"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ELyartgJZvsFwW4JkmFgu",
+          "title": "The Blue Light Between Us",
+          "artists": [
+            "The Lost Tapes 198X",
+            "Royal P"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Goodnight Goodnight Hot Hot"
+      ],
+      "request_kind": "search",
+      "replay_query": "Goodnight Goodnight Hot Hot",
+      "hints": [],
+      "queries": [
+        "Goodnight Goodnight Hot Hot"
+      ],
+      "at": 1796361961,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796365561
   }
 ]
