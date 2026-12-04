@@ -142,3 +142,36 @@ def long_title_reordered(source, candidate):
 def bare_live_fallback(source, candidate_version, attempt, exact_artist, complete_credits, candidate_core):
     core = bare_live_core(source)
     return bool(core and attempt >= 1 and exact_artist and complete_credits and candidate_version in (None,"remaster","original version","album version","single version") and identity(core)==identity(candidate_core))
+
+
+def repeated_artist_tail(artist, title):
+    m = re.fullmatch(r"(.+?)\s+[-–—]\s+(.+)", str(title).strip())
+    if m and identity(artist) and identity(m[2]) == identity(artist) and len(identity(m[1])) >= 5:
+        return m[1].strip()
+    return title
+
+def generic_alternate_core(title):
+    m = re.fullmatch(r"(.+?)\s*\((?:early|alternative|alternate) version\)", str(title).strip(), re.I)
+    if not m or len(identity(m[1])) < 4: return None
+    if re.search(r"\b(?:live|remix|mix|demo|acoustic|instrumental|session|edit)\b", m[1], re.I): return None
+    return m[1].strip()
+
+def numbered_artist_hint(artist):
+    m = re.fullmatch(r"(.{5,}?)\s+[1-9]", str(artist).strip())
+    return m[1] if m else None
+
+def alternate_fallback(title, candidate_version, attempt, exact_artist, complete_credits, candidate_core):
+    core = generic_alternate_core(title)
+    return bool(core and attempt >= 1 and exact_artist and complete_credits and candidate_version in (None,"remaster","original version","album version","single version") and identity(core)==identity(candidate_core))
+
+def recovery_query(artist,title,state,attempt):
+    if attempt < 1: return None
+    core = generic_alternate_core(title)
+    numbered = numbered_artist_hint(artist)
+    if not core and not numbered and len(identity(artist)) > 2: return None
+    a = str(numbered or artist).replace('"',' ').strip()
+    t = str(core or title).replace('"',' ').strip()
+    if not core and re.search(r"\b(?:live|remix|mix|demo|acoustic|instrumental|session|edit|version)\b", t, re.I): return None
+    options = [f'artist:"{a}" track:"{t}"', f'"{t}" artist:"{a}"', f'{t} "{a}"']
+    seen = set(state.get("queries", [])) | set(state.get("v272_queries", []))
+    return next((q for q in options if q not in seen), None)
