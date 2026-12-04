@@ -21669,12 +21669,6 @@
     "_v116_fifo_seq": 25557
   },
   {
-    "artist": "Klaus Schulze",
-    "title": "Sacred Romance",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25558
-  },
-  {
     "artist": "Cheatahs",
     "title": "Kenworth",
     "source": "ignoreradio_shoegaze",
@@ -130902,5 +130896,109 @@
       "at": 1796427476,
       "reason": "artist_found_title_differs"
     }
+  },
+  {
+    "artist": "Southwest Hotel",
+    "title": "Gone",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 46408
+  },
+  {
+    "artist": "East River Pipe",
+    "title": "Psychic Whore",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 46409
+  },
+  {
+    "artist": "Klaus Schulze",
+    "title": "Sacred Romance",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 25558,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0W3LwoVkRZEcyBxzZ2cs90",
+          "title": "April & June",
+          "artists": [
+            "The Sands",
+            "Guy Van Nueten"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "53qMNaWGzzYZGItbjeldC5",
+          "title": "Sacrifice",
+          "artists": [
+            "Lisa Gerrard",
+            "Pieter Bourke"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3NSkITO5xxldc2CswW7fbR",
+          "title": "Desire Is Movement",
+          "artists": [
+            "Trixie Whitley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3x3V2chf54vIrptq7VsXH7",
+          "title": "Zero + Imagination - Original Mix",
+          "artists": [
+            "Dave Kane"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Eob4vmlBF2GBk6soMRfOc",
+          "title": "Producelast - Radio Edit",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2bGYNK7KI1k9JVKVJduLHN",
+          "title": "Zeven Anjers, Zeven Rozen - uit Liefde Voor Muziek - Live",
+          "artists": [
+            "Absynthe Minded",
+            "Bert Ostyn"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Klaus Schulze Sacred Romance"
+      ],
+      "request_kind": "search",
+      "replay_query": "Klaus Schulze Sacred Romance",
+      "hints": [],
+      "queries": [
+        "Klaus Schulze Sacred Romance"
+      ],
+      "at": 1796427649,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796431249
   }
 ]
