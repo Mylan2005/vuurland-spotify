@@ -120,3 +120,25 @@ def typography_queries(artist, title, state, attempt):
         options.extend([f'{primary} {joined}', f'track:{q(joined)} {primary}'])
     seen = set(state.get("queries", [])) | set(state.get("v272_queries", []))
     return next((x for x in options if x not in seen), None)
+
+
+def bare_live_core(title):
+    m = re.fullmatch(r"(.+?)\s*(?:\(live\)|\[live\]|\s+[-–—]\s+live)", str(title).strip(), re.I)
+    return m[1].strip() if m and len(identity(m[1])) >= 5 else None
+
+def long_title_reordered(source, candidate):
+    """Require a distinctive common prefix and identical content words in the same order."""
+    def words(t):
+        return re.findall(r"[^\W_]+", str(t).casefold().replace("’", "'"), re.UNICODE)
+    a,b = words(source),words(candidate)
+    if min(len(a),len(b)) < 6 or min(len(identity(source)),len(identity(candidate))) < 20: return False
+    if a == b or a[:2] != b[:2]: return False
+    if re.search(r"\b(?:live|remix|mix|edit|demo|acoustic|version|session|instrumental|not|never|no)\b", str(source)+" "+str(candidate), re.I): return False
+    # Only grammatical filler differences, never swap meaningful words or numbers.
+    filler = {"a","an","the","all","in","it","this","that","of"}
+    ac,bc = [w for w in a if w not in filler],[w for w in b if w not in filler]
+    return len(ac)>=4 and ac==bc and abs(len(a)-len(b))<=2 and len(set(a)^set(b))<=3
+
+def bare_live_fallback(source, candidate_version, attempt, exact_artist, complete_credits, candidate_core):
+    core = bare_live_core(source)
+    return bool(core and attempt >= 1 and exact_artist and complete_credits and candidate_version in (None,"remaster","original version","album version","single version") and identity(core)==identity(candidate_core))
