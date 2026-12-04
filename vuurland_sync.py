@@ -2843,6 +2843,7 @@ def find_spotify_track(
     if v261_requested:
         title = v261_core + (" (Instrumental)" if v261_requested == "instrumental" else " (Original Mix)")
 
+    title = v272.repeated_artist_tail(artist, title)
     artist, title = v262_metadata(artist, title)
     artist, title = v263.metadata(artist, title)
     # v277: preserve explicit abbreviated guest credits and original queue key.
@@ -3942,6 +3943,9 @@ def find_spotify_track(
             _prefix = search_title.split(":", 1)[0].strip().replace('"', " ")
             if len(_prefix) >= 5 and search_variant == 2:
                 query = f'artist:"{spotify_search_artist}" {_prefix}'
+        _recovery_query = v272.recovery_query(artist, title, matcher_state, search_variant)
+        if _recovery_query and not v263_family and not v261_requested and not featured_bare_remix:
+            query = _recovery_query
         v272.remember_query(matcher_state, query)
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
@@ -5829,13 +5833,15 @@ def find_spotify_track(
 
         v_bare_live = v272.bare_live_fallback(title, spotify_version, search_variant, primary_artist_exact,
             missing_feature_count == 0 and not guest_only_catalog_match and not solo_collab_fallback, spotify_title_base)
+        v_alt_fallback = v272.alternate_fallback(title, spotify_version, search_variant, primary_artist_exact,
+            missing_feature_count == 0 and not guest_only_catalog_match and not solo_collab_fallback, spotify_title_base)
         # v211: bij EXACT benoemde studio-/live-/remixwensen is een
         # cataloguskandidaat pas veilig als ook de SPECIFIEKE versie klopt.
         # 'Mr Brightside (Live Acoustic)' nooit een elektrisch live-item;
         # 'Portishead Mix' nooit de gewone Natalie Imbruglia opname.
         if (not v243_remix_original and not v211_version_guard(
                 artist, title, item.get('name', ''),
-                (item.get('album') or {}).get('name', ''), spotify_version) and not v_bare_live):
+                (item.get('album') or {}).get('name', ''), spotify_version) and not v_bare_live and not v_alt_fallback):
             v268.reject(matcher_state, item, "named_version_guard")
             continue
 
@@ -5924,7 +5930,7 @@ def find_spotify_track(
 
         if (
             wanted_named_variant
-            and not v263_fallback
+            and not v263_fallback and not v_alt_fallback
             and spotify_named_variant != wanted_named_variant
             # Een onbenoemde EP-version mag aan een benoemde EP gekoppeld
             # worden; een gevraagde specifieke EP-naam nooit aan een andere.
@@ -6493,7 +6499,7 @@ def find_spotify_track(
         # vastgelegde fallbackvolgorde. Eén Spotify Search blijft één call.
         # "acoustic"/"demo"/"instrumental" krijgen uitsluitend een
         # exacte match: die zijn niet gelijk aan gewone/live-opnames.
-        if wanted_named_variant and spotify_named_variant != wanted_named_variant and not v263_fallback:
+        if wanted_named_variant and spotify_named_variant != wanted_named_variant and not v263_fallback and not v_alt_fallback:
             # Alleen onbenoemde EP-versie mag matchen met benoemde EP.
             if not (wanted_named_variant == 'ep'
                     and spotify_named_variant
@@ -6528,7 +6534,7 @@ def find_spotify_track(
         # v142d: expliciete Acoustic/Unplugged gaat vóór ordinary.
         # Op latere zoekrondes blijft ordinary een veilige fallback.
         # Andere versieaanvragen behouden hun oude gedrag.
-        if v_bare_live:
+        if v_bare_live or v_alt_fallback:
             preferred_order[wanted_family] = ["ordinary", "remaster"]
         elif v263_family:
             preferred_order[wanted_family] = [wanted_family] + (["ordinary", "remaster"] if v263_fallback else [])
@@ -10200,6 +10206,8 @@ def sync():
                 f"⚠️ Geen betrouwbare Spotify-match gevonden: "
                 f"{artist} - {title}"
             )
+            _miss_reasons = sorted({str(r.get("reason", "")) for r in matcher_state.get("rejections", []) if isinstance(r, dict) and r.get("reason")})
+            print("🔎 Matcherdiagnose:", matcher_state.get("reason", "onbekend"), "; kandidaatfilters:", ", ".join(_miss_reasons) or "geen geregistreerde afwijzingen")
             print(f"🔎 Zoekstrategie {int(item.get('_v34_search_variant', 0) or 0) + 1}/3; "
                   f"triage: {LAST_SPOTIFY_TRIAGE[0]}.")
 
