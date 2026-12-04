@@ -121779,13 +121779,6 @@
     "_v116_fifo_seq": 45299
   },
   {
-    "artist": "Musto & Rietze",
-    "title": "Visions",
-    "source": "gri_balkon",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 45301
-  },
-  {
     "artist": "NEWDAD",
     "title": "Slowly",
     "source": "dark_edge",
@@ -124765,5 +124758,141 @@
     "title": "The Only Ones Dead (Are Those Who Are Forgotten)",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 45617
+  },
+  {
+    "artist": "HOLY WAVE",
+    "title": "s33.u.in/HAL",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 45618
+  },
+  {
+    "artist": "Destroyalldreamers",
+    "title": "Souvlaki Space Station",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 45619
+  },
+  {
+    "artist": "Musto & Rietze",
+    "title": "Visions",
+    "source": "gri_balkon",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 45301,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "25boQYyDJbktPUy41sdRxT",
+          "title": "Visions",
+          "artists": [
+            "Luca Musto",
+            "Florian Rietze"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ZOL8B4mneubfisGX5r9GH",
+          "title": "Visions of Light",
+          "artists": [
+            "Ishmael Ensemble"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2RtKybMk0wa4YYMy4Pckcy",
+          "title": "Visions Fugitives, Op. 22: 12. Assai moderato",
+          "artists": [
+            "Sergei Prokofiev",
+            "Olli Mustonen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5DEm7vf67ksyI50GvL0eIP",
+          "title": "Must Have Been New",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2OXXolEOMXXcmBVWOzEjOg",
+          "title": "Kahana - Luca Musto Remix",
+          "artists": [
+            "Tunnelvisions",
+            "Luca Musto"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "32Wq2CkCjKzg5FOOp2AY84",
+          "title": "Visions Fugitives, Op. 22: 2. Andante",
+          "artists": [
+            "Sergei Prokofiev",
+            "Olli Mustonen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "13YkRgJKi5JxqWjUw5LSDM",
+          "title": "Visions Fugitives, Op. 22: 7. Pittoresco",
+          "artists": [
+            "Sergei Prokofiev",
+            "Olli Mustonen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2TMqSM6fYyoGrjIxMyZjV3",
+          "title": "Rigor Mortis",
+          "artists": [
+            "Flesh",
+            "Bones"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4SO1RGU85OcdkDwLE6NLgt",
+          "title": "Visions Fugitives, Op. 22: 9. Allegretto tranquillo",
+          "artists": [
+            "Sergei Prokofiev",
+            "Olli Mustonen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "\"Musto\" Visions"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"Musto\" Visions",
+      "hints": [
+        {
+          "title": "Visions",
+          "artists": [
+            "Luca Musto",
+            "Florian Rietze"
+          ],
+          "id": "25boQYyDJbktPUy41sdRxT",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Musto\" Visions"
+      ],
+      "at": 1796354366,
+      "reason": "title_found_credit_differs"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796357966
   }
 ]
