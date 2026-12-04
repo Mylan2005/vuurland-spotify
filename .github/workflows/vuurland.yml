@@ -185,11 +185,19 @@ jobs:
               save_recovery
               exit 1
             fi
-            # v86: elke ronde offline testen, ook na automatische code-update.
-            # Bij een rode test STOPPEN vóór enige Spotify-actie.
-            echo "🛡️ v86: offline veiligheidspoort vóór Spotify-sync..."
-            bash scripts/spotify_preflight.sh
-            echo "✅ v86: volledige offline testpoort geslaagd."
+            # Test the entire tracked code/config tree on startup and whenever
+            # it changes, even if a concurrent update was integrated by push_state.
+            # Only the four explicitly persisted runtime state files are excluded.
+            # Never mark a revision as tested before the full gate succeeds.
+            PREFLIGHT_FINGERPRINT=$(git ls-files -s -- . ':!.vuurland_spotify_cache.json' ':!vuurland_seen.json' ':!vuurland_live_queue.json' ':!spotify_scan_status.json' | sha256sum | cut -d ' ' -f 1)
+            if [ "${PREFLIGHT_PASSED_FINGERPRINT:-}" != "$PREFLIGHT_FINGERPRINT" ]; then
+              echo "🛡️ v86: offline veiligheidspoort vóór Spotify-sync..."
+              bash scripts/spotify_preflight.sh
+              PREFLIGHT_PASSED_FINGERPRINT="$PREFLIGHT_FINGERPRINT"
+              echo "✅ v86: volledige offline testpoort geslaagd."
+            else
+              echo "ℹ️ Offline testpoort reeds geslaagd voor ongewijzigde code en configuratie."
+            fi
 
             echo ""
             echo "========================================"
