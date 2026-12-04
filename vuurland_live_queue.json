@@ -116335,13 +116335,6 @@
     "_v116_fifo_seq": 44757
   },
   {
-    "artist": "Q",
-    "title": "Garage Rooftop",
-    "source": "egofm_rnb",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 44758
-  },
-  {
     "artist": "Gabriel Le Mar",
     "title": "Dubster",
     "source": "dj_neihtul",
@@ -128116,5 +128109,132 @@
     "title": "Delial",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 46071
+  },
+  {
+    "artist": "Q",
+    "title": "Garage Rooftop",
+    "source": "egofm_rnb",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 44758,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5m4HdQxM81GHtLhyQjEPkh",
+          "title": "Garage Rooftop",
+          "artists": [
+            "Q Marsden"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1dekstoglmqX3fq3K42sux",
+          "title": "Garage Rooftop",
+          "artists": [
+            "Q Marsden"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2KySs16GydNOv45ZuTExb9",
+          "title": "Rooftop",
+          "artists": [
+            "Elektroföb"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1S8BcAaNQNfINgFSNPLSFl",
+          "title": "Rooftop - Sped Up",
+          "artists": [
+            "Tom Right"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4TlN2LSHn3DzauUe77l0ib",
+          "title": "Perfect Circle / God Speed",
+          "artists": [
+            "Mac Miller"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7MeLpW8cHi6k3rZ74jLP7W",
+          "title": "The Roof of the Old Garage",
+          "artists": [
+            "North of Evening"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4dd2FOMH4FjMKzcwWs2F3n",
+          "title": "Rooftops of Rotterdam",
+          "artists": [
+            "Jazzwaves"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "26rwb9pQBRqr15kATu6048",
+          "title": "Perfect Circle / God Speed",
+          "artists": [
+            "Mac Miller"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7wwdta76VXZ80VVlJqvsRY",
+          "title": "W.Y.G.D.T.N.S. (feat. ScHoolboy Q)",
+          "artists": [
+            "The Alchemist",
+            "ScHoolboy Q"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Ud4EsTM1AZwsNTE12oJhu",
+          "title": "Sofia Coppola Movie",
+          "artists": [
+            "Soda Wish"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Garage Rooftop Q"
+      ],
+      "request_kind": "search",
+      "replay_query": "Garage Rooftop Q",
+      "hints": [
+        {
+          "title": "Garage Rooftop",
+          "artists": [
+            "Q Marsden"
+          ],
+          "id": "5m4HdQxM81GHtLhyQjEPkh",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Garage Rooftop",
+          "artists": [
+            "Q Marsden"
+          ],
+          "id": "1dekstoglmqX3fq3K42sux",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Garage Rooftop Q"
+      ],
+      "at": 1796395205,
+      "reason": "title_found_credit_differs"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796398805
   }
 ]
