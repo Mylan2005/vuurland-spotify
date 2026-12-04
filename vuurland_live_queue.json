@@ -128068,80 +128068,6 @@
     "_v116_fifo_seq": 46165
   },
   {
-    "artist": "Robert Glasper Experiment feat. Snoop Dogg Lupe Fiasco & Luke James",
-    "title": "Persevere",
-    "source": "egofm_rnb",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 45268,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "7MVtM1Ux0gRlETNUoWis6p",
-          "title": "Persevere",
-          "artists": [
-            "Robert Glasper",
-            "Snoop Dogg",
-            "Lupe Fiasco",
-            "Luke James"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7fM71emZPT0uuzPDCdDfD1",
-          "title": "Persevere",
-          "artists": [
-            "Robert Glasper",
-            "Snoop Dogg",
-            "Lupe Fiasco",
-            "Luke James"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "v272_queries": [
-        "artist:\"Robert Glasper Experiment\" track:\"Persevere\""
-      ],
-      "request_kind": "search",
-      "replay_query": "artist:\"Robert Glasper Experiment\" track:\"Persevere\"",
-      "hints": [
-        {
-          "title": "Persevere",
-          "artists": [
-            "Robert Glasper",
-            "Snoop Dogg",
-            "Lupe Fiasco",
-            "Luke James"
-          ],
-          "id": "7MVtM1Ux0gRlETNUoWis6p",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "Persevere",
-          "artists": [
-            "Robert Glasper",
-            "Snoop Dogg",
-            "Lupe Fiasco",
-            "Luke James"
-          ],
-          "id": "7fM71emZPT0uuzPDCdDfD1",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "artist:\"Robert Glasper Experiment\" track:\"Persevere\""
-      ],
-      "at": 1796405891,
-      "reason": "title_found_credit_differs"
-    },
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796409491
-  },
-  {
     "artist": "Ólafur Arnalds & Nanna Bryndís Hilmarsdóttir",
     "title": "Particles",
     "source": "egofm_chillout",
@@ -128763,5 +128689,17 @@
     "title": "buen finde",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 46211
+  },
+  {
+    "artist": "THE STRANGLERS",
+    "title": "This Song",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 46212
+  },
+  {
+    "artist": "Jens Buchert",
+    "title": "Icelander",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 46213
   }
 ]
