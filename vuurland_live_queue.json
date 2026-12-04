@@ -29487,12 +29487,6 @@
     "_v116_fifo_seq": 27579
   },
   {
-    "artist": "60 ft Dolls",
-    "title": "Talk to Me",
-    "source": "radio_britannia",
-    "_v116_fifo_seq": 27580
-  },
-  {
     "artist": "WEEZER",
     "title": "Take on Me",
     "source": "dark_edge",
@@ -129526,5 +129520,140 @@
     "title": "The Dicing",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 46301
+  },
+  {
+    "artist": "Jean Michel Jarre/Sebastien Tellier",
+    "title": "Gisele",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 46302
+  },
+  {
+    "artist": "60 ft Dolls",
+    "title": "Talk to Me",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 27580,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0dFOv89DXKP12vQzzlOq0U",
+          "title": "Talk to Me",
+          "artists": [
+            "Bonobo",
+            "Nicole Miglis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "36YG5cnxwwuC6TxrEw5VrU",
+          "title": "Talk to Me - DJ Nu-Mark Remix",
+          "artists": [
+            "Jesse And The Wolf",
+            "DJ Nu-Mark"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "00qHkF9oOGZLbRxQO7Xpft",
+          "title": "Talk To Me, Talk To Me",
+          "artists": [
+            "Little Willie John"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0mYXRQpTGjaLJt1l9MY4ps",
+          "title": "Man I Need",
+          "artists": [
+            "Olivia Dean"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2CjCINQC9GwKJnkmxZM8X9",
+          "title": "Talk to me.",
+          "artists": [
+            "Bolden."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2aCwMUsZWmrzoKQbir2Qut",
+          "title": "Talk 2 Me - Acoustic Version",
+          "artists": [
+            "Raf Van Brussel"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ANIlWbgXR4pTcaZZnhVk6",
+          "title": "Man I Need",
+          "artists": [
+            "Olivia Dean"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1euDTbMNRPNfKd8zZz4zTT",
+          "title": "Give In to Me",
+          "artists": [
+            "Michael Jackson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "59BDRwvPlSeld9KjFnFhKN",
+          "title": "Don't Talk to Strangers",
+          "artists": [
+            "The Beau Brummels"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4wu4cxboxoURK9ICEMA0jf",
+          "title": "hey boyyy",
+          "artists": [
+            "Slayyyter"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Talk to Me 60"
+      ],
+      "request_kind": "search",
+      "replay_query": "Talk to Me 60",
+      "hints": [
+        {
+          "title": "Talk to Me",
+          "artists": [
+            "Bonobo",
+            "Nicole Miglis"
+          ],
+          "id": "0dFOv89DXKP12vQzzlOq0U",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Talk to me.",
+          "artists": [
+            "Bolden."
+          ],
+          "id": "2CjCINQC9GwKJnkmxZM8X9",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Talk to Me 60"
+      ],
+      "at": 1796417302,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796420902
   }
 ]
