@@ -1246,12 +1246,6 @@
     "_v116_fifo_seq": 15549
   },
   {
-    "artist": "cosmicdust",
-    "title": "Ramblingly (Album Mix)",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 15552
-  },
-  {
     "artist": "Rollerskate Skinny",
     "title": "Thirsty European",
     "source": "dkfm_classic",
@@ -127587,20 +127581,6 @@
     "_v116_fifo_seq": 46068
   },
   {
-    "artist": "CIEL",
-    "title": "Baby Don't You Know",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 12633,
-    "_v34_retry_at": 1796398519
-  },
-  {
-    "artist": "Momma",
-    "title": "Motorbike",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 14951,
-    "_v34_retry_at": 1796398523
-  },
-  {
     "artist": "BENJAMIN GIBBARD",
     "title": "Bigger Than Love",
     "source": "dark_edge",
@@ -128151,5 +128131,92 @@
     "title": "Moonlight Avenue",
     "source": "dark_edge",
     "_v116_fifo_seq": 46100
+  },
+  {
+    "artist": "CIEL",
+    "title": "Baby Don't You Know",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 12633,
+    "_v34_retry_at": 1796402963
+  },
+  {
+    "artist": "Momma",
+    "title": "Motorbike",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 14951,
+    "_v34_retry_at": 1796402967
+  },
+  {
+    "artist": "cosmicdust",
+    "title": "Ramblingly (Album Mix)",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 15552,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2EZm6guNB6MqFlRub5BLT8",
+          "title": "Movin' Up",
+          "artists": [
+            "Cosmic France"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2sRM4QZEmTuzkEVlZsMTAJ",
+          "title": "Cosmic Stardust Disco - Extended",
+          "artists": [
+            "Purple Disco Machine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "31X8qgmoxhJKbWSPr6kbg1",
+          "title": "Cosmic Stardust Disco",
+          "artists": [
+            "Purple Disco Machine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Kll6uf07ZSf14msy0LyUm",
+          "title": "Sensation",
+          "artists": [
+            "Cosmic Wave"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "27HIdz6A6R2HsSHwZFbm1O",
+          "title": "Cosmic Whispers",
+          "artists": [
+            "Pulse Matrix"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0BxzZI4i7J3a6hlKNUjDTf",
+          "title": "Game Free",
+          "artists": [
+            "Cosmic District"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "Ramblingly (Album Mix) cosmicdust"
+      ],
+      "request_kind": "search",
+      "replay_query": "Ramblingly (Album Mix) cosmicdust",
+      "hints": [],
+      "queries": [
+        "Ramblingly (Album Mix) cosmicdust"
+      ],
+      "at": 1796399371,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796402971
   }
 ]
