@@ -5833,9 +5833,9 @@ def find_spotify_track(
         # cataloguskandidaat pas veilig als ook de SPECIFIEKE versie klopt.
         # 'Mr Brightside (Live Acoustic)' nooit een elektrisch live-item;
         # 'Portishead Mix' nooit de gewone Natalie Imbruglia opname.
-        if (not v243_remix_original and not v_bare_live and not v211_version_guard(
+        if (not v243_remix_original and not v211_version_guard(
                 artist, title, item.get('name', ''),
-                (item.get('album') or {}).get('name', ''), spotify_version)):
+                (item.get('album') or {}).get('name', ''), spotify_version) and not v_bare_live):
             v268.reject(matcher_state, item, "named_version_guard")
             continue
 
