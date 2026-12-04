@@ -21648,12 +21648,6 @@
     "_v116_fifo_seq": 25497
   },
   {
-    "artist": "Kraftwerk 7",
-    "title": "Franz Schubert",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25498
-  },
-  {
     "artist": "New Order",
     "title": "Elegia",
     "source": "ignoreradio_shoegaze",
@@ -128745,5 +128739,114 @@
       "at": 1796410106,
       "reason": "neither_identity_found"
     }
+  },
+  {
+    "artist": "Kraftwerk 7",
+    "title": "Franz Schubert",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 25498,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6uzyjlEmG50JTElFxrMr0O",
+          "title": "Franz Schubert - 2009 Remaster",
+          "artists": [
+            "Kraftwerk"
+          ],
+          "reason": "fallback_identity_threshold"
+        },
+        {
+          "id": "4aJulXrGlrQFi2cHLc6kSd",
+          "title": "Franz Schubert - 2009 Remaster",
+          "artists": [
+            "Kraftwerk"
+          ],
+          "reason": "fallback_identity_threshold"
+        },
+        {
+          "id": "1TPExwaU65z0IjI9tQjCLy",
+          "title": "Franz Schubert / Europa Endlos",
+          "artists": [
+            "Kraftwerk"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "4jUPhAREH5XqPQvXINy7eW",
+          "title": "Franz Schubert / Europe Endless",
+          "artists": [
+            "Kraftwerk"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "7rder9pfmchvVDQW5w5BHG",
+          "title": "Schubert: 6 Moments musicaux, Op. 94, D. 780: No. 3 in F Minor",
+          "artists": [
+            "Franz Schubert",
+            "Anne Queffélec"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "18iSjMQ3n2qPgU69LaNZSm",
+          "title": "17 Ländler, D. 366: No. 3 in A Minor",
+          "artists": [
+            "Franz Schubert",
+            "Emmanuel Strosser"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3VOGAWufTvY4dYhf00ZoWC",
+          "title": "Everything Stops for Tea - Remastered",
+          "artists": [
+            "Long John Baldry"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3EnTh3wGjDKjRPGYix3liE",
+          "title": "Bubatz",
+          "artists": [
+            "Pink Viagra",
+            "Spätkauf Pakila"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7IjeutlDqOsfSMyXpScmJi",
+          "title": "Bubatz",
+          "artists": [
+            "Pink Viagra",
+            "Spätkauf Pakila"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5HzZ6ftgGXoQHAMGnBucJH",
+          "title": "The Government Gave Me Gonorrhea",
+          "artists": [
+            "Andrew Coady"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Franz Schubert Kraftwerk"
+      ],
+      "request_kind": "search",
+      "replay_query": "Franz Schubert Kraftwerk",
+      "hints": [],
+      "queries": [
+        "Franz Schubert Kraftwerk"
+      ],
+      "at": 1796410251,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796413851
   }
 ]
