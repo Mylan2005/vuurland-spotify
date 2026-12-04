@@ -457,12 +457,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Curve",
-    "title": "Pink Girl With The Blues",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 14809
-  },
-  {
     "artist": "the Sundays",
     "title": "Medicine",
     "source": "dkfm_classic",
@@ -126062,12 +126056,6 @@
     "_v116_fifo_seq": 45823
   },
   {
-    "artist": "Church",
-    "title": "Reptile",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 45824
-  },
-  {
     "artist": "Mojave 3",
     "title": "Writing to St. Peter",
     "source": "ignoreradio_shoegaze",
@@ -126804,5 +126792,130 @@
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 14951,
     "_v34_retry_at": 1796379195
+  },
+  {
+    "artist": "HOZIER",
+    "title": "Foreigner's God",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 45870
+  },
+  {
+    "artist": "Maserati",
+    "title": "Asymetrical Threats",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 45871
+  },
+  {
+    "artist": "Prince & The Revolution",
+    "title": "Purple Rain",
+    "source": "egofm_rnb",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 45872
+  },
+  {
+    "artist": "Curve",
+    "title": "Pink Girl With The Blues",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 14809,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "62KVqRtHSmdljf1Pl9XbDF",
+          "title": "Pink & Blue",
+          "artists": [
+            "The Van Jets"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4NeHCGpTPVCudqVpJiT7O9",
+          "title": "Pink Skies (Demo)",
+          "artists": [
+            "Wiley from Atlanta"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6VfZZzRnSWBZNLj1V7MlaB",
+          "title": "Radio Shoes",
+          "artists": [
+            "Nits"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6VsvKPJ4xjVNKpI8VVZ3SV",
+          "title": "invisible string",
+          "artists": [
+            "Taylor Swift"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "74kAlb3OrVl15ZKgfWdxhy",
+          "title": "Pinnacles",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ehRU518I0hYqMGQnk4lDY",
+          "title": "invisible string",
+          "artists": [
+            "Taylor Swift"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0U9OKZB9hNEQzrTowaiU4F",
+          "title": "The Midnight Hour",
+          "artists": [
+            "LAUSSE THE CAT"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "60A89nvhQlFnmfoQ692FLY",
+          "title": "Some Girls",
+          "artists": [
+            "Alice Mae"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0KM6AKdy0UPr7U4s7nPuwc",
+          "title": "Wanna Love You Girl - Main",
+          "artists": [
+            "Robin Thicke",
+            "Pharrell Williams"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Pink Girl With The Blues Curve"
+      ],
+      "request_kind": "search",
+      "replay_query": "Pink Girl With The Blues Curve",
+      "hints": [],
+      "queries": [
+        "Pink Girl With The Blues Curve"
+      ],
+      "at": 1796375763,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796379363
   }
 ]
