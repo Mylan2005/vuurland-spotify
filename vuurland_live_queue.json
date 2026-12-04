@@ -3271,12 +3271,6 @@
     "_v116_fifo_seq": 16514
   },
   {
-    "artist": "Torgny",
-    "title": "Big Day",
-    "source": "indie_select",
-    "_v116_fifo_seq": 16515
-  },
-  {
     "artist": "Jesus & Mary Chain",
     "title": "It's So Hard",
     "source": "dkfm_classic",
@@ -123526,12 +123520,6 @@
     "_v116_fifo_seq": 45504
   },
   {
-    "artist": "The Cure",
-    "title": "Lament",
-    "source": "indie_select",
-    "_v116_fifo_seq": 45505
-  },
-  {
     "artist": "the bilinda butchers",
     "title": "all my friends",
     "source": "dkfm_shoegaze",
@@ -123854,12 +123842,6 @@
     "title": "Hollow Lights",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 45552
-  },
-  {
-    "artist": "The Church",
-    "title": "Under The Milky Way",
-    "source": "indie_select",
-    "_v116_fifo_seq": 45553
   },
   {
     "artist": "Pan American & Kramer",
@@ -125079,5 +125061,87 @@
     "title": "When There Were No Connections",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 45678
+  },
+  {
+    "artist": "Swayzak",
+    "title": "Smile & Receive (Apparat Remix)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 45679
+  },
+  {
+    "artist": "Torgny",
+    "title": "Big Day",
+    "source": "indie_select",
+    "_v116_fifo_seq": 16515,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4WvOrDTlhuOONmsGGwSnDX",
+          "title": "Big Day",
+          "artists": [
+            "Torgny Amdam",
+            "Maria Due"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "11hAijylfSHOJMchS39Zmg",
+          "title": "Big Day",
+          "artists": [
+            "Torgny Amdam",
+            "Maria Due"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "27vz2jf5HfZjUyvBIeQxAc",
+          "title": "Big Day - Plant Plants Remix",
+          "artists": [
+            "Torgny Amdam",
+            "Plant Plants",
+            "Maria Due"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Torgny\" track:\"Big Day\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Torgny\" track:\"Big Day\"",
+      "hints": [
+        {
+          "title": "Big Day",
+          "artists": [
+            "Torgny Amdam",
+            "Maria Due"
+          ],
+          "id": "4WvOrDTlhuOONmsGGwSnDX",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Big Day",
+          "artists": [
+            "Torgny Amdam",
+            "Maria Due"
+          ],
+          "id": "11hAijylfSHOJMchS39Zmg",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Torgny\" track:\"Big Day\""
+      ],
+      "at": 1796359064,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796362664
   }
 ]
