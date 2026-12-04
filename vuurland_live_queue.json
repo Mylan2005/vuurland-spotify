@@ -17175,12 +17175,6 @@
     "_v116_fifo_seq": 23914
   },
   {
-    "artist": "Anemoia",
-    "title": "in yr dreams",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 23919
-  },
-  {
     "artist": "LARRY PINK THE HUMAN",
     "title": "Purpose Built",
     "source": "dark_edge",
@@ -126872,5 +126866,129 @@
     },
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796382492
+  },
+  {
+    "artist": "Fever Ray",
+    "title": "The Lake (Cinematic)",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 45906
+  },
+  {
+    "artist": "STACEY",
+    "title": "The Songwriter",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 45907
+  },
+  {
+    "artist": "Luster",
+    "title": "Open",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 45908
+  },
+  {
+    "artist": "Anemoia",
+    "title": "in yr dreams",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 23919,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4py9MsAQN4D7UWnMwnslYL",
+          "title": "Anemoia",
+          "artists": [
+            "Lindja"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "5oZxELatOzq7U9zDYCrep5",
+          "title": "Hey Joni (Album Version)",
+          "artists": [
+            "Sonic Youth"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2vAI1DraFHjh1knljBUeHT",
+          "title": "Hey Joni (Album Version)",
+          "artists": [
+            "Sonic Youth"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4gpv83yAQbdgTEisrNeBkB",
+          "title": "Anemoia",
+          "artists": [
+            "Northlane",
+            "Dayseeker"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "7pFy43ASSQmoc8cvQfi4lC",
+          "title": "Anemoia",
+          "artists": [
+            "Gord Dayton"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "3k0mcXHw42I47DG9vfIyrf",
+          "title": "Anemoia",
+          "artists": [
+            "Aerial Lakes"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "4py1CNfGGqoCPphHD6eFDe",
+          "title": "Stupid Faster",
+          "artists": [
+            "The New Restaurants"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Z390YQXFA2gKYr8luNqHx",
+          "title": "Showdown",
+          "artists": [
+            "Valient Thorr"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2zJTkshMLjHy8YstGeb9H1",
+          "title": "ANEMIA",
+          "artists": [
+            "ATEEZ"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "78dipDtx2ahFhRFbb2fvdX",
+          "title": "Yr Pretty When Yr Rude",
+          "artists": [
+            "The Flowers"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "in yr dreams Anemoia"
+      ],
+      "request_kind": "search",
+      "replay_query": "in yr dreams Anemoia",
+      "hints": [],
+      "queries": [
+        "in yr dreams Anemoia"
+      ],
+      "at": 1796379055,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796382655
   }
 ]
