@@ -204,3 +204,27 @@ def semicolon_query(artist,title,state,attempt):
     seen = state.get("queries", [])
     order = options[attempt % len(options):] + options[:attempt % len(options)]
     return next((x for x in order if x not in seen), order[0])
+
+
+def explicit_cross_credit(source, credits, source_title, candidate_title):
+    """Require exact title, exact primary and second credit; allow one minor guest typo."""
+    if not re.search(r"\s+(?:x|×)\s+", source, re.I): return False
+    parts = credit_parts(source)
+    if len(parts) < 3 or len(credits) != len(parts): return False
+    if key(source_title) != key(candidate_title) or len(key(source_title)) < 5: return False
+    wanted, actual = list(map(key, parts)), list(map(key, credits))
+    if wanted[0] != actual[0] or len(set(actual)) != len(actual): return False
+    remaining = actual[1:]
+    unmatched = []
+    for name in wanted[1:]:
+        if name in remaining: remaining.remove(name)
+        else: unmatched.append(name)
+    if len(unmatched) != 1 or len(remaining) != 1: return False
+    # Strip an optional catalog suffix only on the unmatched guest.
+    a = unmatched[0]
+    b = key(re.sub(r"\s+(?:II|III|IV|Jr\.?|Sr\.?)$", "", next(c for c in credits if key(c) == remaining[0]), flags=re.I))
+    if min(len(a), len(b)) < 9 or abs(len(a)-len(b)) > 1: return False
+    if a == b: return True
+    if len(a) == len(b): return sum(x != y for x,y in zip(a,b)) == 1
+    short,long = sorted((a,b),key=len)
+    return any(long[:i]+long[i+1:] == short for i in range(len(long)))
