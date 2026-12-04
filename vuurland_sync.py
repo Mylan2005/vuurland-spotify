@@ -3935,6 +3935,13 @@ def find_spotify_track(
             query = v272.avoid_repeat(matcher_state, query, [f"{spotify_search_artist} {search_title}", f"{search_title} {spotify_search_artist}", f'track:"{search_title}" {spotify_search_artist}'], search_variant)
         if not protected_query:
             query = v272.typography_queries(artist, search_title, matcher_state, search_variant) or query
+        if search_variant >= 1 and v272.bare_live_core(title):
+            _live_core = v272.bare_live_core(title).replace('"', " ")
+            query = f'artist:"{spotify_search_artist}" track:"{_live_core}"' if search_variant == 1 else f'{spotify_search_artist} "{_live_core}"'
+        elif search_variant >= 1 and len(search_title.split()) >= 5 and ":" in search_title and not protected_query:
+            _prefix = search_title.split(":", 1)[0].strip().replace('"', " ")
+            if len(_prefix) >= 5 and search_variant == 2:
+                query = f'artist:"{spotify_search_artist}" {_prefix}'
         v272.remember_query(matcher_state, query)
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
@@ -5820,11 +5827,13 @@ def find_spotify_track(
                 continue
         v243_remix_original = v243_remix_original or v261_ordinary_fallback or v263_fallback
 
+        v_bare_live = v272.bare_live_fallback(title, spotify_version, search_variant, primary_artist_exact,
+            missing_feature_count == 0 and not guest_only_catalog_match and not solo_collab_fallback, spotify_title_base)
         # v211: bij EXACT benoemde studio-/live-/remixwensen is een
         # cataloguskandidaat pas veilig als ook de SPECIFIEKE versie klopt.
         # 'Mr Brightside (Live Acoustic)' nooit een elektrisch live-item;
         # 'Portishead Mix' nooit de gewone Natalie Imbruglia opname.
-        if (not v243_remix_original and not v211_version_guard(
+        if (not v243_remix_original and not v_bare_live and not v211_version_guard(
                 artist, title, item.get('name', ''),
                 (item.get('album') or {}).get('name', ''), spotify_version)):
             v268.reject(matcher_state, item, "named_version_guard")
@@ -6246,6 +6255,10 @@ def find_spotify_track(
                      (v272.numbered_duplicate(artist,title) and
                       v263.identity(v272.numbered_duplicate(artist,title)) == v263.identity(item.get("name",""))))):
             structural_title_match = True
+        if (primary_artist_exact and not missing_feature_count and not guest_only_catalog_match
+                and not solo_collab_fallback and wanted_version is None and spotify_version in (None, "remaster")
+                and v272.long_title_reordered(wanted_title_base_for_match, spotify_title_base)):
+            structural_title_match = True
         if v267_semicolon_match and spotify_compact != wanted_compact and spotify_base_compact != wanted_base_compact:
             v268.reject(matcher_state, item, "semicolon_title_mismatch")
             continue
@@ -6515,7 +6528,9 @@ def find_spotify_track(
         # v142d: expliciete Acoustic/Unplugged gaat vóór ordinary.
         # Op latere zoekrondes blijft ordinary een veilige fallback.
         # Andere versieaanvragen behouden hun oude gedrag.
-        if v263_family:
+        if v_bare_live:
+            preferred_order[wanted_family] = ["ordinary", "remaster"]
+        elif v263_family:
             preferred_order[wanted_family] = [wanted_family] + (["ordinary", "remaster"] if v263_fallback else [])
         elif wanted_family in ("acoustic", "unplugged"):
             preferred_order[wanted_family] = [wanted_family] + [
