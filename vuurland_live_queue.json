@@ -21660,12 +21660,6 @@
     "_v116_fifo_seq": 25516
   },
   {
-    "artist": "Ashra",
-    "title": "Flying Turtles",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25517
-  },
-  {
     "artist": "King Khan & The Shrines",
     "title": "Born To Die",
     "source": "ignoreradio_shoegaze",
@@ -129047,12 +129041,6 @@
     "_v116_fifo_seq": 46247
   },
   {
-    "artist": "RY X",
-    "title": "Sweat - Dusk Session",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 46249
-  },
-  {
     "artist": "The Radio Dept.",
     "title": "This Repeated Sodomy",
     "source": "ignoreradio_shoegaze",
@@ -129287,5 +129275,127 @@
       "at": 1796414349,
       "reason": "no_results"
     }
+  },
+  {
+    "artist": "Beth Ditto",
+    "title": "Do You Need Someone",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 46269
+  },
+  {
+    "artist": "Astrobrite",
+    "title": "Stay",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 46270
+  },
+  {
+    "artist": "Ashra",
+    "title": "Flying Turtles",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 25517,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2aHBnay1RELLX8p3cJdoow",
+          "title": "Nomad",
+          "artists": [
+            "Flying Horseman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "16of4ixTYvWgVDyEtT3d2u",
+          "title": "As the Bottle Runs Dry - 1994 Remaster",
+          "artists": [
+            "The Wolf Banes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5Fq5CHM2WbiHQZPR8CrqW9",
+          "title": "Goddess",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0SN7uExfmxmpUgH8t46dmz",
+          "title": "You Stay Young",
+          "artists": [
+            "The Glorious Sons"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0DcBQ7dMhCMvk9t6L4XI7G",
+          "title": "D/vision",
+          "artists": [
+            "JID",
+            "EARTHGANG"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5TmRdUEuEVncba07o6Zs5N",
+          "title": "The Fall in Love",
+          "artists": [
+            "Wheatus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7li4QO7XP0vPHiEhcpufkf",
+          "title": "Caribbean Amphibian",
+          "artists": [
+            "Kermit the Frog",
+            "Sesame Street"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2nqn13QYqoP8Tr0y1T62gm",
+          "title": "Spirt Bomb",
+          "artists": [
+            "ShittyBoyz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6XwlKPS3NHxUHCwq3aIec6",
+          "title": "Going For 6",
+          "artists": [
+            "Heems",
+            "Lapgan",
+            "Sonnyjim",
+            "Abhi The Nomad"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Flying Turtles Ashra"
+      ],
+      "request_kind": "search",
+      "replay_query": "Flying Turtles Ashra",
+      "hints": [],
+      "queries": [
+        "Flying Turtles Ashra"
+      ],
+      "at": 1796414496,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796418096
   }
 ]
