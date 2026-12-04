@@ -71607,15 +71607,6 @@
     "_v116_fifo_seq": 36118
   },
   {
-    "artist": "Gary B",
-    "title": "Lead me Home",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 22622,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795671120,
-    "_v270_retry": true
-  },
-  {
     "artist": "SOKO",
     "title": "I'll Kill Her",
     "source": "dark_edge",
@@ -130205,12 +130196,6 @@
     "_v116_fifo_seq": 46335
   },
   {
-    "artist": "Aqualung",
-    "title": "Strange and Beautiful (I'll Put a Spell on You)",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 46336
-  },
-  {
     "artist": "Tides From Nebula",
     "title": "Laughter of Gods",
     "source": "laut_fm_post_rock",
@@ -130602,5 +130587,125 @@
     },
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796425544
+  },
+  {
+    "artist": "Thrushes",
+    "title": "Snowblind",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 46346
+  },
+  {
+    "artist": "Helen Stellar",
+    "title": "Hopeless Romantic",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 46347
+  },
+  {
+    "artist": "Gary B",
+    "title": "Lead me Home",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 22622,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796443720,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2F9yY3XvYiIStrJ7uDHPL3",
+          "title": "Lead Us On",
+          "artists": [
+            "Gary Beck"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5NDoqDYpN1lRD7UfRBFnGD",
+          "title": "Side By Side",
+          "artists": [
+            "Layup"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2BQ8JfaQEkB5o42AZ4dytl",
+          "title": "Home Loving",
+          "artists": [
+            "Gary Brooker"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "06kxa3al7bUqRRo5nAFduZ",
+          "title": "Nightlight",
+          "artists": [
+            "ILLENIUM",
+            "Annika Wells"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0JkfHmhovn8qUSDAZtiLT0",
+          "title": "Please take me home",
+          "artists": [
+            "Luther",
+            "Brutha Rick",
+            "Aryana Figueroa"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "09LIscTHRUtmLWnt7N9OCs",
+          "title": "You're My World",
+          "artists": [
+            "Garry Hagger"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ui3UHjpXpWiQjoLwuENB8",
+          "title": "The Prodigal",
+          "artists": [
+            "Josiah Queen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2vz16ZL395wZnAK84ix1kR",
+          "title": "My Life",
+          "artists": [
+            "Garry Hagger"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7KBbqsAkIcqY6TNqeKgqos",
+          "title": "Blue Spanish Eyes",
+          "artists": [
+            "Garry Hagger"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "059Af9qH7Zcihcw3oroQlR",
+          "title": "Fresh Air",
+          "artists": [
+            "Northwest Stories"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Gary B Lead me Home"
+      ],
+      "request_kind": "search",
+      "replay_query": "Gary B Lead me Home",
+      "hints": [],
+      "queries": [
+        "Gary B Lead me Home"
+      ],
+      "at": 1796422120,
+      "reason": "neither_identity_found"
+    }
   }
 ]
