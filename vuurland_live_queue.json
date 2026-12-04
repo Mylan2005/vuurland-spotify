@@ -21612,12 +21612,6 @@
     "_v116_fifo_seq": 25523
   },
   {
-    "artist": "Kraftwerk 8",
-    "title": "Endlos Endlos",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25524
-  },
-  {
     "artist": "Melt",
     "title": "Rrrad",
     "source": "ignoreradio_shoegaze",
@@ -130141,5 +130135,122 @@
       "at": 1796419538,
       "reason": "title_found_credit_differs"
     }
+  },
+  {
+    "artist": "SOPHIA FITCH",
+    "title": "Where Do I Go From Here",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 46328
+  },
+  {
+    "artist": "The Ferrules",
+    "title": "Afloat",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 46329
+  },
+  {
+    "artist": "Kraftwerk 8",
+    "title": "Endlos Endlos",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 25524,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "13ID0jsC9YkhNht3lkjrWK",
+          "title": "Europa Endlos - 2009 Remaster",
+          "artists": [
+            "Kraftwerk"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "4nxWaWR9zlp6Y0G1a0uZy0",
+          "title": "Endlos Endlos - 2009 Remaster",
+          "artists": [
+            "Kraftwerk"
+          ],
+          "reason": "fallback_identity_threshold"
+        },
+        {
+          "id": "1TPExwaU65z0IjI9tQjCLy",
+          "title": "Franz Schubert / Europa Endlos",
+          "artists": [
+            "Kraftwerk"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "2Yh5JJzyuFY2OukW4kGYt2",
+          "title": "Endlos",
+          "artists": [
+            "Alien To The System"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5JCINGbIQ097r6OnrzrgyW",
+          "title": "Energie",
+          "artists": [
+            "SOFFIE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2pmdubdFNoFRjMvzqcB6UN",
+          "title": "Takt der Zeit",
+          "artists": [
+            "Juliane Werding"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6pOre7g5iCB2NJm30XaIoN",
+          "title": "Takt der Zeit",
+          "artists": [
+            "Juliane Werding"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7y9Fy5DfVKJvOUdJjNUGk6",
+          "title": "Nur wenn ich besoffen bin",
+          "artists": [
+            "Böhse Onkelz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6T9HPvmvPqurm41p1gxWE2",
+          "title": "Golddigger",
+          "artists": [
+            "RGB"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Endlos Endlos Kraftwerk"
+      ],
+      "request_kind": "search",
+      "replay_query": "Endlos Endlos Kraftwerk",
+      "hints": [],
+      "queries": [
+        "Endlos Endlos Kraftwerk"
+      ],
+      "at": 1796419709,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796423309
   }
 ]
