@@ -52404,15 +52404,6 @@
     "_v116_fifo_seq": 31691
   },
   {
-    "artist": "Stimming x Lambert",
-    "title": "Trauerweide",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 21031,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795383909,
-    "_v270_retry": true
-  },
-  {
     "artist": "ALEX CAMERON",
     "title": "Mongrel",
     "source": "dark_edge",
@@ -124769,13 +124760,6 @@
     "_v116_fifo_seq": 45690
   },
   {
-    "artist": "Loop Schrauber & dennisivnvc",
-    "title": "Reversed",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 19246,
-    "_v34_retry_at": 1796363571
-  },
-  {
     "artist": "Crisis Arm",
     "title": "Coy",
     "source": "dkfm_shoegaze",
@@ -125756,5 +125740,104 @@
     "title": "First Time",
     "source": "dark_edge",
     "_v116_fifo_seq": 45759
+  },
+  {
+    "artist": "ALTADORE",
+    "title": "All That Weight",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 45760
+  },
+  {
+    "artist": "Halocraft",
+    "title": "In Orbit",
+    "source": "post_rock_nation",
+    "_v116_fifo_seq": 45761
+  },
+  {
+    "artist": "Loop Schrauber & dennisivnvc",
+    "title": "Reversed",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 19246,
+    "_v34_retry_at": 1796369519
+  },
+  {
+    "artist": "Stimming x Lambert",
+    "title": "Trauerweide",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 21031,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796387523,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "17OHJfDyorFpjHAhEmbccW",
+          "title": "Trauerweide",
+          "artists": [
+            "Stimming x Lambert"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "5yHRLqV4g3sCaoe2D2qylR",
+          "title": "Trauerweide",
+          "artists": [
+            "Stimming x Lambert"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "5cBun5ccL557s9wsB7Eun2",
+          "title": "Trauerweide",
+          "artists": [
+            "Stimming x Lambert"
+          ],
+          "reason": "explicit_duo_mismatch"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "artist:\"Stimming\" track:\"Trauerweide\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Stimming\" track:\"Trauerweide\"",
+      "hints": [
+        {
+          "title": "Trauerweide",
+          "artists": [
+            "Stimming x Lambert"
+          ],
+          "id": "17OHJfDyorFpjHAhEmbccW",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Trauerweide",
+          "artists": [
+            "Stimming x Lambert"
+          ],
+          "id": "5yHRLqV4g3sCaoe2D2qylR",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Trauerweide",
+          "artists": [
+            "Stimming x Lambert"
+          ],
+          "id": "5cBun5ccL557s9wsB7Eun2",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Stimming\" track:\"Trauerweide\""
+      ],
+      "at": 1796365923,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
