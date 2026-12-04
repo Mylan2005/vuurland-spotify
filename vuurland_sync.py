@@ -5833,15 +5833,13 @@ def find_spotify_track(
 
         v_bare_live = v272.bare_live_fallback(title, spotify_version, search_variant, primary_artist_exact,
             missing_feature_count == 0 and not guest_only_catalog_match and not solo_collab_fallback, spotify_title_base)
-        v_alt_fallback = v272.alternate_fallback(title, spotify_version, search_variant, primary_artist_exact,
-            missing_feature_count == 0 and not guest_only_catalog_match and not solo_collab_fallback, spotify_title_base)
         # v211: bij EXACT benoemde studio-/live-/remixwensen is een
         # cataloguskandidaat pas veilig als ook de SPECIFIEKE versie klopt.
         # 'Mr Brightside (Live Acoustic)' nooit een elektrisch live-item;
         # 'Portishead Mix' nooit de gewone Natalie Imbruglia opname.
         if (not v243_remix_original and not v211_version_guard(
                 artist, title, item.get('name', ''),
-                (item.get('album') or {}).get('name', ''), spotify_version) and not v_bare_live and not v_alt_fallback):
+                (item.get('album') or {}).get('name', ''), spotify_version) and not v_bare_live):
             v268.reject(matcher_state, item, "named_version_guard")
             continue
 
@@ -5930,7 +5928,7 @@ def find_spotify_track(
 
         if (
             wanted_named_variant
-            and not v263_fallback and not v_alt_fallback
+            and not v263_fallback
             and spotify_named_variant != wanted_named_variant
             # Een onbenoemde EP-version mag aan een benoemde EP gekoppeld
             # worden; een gevraagde specifieke EP-naam nooit aan een andere.
@@ -6499,7 +6497,7 @@ def find_spotify_track(
         # vastgelegde fallbackvolgorde. Eén Spotify Search blijft één call.
         # "acoustic"/"demo"/"instrumental" krijgen uitsluitend een
         # exacte match: die zijn niet gelijk aan gewone/live-opnames.
-        if wanted_named_variant and spotify_named_variant != wanted_named_variant and not v263_fallback and not v_alt_fallback:
+        if wanted_named_variant and spotify_named_variant != wanted_named_variant and not v263_fallback:
             # Alleen onbenoemde EP-versie mag matchen met benoemde EP.
             if not (wanted_named_variant == 'ep'
                     and spotify_named_variant
@@ -6534,7 +6532,7 @@ def find_spotify_track(
         # v142d: expliciete Acoustic/Unplugged gaat vóór ordinary.
         # Op latere zoekrondes blijft ordinary een veilige fallback.
         # Andere versieaanvragen behouden hun oude gedrag.
-        if v_bare_live or v_alt_fallback:
+        if v_bare_live:
             preferred_order[wanted_family] = ["ordinary", "remaster"]
         elif v263_family:
             preferred_order[wanted_family] = [wanted_family] + (["ordinary", "remaster"] if v263_fallback else [])
