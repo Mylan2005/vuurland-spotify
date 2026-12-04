@@ -1171,16 +1171,23 @@ def existing_tracks(playlist_id):
 
 # v145: alleen tijdelijke RadioBox-HTTP/verbindingproblemen opvangen.
 # Geen Spotify-retries, geen wijziging aan FIFO of muziekmatcher.
+_v277_live_poll = threading.local()
+
+
 def v145_fetch_radiobox_response(source_url, source_name):
     import requests
     import time
 
-    for attempt in range(1, 4):
+    # Live polling retries in the next round instead of blocking all feeds.
+    # Standalone/manual callers retain the original three-attempt policy.
+    live_poll = getattr(_v277_live_poll, "active", False)
+    attempts = 1 if live_poll else 3
+    for attempt in range(1, attempts + 1):
         try:
             response = requests.get(
                 source_url,
                 headers={"User-Agent": "Mozilla/5.0"},
-                timeout=30,
+                timeout=(4, 8) if live_poll else 30,
             )
             response.raise_for_status()
             return response
@@ -1194,11 +1201,11 @@ def v145_fetch_radiobox_response(source_url, source_name):
             if status not in (408, 429, 500, 502, 503, 504):
                 raise  # Echte HTTP-fouten niet maskeren.
             temporary_error = error
-        if attempt < 3:
+        if attempt < attempts:
             print(f"⚠️ {source_name}: tijdelijke RadioBox-fout; "
                   f"poging {attempt}/3 mislukt, opnieuw proberen.")
             time.sleep(2 if attempt == 1 else 5)
-    print(f"⏭️ {source_name}: na 3 mislukte pogingen alleen deze bron "
+    print(f"⏭️ {source_name}: na {attempts} mislukte poging(en) alleen deze bron "
           "voor deze ronde overgeslagen. Volgende ronde opnieuw; "
           "vorige bronstand en FIFO blijven bewaard.")
     return None
@@ -7356,11 +7363,16 @@ def v96_collect_live_plays(radio_sources, cache, seen, live_queue,
                    for x in live_queue if isinstance(x, dict)}
     discovered = cache.setdefault("__v47_radio_discovered", {})
     added = 0
+    health = cache.setdefault("__v277_source_health", {})
     for source in radio_sources:
         sid = source["id"]
+        station_health = health.setdefault(sid, {})
+        station_health.update(last_attempt=source.get("polled_at", time.time()),
+                              poll_seconds=source.get("poll_seconds"))
         tracks = [(str(v110_correct_radio_artist(a, sid)).strip(), str(t).strip())
                   for a, t in source.get("tracks", []) if a and t]
         if not tracks:
+            station_health.update(status="empty_or_unavailable", visible=0, arrivals=0, accepted=0, rejected=0)
             print(f"⏳ v96 {source['name']}: lege bronmeting; vorige stand behouden.")
             continue
         current = [(_v47_key(a, t), a, t) for a, t in tracks]
@@ -7490,6 +7502,9 @@ def v96_collect_live_plays(radio_sources, cache, seen, live_queue,
         discovered[sid] = sorted(set(discovered.get(sid, [])) | {k for k, _, _ in current})
         snapshots[sid] = [k for k, _, _ in current[:100]]
         snapshot_times[sid] = time.time()
+        station_health.update(status="ok", last_ok=source.get("polled_at", snapshot_times[sid]),
+                              visible=len(tracks), arrivals=len(arrivals), accepted=accepted,
+                              rejected=len(arrivals) - accepted)
         print(f"📚 v96 {source['name']}: {len(arrivals)} recente uitzending(en) sinds vorige meting; "
               f"{accepted} toegevoegd aan live queue.")
     return added
@@ -8097,6 +8112,37 @@ def v255_search_server_failure(error):
     )
 
 
+def v277_fetch_sources(source_catalog, source_order):
+    """Bounded parallel network reads; only the main thread touches persistent state.
+
+    Keep configured source order and original track-list objects (including play IDs).
+    An unavailable station must not prevent other stations or Spotify from progressing.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+
+    def fetch(sid):
+        name, getter, cache_key = source_catalog[sid]
+        start = time.monotonic()
+        _v277_live_poll.active = True
+        try:
+            try:
+                tracks = getter()
+            except requests.RequestException as error:
+                print(f"⚠️ {name}: bron niet beschikbaar ({type(error).__name__}); vorige stand behouden.")
+                tracks = []
+            return {"id": sid, "name": name, "tracks": tracks, "cache_key": cache_key,
+                    "poll_seconds": round(time.monotonic() - start, 2), "polled_at": time.time()}
+        finally:
+            _v277_live_poll.active = False
+
+    started = time.monotonic()
+    # Limit concurrent requests to avoid a burst of twenty requests to RadioBox.
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        sources = list(pool.map(fetch, source_order))
+    print(f"⏱️ v277: {len(sources)} bronnen parallel opgehaald in {time.monotonic() - started:.1f}s.")
+    return sources
+
+
 def sync():
     # Tijdelijke veilige stop: geen radio-/Spotify-aanvragen of state-wijzigingen.
     # Laat playlists, likes, wachtrijen en caches intact tot de nieuwe bronnen gekozen zijn.
@@ -8134,12 +8180,7 @@ def sync():
         "laut_fm_post_rock": ("laut.fm Post Rock", get_laut_fm_post_rock_tracks, "__last_radio_key_laut_fm_post_rock"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
-    radio_sources = [
-        {"id": sid, "name": source_catalog[sid][0],
-         "tracks": source_catalog[sid][1](),
-         "cache_key": source_catalog[sid][2]}
-        for sid in RADIO_SOURCE_ORDER
-    ]
+    radio_sources = v277_fetch_sources(source_catalog, RADIO_SOURCE_ORDER)
 
     print()
 

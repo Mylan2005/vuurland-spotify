@@ -55,7 +55,7 @@ def assess(log, queue):
         if line.startswith('📻 ') and line.endswith(' wordt gecontroleerd...'):
             seen[line[2:-len(' wordt gecontroleerd...')]]+=1
         m=COUNT.match(line)
-        if m: ok[m.group(1)]+=1
+        if m and int(m.group(2)) > 0: ok[m.group(1)]+=1
         m=SELECT.search(line)
         if m: selected=m.group(1)
         match=SEARCH.search(line)
@@ -86,7 +86,8 @@ def assess(log, queue):
         '|---|---|---:|---:|---:|---:|---:|---:|']
     for key,name in SOURCES.items():
         if key in ACTIVE_SOURCES:
-            status = 'Actief'
+            status = ('Actief' if ok[name] else
+                      'Geen geslaagde meting' if seen[name] else 'Nog niet gemeten')
         elif key in ARCHIVE_SOURCES:
             status = 'Archief (aparte workflow)'
         else:

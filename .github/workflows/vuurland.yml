@@ -258,7 +258,7 @@ jobs:
               with open(".vuurland_spotify_cache.json", encoding="utf-8") as handle:
                   cache = json.load(handle)
               remaining = float(cache.get("__v150_next_spotify_round_at", 0) or 0) - time.time()
-              print(max(5, min(60, int(remaining - 15))))
+              print(max(5, min(60, int(remaining - 45))))
           except (OSError, ValueError, TypeError):
               print(60)
           PY
