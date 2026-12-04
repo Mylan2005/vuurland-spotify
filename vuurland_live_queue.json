@@ -1243,12 +1243,6 @@
     "_v116_fifo_seq": 15590
   },
   {
-    "artist": "Yukla Down",
-    "title": "Torture Me (With Your Kiss)",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 15592
-  },
-  {
     "artist": "акульи слёзы",
     "title": "малость",
     "source": "dkfm_shoegaze",
@@ -128932,5 +128926,61 @@
     "title": "La pluie emplit sa bouche",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 46235
+  },
+  {
+    "artist": "Trentemøller Feat. Marie Fisker & Steen Jørgensen",
+    "title": "Blue Hotel",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 46236
+  },
+  {
+    "artist": "Acid Ghost",
+    "title": "Ayce's Song",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 46237
+  },
+  {
+    "artist": "Yukla Down",
+    "title": "Torture Me (With Your Kiss)",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 15592,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4pl1ZudCIErD8bRXyZO4GC",
+          "title": "Torture Me (With Your Kiss)",
+          "artists": [
+            "Yukla Down"
+          ],
+          "reason": "mandatory_guest_missing"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Yukla Down\" track:\"Torture Me\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Yukla Down\" track:\"Torture Me\"",
+      "hints": [
+        {
+          "title": "Torture Me (With Your Kiss)",
+          "artists": [
+            "Yukla Down"
+          ],
+          "id": "4pl1ZudCIErD8bRXyZO4GC",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Yukla Down\" track:\"Torture Me\""
+      ],
+      "at": 1796411716,
+      "reason": "identity_found_other_guard"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796415316
   }
 ]
