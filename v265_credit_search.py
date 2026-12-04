@@ -6,7 +6,7 @@ def key(value):
     return "".join(c for c in unicodedata.normalize("NFKD", str(value or "").casefold()) if c.isalnum())
 
 def credit_parts(value):
-    return [p.strip() for p in re.split(r"\s*(?:;|,)\s*|\s+(?:and|&|feat\.?|ft\.?|featuring|w/)\s+", str(value or ""), flags=re.I) if p.strip()]
+    return [p.strip() for p in re.split(r"\s*(?:;|,)\s*|\s+(?:and|&|x|×|feat\.?|ft\.?|featuring|w/)\s+", str(value or ""), flags=re.I) if p.strip()]
 
 def exact_collaboration(source, credits):
     # A band with punctuation is not split unless every complete part
@@ -120,7 +120,7 @@ def retry_relevant(artist,title):
     if re.search(r"\b(?:remix|mix|live|acoustic|demo|edit|version|session|instrumental|remaster\w*)\b", title, re.I):
         return False
     return bool(len(credit_parts(artist)) >= 2 and
-                (re.search(r";", artist) or
+                (re.search(r";|\s+(?:x|×)\s+", artist, re.I) or
                  re.search(r"\s+(?:feat\.?|ft\.?|featuring|w/)\s+", artist, re.I)))
 
 
