@@ -21750,12 +21750,6 @@
     "_v116_fifo_seq": 25374
   },
   {
-    "artist": "Orlando Riva Sound",
-    "title": "Indian Reservation (12-Inch) 1979",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25376
-  },
-  {
     "artist": "Captions",
     "title": "Recording Silence",
     "source": "dkfm_shoegaze",
@@ -124881,5 +124875,117 @@
       "at": 1796356899,
       "reason": "identity_found_other_guard"
     }
+  },
+  {
+    "artist": "Kollektiv Turmstrasse",
+    "title": "Wir geben nicht auf",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 45654
+  },
+  {
+    "artist": "Symmetry",
+    "title": "Yes",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 45655
+  },
+  {
+    "artist": "Orlando Riva Sound",
+    "title": "Indian Reservation (12-Inch) 1979",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 25376,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6imQ9Svk7apmDuNrnnM3w2",
+          "title": "Indian Summer",
+          "artists": [
+            "Ozark Henry"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4yoU4lAkUSZ519t7d8sYIK",
+          "title": "Indian Summer",
+          "artists": [
+            "Ozark Henry"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5DHvZxNj1Yg3NgUpKFMFE6",
+          "title": "Rex",
+          "artists": [
+            "Customs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "78qvbVfCsVD8zV0m4zMQRG",
+          "title": "Now We're Not Talking Anymore (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1s2xf09pW5vkDPSYYe6zYE",
+          "title": "Ready To Play",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6sAwuvLUJgitGLGxxAbAiU",
+          "title": "Aren't You Tired",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "07dMoh9gW06wTuiCmy5xg0",
+          "title": "Reveal",
+          "artists": [
+            "Emmy d'Arc"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Indian Reservation (12-Inch) 1979 Orlando Riva"
+      ],
+      "request_kind": "search",
+      "replay_query": "Indian Reservation (12-Inch) 1979 Orlando Riva",
+      "hints": [],
+      "queries": [
+        "Indian Reservation (12-Inch) 1979 Orlando Riva"
+      ],
+      "at": 1796357077,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796360677
   }
 ]
