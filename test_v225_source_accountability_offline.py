@@ -9,6 +9,10 @@ with tempfile.TemporaryDirectory() as folder:
     log = base / "run.log"
     queue = base / "queue.json"
     log.write_text("""📻 Vuurland sync
+📻 Dreampop Radio wordt gecontroleerd...
+Dreampop Radio: 0 nummers gevonden.
+📻 Indie Select wordt gecontroleerd...
+Indie Select: 10 nummers gevonden.
 🔢 v221 bronrotatie: FIFO-volgnummer 6331 geselecteerd (bron: dreampop_radio).
 🎯 v224 Spotify-zoekbeurt: dreampop_radio
 ⚠️ Geen betrouwbare Spotify-match gevonden: Decemberists, The - Rise To Me
@@ -35,8 +39,8 @@ with tempfile.TemporaryDirectory() as folder:
     assert added["indie_select"] == 1, added
     assert added["dkfm_classic"] == 1, added
     assert added["dreampop_radio"] == 0, added
-    assert "| Dreampop Radio | Actief | 0 | 0 | 1 | 1 | 0 | 1 |" in report
-    assert "| DKFM Classic | Actief | 0 | 0 | 1 | 1 | 1 | 1 |" in report
-    assert "| Indie Select | Actief | 0 | 0 | 1 | 0 | 1 | 1 |" in report
+    assert "| Dreampop Radio | Geen geslaagde meting | 1 | 0 | 1 | 1 | 0 | 1 |" in report
+    assert "| DKFM Classic | Nog niet gemeten | 0 | 0 | 1 | 1 | 1 | 1 |" in report
+    assert "| Indie Select | Actief | 1 | 1 | 1 | 0 | 1 | 1 |" in report
 
 print("✅ v225: juiste bron bij Search, mislukking en succesvolle toevoeging.")
