@@ -119225,12 +119225,6 @@
     "_v116_fifo_seq": 45120
   },
   {
-    "artist": "Tokyo Shoegazer",
-    "title": "New Dawn",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 45122
-  },
-  {
     "artist": "BILLY UOMO",
     "title": "Alone Together",
     "source": "dark_edge",
@@ -119301,12 +119295,6 @@
     "title": "Femme Fatale",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 45137
-  },
-  {
-    "artist": "Craig Armstrong",
-    "title": "Wake Up In New York (feat. Evan Dando)",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 45138
   },
   {
     "artist": "THE TAXPAYERS",
@@ -121964,12 +121952,6 @@
     "_v116_fifo_seq": 45409
   },
   {
-    "artist": "Encarta 98",
-    "title": "destello",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 45411
-  },
-  {
     "artist": "ALEX WINSTON",
     "title": "Locomotive",
     "source": "dark_edge",
@@ -123223,12 +123205,6 @@
     "title": "A Message Of Avarice Rained Down",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 45590
-  },
-  {
-    "artist": "Tokyo Shoegazer",
-    "title": "Remains",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 45591
   },
   {
     "artist": "RHODES & BIRDY",
@@ -126276,12 +126252,6 @@
     "_v116_fifo_seq": 45905
   },
   {
-    "artist": "Fever Ray",
-    "title": "The Lake (Cinematic)",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 45906
-  },
-  {
     "artist": "STACEY",
     "title": "The Songwriter",
     "source": "dark_edge",
@@ -126422,12 +126392,6 @@
     "title": "Hold Me",
     "source": "big_sonic_heaven",
     "_v116_fifo_seq": 45914
-  },
-  {
-    "artist": "The Giraffe Told Me in My Dream",
-    "title": "Before",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 45915
   },
   {
     "artist": "Shye",
@@ -128078,5 +128042,116 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796404410
+  },
+  {
+    "artist": "ALABAMA SHAKES",
+    "title": "Shoegaze",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 46117
+  },
+  {
+    "artist": "Craig Armstrong",
+    "title": "Wake Up In New York (feat. Evan Dando)",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 45138,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2YrwSskWmpYuS8ql61M13K",
+          "title": "New York",
+          "artists": [
+            "Cat Power"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0K2WjMLZYr09LKwurGRYRE",
+          "title": "Theme From New York, New York - 2008 Remastered",
+          "artists": [
+            "Frank Sinatra"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1szbozUa3LOD4YBMwMXGtn",
+          "title": "New York City",
+          "artists": [
+            "Current Joys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "35rcZ5V1lwIXUTFAZAuBpE",
+          "title": "Theme From New York, New York - 2008 Remastered",
+          "artists": [
+            "Frank Sinatra"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0trHOzAhNpGCsGBEu7dOJo",
+          "title": "N.Y. State of Mind",
+          "artists": [
+            "Nas"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ODWgs1CVAZKDbryEodjiz",
+          "title": "Theme From New York, New York",
+          "artists": [
+            "Frank Sinatra"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "53b01BqAmdR1eojNyJmIk0",
+          "title": "Read Your Mind",
+          "artists": [
+            "Mark Dwyer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1JkuoM8MTchF8d6YfQ6RpV",
+          "title": "Amigos",
+          "artists": [
+            "Mark Dwyer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Wwf3ZzY5edNsU72x3ywAB",
+          "title": "We've Come",
+          "artists": [
+            "Tonya Gipson Miller"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6f9ExCaDFlgdkmrCfI5xSW",
+          "title": "Odar",
+          "artists": [
+            "Garnett Evey"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Craig Armstrong Wake Up In New York"
+      ],
+      "request_kind": "search",
+      "replay_query": "Craig Armstrong Wake Up In New York",
+      "hints": [],
+      "queries": [
+        "Craig Armstrong Wake Up In New York"
+      ],
+      "at": 1796400957,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796404557
   }
 ]
