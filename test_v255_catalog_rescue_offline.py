@@ -54,3 +54,32 @@ assert "v255_catalog_verified_retry" in r
 assert '"v255_catalog_verified_retry"' in r
 assert "_MIN_GAP = 6 * 3600" in r
 print("✅ v255: albumgerichte bestaande retry, veilige matcher, Spotify Search 5xx zonder globale pauze.")
+
+# 2026-12-05 regression cases: complete source metadata, no dropped versions.
+for raw_artist, raw_title, artist, title in (
+    ("COCTEAU TWINS", "Glass Candle Grenads", "Cocteau Twins", "Glass Candle Grenades"),
+    ("RHYE", "A White Shade Of Pale", "Rhye", "A Whiter Shade Of Pale - Recorded at Spotify Studios NYC"),
+    ("Kenny Beats", "11 Kenny Beats Last Words", "Kenny Beats", "Last Words"),
+    ("Chris Carter's Chemistry Lessons Volume One", "Blissters", "Chris Carter", "Blissters"),
+    ("SOLAL FEAT. SAM BUSH & MELONIE CANNON", "Psycho Girls & Psycow Boys (Haaksman & Haaksman Remix)", "Philippe Cohen Solal feat. Melanie Cannon & Sam Bush", "Psycho Girls & Psycow Boys (Haaksman & Haaksman Remix)"),
+    ("Secrets of the third planet/S3P", "Здесь", "Secrets of the third Planet", "Здесь"),
+    ("Other Band", "03 Other Band Distinctive Song (Live)", "Other Band", "Distinctive Song (Live)"),
+):
+    assert metadata(raw_artist, raw_title) == (artist, title), (raw_artist, raw_title)
+    assert retry(raw_artist, raw_title)
+for artist, title in (
+    ("Kenny Beats", "11 Last Words"),
+    ("Kenny Beats", "11 Kenny Beatsmore Last Words"),
+    ("Kenny Beats", "1989 Kenny Beats Last Words"),
+    ("Cocteau Twins", "Glass Candle Grenads (Live)"),
+    ("Rhye", "A White Shade Of Pale (Remix)"),
+    ("Solal", "Psycho Girls & Psycow Boys (Haaksman & Haaksman Remix)"),
+    ("Marteria x Lambert x Stefan Marx", "Niemand bringt Marten um (Lambert Rework)"),
+    ("Sloen & Swan Porter", "If We Meet Again Somehow (Instrumental version)"),
+):
+    assert metadata(artist, title) == (artist, title)
+assert query("Kenny Beats", "11 Kenny Beats Last Words", 1) == '"Kenny Beats" "Last Words" "LOUIE"'
+assert query("Cocteau Twins", "Glass Candle Grenads", 1) == '"Cocteau Twins" "Glass Candle Grenades" "Head Over Heels"'
+assert query("Chris Carter's Chemistry Lessons Volume One", "Blissters", 1) == '"Chris Carter" "Blissters" "Chemistry Lessons Volume 1"'
+assert query("Kenny Beats", "11 Kenny Beats Last Words", 0) is None
+print("Dec 5 metadata regressions passed.")
