@@ -19,6 +19,8 @@ GLOBAL_LEGACY_BLOCKED_ARTISTS = frozenset({
     "sam smith",
     # Persoonlijke uitsluiting: Lambrini Girls uit alle bronnen weren.
     "lambrini girls",
+    # Expliciete gebruikeruitsluitingen (2026-12-05): alle bronnen.
+    "rage against the machine", "bloodhound gang", "yellowcard", "afi", "ramones", "the prodigy", "imagine dragons", "walk the moon", "morgan wallen", "my chemical romance", "paramore", "royal blood", "thirty seconds to mars",
     # Further explicit extreme-metal and hardcore exclusions.
     "insomnium", "amon amarth", "arch enemy", "children of bodom", "kalmah",
     "wintersun", "hypocrisy", "kataklysm", "vader", "krisiun",
