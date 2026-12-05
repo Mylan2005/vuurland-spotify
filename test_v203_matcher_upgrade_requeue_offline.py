@@ -168,3 +168,15 @@ assert run(c, waiting, now=2000000000+7*3600) == (1,0)
 assert waiting[-1]["title"] == "Windmill"
 assert lorelei_key not in c["__v51_radio_unmatched"]
 assert second_key not in c["__v51_radio_unmatched"]
+
+# Confirmed new catalog artist name, independent retry after prior request.
+assert "lorelei_salone_confirmed_alias" in applicable_rules("Lorelei", "Throwaway")
+assert "lorelei_salone_confirmed_alias" in applicable_rules("Lorelei", "Any Song")
+assert "lorelei_salone_confirmed_alias" not in applicable_rules("This Is Lorelei", "Throwaway")
+_k, _c = parked("Lorelei", "Throwaway")
+_c["__v203_matcher_upgrade_retried_rules"] = {_k: ["lorelei_user_requested_retry"]}
+_q = []
+assert run(_c, _q) == (1, 0)
+assert _q[0]["artist"] == "Lorelei" and _q[0]["title"] == "Throwaway"
+_aliases = next(ast.literal_eval(n.value) for n in ast.parse(src).body if isinstance(n, ast.Assign) and any(isinstance(t, ast.Name) and t.id == "ARTIST_ALIASES" for t in n.targets))
+assert _aliases["lorelei"] == ["Lorelei Salone"]
