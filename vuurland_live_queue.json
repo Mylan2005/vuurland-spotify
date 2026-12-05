@@ -101726,24 +101726,6 @@
     "_v116_fifo_seq": 42907
   },
   {
-    "artist": "Chris Carter's Chemistry Lessons Volume One",
-    "title": "Blissters",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 31566,
-    "_v264_matcher": {
-      "request_kind": "search",
-      "hints": [],
-      "queries": [
-        "artist:\"Chris Carter's Chemistry Lessons Volume One\" track:\"Blissters\""
-      ],
-      "at": 1796117874,
-      "reason": "geen_resultaten"
-    },
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796121474,
-    "_v270_retry": true
-  },
-  {
     "artist": "Best Coast",
     "title": "Everything Has Changed",
     "source": "indie_x_fm",
@@ -133987,5 +133969,124 @@
     "title": "Hailing From The Edge (Shrubbn!! Remix)",
     "source": "dj_neihtul",
     "_v116_fifo_seq": 46753
+  },
+  {
+    "artist": "Chris Carter's Chemistry Lessons Volume One",
+    "title": "Blissters",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 31566,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [
+        {
+          "title": "Blissters",
+          "artists": [
+            "Chris Carter"
+          ],
+          "id": "1LTeGk3aF2lc3juWtqzFIv",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Chris Carter's Chemistry Lessons Volume One\" track:\"Blissters\"",
+        "Chris Carter's Chemistry Lessons Volume One Blissters"
+      ],
+      "at": 1796466848,
+      "reason": "title_found_credit_differs",
+      "rejections": [
+        {
+          "id": "1LTeGk3aF2lc3juWtqzFIv",
+          "title": "Blissters",
+          "artists": [
+            "Chris Carter"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1I5JN8HlOV50XX5pkKqtJp",
+          "title": "Chemicals",
+          "artists": [
+            "Mud Flow"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4tkMwxliBXRusiNjwHFpd1",
+          "title": "Stronger",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4HlcgEL4LzAPTULjdotvqJ",
+          "title": "Cactus Rhythm - Mike Ferlin Mix",
+          "artists": [
+            "Plexus",
+            "Mike Ferlin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Z69GPef2LrSC8wrDSGAoI",
+          "title": "Villains",
+          "artists": [
+            "blackwave."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1M4DLMsOQOrBxY8Qiq6kzE",
+          "title": "Scars",
+          "artists": [
+            "Stan Van Samang"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2jmtjD8RMrRszhde5ka7QM",
+          "title": "I Just Want You",
+          "artists": [
+            "ChrisRob24"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2oHGErlFtxHPSuwKw6BAWz",
+          "title": "I Miss Your Brother",
+          "artists": [
+            "Money Mendoza",
+            "Mopreme Shakur"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Chris Carter's Chemistry Lessons Volume One Blissters"
+      ],
+      "replay_query": "Chris Carter's Chemistry Lessons Volume One Blissters"
+    },
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796488448,
+    "_v270_retry": true
   }
 ]
