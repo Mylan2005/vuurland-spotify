@@ -88158,15 +88158,6 @@
     "_v116_fifo_seq": 40678
   },
   {
-    "artist": "Stan Forebee, Josh Jacobson & The Field Tapes",
-    "title": "Snowland Sunset (feat. Kennebec)",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 25429,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795916913,
-    "_v270_retry": true
-  },
-  {
     "artist": "BIFFF",
     "title": "BABY TAPES = GONE",
     "source": "dark_edge",
@@ -133614,5 +133605,72 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796462215
+  },
+  {
+    "artist": "WILL THE WHALE",
+    "title": "The Way",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 46679
+  },
+  {
+    "artist": "funsover",
+    "title": "Dreams",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 46680
+  },
+  {
+    "artist": "Stan Forebee, Josh Jacobson & The Field Tapes",
+    "title": "Snowland Sunset (feat. Kennebec)",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 25429,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796480364,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7hcG2f6SkuLF8JTrysZVTx",
+          "title": "Snowland Sunset",
+          "artists": [
+            "Stan Forebee",
+            "Josh Jacobson",
+            "The Field Tapes"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "3lSLTBBOqcH9vZpzZb747j",
+          "title": "Snowland Sunset",
+          "artists": [
+            "Stan Forebee",
+            "Josh Jacobson",
+            "The Field Tapes"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "0z0k85vHAYQJN1DnPf0kgk",
+          "title": "Snowland Sunset",
+          "artists": [
+            "Stan Forebee",
+            "Josh Jacobson",
+            "The Field Tapes"
+          ],
+          "reason": "mandatory_guest_missing"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "artist:\"Stan Forebee\" track:\"Snowland Sunset\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Stan Forebee\" track:\"Snowland Sunset\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Stan Forebee\" track:\"Snowland Sunset\""
+      ],
+      "at": 1796458764,
+      "reason": "artist_found_title_differs"
+    }
   }
 ]
