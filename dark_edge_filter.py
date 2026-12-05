@@ -15,6 +15,8 @@ DARK_EDGE_BLOCKED_ARTISTS = frozenset({
     "avicii", "disclosure", "tones and i",
     "sam smith", "dua lipa", "oakenfold", "paul oakenfold", "kylie minogue",
     "lambrini girls",
+    # Explicit user preference, 2026-12-05; inherited by all other sources.
+    "fat dog",
 })
 
 # Gebruikerskeuzes uit de zes weekoverzichten (11-11-2026): 35 verboden tracks.
