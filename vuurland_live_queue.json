@@ -130745,158 +130745,6 @@
     "_v116_fifo_seq": 46432
   },
   {
-    "artist": "Easy Life",
-    "title": "Daydreams",
-    "source": "egofm_rnb",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 45834,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "3XHjBo5wg5tvVugQRXkP0P",
-          "title": "daydreams",
-          "artists": [
-            "hard life"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5fjnHHzsbymu0a6iHIy4MF",
-          "title": "daydreams",
-          "artists": [
-            "hard life"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1GlCEnytEZ7QPYX9EOUrM3",
-          "title": "daydreams",
-          "artists": [
-            "hard life"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4O6lK7jszl2k3nxd7hvMgD",
-          "title": "daydreams",
-          "artists": [
-            "hard life"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5oP5V8tNR5Z4M52ovZGyoX",
-          "title": "daydreams",
-          "artists": [
-            "hard life"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3TCc5HBNMcK5jYwm0IOqaA",
-          "title": "daydreams",
-          "artists": [
-            "hard life"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2LSlnXtQcskiBpAveRHlEq",
-          "title": "daydreams",
-          "artists": [
-            "hard life"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "v272_queries": [
-        "artist:\"Easy Life\" track:\"Daydreams\""
-      ],
-      "request_kind": "search",
-      "replay_query": "artist:\"Easy Life\" track:\"Daydreams\"",
-      "hints": [
-        {
-          "title": "daydreams",
-          "artists": [
-            "hard life"
-          ],
-          "id": "3XHjBo5wg5tvVugQRXkP0P",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "daydreams",
-          "artists": [
-            "hard life"
-          ],
-          "id": "5fjnHHzsbymu0a6iHIy4MF",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "daydreams",
-          "artists": [
-            "hard life"
-          ],
-          "id": "1GlCEnytEZ7QPYX9EOUrM3",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "daydreams",
-          "artists": [
-            "hard life"
-          ],
-          "id": "4O6lK7jszl2k3nxd7hvMgD",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "daydreams",
-          "artists": [
-            "hard life"
-          ],
-          "id": "5oP5V8tNR5Z4M52ovZGyoX",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "daydreams",
-          "artists": [
-            "hard life"
-          ],
-          "id": "3TCc5HBNMcK5jYwm0IOqaA",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "daydreams",
-          "artists": [
-            "hard life"
-          ],
-          "id": "2LSlnXtQcskiBpAveRHlEq",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "artist:\"Easy Life\" track:\"Daydreams\""
-      ],
-      "at": 1796429733,
-      "reason": "title_found_credit_differs"
-    },
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796433333
-  },
-  {
     "artist": "HOLLY HUMBERSTONE",
     "title": "Vanilla",
     "source": "dark_edge",
@@ -131572,5 +131420,11 @@
     "title": "Tal Sperre",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 46489
+  },
+  {
+    "artist": "Mansun",
+    "title": "Take It Easy Chicken",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 46490
   }
 ]
