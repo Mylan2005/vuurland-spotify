@@ -147,3 +147,24 @@ assert "v203_release_matcher_upgrade(" in src
 assert "v116_stamp_fifo(live_queue, cache)" in src
 assert len(MATCHER_RETRY_RULES) == len(set(MATCHER_RETRY_RULES))
 print("✅ v203: specific matcher triggers, exact source/identity, FIFO, caps, no repeated old rules.")
+
+# Exact user-requested Lorelei retry; do not conflate distinct artist credits.
+assert "lorelei_user_requested_retry" in applicable_rules("Lorelei", "Throwaway")
+assert "lorelei_user_requested_retry" in applicable_rules(" LORELEI ", "Windmill")
+for other_artist in ("This Is Lorelei", "Lorelei Salone", "Lorelei Tribute"):
+    assert "lorelei_user_requested_retry" not in applicable_rules(other_artist, "Throwaway")
+old_key, c = parked()
+lorelei_key = key("Lorelei", "Throwaway")
+second_key = key("Lorelei", "Windmill")
+for title in ("Throwaway", "Windmill"):
+    c["__v51_radio_unmatched"][key("Lorelei", title)] = {
+        "artist": "Lorelei", "title": title, "source": "indie_select"}
+waiting = [{"artist": "Other", "title": "First", "source": "vuurland"}]
+assert run(c, waiting) == (1, 0)
+assert waiting[0]["artist"] == "Other"
+assert waiting[-1]["title"] == "Throwaway" and waiting[-1]["_v270_retry"]
+assert old_key in c["__v51_radio_unmatched"]
+assert run(c, waiting, now=2000000000+7*3600) == (1,0)
+assert waiting[-1]["title"] == "Windmill"
+assert lorelei_key not in c["__v51_radio_unmatched"]
+assert second_key not in c["__v51_radio_unmatched"]
