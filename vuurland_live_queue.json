@@ -112080,13 +112080,6 @@
     "_v116_fifo_seq": 44528
   },
   {
-    "artist": "Yann Tiersen",
-    "title": "Comptine d'un autre été (Klangkünstler Remix)",
-    "source": "egofm_chillout",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 44529
-  },
-  {
     "artist": "LORD CRY CRY",
     "title": "I Got the Clap Induced Blues Momma",
     "source": "dark_edge",
@@ -134104,12 +134097,6 @@
     "_v116_fifo_seq": 46791
   },
   {
-    "artist": "I Have A Tribe",
-    "title": "Yellow Raincoats (Frank Wiedemann Remix)",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 46792
-  },
-  {
     "artist": "NEON INDIAN",
     "title": "Polish Girl",
     "source": "dark_edge",
@@ -134126,5 +134113,163 @@
     "title": "Which Animal Is Most Untrustworthy?",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 46795
+  },
+  {
+    "artist": "Encarta 98",
+    "title": "destello",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 46796
+  },
+  {
+    "artist": "EMILY SMALL",
+    "title": "When You're Down",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 46797
+  },
+  {
+    "artist": "Godspeed You! Black Emperor",
+    "title": "Sleep: Murray Ostril (They Don't Sleep Anymore on the Beach); Monheim;",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 46798
+  },
+  {
+    "artist": "Yann Tiersen",
+    "title": "Comptine d'un autre été (Klangkünstler Remix)",
+    "source": "egofm_chillout",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 44529,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4Gy8ZVNcjz1zb68TfkHdDM",
+          "title": "Comptine d'un autre été l'après midi - Live",
+          "artists": [
+            "Yann Tiersen"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "6arVGEVti7SXdMJdA6Tk7I",
+          "title": "Comptine d'un autre été: la démarche",
+          "artists": [
+            "Yann Tiersen"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "4XYnuDBmmAHuMwq5QnqHGy",
+          "title": "Kala",
+          "artists": [
+            "Yann Tiersen",
+            "Elizabeth Fraser"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "3qGXYljwFb03rwkkq4aATp",
+          "title": "Comptine d'un autre été, l'après-midi - Techno Mix",
+          "artists": [
+            "LANNÉ"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ujhwV5emf0mty9WfjmjRI",
+          "title": "Le Matin",
+          "artists": [
+            "Yann Tiersen"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "6sUkIGJdLLRVg66JZyYAuC",
+          "title": "Comptine d'un autre été",
+          "artists": [
+            "Random Piano"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5oyxj5UC4z7mLP8NzMZr0c",
+          "title": "Comptine D'un Autre Été, L'après-Midi - Amelie Movie Theme",
+          "artists": [
+            "Jonas Kvarnström"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4KX0erYbuVXiJnv9iFq4mA",
+          "title": "Amelie - Comptine d'un autre été, l'après-midi - Techno Mix",
+          "artists": [
+            "TEKKMODE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1OfmTpz43QyWRCCVM1pAVJ",
+          "title": "Comptine d´un autre été, l´après-midi (from Amélie)",
+          "artists": [
+            "Dulpe Damel"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "Yann Tiersen Comptine d'un autre été (Klangkünstler Remix)"
+      ],
+      "request_kind": "search",
+      "replay_query": "Yann Tiersen Comptine d'un autre été (Klangkünstler Remix)",
+      "hints": [
+        {
+          "title": "Comptine d'un autre été l'après midi - Live",
+          "artists": [
+            "Yann Tiersen"
+          ],
+          "id": "4Gy8ZVNcjz1zb68TfkHdDM",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Comptine d'un autre été: la démarche",
+          "artists": [
+            "Yann Tiersen"
+          ],
+          "id": "6arVGEVti7SXdMJdA6Tk7I",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Kala",
+          "artists": [
+            "Yann Tiersen",
+            "Elizabeth Fraser"
+          ],
+          "id": "4XYnuDBmmAHuMwq5QnqHGy",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Le Matin",
+          "artists": [
+            "Yann Tiersen"
+          ],
+          "id": "1ujhwV5emf0mty9WfjmjRI",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Yann Tiersen Comptine d'un autre été (Klangkünstler Remix)"
+      ],
+      "at": 1796472973,
+      "reason": "artist_found_title_differs"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796476573
   }
 ]
