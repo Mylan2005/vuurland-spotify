@@ -85,3 +85,36 @@ def safe_catalog_album_query(artist, title, variant):
 def catalog_verified_retry(artist, title):
     a, t = str(artist or "").strip(), str(title or "").strip()
     return (a.casefold(), t.casefold()) in _ALBUMS or catalog_metadata(a, t) != (a, t)
+
+
+def final_search_hint(artist, title, state, attempt, *, protected=False):
+    """Spend an existing retry on a distinct search; never accept a candidate here."""
+    if attempt < 1:
+        return None
+    a, t = str(artist).strip(), str(title).strip()
+    seen = set(state.get("queries", [])) | set(state.get("v272_queries", []))
+    def quote(v):
+        return '"' + v.replace('"', ' ').strip() + '"'
+    options = []
+    album = safe_catalog_album_query(a, t, attempt)
+    if album:
+        options.append(album)
+    if not protected:
+        # Explicit cross credits are sometimes a single catalog artist name.
+        # Search the full literal artist before trying its individual parts.
+        if re.search(r"\s+(?:x|×)\s+", a, re.I):
+            options.append(f"artist:{quote(a)} track:{quote(t)}")
+        # Search using the primary credit and bare song only where a terminal
+        # guest label is explicit. The original guest remains mandatory in
+        # the caller's independent candidate validator.
+        guest = re.fullmatch(r"(.+?)\s*\((?:feat\.?|ft\.?|featuring)\s+[^()]+\)", t, re.I)
+        if guest and len(re.sub(r"\W", "", guest[1])) >= 5:
+            primary = re.split(r"\s*[,;]\s*|\s+(?:feat\.?|ft\.?|featuring|x|×|&)\s+", a, maxsplit=1, flags=re.I)[0]
+            options.append(f"artist:{quote(primary)} track:{quote(guest[1])}")
+        # Final attempt only: use a distinctive prefix to retrieve candidates
+        # for minor source typos. Full title/artist/version acceptance is unchanged.
+        words = t.split()
+        if (attempt >= 2 and len(words) >= 3 and len(re.sub(r"\W", "", " ".join(words[:-1]))) >= 10
+                and len(words[-1]) >= 4 and not re.search(r"\b(?:live|remix|mix|edit|demo|acoustic|version|session|instrumental|feat|featuring|ft|remaster\w*)\b", a + " " + t, re.I)):
+            options.append(f"artist:{quote(a)} {quote(' '.join(words[:-1]))}")
+    return next((q for q in options if q not in seen), None)
