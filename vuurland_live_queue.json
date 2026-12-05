@@ -252,15 +252,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Curve",
-    "title": "Want More Need Less",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 6742,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794500456,
-    "_v270_retry": true
-  },
-  {
     "artist": "The False Dawns",
     "title": "We Just Haven't Earned It Yet, Baby!",
     "source": "big_sonic_heaven",
@@ -134527,5 +134518,119 @@
     "title": "Cross-Eyed Dreaming",
     "source": "dark_edge",
     "_v116_fifo_seq": 46844
+  },
+  {
+    "artist": "Hamilton Leithauser",
+    "title": "Burn the Boats",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 46845
+  },
+  {
+    "artist": "Curve",
+    "title": "Want More Need Less",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 6742,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796501748,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3bHhUEOTIbezeZ856R0BX5",
+          "title": "Society",
+          "artists": [
+            "Eddie Vedder"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "08twlX0G9SbnMUUcZQ9XOX",
+          "title": "And Now It Shows",
+          "artists": [
+            "Eosine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6XyFC44z3MyVMd5ZrctiWL",
+          "title": "The Pink Phantom (feat. Elton John and 6LACK)",
+          "artists": [
+            "Gorillaz",
+            "Elton John",
+            "6LACK"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0YFu9DB9PcmllvzwW8TZpJ",
+          "title": "Abundance",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3WR7mhRA0Pf7XaQ9rhViya",
+          "title": "Drums (Feat. Kim Petras)",
+          "artists": [
+            "James Hype",
+            "Kim Petras"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "63y6xWR4gXz7bnUGOk8iI6",
+          "title": "Into You",
+          "artists": [
+            "Ariana Grande"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0qV1eEYdqH4UIhxIEabinN",
+          "title": "Miss a Thing",
+          "artists": [
+            "Kylie Minogue"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0D6XSXGNj5CTGQQzKQKQQ2",
+          "title": "Wickedest",
+          "artists": [
+            "Tems"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Curve Want More Need Less"
+      ],
+      "request_kind": "search",
+      "replay_query": "Curve Want More Need Less",
+      "hints": [],
+      "queries": [
+        "Curve Want More Need Less"
+      ],
+      "at": 1796480148,
+      "reason": "neither_identity_found"
+    }
   }
 ]
