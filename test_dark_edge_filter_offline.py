@@ -18,6 +18,7 @@ allowed = [
     ("Dreamy Spanish Indie", "No te vayas"),
     ("Tati Falco", "Selva y mar"),
     ("Sam Smiths", "Different Artist"),
+    ("Fat Dog Tribute", "Different Artist"),
     ("The Sam Smiths", "Different Artist"),
     ("Coldplay", "A Sky Full of Stars"),
     ("Muse", "Ich liebe dich"),
@@ -40,6 +41,9 @@ blocked = [
     ("Avicii", "Levels"),
     ("AVICII", "Wake Me Up"),
     ("Lambrini Girls", "Testlied"),
+    ("Fat Dog", "Shit Love"),
+    ("FAT DOG", "Another Song"),
+    ("Band feat. Fat Dog", "New Song"),
     ("Band feat. Lambrini Girls", "Testlied"),
     ("Muse feat. Avicii", "Supermassive Black Hole"),
     ("Muse (feat. Avicii)", "Supermassive Black Hole"),
@@ -66,6 +70,7 @@ assert DARK_EDGE_BLOCKED_ARTISTS == frozenset({
     "avicii", "disclosure", "tones and i",
     "sam smith", "dua lipa", "oakenfold", "paul oakenfold", "kylie minogue",
     "lambrini girls",
+    "fat dog",
 })
 assert len(DARK_EDGE_USER_BLOCKED_TRACKS) == 35
 for artist, title in DARK_EDGE_USER_BLOCKED_TRACKS:
