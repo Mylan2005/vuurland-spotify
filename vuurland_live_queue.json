@@ -94640,24 +94640,6 @@
     "_v116_fifo_seq": 41741
   },
   {
-    "artist": "Alex Tiuniaev",
-    "title": "The Ambient Sun",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 27419,
-    "_v264_matcher": {
-      "request_kind": "search",
-      "hints": [],
-      "queries": [
-        "Alex Tiuniaev The Ambient Sun"
-      ],
-      "at": 1796017406,
-      "reason": "hoofdartiest_of_zoekranking"
-    },
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796018006,
-    "_v270_retry": true
-  },
-  {
     "artist": "doused",
     "title": "xoxo",
     "source": "dkfm_shoegaze",
@@ -133772,5 +133754,48 @@
     "title": "Further Up",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 46725
+  },
+  {
+    "artist": "JORDANA & TV GIRL",
+    "title": "Summer's Over",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 46726
+  },
+  {
+    "artist": "bosses",
+    "title": "Halocline",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 46727
+  },
+  {
+    "artist": "Seasurfer",
+    "title": "Disappear",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 46728
+  },
+  {
+    "artist": "Alex Tiuniaev",
+    "title": "The Ambient Sun",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 27419,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "Alex Tiuniaev The Ambient Sun",
+        "artist:\"Alex Tiuniaev\" The Ambient Sun"
+      ],
+      "at": 1796464753,
+      "reason": "no_results",
+      "rejections": [],
+      "strategy": "planned",
+      "v272_queries": [
+        "artist:\"Alex Tiuniaev\" The Ambient Sun"
+      ],
+      "replay_query": "artist:\"Alex Tiuniaev\" The Ambient Sun"
+    },
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796486353,
+    "_v270_retry": true
   }
 ]
