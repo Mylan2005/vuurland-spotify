@@ -93871,45 +93871,6 @@
     "_v116_fifo_seq": 41622
   },
   {
-    "artist": "Kenny Beats",
-    "title": "11 Kenny Beats Last Words",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 26666,
-    "_v264_matcher": {
-      "request_kind": "search",
-      "hints": [
-        {
-          "title": "Hold My Head",
-          "artists": [
-            "Kenny Beats"
-          ],
-          "id": "4eSZUNz2flCKs7zESV50kW",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "Last Words - Extended Edit",
-          "artists": [
-            "Kenny Beats"
-          ],
-          "id": "2088esDCuzCzbCpjaFKriO",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Kenny Beats 11 Kenny Beats Last Words"
-      ],
-      "at": 1796003223,
-      "reason": "artiest_gevonden_titel_wijkt_af"
-    },
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796003823,
-    "_v270_retry": true
-  },
-  {
     "artist": "Thom Yorke",
     "title": "Black Swan",
     "source": "indie_x_fm",
@@ -133780,5 +133741,42 @@
     "title": "Lie Awake",
     "source": "mellow_mix",
     "_v116_fifo_seq": 46710
+  },
+  {
+    "artist": "LOS SHADOWS",
+    "title": "R.I.P. House Shows",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 46712
+  },
+  {
+    "artist": "Ypey",
+    "title": "Love In Spain",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 46713
+  },
+  {
+    "artist": "Kenny Beats",
+    "title": "11 Kenny Beats Last Words",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 26666,
+    "_v264_matcher": {
+      "request_kind": "search",
+      "hints": [],
+      "queries": [
+        "Kenny Beats 11 Kenny Beats Last Words",
+        "artist:\"Kenny Beats\" 11 Kenny Beats Last Words"
+      ],
+      "at": 1796462659,
+      "reason": "no_results",
+      "rejections": [],
+      "strategy": "planned",
+      "v272_queries": [
+        "artist:\"Kenny Beats\" 11 Kenny Beats Last Words"
+      ],
+      "replay_query": "artist:\"Kenny Beats\" 11 Kenny Beats Last Words"
+    },
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796484259,
+    "_v270_retry": true
   }
 ]
