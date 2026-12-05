@@ -1309,12 +1309,6 @@
     "_v116_fifo_seq": 15670
   },
   {
-    "artist": "The Arosa",
-    "title": "Cast Some Light Explicit",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 15672
-  },
-  {
     "artist": "Shark's Tears",
     "title": "Mess",
     "source": "dkfm_shoegaze",
@@ -131385,5 +131379,140 @@
     "title": "Clear Day",
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 46520
+  },
+  {
+    "artist": "Sugar Plant",
+    "title": "Rise",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 46521
+  },
+  {
+    "artist": "DAVE MATTHEWS BAND",
+    "title": "Virginia In The Rain",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 46522
+  },
+  {
+    "artist": "Grouplove",
+    "title": "Dancing On My Own",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 46523
+  },
+  {
+    "artist": "The Arosa",
+    "title": "Cast Some Light Explicit",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 15672,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1PzpE3BKEKTRa5uDKjXuom",
+          "title": "Crosses",
+          "artists": [
+            "José González"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7Db0uVe2bE68H4b3uzsnRR",
+          "title": "Cast Some Light",
+          "artists": [
+            "The Arosa"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "2heQS09dKKuGiJqyKApAWz",
+          "title": "Crosses - Bibio Rework",
+          "artists": [
+            "José González",
+            "Bibio"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "694xoQL8UyvUWZSLwN6sJC",
+          "title": "Crosses - Live",
+          "artists": [
+            "José González"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5c3t7ebjJITzosmP1B5io3",
+          "title": "Crosses - Remastered 2023",
+          "artists": [
+            "José González"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0UhJvlePN8haeX7pH10Jyf",
+          "title": "same as always - radio edit",
+          "artists": [
+            "Cassia"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1DdlPvE1hGbhI4NFH5Szod",
+          "title": "When the Lights Go Down on the Broken Hearted",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6JVUDd1x5IuDrfEtbLGmMZ",
+          "title": "Hear Me Talking",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7d0VYHsLGjonizpQboVOL2",
+          "title": "Leave A Light On",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Ix4uP4yoRo2UY4O0xm5Ez",
+          "title": "Lost in Some Dream",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Cast Some Light Explicit Arosa"
+      ],
+      "request_kind": "search",
+      "replay_query": "Cast Some Light Explicit Arosa",
+      "hints": [
+        {
+          "title": "Cast Some Light",
+          "artists": [
+            "The Arosa"
+          ],
+          "id": "7Db0uVe2bE68H4b3uzsnRR",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Cast Some Light Explicit Arosa"
+      ],
+      "at": 1796438907,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796442507
   }
 ]
