@@ -131,6 +131,8 @@ ARTIST_ALIASES = {
     # under silt.; use the artist rename for ALL future Oliver source tracks.
     # Track title, version, market and all other matcher guards still apply.
     "oliver beardmore": ["silt."],
+    # Owner explicitly confirms the source credit Lorelei now uses Lorelei Salone.
+    "lorelei": ["Lorelei Salone"],
     # v229: door gebruiker bevestigde DKFM Edge-credit; artiest noemt zich
     # op Spotify WIRES//TMPLS (zelfde project als Wires to the Temples).
     "wires to the temples": ["WIRES//TMPLS"],
@@ -2795,7 +2797,7 @@ def v82_match_diagnosis(items, artist, title):
 
 # v279: Lorelei is an ambiguous artist credit. The four original DKFM
 # misses are documented on the Washington DC band's 1992/1995 releases.
-# Owner-supplied "Lorelei Salone" is a search hint, NOT a global identity alias.
+# Owner explicitly confirms Lorelei Salone as the new catalog artist credit.
 V279_LORELEI_ALBUMS = {
     "sometimesmethinks": "The Bitter Air",
     "the bitter air": "The Bitter Air",
@@ -3975,7 +3977,7 @@ def find_spotify_track(
     if not catalog_id and v101_original_key[0] == "lorelei" and not protected_query:
         _v279_album = V279_LORELEI_ALBUMS.get(v101_original_key[1])
         _v279_title = title.replace('"', ' ').strip()
-        if (_v279_album and search_variant == 0) or (not _v279_album and search_variant == 1):
+        if search_variant == 0:
             query = f'artist:"Lorelei Salone" track:"{_v279_title}"'
         elif _v279_album and search_variant == 1:
             query = f'artist:"Lorelei" track:"{_v279_title}" album:"{_v279_album}"'
@@ -5105,23 +5107,12 @@ def find_spotify_track(
             v268.reject(matcher_state, item, "missing_artist_metadata")
             continue
 
-        # v279: never conflate the homonymous artists based on title alone.
-        # A renamed/misattributed Spotify credit needs the verified original
-        # album AND the exact song; ordinary version/market gates still apply.
+        # Owner-confirmed exact artist alias; retain exact song identity and
+        # ordinary version/market gates. Catalog albums may change on rename.
         _v279_alias = False
         if (v101_original_key[0] == "lorelei"
                 and alias_key(spotify_artist_objects[0].get("name", "")) == "lorelei salone"):
-            _v279_expected_album = V279_LORELEI_ALBUMS.get(v101_original_key[1])
-            _v279_candidate_album = str((item.get("album") or {}).get("name", "")).casefold().strip()
-            _v279_alias = bool(
-                _v279_expected_album
-                and _v279_candidate_album in {
-                    _v279_expected_album.casefold(),
-                    _v279_expected_album.casefold() + " - single",
-                    _v279_expected_album.casefold() + " - ep",
-                }
-                and v101_radio_key("Lorelei", item.get("name", "")) == v101_original_key
-            )
+            _v279_alias = (v101_radio_key("Lorelei", item.get("name", "")) == v101_original_key)
             if not _v279_alias:
                 v268.reject(matcher_state, item, "catalog_identity")
                 continue
@@ -8695,10 +8686,10 @@ def sync():
         eligible=_v194_eligible,
     )
 
-    # v279: owner-requested retry of the four observed Lorelei misses.
+    # Owner-requested retry of all observed Lorelei misses.
     # Keep their original source, FIFO sequence and all Spotify rate limits.
     # Only existing failed queue items are unlocked; never invent radio plays.
-    if not cache.get("__v279_lorelei_retry"):
+    if not cache.get("__lorelei_salone_alias_retry"):
         _v279_refreshed = 0
         _v279_playlist = set(cache.get("__playlist_keys", []) or [])
         for _v279_item in live_queue:
@@ -8707,7 +8698,6 @@ def sync():
             _v279_artist = _v279_item.get("artist", "")
             _v279_song = _v279_item.get("title", "")
             if (v101_radio_key(_v279_artist, _v279_song)[0] != "lorelei"
-                    or v101_radio_key(_v279_artist, _v279_song)[1] not in V279_LORELEI_ALBUMS
                     or not _v194_eligible(_v279_artist, _v279_song)
                     or global_music_reject_reason(_v279_artist, _v279_song)):
                 continue
@@ -8715,8 +8705,10 @@ def sync():
             if (_v279_key in seen or _v279_key in _v279_playlist
                     or radio_matches_playlist(_v279_artist, _v279_song, _v279_playlist)):
                 continue
-            if not (_v279_item.get("_v34_search_variant")
-                    or cache.get("__v51_radio_failed_searches", {}).get(_v279_key)):
+            if not (_v279_item.get("_v270_retry") or _v279_item.get("_v34_search_variant")
+                    or any(_v279_key in cache.get(store, {}) for store in (
+                        "__v51_radio_failed_searches", "__v47_failed_tracks", "__v51_radio_unmatched",
+                        "__v270_attempted_misses"))):
                 continue
             _v279_item.pop("_v34_retry_at", None)
             _v279_item.pop("_v264_matcher", None)
@@ -8732,7 +8724,7 @@ def sync():
             _v279_refreshed += 1
         if _v279_refreshed:
             atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
-        cache["__v279_lorelei_retry"] = True
+        cache["__lorelei_salone_alias_retry"] = True
         save_cache(cache)
         print(f"♻️ v279: {_v279_refreshed} Lorelei-missers opnieuw vrijgegeven op hun eigen FIFO-positie.")
 
