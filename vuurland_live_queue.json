@@ -1306,12 +1306,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Bad Sav",
-    "title": "Buy Something",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 15683
-  },
-  {
     "artist": "Adorable",
     "title": "Vendetta",
     "source": "dkfm_classic",
@@ -132318,5 +132312,118 @@
     "title": "Ask The Ones You Know",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 46571
+  },
+  {
+    "artist": "THE DEREVOLUTIONS",
+    "title": "Now You Know My Name",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 46572
+  },
+  {
+    "artist": "Bad Sav",
+    "title": "Buy Something",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 15683,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3KYo1hP7YdocZc4cFQcqfm",
+          "title": "New House",
+          "artists": [
+            "Toro y Moi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6BtvyHYabaP6cfzktPaPsz",
+          "title": "Sensational",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "72o3RH6Hta3Z6V3NUg41W5",
+          "title": "Moodswing Baby",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7ds5ZCFvvUOO4LfhjzsgLH",
+          "title": "Somehow",
+          "artists": [
+            "SONS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7A9yawxyZYDQv3LklNUOUU",
+          "title": "Eventually",
+          "artists": [
+            "Sabrina Sterling"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2kgIcscNQAltw90AU0Xh3n",
+          "title": "Eventually",
+          "artists": [
+            "Sabrina Sterling"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Z69GPef2LrSC8wrDSGAoI",
+          "title": "Villains",
+          "artists": [
+            "blackwave."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0rfHOzQVxKLXNyGi9fyqUL",
+          "title": "The Waitress",
+          "artists": [
+            "Atmosphere",
+            "Slug",
+            "Ant"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3vc0i2Q09M8itNXiE3qoZ3",
+          "title": "Ode to My Car",
+          "artists": [
+            "Adam Sandler"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0gwgMp82GRrDTZukJMYCPc",
+          "title": "Conventional love",
+          "artists": [
+            "Snodoe"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Bad Sav Buy Something"
+      ],
+      "request_kind": "search",
+      "replay_query": "Bad Sav Buy Something",
+      "hints": [],
+      "queries": [
+        "Bad Sav Buy Something"
+      ],
+      "at": 1796443378,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796446978
   }
 ]
