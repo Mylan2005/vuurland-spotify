@@ -40,6 +40,7 @@ from v245_multi_guest_credits import split_explicit_multiword_guests
 from v216_report_metadata import report_metadata_correction as v216_report_correction
 from v254_verified_report_metadata import report_correction as v254_report_correction
 from v255_catalog_rescue import catalog_metadata as v255_catalog_metadata, safe_catalog_album_query as v255_catalog_album_query
+from v255_catalog_rescue import final_search_hint as v278_final_search_hint
 from v217_report_search import report_third_search_query as v217_report_query
 from v223_report_search_hints import report_third_search_hint as v223_report_query
 from v194_matcher_metadata import (
@@ -3953,6 +3954,10 @@ def find_spotify_track(
         _recovery_query = v272.recovery_query(artist, title, matcher_state, search_variant)
         if _recovery_query and not v263_family and not v261_requested and not featured_bare_remix:
             query = _recovery_query
+        # Final search-only rescue, after all competing planners. No extra API call.
+        _v278_hint = v278_final_search_hint(artist, title, matcher_state, search_variant, protected=protected_query)
+        if _v278_hint:
+            query = _v278_hint
         v272.remember_query(matcher_state, query)
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
