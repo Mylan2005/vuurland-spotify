@@ -68,6 +68,7 @@ MATCHER_RETRY_RULES = (
     "v265_credit_title_search",
     "v268_observed_candidate_retry",
     "v277_short_feature_credit",
+    "lorelei_user_requested_retry",
 )
 _RULE_HISTORY = "__v203_matcher_upgrade_retried_rules"
 _LAST_RELEASE = "__v203_matcher_upgrade_last_release"
@@ -83,6 +84,9 @@ def applicable_rules(artist, title):
     if not artist.strip() or not title.strip():
         return ()
     hits = []
+    # Exact user-requested source artist recheck; no artist alias or identity bypass.
+    if artist.strip().casefold() == "lorelei":
+        hits.append("lorelei_user_requested_retry")
     # Canonicalization may delete a trailing credit only if it repeats the
     # COMPLETE source artist; ordinary song/version suffixes remain intact.
     if canonical_title(artist, title) != title.strip():
@@ -213,16 +217,18 @@ def release_for_matcher_upgrades(
     # This avoids old, unrelated historical misses indefinitely delaying the
     # user's freshly reported cases; their original arrival order stays stable.
     pending_keys = tuple(dict.fromkeys((*parked, *failed, *duyster)))
-    reported_keys, other_keys = [], []
+    lorelei_keys, reported_keys, other_keys = [], [], []
     for candidate_key in pending_keys:
         original = parked.get(candidate_key) or failed.get(candidate_key) or duyster.get(candidate_key)
-        if (isinstance(original, dict) and (reported_for_safe_retry(
+        if (isinstance(original, dict) and str(original.get("artist") or "").strip().casefold() == "lorelei"):
+            lorelei_keys.append(candidate_key)
+        elif (isinstance(original, dict) and (reported_for_safe_retry(
                 original.get("artist"), original.get("title"))
                 or reported_v242_for_safe_retry(original.get("artist"), original.get("title"), original.get("source")))):
             reported_keys.append(candidate_key)
         else:
             other_keys.append(candidate_key)
-    for key in (*reported_keys, *other_keys):
+    for key in (*lorelei_keys, *reported_keys, *other_keys):
         entry = parked.get(key) or failed.get(key) or duyster.get(key)
         if not isinstance(entry, dict):
             continue
