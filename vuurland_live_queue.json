@@ -2596,12 +2596,6 @@
     "_v116_fifo_seq": 16488
   },
   {
-    "artist": "SOLAL FEAT. SAM BUSH & MELONIE CANNON",
-    "title": "Psycho Girls & Psycow Boys (Haaksman & Haaksman Remix)",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 16495
-  },
-  {
     "artist": "RHYE",
     "title": "A White Shade Of Pale",
     "source": "dark_edge",
@@ -133237,5 +133231,157 @@
     "title": "Beyond And Into The Ultimate",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 46668
+  },
+  {
+    "artist": "SOLAL FEAT. SAM BUSH & MELONIE CANNON",
+    "title": "Psycho Girls & Psycow Boys (Haaksman & Haaksman Remix)",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 16495,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3wqFXTJE3ydeR7yI8DGNem",
+          "title": "Psycho Girls & Psycow Boys - Haaksman & Haaksman remix",
+          "artists": [
+            "Philippe Cohen Solal"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3TmXiB8iWiG3uu6XKmW84K",
+          "title": "Psycho girls & psycow boys - Haaksman & Haaksman remix",
+          "artists": [
+            "Philippe Cohen Solal",
+            "Daniel Haaksman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7vgc0jPb7HxSBv4NVuphuY",
+          "title": "Psycho Girls & Psycow Boys - Haaksman & Haaksman Remix",
+          "artists": [
+            "Philippe Cohen Solal"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1pitr9R5m8fsX8EvKvPGBU",
+          "title": "Psycho Girls & Psycow Boys - Haaksman & Haaksman Remix Edit",
+          "artists": [
+            "Solal",
+            "Haaksman & Haaksman"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "2X5bH7qHlleCfd4aLG2P0E",
+          "title": "Psycho girls & psycow boys (Haaksman & Haaksman remix) - Edit",
+          "artists": [
+            "Philippe Cohen Solal",
+            "Daniel Haaksman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "60IjZT75mZ6wX0QthYBHMb",
+          "title": "Psycho girls & psycow boys (Haaksman & Haaksman remix) - Edit",
+          "artists": [
+            "Philippe Cohen Solal",
+            "Daniel Haaksman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7fJfjy8oXK9f5IGbmmUP3s",
+          "title": "Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0E4rdzKGOOVrk0blU7iDHo",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "Psycho Girls & Psycow Boys (Haaksman & Haaksman Remix) SOLAL"
+      ],
+      "request_kind": "search",
+      "replay_query": "Psycho Girls & Psycow Boys (Haaksman & Haaksman Remix) SOLAL",
+      "hints": [
+        {
+          "title": "Psycho Girls & Psycow Boys - Haaksman & Haaksman remix",
+          "artists": [
+            "Philippe Cohen Solal"
+          ],
+          "id": "3wqFXTJE3ydeR7yI8DGNem",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Psycho girls & psycow boys - Haaksman & Haaksman remix",
+          "artists": [
+            "Philippe Cohen Solal",
+            "Daniel Haaksman"
+          ],
+          "id": "3TmXiB8iWiG3uu6XKmW84K",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Psycho Girls & Psycow Boys - Haaksman & Haaksman Remix",
+          "artists": [
+            "Philippe Cohen Solal"
+          ],
+          "id": "7vgc0jPb7HxSBv4NVuphuY",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Psycho Girls & Psycow Boys - Haaksman & Haaksman Remix Edit",
+          "artists": [
+            "Solal",
+            "Haaksman & Haaksman"
+          ],
+          "id": "1pitr9R5m8fsX8EvKvPGBU",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Psycho Girls & Psycow Boys (Haaksman & Haaksman Remix) SOLAL"
+      ],
+      "at": 1796456367,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796459967
   }
 ]
