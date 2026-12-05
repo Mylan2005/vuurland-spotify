@@ -21726,12 +21726,6 @@
     "_v116_fifo_seq": 25625
   },
   {
-    "artist": "Amanda Lear",
-    "title": "Follow Me (12-Inch) 1978",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25627
-  },
-  {
     "artist": "janedriver",
     "title": "swell",
     "source": "ignoreradio_shoegaze",
@@ -131966,5 +131960,123 @@
     "title": "The Night You Left New York",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 46557
+  },
+  {
+    "artist": "Amanda Lear",
+    "title": "Follow Me (12-Inch) 1978",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 25627,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6FhvgUO8AdS7LbP7Lbf8FN",
+          "title": "Follow Me - Single Version",
+          "artists": [
+            "Amanda Lear"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7hZzQFvkzTA5YZXB10ZcFk",
+          "title": "Oh Darkness",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6i44FTUD4EIJKl6eOZL7P6",
+          "title": "Life As A Shorty (feat. J. Mitchell)",
+          "artists": [
+            "Fashawn"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3tG8U0jL0UXli4jKc6LwEd",
+          "title": "Part 2",
+          "artists": [
+            "NASA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5NaM1Pvh51i5Ja5EMb7D31",
+          "title": "Time",
+          "artists": [
+            "Sebastian Mikael"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1pWXHI98ysx39UYIQUguCU",
+          "title": "Nobody",
+          "artists": [
+            "Lorsey"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2zkZLLgRH6nrJYNlYhK47N",
+          "title": "Time (Remix) [feat. KIRBY]",
+          "artists": [
+            "Sebastian Mikael",
+            "KIRBY"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6ffXQxruLzowQn2exxpFYq",
+          "title": "Time (Remix) [feat. KIRBY]",
+          "artists": [
+            "Sebastian Mikael",
+            "KIRBY"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Amanda Lear Follow Me (12-Inch) 1978"
+      ],
+      "request_kind": "search",
+      "replay_query": "Amanda Lear Follow Me (12-Inch) 1978",
+      "hints": [
+        {
+          "title": "Follow Me - Single Version",
+          "artists": [
+            "Amanda Lear"
+          ],
+          "id": "6FhvgUO8AdS7LbP7Lbf8FN",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Amanda Lear Follow Me (12-Inch) 1978"
+      ],
+      "at": 1796441887,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796445487
   }
 ]
