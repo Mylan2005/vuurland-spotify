@@ -17,8 +17,6 @@ DARK_EDGE_BLOCKED_ARTISTS = frozenset({
     "lambrini girls",
     # Explicit user preference, 2026-12-05; inherited by all other sources.
     "fat dog",
-    # Expliciete gebruikeruitsluitingen (2026-12-05): ook Dark Edge.
-    "rage against the machine", "bloodhound gang", "yellowcard", "afi", "ramones", "the prodigy", "imagine dragons", "walk the moon", "morgan wallen", "my chemical romance", "paramore", "royal blood", "thirty seconds to mars",
 })
 
 # Gebruikerskeuzes uit de zes weekoverzichten (11-11-2026): 35 verboden tracks.
