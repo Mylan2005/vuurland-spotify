@@ -1378,12 +1378,6 @@
     "_v116_fifo_seq": 15884
   },
   {
-    "artist": "Dear Tracks",
-    "title": "Aligning With The Sun",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 15886
-  },
-  {
     "artist": "Fujiya & Miyagi",
     "title": "Ventriloquizzing (Carnivalisation (Remixed By Erland & The C",
     "source": "indie_select",
@@ -134461,5 +134455,123 @@
     "title": "VTr",
     "source": "dark_edge",
     "_v116_fifo_seq": 46835
+  },
+  {
+    "artist": "Taleen Kali",
+    "title": "Viper",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 46836
+  },
+  {
+    "artist": "Van She",
+    "title": "Kelly",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 46837
+  },
+  {
+    "artist": "Dear Tracks",
+    "title": "Aligning With The Sun",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 15886,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0u89poUfdddiQie8hBU72E",
+          "title": "Turtle Dove",
+          "artists": [
+            "Tia Blake"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4GxQuHdH4AKh39ndNPWIIM",
+          "title": "Welcome",
+          "artists": [
+            "Harmonia & Eno '76"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1Z4QpJaR0lg1VC2kTvxU3F",
+          "title": "Sun Ra",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3OQ5vkbaRPvwUSMzcStsxK",
+          "title": "A Tear for Rosie",
+          "artists": [
+            "The Buttertones"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0W3LwoVkRZEcyBxzZ2cs90",
+          "title": "April & June",
+          "artists": [
+            "The Sands",
+            "Guy Van Nueten"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42tBlHWL3VfDkUM2iWcc5p",
+          "title": "GUMMY",
+          "artists": [
+            "BROCKHAMPTON"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4O23DCXvHfn4Cl92ZbyL3z",
+          "title": "Earmarked",
+          "artists": [
+            "Wim Mertens"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2EfOcx6NHfiUwAWHmdrMAs",
+          "title": "Mirrorball",
+          "artists": [
+            "Zinadelphia"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2JfyjfqbQrTXMzH8n0fOht",
+          "title": "DON'T BE DUMB / TRIP BABY",
+          "artists": [
+            "A$AP Rocky"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "21Gr1NcBFRBIPhV4gUUB8M",
+          "title": "Cessate",
+          "artists": [
+            "Dear Gravity"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Dear Tracks Aligning With The Sun"
+      ],
+      "request_kind": "search",
+      "replay_query": "Dear Tracks Aligning With The Sun",
+      "hints": [],
+      "queries": [
+        "Dear Tracks Aligning With The Sun"
+      ],
+      "at": 1796478730,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796482330
   }
 ]
