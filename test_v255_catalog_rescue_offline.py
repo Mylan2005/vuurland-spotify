@@ -83,3 +83,15 @@ assert query("Cocteau Twins", "Glass Candle Grenads", 1) == '"Cocteau Twins" "Gl
 assert query("Chris Carter's Chemistry Lessons Volume One", "Blissters", 1) == '"Chris Carter" "Blissters" "Chemistry Lessons Volume 1"'
 assert query("Kenny Beats", "11 Kenny Beats Last Words", 0) is None
 print("Dec 5 metadata regressions passed.")
+
+from v255_catalog_rescue import final_search_hint
+assert final_search_hint("Stimming x Lambert", "Edelweiss", {}, 1) == 'artist:"Stimming x Lambert" track:"Edelweiss"'
+assert final_search_hint("Stan Forebee, Josh Jacobson & The Field Tapes", "Snowland Sunset (feat. Kennebec)", {}, 1) == 'artist:"Stan Forebee" track:"Snowland Sunset"'
+assert final_search_hint("Cocteau Twins", "Glass Candle Grenads", {}, 1) == '"Cocteau Twins" "Glass Candle Grenades" "Head Over Heels"'
+assert final_search_hint("Other Artist", "Distinctive Candle Grenads", {}, 2) == 'artist:"Other Artist" "Distinctive Candle"'
+assert final_search_hint("Other Artist", "Distinctive Candle Grenads", {}, 1) is None
+assert final_search_hint("Other Artist", "Distinctive Candle Grenads (Live)", {}, 2, protected=True) is None
+assert final_search_hint("Stimming x Lambert", "Edelweiss", {"v272_queries": ['artist:"Stimming x Lambert" track:"Edelweiss"']}, 1) is None
+assert final_search_hint("Other Artist", "Distinctive Candle Grenads", {}, 0) is None
+assert matching.index("_v278_hint = v278_final_search_hint(") < matching.index("v272.remember_query(matcher_state, query)")
+print("Dec 5 bounded final query regressions passed.")
