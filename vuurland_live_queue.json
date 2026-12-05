@@ -3829,12 +3829,6 @@
     "_v116_fifo_seq": 16878
   },
   {
-    "artist": "New Found Land",
-    "title": "Mirror (album version)",
-    "source": "indie_select",
-    "_v116_fifo_seq": 16879
-  },
-  {
     "artist": "MINER",
     "title": "Hey Love",
     "source": "dark_edge",
@@ -131397,5 +131391,124 @@
     "title": "Transformation III",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 46499
+  },
+  {
+    "artist": "Bathe Alone",
+    "title": "Last Looks",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 46500
+  },
+  {
+    "artist": "From Monument To Masses",
+    "title": "Clinical Features Of Rock Trauma (Live)",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 46501
+  },
+  {
+    "artist": "New Found Land",
+    "title": "Mirror (album version)",
+    "source": "indie_select",
+    "_v116_fifo_seq": 16879,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3uFbWivoF41dnhbUrZluZq",
+          "title": "Mirror Mirror",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "31pLXM60VQAB63S9yqkvq4",
+          "title": "Happiness",
+          "artists": [
+            "Starry Cat"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "60d7tazuuyrx3FiU30eRja",
+          "title": "Mirror",
+          "artists": [
+            "Loïc Nottet"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5nPnxJlcsrsxUTXy18BK2w",
+          "title": "Mirror",
+          "artists": [
+            "Puggy",
+            "Maëlle"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "26QLJMK8G0M06sk7h7Fkse",
+          "title": "love is embarrassing",
+          "artists": [
+            "Olivia Rodrigo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3jhlwdu8nU7hFTEGHUomN3",
+          "title": "love is embarrassing",
+          "artists": [
+            "Olivia Rodrigo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7EeAIHdvF4BbdvKYqcSBCO",
+          "title": "Credits, Thanks, How, and Why for Reversed Crash in C",
+          "artists": [
+            "AREM SIDE L"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7e0nXDIIa6hFqI4HmuanLP",
+          "title": "Soul Food II",
+          "artists": [
+            "Logic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6rr0kmueQcMTiKdPYvvsrX",
+          "title": "Red Light Kisser",
+          "artists": [
+            "Your Broken Hero",
+            "New Found Glory"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "Mirror (album version) New Found"
+      ],
+      "request_kind": "search",
+      "replay_query": "Mirror (album version) New Found",
+      "hints": [],
+      "queries": [
+        "Mirror (album version) New Found"
+      ],
+      "at": 1796436534,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796440134
   }
 ]
