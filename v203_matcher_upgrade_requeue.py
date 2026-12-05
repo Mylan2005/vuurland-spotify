@@ -69,6 +69,7 @@ MATCHER_RETRY_RULES = (
     "v268_observed_candidate_retry",
     "v277_short_feature_credit",
     "lorelei_user_requested_retry",
+    "lorelei_salone_confirmed_alias",
 )
 _RULE_HISTORY = "__v203_matcher_upgrade_retried_rules"
 _LAST_RELEASE = "__v203_matcher_upgrade_last_release"
@@ -87,6 +88,7 @@ def applicable_rules(artist, title):
     # Exact user-requested source artist recheck; no artist alias or identity bypass.
     if artist.strip().casefold() == "lorelei":
         hits.append("lorelei_user_requested_retry")
+        hits.append("lorelei_salone_confirmed_alias")
     # Canonicalization may delete a trailing credit only if it repeats the
     # COMPLETE source artist; ordinary song/version suffixes remain intact.
     if canonical_title(artist, title) != title.strip():
