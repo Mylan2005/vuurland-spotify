@@ -2584,12 +2584,6 @@
     "_v116_fifo_seq": 16488
   },
   {
-    "artist": "RHYE",
-    "title": "A White Shade Of Pale",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 16497
-  },
-  {
     "artist": "Auburn Lull",
     "title": "Divaldlo pts. i, ii, iv",
     "source": "dkfm_classic",
@@ -133397,5 +133391,127 @@
     "title": "Ausblick",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 46676
+  },
+  {
+    "artist": "STRANGE TALK",
+    "title": "Young Hearts",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 46677
+  },
+  {
+    "artist": "RHYE",
+    "title": "A White Shade Of Pale",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 16497,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6AcYLHkLDFn6qcZiPS6xNc",
+          "title": "A Whiter Shade Of Pale - Recorded at Spotify Studios NYC",
+          "artists": [
+            "Rhye"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "7DsQgIwg23u9gooCxkRTu3",
+          "title": "A Whiter Shade of Pale - Original Single Version",
+          "artists": [
+            "Procol Harum"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ECReVEeiSQk8zpC9TRAwx",
+          "title": "A Whiter Shade of Pale - 2007 Remaster",
+          "artists": [
+            "Procol Harum"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GUnuS6MpH1ERgDuMj89TK",
+          "title": "A Whiter Shade of Pale - 50th Anniversary Stereo Mix",
+          "artists": [
+            "Procol Harum"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1iX5xl8Cl6RU2NYvq7bH2v",
+          "title": "In The Shade",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "06L4a5JnNqZAfaOerHnfYt",
+          "title": "A Whiter Shade of Pale",
+          "artists": [
+            "Johnny Blue Skies"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "11EOvxJRG665bwRU0z6YVa",
+          "title": "Luna",
+          "artists": [
+            "Bombay Bicycle Club"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4WxBHH3l1gMJefkEWxtsZ2",
+          "title": "White Rose",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5GyTCEDF8nSywTlL56Ypoc",
+          "title": "White Line - Original Mix",
+          "artists": [
+            "Krid Snero"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "A White Shade Of Pale RHYE"
+      ],
+      "request_kind": "search",
+      "replay_query": "A White Shade Of Pale RHYE",
+      "hints": [
+        {
+          "title": "A Whiter Shade Of Pale - Recorded at Spotify Studios NYC",
+          "artists": [
+            "Rhye"
+          ],
+          "id": "6AcYLHkLDFn6qcZiPS6xNc",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "A White Shade Of Pale RHYE"
+      ],
+      "at": 1796458316,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796461916
   }
 ]
