@@ -538,12 +538,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Cocteau Twins",
-    "title": "Glass Candle Grenads",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 15004
-  },
-  {
     "artist": "The Curtain Society",
     "title": "Swing",
     "source": "dkfm_classic",
@@ -133507,5 +133501,118 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796461916
+  },
+  {
+    "artist": "The Walkmen",
+    "title": "In the New Year",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 46678
+  },
+  {
+    "artist": "Cocteau Twins",
+    "title": "Glass Candle Grenads",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 15004,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6BtvyHYabaP6cfzktPaPsz",
+          "title": "Sensational",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1iaTJl9hntAmATs8gKryNn",
+          "title": "Is It Happening Right Now?",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7t6PiXtldHUyVEguxaDT2y",
+          "title": "Monday Mornings",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1qFDtIHXmQvOqXPtiVurYX",
+          "title": "LY",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5nJS7pqeZlPQioI9F135sO",
+          "title": "Lena - Remastered",
+          "artists": [
+            "2 Belgen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6HSGMOYAFEARFbVdBAbh8i",
+          "title": "Het Kan Niet Zijn",
+          "artists": [
+            "Will Tura"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5z5kujtfdmrQs00tb4rB25",
+          "title": "Celestial Clockwork",
+          "artists": [
+            "Illogic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6ZXD1lHxpEmEqYe0WOLWjD",
+          "title": "fall back",
+          "artists": [
+            "Froggo",
+            "DEI",
+            "Don Atlas"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6s6fjBk0fUyXzAG2U7euTG",
+          "title": "hillbilly hefner",
+          "artists": [
+            "Jeff Suits"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Cocteau Twins Glass Candle Grenads"
+      ],
+      "request_kind": "search",
+      "replay_query": "Cocteau Twins Glass Candle Grenads",
+      "hints": [],
+      "queries": [
+        "Cocteau Twins Glass Candle Grenads"
+      ],
+      "at": 1796458615,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796462215
   }
 ]
