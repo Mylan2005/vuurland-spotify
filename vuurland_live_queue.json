@@ -252,15 +252,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "24 Gone",
-    "title": "Trust",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 6726,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794497845,
-    "_v270_retry": true
-  },
-  {
     "artist": "Curve",
     "title": "Want More Need Less",
     "source": "big_sonic_heaven",
@@ -134359,5 +134350,122 @@
     "title": "Always Something Better",
     "source": "dj_neihtul",
     "_v116_fifo_seq": 46833
+  },
+  {
+    "artist": "Loney dear",
+    "title": "Distant",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 46834
+  },
+  {
+    "artist": "24 Gone",
+    "title": "Trust",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 6726,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796499914,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7rtOkjhCGYXpneBhU9x2YC",
+          "title": "22 Weeks",
+          "artists": [
+            "Few Bits"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "58Sqw0LhkrEgtzMV7FA3L6",
+          "title": "Young Minds",
+          "artists": [
+            "Dan Whitlam",
+            "Frederick James"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7r8om0E8jH8sxyZ0pLzG38",
+          "title": "No Trouble",
+          "artists": [
+            "Triggerfinger"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3DDcT472BfrlMWBU3K0uaw",
+          "title": "Trust Nobody",
+          "artists": [
+            "Dirty Shafi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "08PxvkOIAJwMPy0GVzmBKo",
+          "title": "Show Me Love (with Tyla)",
+          "artists": [
+            "WizTheMc",
+            "bees & honey",
+            "Tyla"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0cXHPADqI7N0BEQByrkmwd",
+          "title": "III. Life: The Biggest Troll [Andrew Auernheimer]",
+          "artists": [
+            "Childish Gambino"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "74PYQHEdWRBPtLcJh5tzJj",
+          "title": "gold",
+          "artists": [
+            "2hollis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6n3HGiq4v35D6eFOSwqYuo",
+          "title": "Teenage Fever",
+          "artists": [
+            "Drake"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6sKUO6EC79bVHNZR0UasNW",
+          "title": "Triestige Plant",
+          "artists": [
+            "Tourist LeMC",
+            "Katastroof",
+            "Yong Yello",
+            "Seno"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "24 Gone Trust"
+      ],
+      "request_kind": "search",
+      "replay_query": "24 Gone Trust",
+      "hints": [],
+      "queries": [
+        "24 Gone Trust"
+      ],
+      "at": 1796478314,
+      "reason": "neither_identity_found"
+    }
   }
 ]
