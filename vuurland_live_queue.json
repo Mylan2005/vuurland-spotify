@@ -127409,124 +127409,6 @@
     "_v116_fifo_seq": 46193
   },
   {
-    "artist": "Kenny Beats",
-    "title": "02 Kenny Beats Parenthesis",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 21924,
-    "_v34_search_variant": 2,
-    "_v34_retry_at": 1796429673,
-    "_v270_retry": true,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "4eSZUNz2flCKs7zESV50kW",
-          "title": "Hold My Head",
-          "artists": [
-            "Kenny Beats"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "1A7i8NSAsIw61LXXKxc21h",
-          "title": "Digital Ghost",
-          "artists": [
-            "Dj kenny N"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2qhjG1dHv9CgYqTMZ89gGd",
-          "title": "Dirigent",
-          "artists": [
-            "Wolf Van Zuid"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4lOTcZeflCu85ov16CT7YY",
-          "title": "Pulse Sabotage",
-          "artists": [
-            "DJ kenny R"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "45ZGFu1V1ASkzEYNP3CJhn",
-          "title": "Batman",
-          "artists": [
-            "Mountenz"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7oOD00lyMsakFd6KceyJOy",
-          "title": "PRINCE ZUKO",
-          "artists": [
-            "Adam Owusu"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6rQ7lPUk70QxPtoSHlgDTT",
-          "title": "PRINCE ZUKO",
-          "artists": [
-            "Adam Owusu"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "646cX60DuWduj3SxDGoxhJ",
-          "title": "Yerba",
-          "artists": [
-            "JTL Jaido",
-            "GoodManBen",
-            "Over The Classic"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5PLf7PLEcrZ5DEldseLbc0",
-          "title": "Marvin",
-          "artists": [
-            "Imal"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "64S78dwQaSRj21BUIrZFc6",
-          "title": "Move Your Feet",
-          "artists": [
-            "Mchngndrms"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "planned",
-      "v272_queries": [
-        "Kenny Beats 02 Kenny Beats Parenthesis"
-      ],
-      "request_kind": "search",
-      "replay_query": "Kenny Beats 02 Kenny Beats Parenthesis",
-      "hints": [
-        {
-          "title": "Hold My Head",
-          "artists": [
-            "Kenny Beats"
-          ],
-          "id": "4eSZUNz2flCKs7zESV50kW",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Kenny Beats 02 Kenny Beats Parenthesis"
-      ],
-      "at": 1796408073,
-      "reason": "artist_found_title_differs"
-    }
-  },
-  {
     "artist": "COLD WAR KIDS",
     "title": "Complainer",
     "source": "dark_edge",
@@ -131520,5 +131402,23 @@
     },
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796435952
+  },
+  {
+    "artist": "LEWIS CAPALDI",
+    "title": "Mercy",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 46466
+  },
+  {
+    "artist": "The Hives",
+    "title": "Enough Is Enough",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 46467
+  },
+  {
+    "artist": "Collapse Under The Empire",
+    "title": "Decay",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 46468
   }
 ]
