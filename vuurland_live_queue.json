@@ -128598,130 +128598,6 @@
     "_v116_fifo_seq": 46327
   },
   {
-    "artist": "May & Robot Koch",
-    "title": "Gold",
-    "source": "egofm_chillout",
-    "_v116_fifo_seq": 22511,
-    "_v34_search_variant": 2,
-    "_v34_retry_at": 1796441138,
-    "_v270_retry": true,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "5XXTV9YNoXfMqC1OLjn7Ku",
-          "title": "Gold - Parra for Cuva Remix",
-          "artists": [
-            "May The Muse",
-            "Robot Koch",
-            "Parra for Cuva"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5MVfH4eWAC9LAtTzMbK0jd",
-          "title": "Golden Moment",
-          "artists": [
-            "De Maynes"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4xw9VxPed9E5w6CXlGQtBF",
-          "title": "Gold",
-          "artists": [
-            "Myles Smith"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7d6FuHugP8dbJMlSVWio21",
-          "title": "Golden Days",
-          "artists": [
-            "Maiwan"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2y53ADfj7m4kUfoj78TPAR",
-          "title": "Gold",
-          "artists": [
-            "Mom Tudie",
-            "Maya Law"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0epdaOT9HBO8Mm7ykRuFpT",
-          "title": "Golden Time Of Day - Remastered",
-          "artists": [
-            "Maze",
-            "Frankie Beverly"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1yDQPQATdoSs4KZ2BFtKwK",
-          "title": "Silver & Gold",
-          "artists": [
-            "Maella"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7peRzGx3IwAaVJNWAvGC51",
-          "title": "Over Gold (feat. Meyhem Lauren)",
-          "artists": [
-            "Westside Gunn",
-            "Meyhem Lauren"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3hModU6Dy7ym4BO9r7zxFG",
-          "title": "Golden Age",
-          "artists": [
-            "Janani K. Jha"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "planned",
-      "v272_queries": [
-        "artist:\"May\" track:\"Gold\""
-      ],
-      "request_kind": "search",
-      "replay_query": "artist:\"May\" track:\"Gold\"",
-      "hints": [
-        {
-          "title": "Gold",
-          "artists": [
-            "Myles Smith"
-          ],
-          "id": "4xw9VxPed9E5w6CXlGQtBF",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "Gold",
-          "artists": [
-            "Mom Tudie",
-            "Maya Law"
-          ],
-          "id": "2y53ADfj7m4kUfoj78TPAR",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "artist:\"May\" track:\"Gold\""
-      ],
-      "at": 1796419538,
-      "reason": "title_found_credit_differs"
-    }
-  },
-  {
     "artist": "SOPHIA FITCH",
     "title": "Where Do I Go From Here",
     "source": "dark_edge",
@@ -132072,5 +131948,23 @@
     },
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796445187
+  },
+  {
+    "artist": "BABY ALPACA",
+    "title": "Roller Coaster",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 46555
+  },
+  {
+    "artist": "Snow Patrol",
+    "title": "When It's All Over We Still Have to Clear Up",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 46556
+  },
+  {
+    "artist": "Slow Six",
+    "title": "The Night You Left New York",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 46557
   }
 ]
