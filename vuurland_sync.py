@@ -1214,9 +1214,18 @@ def v145_fetch_radiobox_response(source_url, source_name):
     return None
 
 
+def v280_verified_radio_title(artist, title):
+    """Correct an explicitly confirmed truncated radio year, not numeric titles."""
+    if (str(artist or "").strip().casefold() == "the waterboys"
+            and str(title or "").strip().casefold() == "the whole of the moon 198"):
+        return "The Whole of the Moon"
+    return title
+
+
 def v262_metadata(artist, title):
     """Lossless radio annotations plus independently verified artist identities."""
     a, t = str(artist or "").strip(), str(title or "").strip()
+    t = v280_verified_radio_title(a, t)
     # German broadcasting credit "mit" means featuring, not a language verdict.
     a = re.sub(r"\s+mit\s+", " feat. ", a, flags=re.I) if re.fullmatch(r"[\w .'-]+ mit [\w .'-]+", a, flags=re.I) and len(a.split(" mit ")[-1].split()) >= 2 else a
     # Only a redundant number gloss, never an arbitrary parenthetical title.
@@ -7177,7 +7186,7 @@ def radio_matches_playlist(
             normalized.split()
         )
 
-    title = v271.short_feature(title)
+    title = v271.short_feature(v280_verified_radio_title(artist_text, title))
     artist_text = v271.short_feature(artist_text)
     title_feature_match = re.search(
         r"\s*\(?(?:feat\.?|ft\.?|featuring|w/)\s+"
