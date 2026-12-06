@@ -184,8 +184,7 @@
     "title": "Sometimesmethinks",
     "source": "dkfm_classic",
     "_v116_fifo_seq": 9289,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794485128,
+    "_v34_search_variant": 0,
     "_v270_retry": true
   },
   {
@@ -21861,12 +21860,6 @@
     "_v116_fifo_seq": 25857
   },
   {
-    "artist": "Active Child",
-    "title": "Playing House (feat. How To Dress Well)",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25859
-  },
-  {
     "artist": "The Charlottes",
     "title": "We're Going Wrong (Album Version)",
     "source": "dkfm_classic",
@@ -24325,8 +24318,7 @@
     "title": "The Bitter Air",
     "source": "dkfm_classic",
     "_v116_fifo_seq": 11263,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795053692,
+    "_v34_search_variant": 0,
     "_v270_retry": true
   },
   {
@@ -28072,8 +28064,7 @@
     "title": "Everything's Gone Rain",
     "source": "dkfm_classic",
     "_v116_fifo_seq": 11405,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795109191,
+    "_v34_search_variant": 0,
     "_v270_retry": true
   },
   {
@@ -134391,24 +134382,8 @@
     "title": "Throwaway",
     "source": "dkfm_classic",
     "_v116_fifo_seq": 15054,
-    "_v264_matcher": {
-      "rejections": [],
-      "strategy": "initial",
-      "v272_queries": [
-        "artist:\"Lorelei\" track:\"Throwaway\""
-      ],
-      "request_kind": "search",
-      "replay_query": "artist:\"Lorelei\" track:\"Throwaway\"",
-      "hints": [],
-      "queries": [
-        "artist:\"Lorelei\" track:\"Throwaway\""
-      ],
-      "at": 1796478869,
-      "reason": "no_results"
-    },
     "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796482469
+    "_v34_search_variant": 0
   },
   {
     "artist": "MOON PANDA",
@@ -134601,5 +134576,171 @@
     "title": "Your Drum - Formerly Lake Vue Gardens",
     "source": "dark_edge",
     "_v116_fifo_seq": 46851
+  },
+  {
+    "artist": "May & Robot Koch",
+    "title": "Bad Kingdom",
+    "source": "egofm_chillout",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 46852
+  },
+  {
+    "artist": "Stimming x Lambert",
+    "title": "Trauerweide",
+    "source": "egofm_chillout",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 46853
+  },
+  {
+    "artist": "Kenny Beats",
+    "title": "02 Kenny Beats Parenthesis",
+    "source": "egofm_chillout",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 46854
+  },
+  {
+    "artist": "Francesco Tristano & Guti",
+    "title": "Insomnia",
+    "source": "egofm_chillout",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 46855
+  },
+  {
+    "artist": "Active Child",
+    "title": "Playing House (feat. How To Dress Well)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 25859,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0PMYPekRrSlLy4kVWeLgjN",
+          "title": "Playing House",
+          "artists": [
+            "Active Child"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "4nLkHTJKpUGBTNvrSBb9iD",
+          "title": "Playing House",
+          "artists": [
+            "Active Child"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "5wHIzxyntFUrqDIx5ILMcn",
+          "title": "Playing House (Chad Valley Remix)",
+          "artists": [
+            "Active Child"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "34dYWSheLDWxomwrE5L7DF",
+          "title": "The Last Armchair",
+          "artists": [
+            "Joshua Burnside"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "32rOTwP0I929nzoNRHI7Dd",
+          "title": "The Magic Room - Dino Lenny Remix",
+          "artists": [
+            "Loden In NY",
+            "Dino Lenny"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "49dFlcnwGSH9K3YgK12Wqx",
+          "title": "Suitcase Child",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5KIfLBaXqyddfrQkM3NJAA",
+          "title": "The Last Armchair",
+          "artists": [
+            "Joshua Burnside"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1sJQTJw9OCrWgMcrOvFUNj",
+          "title": "Stop Playing With My Mind",
+          "artists": [
+            "Daniel Bovie",
+            "Roy Rox"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1St8wcB0dypSbTvS9HbPcP",
+          "title": "Housewife",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0uBW2Tfq0eWV0Mq15O0hrN",
+          "title": "Drama King",
+          "artists": [
+            "Sports"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Active Child Playing House"
+      ],
+      "request_kind": "search",
+      "replay_query": "Active Child Playing House",
+      "hints": [
+        {
+          "title": "Playing House",
+          "artists": [
+            "Active Child"
+          ],
+          "id": "0PMYPekRrSlLy4kVWeLgjN",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Playing House",
+          "artists": [
+            "Active Child"
+          ],
+          "id": "4nLkHTJKpUGBTNvrSBb9iD",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Playing House (Chad Valley Remix)",
+          "artists": [
+            "Active Child"
+          ],
+          "id": "5wHIzxyntFUrqDIx5ILMcn",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Active Child Playing House"
+      ],
+      "at": 1796595233,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796598833
   }
 ]
