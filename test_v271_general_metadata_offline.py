@@ -54,3 +54,15 @@ check("Serena Ryder","The Funeral",[bonus],bonus["uri"])
 assert sync.radio_matches_playlist("Serena Ryder","The Funeral",sync.make_playlist_keys(bonus))
 assert sync.radio_matches_playlist("Lana Del Rey","Margaret (f Bleachers)",sync.make_playlist_keys(good))
 print("V277: short guest credits, exact bonus metadata, negative controls and dedupe passed")
+
+# Confirmed truncated broadcast year: local history must catch the duplicate,
+# while legitimate numeric song titles and other artists remain untouched.
+waterboys = row("The Whole of the Moon - 2004 Remaster", ["The Waterboys"], "4")
+waterboys_keys = sync.make_playlist_keys(waterboys)
+assert sync.radio_matches_playlist("The Waterboys", "The Whole Of The Moon 198", waterboys_keys)
+assert not sync.radio_matches_playlist("Other Band", "The Whole Of The Moon 198", waterboys_keys)
+assert sync.v262_metadata("The Waterboys", "The Whole Of The Moon 198") == ("The Waterboys", "The Whole of the Moon")
+assert sync.v262_metadata("Other Band", "The Whole Of The Moon 198")[1] == "The Whole Of The Moon 198"
+assert sync.v262_metadata("Band", "198")[1] == "198"
+assert sync.v262_metadata("The Waterboys", "The Whole Of The Moon 198 (Live)")[1] == "The Whole Of The Moon 198 (Live)"
+print("V280: verified truncated year correction and historical dedupe")
