@@ -118670,12 +118670,6 @@
     "_v116_fifo_seq": 45360
   },
   {
-    "artist": "UpcDowncLeftcRightcAbc + Start",
-    "title": "New Year (2015)",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 45361
-  },
-  {
     "artist": "THE PERISHERS",
     "title": "Trouble Sleeping",
     "source": "dark_edge",
@@ -135098,5 +135092,116 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796601823
+  },
+  {
+    "artist": "TOKYO POLICE CLUB",
+    "title": "Hot Tonight",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 46882
+  },
+  {
+    "artist": "UpcDowncLeftcRightcAbc + Start",
+    "title": "New Year (2015)",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 45361,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2l2dLHxk5ZZ0uiwhvRsUfO",
+          "title": "DREAMS COME TRUE",
+          "artists": [
+            "excape."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3tgd6md5mmQDTHUZVjE6lF",
+          "title": "DREAMS COME TRUE",
+          "artists": [
+            "excape."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "53pabicUMt71nzAQ8kw7uF",
+          "title": "Burn This Shit Down",
+          "artists": [
+            "Travis Scott"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0LrYXbcWsPPHZi6BISNpXJ",
+          "title": "Wrong",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1BANPzYIhCQkJ1ZFq2Fb0O",
+          "title": "Next Semester",
+          "artists": [
+            "Twenty One Pilots"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1pB3Ev17XfALe8GEDvv4nq",
+          "title": "Suds & Soda",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0dHDsoaU8aH3zHqbTcKCXB",
+          "title": "Upset",
+          "artists": [
+            "YESNOMAYBE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0KbyOYpyxMV1uh1JRitnsv",
+          "title": "Burn This Shit Down",
+          "artists": [
+            "Travis Scott"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1rHAF33MozJYHIthGtgjRL",
+          "title": "Put My Head In The Ground",
+          "artists": [
+            "Equal Idiots"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "UpcDowncLeftcRightcAbc Start New Year"
+      ],
+      "request_kind": "search",
+      "replay_query": "UpcDowncLeftcRightcAbc Start New Year",
+      "hints": [],
+      "queries": [
+        "UpcDowncLeftcRightcAbc Start New Year"
+      ],
+      "at": 1796598551,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796602151
   }
 ]
