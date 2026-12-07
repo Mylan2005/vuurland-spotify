@@ -5,6 +5,7 @@ rule must be added explicitly to this registry together with regression tests.
 No network calls, no cache-wide resets, no fabricated source or song.
 """
 import time
+import re
 from v263_matcher_core import retry_relevant
 from v265_credit_search import retry_relevant as v265_retry_relevant
 from v268_matcher_observability import observed_retry_relevant
@@ -60,6 +61,7 @@ MATCHER_RETRY_RULES = (
     "v281_general_metadata_recovery",
     "v283_verified_dec7_metadata",
     "dec7_late_catalog_recovery",
+    "dec7_exact_joint_catalog_retry",
     "v217_report_independent_third_search",
     "v238_general_radio_metadata",
     "v238_spotify_search_spelling",
@@ -89,6 +91,12 @@ def applicable_rules(artist, title):
     if not artist.strip() or not title.strip():
         return ()
     hits = []
+    a, t = artist.strip().casefold(), title.strip().casefold()
+    if ((a, t) in {("oh hiroshima", "holding rivers"),
+                   ("charli xcx", "guess (f billie eilish)"),
+                   ("charli xcx", "guess (feat. billie eilish)")}
+            or re.fullmatch(r".{2,}?\s+x\s+.{2,}?", a)):
+        hits.append("dec7_exact_joint_catalog_retry")
     if artist.strip().casefold() == "steak number eight":
         hits.append("stake_confirmed_artist_rename")
     if dec7_retry_relevant(artist, title):
