@@ -41,6 +41,8 @@ def v278_metadata(artist, title):
 
 # v281: exact, independently identified catalog credits; never a URI bypass.
 _V281_CREDITS = {
+    ("bon iver", "roslyn (with st. vincent)"): ("Bon Iver", "Rosyln (feat. St. Vincent)"),
+    ("the ocean collective", "permian / the great dying"): ("The Ocean", "Permian: The Great Dying"),
     ("the hoops", "gemini"): ("Hoops", "Gemini"),
     ("hvob", "the lack of you (aut)"): ("HVOB", "The Lack Of You"),
     ("roedelius & story", "crisscrossing"): ("Roedelius & Tim Story", "Crisscrossing"),
