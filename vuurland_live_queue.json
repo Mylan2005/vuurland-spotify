@@ -117988,12 +117988,6 @@
     "_v116_fifo_seq": 45545
   },
   {
-    "artist": "The Mercury Program",
-    "title": "Undiscovered Genius of the Mississippi Delta",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 45546
-  },
-  {
     "artist": "Joyer",
     "title": "Silver Moon",
     "source": "dkfm_shoegaze",
@@ -137283,5 +137277,115 @@
     "title": "Come Back Around (feat. Cherry Glazerr)",
     "source": "indie_x_fm",
     "_v116_fifo_seq": 47147
+  },
+  {
+    "artist": "You Me & Us",
+    "title": "Warm & Dry",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 47148
+  },
+  {
+    "artist": "Cavernlight",
+    "title": "Wander, Part II",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 47149
+  },
+  {
+    "artist": "The Mercury Program",
+    "title": "Undiscovered Genius of the Mississippi Delta",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 45546,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0W3LwoVkRZEcyBxzZ2cs90",
+          "title": "April & June",
+          "artists": [
+            "The Sands",
+            "Guy Van Nueten"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4QplKW7UH63I2C8wzpjIsq",
+          "title": "Mercury - Unplugged",
+          "artists": [
+            "SX"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0AaGsjmHTuLFnK4lNyhU2i",
+          "title": "Mississippi",
+          "artists": [
+            "Thomas Frank Hopper"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6BtvyHYabaP6cfzktPaPsz",
+          "title": "Sensational",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0mydUN9EhC55Hek8bqxYWG",
+          "title": "End of the Line",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2nEqkD7AogFzSZOzhnXQrG",
+          "title": "Suspicion - Remastered",
+          "artists": [
+            "TOY"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7t6PiXtldHUyVEguxaDT2y",
+          "title": "Monday Mornings",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Mercury Program Undiscovered Genius of the Mississippi Delta"
+      ],
+      "request_kind": "search",
+      "replay_query": "Mercury Program Undiscovered Genius of the Mississippi Delta",
+      "hints": [],
+      "queries": [
+        "Mercury Program Undiscovered Genius of the Mississippi Delta"
+      ],
+      "at": 1796661692,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796665292
   }
 ]
