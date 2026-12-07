@@ -131268,13 +131268,6 @@
     "_v116_fifo_seq": 46851
   },
   {
-    "artist": "Stimming x Lambert",
-    "title": "Trauerweide",
-    "source": "egofm_chillout",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 46853
-  },
-  {
     "artist": "Kenny Beats",
     "title": "02 Kenny Beats Parenthesis",
     "source": "egofm_chillout",
@@ -138697,5 +138690,154 @@
     "title": "Palaeocene (Instrumental)",
     "source": "caprice_post_metal",
     "_v116_fifo_seq": 47359
+  },
+  {
+    "artist": "Abraham",
+    "title": "Man the Serpent",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 47360
+  },
+  {
+    "artist": "Sour Widows",
+    "title": "Choke Chain",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 47361
+  },
+  {
+    "artist": "Stimming x Lambert",
+    "title": "Trauerweide",
+    "source": "egofm_chillout",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 46853,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "17OHJfDyorFpjHAhEmbccW",
+          "title": "Trauerweide",
+          "artists": [
+            "Stimming x Lambert"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "5cBun5ccL557s9wsB7Eun2",
+          "title": "Trauerweide",
+          "artists": [
+            "Stimming x Lambert"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "5yHRLqV4g3sCaoe2D2qylR",
+          "title": "Trauerweide",
+          "artists": [
+            "Stimming x Lambert"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "0mydUN9EhC55Hek8bqxYWG",
+          "title": "End of the Line",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "0W3LwoVkRZEcyBxzZ2cs90",
+          "title": "April & June",
+          "artists": [
+            "The Sands",
+            "Guy Van Nueten"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "6lQfheUKVshHSXHNk6IHAp",
+          "title": "Dancing After All",
+          "artists": [
+            "Faces on TV"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "1VajE1Bb1LR4khUWRsaYUV",
+          "title": "Simple Pleasures",
+          "artists": [
+            "Warhaus"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "1BHkFpSk7Oc8WoLhg8Cqed",
+          "title": "Fast Enough",
+          "artists": [
+            "Typh Barrow"
+          ],
+          "reason": "explicit_duo_mismatch"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "\"Stimming\" Trauerweide"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"Stimming\" Trauerweide",
+      "hints": [
+        {
+          "title": "Trauerweide",
+          "artists": [
+            "Stimming x Lambert"
+          ],
+          "id": "17OHJfDyorFpjHAhEmbccW",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Trauerweide",
+          "artists": [
+            "Stimming x Lambert"
+          ],
+          "id": "5cBun5ccL557s9wsB7Eun2",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Trauerweide",
+          "artists": [
+            "Stimming x Lambert"
+          ],
+          "id": "5yHRLqV4g3sCaoe2D2qylR",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Stimming\" Trauerweide"
+      ],
+      "at": 1796677323,
+      "reason": "title_found_credit_differs"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796680923
   }
 ]
