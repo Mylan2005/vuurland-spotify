@@ -2487,12 +2487,6 @@
     "_v116_fifo_seq": 16583
   },
   {
-    "artist": "EASY LIFE",
-    "title": "ls6",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 16590
-  },
-  {
     "artist": "Dead Can Dance",
     "title": "Eleusis",
     "source": "big_sonic_heaven",
@@ -134993,5 +134987,49 @@
     "title": "Tired",
     "source": "dark_edge",
     "_v116_fifo_seq": 46921
+  },
+  {
+    "artist": "EASY LIFE",
+    "title": "ls6",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 16590,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6J9k8WYHlVoG1H0VmsR63f",
+          "title": "ls6",
+          "artists": [
+            "hard life"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"EASY LIFE\" track:\"ls6\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"EASY LIFE\" track:\"ls6\"",
+      "hints": [
+        {
+          "title": "ls6",
+          "artists": [
+            "hard life"
+          ],
+          "id": "6J9k8WYHlVoG1H0VmsR63f",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"EASY LIFE\" track:\"ls6\""
+      ],
+      "at": 1796607792,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796611392
   }
 ]
