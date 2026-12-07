@@ -95,3 +95,34 @@ assert final_search_hint("Stimming x Lambert", "Edelweiss", {"v272_queries": ['a
 assert final_search_hint("Other Artist", "Distinctive Candle Grenads", {}, 0) is None
 assert matching.index("_v278_hint = v278_final_search_hint(") < matching.index("v272.remember_query(matcher_state, query)")
 print("Dec 5 bounded final query regressions passed.")
+
+
+# v281: source-independent normalization, bounded search only, and requeue.
+from v255_catalog_rescue import v281_metadata, v281_retry_relevant
+assert metadata("GusGus", "Blue Mug (Demo Version)") == ("GusGus", "Blue Mug (Demo)")
+assert metadata("The Hoops", "Gemini") == ("Hoops", "Gemini")
+assert metadata("HVOB", "The Lack Of You (AUT)") == ("HVOB", "The Lack Of You")
+assert metadata("Roedelius & Story", "Crisscrossing") == ("Roedelius & Tim Story", "Crisscrossing")
+assert metadata("WILLOW", "Meet Me At Our Spot (w/ THE ANXIETY)") == ("THE ANXIETY feat. WILLOW & Tyler Cole", "Meet Me At Our Spot")
+assert metadata("Charli xcx", "Guess (f Billie Eilish)") == ("Charli xcx", "Guess (feat. Billie Eilish)")
+assert metadata("Example", "Another Song [ft. Another Artist]") == ("Example", "Another Song (feat. Another Artist)")
+assert metadata("Example", "Song (w/ Another Artist)") == ("Example", "Song (feat. Another Artist)")
+assert metadata("Sundreamer & edapollo", "Vhs Tapes 1993 - 1996") == ("Sundreamer & edapollo", "Vhs Tapes 1993-1996")
+for a, t in [
+    ("Other Band", "Gemini (Live)"),
+    ("Other Band", "Track (AUT)"),
+    ("Other Band", "Track (F Minor)"),
+    ("Other Band", "Track (f Artist...)"),
+    ("Other Band", "Track (Named Remix)"),
+    ("Other Band", "Track (Instrumental Version)"),
+    ("Other Band", "Track (Demo Version Live)"),
+]:
+    assert v281_metadata(a, t) == (a, t), (a, t)
+assert final_search_hint("Justice", "Flower in a Hurricane (f Tame Impala, SZA, King Gizzard...)", {}, 1) == 'artist:"Justice" track:"Flower in a Hurricane"'
+assert final_search_hint("The Example", "Song", {}, 1) == 'artist:"Example" track:"Song"'
+assert final_search_hint("The Example", "Song (Live)", {}, 1, protected=True) is None
+assert final_search_hint("The Example", "Song", {"queries": ['artist:"Example" track:"Song"']}, 1) is None
+assert v281_retry_relevant("GusGus", "Blue Mug (Demo Version)")
+assert not v281_retry_relevant("Example", "Song (Live)")
+assert '"v281_general_metadata_recovery"' in r
+print("v281 general metadata regression cases passed.")
