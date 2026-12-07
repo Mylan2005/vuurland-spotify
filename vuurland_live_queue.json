@@ -4617,12 +4617,6 @@
     "_v116_fifo_seq": 17449
   },
   {
-    "artist": "School Of Seven Bells",
-    "title": "I Got Knocked Down (But I'll Get Up)",
-    "source": "indie_select",
-    "_v116_fifo_seq": 17451
-  },
-  {
     "artist": "LOMELI",
     "title": "Ego Dream",
     "source": "dark_edge",
@@ -135628,5 +135622,110 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796632281
+  },
+  {
+    "artist": "School Of Seven Bells",
+    "title": "I Got Knocked Down (But I'll Get Up)",
+    "source": "indie_select",
+    "_v116_fifo_seq": 17451,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7HfFTPBN0lxQy69RHFwG8s",
+          "title": "Erica Western Teleport",
+          "artists": [
+            "Emperor X"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "47Cai2b102xzvC7ZbfNBOp",
+          "title": "The World Is Gonna End Tonight",
+          "artists": [
+            "School Is Cool"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6lIyJBregsUuWM4JlShWDa",
+          "title": "Knocking At My Door",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "12ucCd1VANzNJSCMQ5UMvO",
+          "title": "Straight On",
+          "artists": [
+            "Heart"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7sdOnjHtBhnFI5otzMaKWh",
+          "title": "I Shall Be Free No. 10",
+          "artists": [
+            "Bob Dylan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Uj16ZqqfklMFukFi5q2QV",
+          "title": "The Knife",
+          "artists": [
+            "Gracie Abrams"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4o3XtFKe3aSUrSCJyIzPNh",
+          "title": "How Will I Ever Fall In Love Again",
+          "artists": [
+            "Bombargo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2SCRJMA6mNTRZdU2NNkyLB",
+          "title": "ATTACK MODE",
+          "artists": [
+            "Win City"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "I Got Knocked Down School Of"
+      ],
+      "request_kind": "search",
+      "replay_query": "I Got Knocked Down School Of",
+      "hints": [],
+      "queries": [
+        "I Got Knocked Down School Of"
+      ],
+      "at": 1796628988,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796632588
   }
 ]
