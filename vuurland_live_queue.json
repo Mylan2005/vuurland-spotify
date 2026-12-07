@@ -122868,13 +122868,6 @@
     "_v116_fifo_seq": 46044
   },
   {
-    "artist": "The Philip Glass Ensemble & Michael Riesman",
-    "title": "Glassworks Opening",
-    "source": "egofm_chillout",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 46045
-  },
-  {
     "artist": "Hammock",
     "title": "Dissonance",
     "source": "ignoreradio_shoegaze",
@@ -136065,5 +136058,144 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796637043
+  },
+  {
+    "artist": "Postcards",
+    "title": "Dead End",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 47007
+  },
+  {
+    "artist": "The Philip Glass Ensemble & Michael Riesman",
+    "title": "Glassworks Opening",
+    "source": "egofm_chillout",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 46045,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4gdwUYVnVv8u0t6XaYob4v",
+          "title": "Glassworks: I. Opening",
+          "artists": [
+            "Philip Glass",
+            "Philip Glass Ensemble",
+            "Michael Riesman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2IV9knloJKJVW6iai9LNBO",
+          "title": "Glassworks: I. Opening",
+          "artists": [
+            "Philip Glass",
+            "Philip Glass Ensemble",
+            "Michael Riesman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6PdybF1TIUjYmqNh21zsSA",
+          "title": "Glassworks: I. Opening",
+          "artists": [
+            "Philip Glass",
+            "Philip Glass Ensemble",
+            "Michael Riesman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0aDFMm4zWuZyQAfVac3BPo",
+          "title": "Glassworks: I. Opening",
+          "artists": [
+            "Philip Glass",
+            "Lavinia Meijer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "52pKk44rLsqfaYhYdstpR4",
+          "title": "Glassworks: I. Opening",
+          "artists": [
+            "Philip Glass",
+            "Philip Glass Ensemble",
+            "Michael Riesman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3fugMAItxgINsMPZC4OryB",
+          "title": "Opening (Remix) - Specially Mixed for Your Personal Cassette Player",
+          "artists": [
+            "Philip Glass",
+            "Philip Glass Ensemble",
+            "Michael Riesman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2XYEu7Deyz20WeL6Py3XLc",
+          "title": "Glassworks: Opening",
+          "artists": [
+            "Philip Glass",
+            "Víkingur Ólafsson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "555HfevWXA1wFKLNCcCExq",
+          "title": "Glassworks: I. Opening (Arr. for Ensemble by Angèle Dubeau and François Vallières)",
+          "artists": [
+            "Philip Glass",
+            "Angèle Dubeau",
+            "La Pietà"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0s3JkY4SYOD2Ggp5qDj8Nm",
+          "title": "Glassworks: I. Opening (Arr. for Ensemble by Angèle Dubeau and François Vallières)",
+          "artists": [
+            "Philip Glass",
+            "Angèle Dubeau",
+            "La Pietà"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7M72VK0gQwyS39zXYIMHmL",
+          "title": "Tub Shitter / Shrimp Eater / Stall Tipper / 22 Rifles (Anti-War Song)",
+          "artists": [
+            "E8 Profilensemble"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "\"The Philip Glass Ensemble\" Glassworks Opening"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"The Philip Glass Ensemble\" Glassworks Opening",
+      "hints": [
+        {
+          "title": "Glassworks: Opening",
+          "artists": [
+            "Philip Glass",
+            "Víkingur Ólafsson"
+          ],
+          "id": "2XYEu7Deyz20WeL6Py3XLc",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"The Philip Glass Ensemble\" Glassworks Opening"
+      ],
+      "at": 1796633752,
+      "reason": "title_found_credit_differs"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796637352
   }
 ]
