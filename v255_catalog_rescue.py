@@ -99,8 +99,42 @@ def v281_retry_relevant(artist, title):
     a, t = str(artist or "").strip(), str(title or "").strip()
     return v281_metadata(a, t) != (a, t) or bool(v281_search_options(a, t))
 
+# 2026-12-07 late report: complete track-specific credits, independently sourced.
+# https://open.spotify.com/track/2ZXV2PQYA8wqo8Uku9JFkG
+# https://www.beatport.com/track/bad-kingdom/10140567
+# https://upcdownc.bandcamp.com/album/embers
+# https://post-engineering.blogspot.com/2008/10/
+_DEC7_CREDITS = {
+    ("justice vs. simian", "we are your friends"): ("Justice feat. Simian", "We Are Your Friends - Justice Vs Simian"),
+    ("may & robot koch", "bad kingdom"): ("May The Muse feat. Robot Koch", "Bad Kingdom"),
+    ("upcdowncleftcrightcabc + start", "the creeping fear"): ("Upcdownc", "The Creeping Fear"),
+}
+
+# Verified release titles are retrieval hints only, not evidence of availability.
+# Buffalo Rodeo, Avalyn, Upcdownc and MANTIS: artists' Bandcamp releases.
+# Glasvegas: https://open.spotify.com/album/03tIP9Yze8oqIQwfVoiFlg
+# Stars: https://open.spotify.com/track/2WeaLw3AmG7Nih4EYagntB
+# Stimming x Lambert: https://wordandsound.net/release/108048-KRY003-Stimming-x-Lambert--Exodus-Mini-LP180g-+MP3
+_DEC7_ALBUMS = {
+    ("buffalo rodeo", "compass"): "Home Videos",
+    ("avalyn", "when we were nothing"): "When We Were Nothing",
+    ("upcdownc", "the creeping fear"): "Embers",
+    ("glasvegas", "please come back home"): "A Snowflake Fell (And It Felt Like A Kiss)",
+    ("may the muse feat. robot koch", "bad kingdom"): "Gold",
+    ("mantis", "malpurajo"): "Magnolia",
+    ("stars", "from the night"): "No One Is Lost",
+    ("stimming x lambert", "trauerweide"): "Exodus",
+}
+
+def dec7_retry_relevant(artist, title):
+    key = (str(artist or "").strip().casefold(), str(title or "").strip().casefold())
+    return key in _DEC7_CREDITS or key in _DEC7_ALBUMS
+
 def catalog_metadata(artist, title):
     a, t = str(artist or "").strip(), str(title or "").strip()
+    exact = _DEC7_CREDITS.get((a.casefold(), t.casefold()))
+    if exact:
+        return exact
     if (a.casefold(), t.casefold()) == (
         "martin kohlstedt", "ell (christian löffler rework)"
     ):
@@ -134,7 +168,15 @@ def safe_catalog_album_query(artist, title, variant):
         return None
     artist, title = v278_metadata(artist, title)
     key = (artist.casefold(), title.casefold())
-    album = _ALBUMS.get(key)
+    # Resolve exact source credits before using the independently known album.
+    a2, t2 = _DEC7_CREDITS.get(key, (artist, title))
+    album = _ALBUMS.get(key) or _DEC7_ALBUMS.get((a2.casefold(), t2.casefold()))
+    if (a2, t2) != (artist, title):
+        artist, title = a2, t2
+    # Preserve the complete candidate credits in the validator, but use the
+    # primary catalog artist for album retrieval with explicit guest credits.
+    if (artist.casefold(), title.casefold()) in _DEC7_ALBUMS:
+        artist = re.split(r'\s+feat\.\s+', artist, maxsplit=1, flags=re.I)[0]
     if not album:
         return None
     # Artist and song must still pass local full matcher. Single search call.
