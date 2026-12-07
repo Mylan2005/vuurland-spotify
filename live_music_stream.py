@@ -28,6 +28,7 @@ BRONNEN = {
     'indie_x_fm': 'INDIE X FM',
     'post_rock_nation': 'Post-Rock Nation Radio',
     'laut_fm_post_rock': 'laut.fm Post Rock',
+    'caprice_post_metal': 'Radio Caprice - Post Metal',
 }
 SELECTIE = re.compile(r'(?:gezamenlijke FIFO:|bronrotatie:).*?\(bron:\s*([a-z0-9_]+)\)')
 ZOEKBEURT = re.compile(r'v224 Spotify-zoekbeurt:\s*([a-z0-9_]+)')

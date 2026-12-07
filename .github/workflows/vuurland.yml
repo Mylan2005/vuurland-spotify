@@ -76,6 +76,9 @@ jobs:
 
           END_TIME=$((SECONDS + 345 * 60))
           SYNC_EXIT=0
+          export VUURLAND_CAPRICE_SPOOL="$RUNNER_TEMP/caprice_post_metal_${GITHUB_RUN_ID}.jsonl"
+          CAPRICE_PID=""
+          trap 'if [ -n "$CAPRICE_PID" ]; then kill "$CAPRICE_PID" 2>/dev/null || true; fi' EXIT
 
           # Houd een lokale herstelkopie bij als een statuspush botst met
           # wijzigingen op GitHub. Nooit automatisch queue-JSON overschrijven.
@@ -206,6 +209,11 @@ jobs:
             echo "========================================"
 
             set +e
+            # Separate metadata-only recorder, independent of Spotify and git delays.
+            if [ -z "$CAPRICE_PID" ] || ! kill -0 "$CAPRICE_PID" 2>/dev/null; then
+              python3 -u v282_caprice_post_metal.py "$VUURLAND_CAPRICE_SPOOL" > "$RUNNER_TEMP/caprice_capture.log" 2>&1 &
+              CAPRICE_PID=$!
+            fi
             python3 -u vuurland_sync.py 2>&1 | tee -a vuurland_matcher_sync.log | tee vuurland_ronde.log
             SYNC_EXIT=${PIPESTATUS[0]}
             set -e

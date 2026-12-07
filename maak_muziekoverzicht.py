@@ -11,6 +11,7 @@ SOURCE_NAMES = {
     'dkfm_classic': 'DKFM Classic',
     'indie_x_fm': 'INDIE X FM',
     'post_rock_nation': 'Post-Rock Nation Radio',
+    'caprice_post_metal': 'Radio Caprice - Post Metal',
     'vuurland': 'Studio Brussel Vuurland',
     'mellow_mix': 'Radio Paradise Mellow Mix',
     'big_sonic_heaven': 'Big Sonic Heaven Radio',
