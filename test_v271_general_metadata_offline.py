@@ -91,3 +91,16 @@ assert "dec7_exact_joint_catalog_retry" in applicable_rules("Oh Hiroshima", "Hol
 assert "dec7_exact_joint_catalog_retry" in applicable_rules("Charli xcx", "Guess (f Billie Eilish)")
 assert "dec7_exact_joint_catalog_retry" not in applicable_rules("Charli xcx", "Guess")
 print("Dec 7 combined duo, verified locator and scoped retry regression tests")
+
+
+# Exercise verified locators through the actual matcher (GET /tracks, not Search).
+def check_locator(a, t, catalog_id, catalog_title, credits, expected):
+    candidate = row(catalog_title, credits, "9")
+    candidate.update(id=catalog_id, uri="spotify:track:" + catalog_id)
+    with patch.object(sync, "spotify_request", return_value=candidate) as request, patch.object(sync, "load_cache", return_value={}):
+        result = sync.find_spotify_track(a, t)
+        assert result == (candidate["uri"] if expected else None), (a, t, result)
+        request.assert_called_once_with("GET", "/tracks/" + catalog_id, params={"market": "from_token"})
+check_locator("Oh Hiroshima", "Holding Rivers", "2hePbgQ0agdXo3bVw5WI2u", "Holding Rivers", ["Oh Hiroshima"], True)
+check_locator("Charli xcx", "Guess (f Billie Eilish)", "0Do1AZJJ03M0g8MmzUXLYf", "Guess featuring billie eilish", ["Charli xcx", "Billie Eilish"], True)
+check_locator("Charli xcx", "Guess (f Billie Eilish)", "0Do1AZJJ03M0g8MmzUXLYf", "Guess", ["Charli xcx"], False)
