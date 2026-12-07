@@ -58,6 +58,7 @@ MATCHER_RETRY_RULES = (
     "v254_verified_report_metadata",
     "v255_catalog_verified_retry",
     "v281_general_metadata_recovery",
+    "v283_verified_dec7_metadata",
     "v217_report_independent_third_search",
     "v238_general_radio_metadata",
     "v238_spotify_search_spelling",
@@ -86,6 +87,11 @@ def applicable_rules(artist, title):
     if not artist.strip() or not title.strip():
         return ()
     hits = []
+    if (artist.strip().casefold(), title.strip().casefold()) in {
+        ("bon iver", "roslyn (with st. vincent)"),
+        ("the ocean collective", "permian / the great dying"),
+    }:
+        hits.append("v283_verified_dec7_metadata")
     # Exact user-requested source artist recheck; no artist alias or identity bypass.
     if artist.strip().casefold() == "lorelei":
         hits.append("lorelei_user_requested_retry")
@@ -229,7 +235,8 @@ def release_for_matcher_upgrades(
             lorelei_keys.append(candidate_key)
         elif (isinstance(original, dict) and (reported_for_safe_retry(
                 original.get("artist"), original.get("title"))
-                or reported_v242_for_safe_retry(original.get("artist"), original.get("title"), original.get("source")))):
+                or reported_v242_for_safe_retry(original.get("artist"), original.get("title"), original.get("source"))
+                or "v283_verified_dec7_metadata" in applicable_rules(original.get("artist"), original.get("title")))):
             reported_keys.append(candidate_key)
         else:
             other_keys.append(candidate_key)

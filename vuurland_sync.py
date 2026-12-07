@@ -10707,6 +10707,7 @@ if __name__ == "__main__":
             or "Spotify Search HTTP 503: tijdelijke serverfout" in str(error)
             or "Spotify Search HTTP 504: tijdelijke serverfout" in str(error)
             or "Spotify HTTP 403:" in str(error)
+            or str(error).startswith("Spotify HTTP 403 bij ")
             or "Spotify playlist POST HTTP 500:" in str(error)
             or "Spotify playlist POST HTTP 502:" in str(error)
             or "Spotify playlist POST HTTP 503:" in str(error)

@@ -41,6 +41,8 @@ def v278_metadata(artist, title):
 
 # v281: exact, independently identified catalog credits; never a URI bypass.
 _V281_CREDITS = {
+    ("bon iver", "roslyn (with st. vincent)"): ("Bon Iver", "Rosyln (feat. St. Vincent)"),
+    ("the ocean collective", "permian / the great dying"): ("The Ocean", "Permian: The Great Dying"),
     ("the hoops", "gemini"): ("Hoops", "Gemini"),
     ("hvob", "the lack of you (aut)"): ("HVOB", "The Lack Of You"),
     ("roedelius & story", "crisscrossing"): ("Roedelius & Tim Story", "Crisscrossing"),
@@ -166,10 +168,16 @@ def final_search_hint(artist, title, state, attempt, *, protected=False):
         # Search using the primary credit and bare song only where a terminal
         # guest label is explicit. The original guest remains mandatory in
         # the caller's independent candidate validator.
-        guest = re.fullmatch(r"(.+?)\s*\((?:feat\.?|ft\.?|featuring)\s+[^()]+\)", t, re.I)
+        guest = re.fullmatch(r"(.+?)\s*\((?:feat\.?|ft\.?|featuring|with)\s+[^()]+\)", t, re.I)
         if guest and len(re.sub(r"\W", "", guest[1])) >= 5:
             primary = re.split(r"\s*[,;]\s*|\s+(?:feat\.?|ft\.?|featuring|x|×|&)\s+", a, maxsplit=1, flags=re.I)[0]
             options.append(f"artist:{quote(primary)} track:{quote(guest[1])}")
+        # A spaced slash can be a catalog subtitle separator. Search the
+        # complete alternative only; do not strip either half or approve it.
+        if re.fullmatch(r"[^/]+\s+/\s+[^/]+", t) and not re.search(r"\b(?:live|remix|mix|edit|demo|acoustic|version|session|instrumental|feat|featuring|ft|remaster\w*)\b", t, re.I):
+            subtitle = re.sub(r"\s+/\s+", ": ", t)
+            if all(len(re.sub(r"\W", "", p)) >= 3 for p in t.split("/")):
+                options.append(f"artist:{quote(a)} track:{quote(subtitle)}")
         # Final attempt only: use a distinctive prefix to retrieve candidates
         # for minor source typos. Full title/artist/version acceptance is unchanged.
         words = t.split()
