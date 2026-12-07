@@ -1,0 +1,20 @@
+name: Pinguin Indie live metadata smoke
+on:
+  pull_request:
+    paths:
+      - 'v287_pinguin_indie.py'
+      - '.github/workflows/pinguin-indie-smoke.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: python3 -u v287_pinguin_indie.py

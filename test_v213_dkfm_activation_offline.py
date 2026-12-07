@@ -8,9 +8,9 @@ assignment = next(node for node in tree.body if isinstance(node, ast.Assign)
                   and any(isinstance(t, ast.Name) and t.id == "RADIO_SOURCE_ORDER"
                           for t in node.targets))
 sources = ast.literal_eval(assignment.value)
-assert len(sources) == 21
+assert len(sources) == 22
 assert sources[8:10] == ("dkfm_shoegaze", "dkfm_classic")
-assert sources[10:] == ("egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal")
+assert sources[10:] == ("egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie")
 assert "duyster" not in sources
 assert "radio_x_main" not in sources
 
@@ -32,7 +32,7 @@ assert 'FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)' in src
 assert "SPOTIFY_SEARCH_HTTP_LIMIT = 1" in src
 assert "max_additions_per_round = 1" in sync
 assert 'if item.get("source") == "dark_edge" and not dark_edge_track_allowed(artist, title):' in sync
-print("✅ 21 bronnen, DKFM-feeds en egoFM actief; veilige nulmeting, Duyster en Spotify-limieten behouden.")
+print("✅ 22 bronnen, DKFM-feeds en egoFM actief; veilige nulmeting, Duyster en Spotify-limieten behouden.")
 
 # DIIV Radio: official last_songs API, safe parsing and failure isolation.
 import requests
@@ -72,3 +72,50 @@ with patch.object(sync.requests, "get", return_value=response) as get:
 with patch.object(sync.requests, "get", side_effect=requests.Timeout):
     assert sync.get_laut_fm_station_tracks("beach-house-radio", "Beach House") == []
 print("v286: only Post Rock active; historical fetchers remain offline-testable")
+
+# v287: exact Indie mount, DST-safe Friday exclusion, no old metal replay.
+from datetime import datetime
+from zoneinfo import ZoneInfo
+from io import BytesIO
+import v287_pinguin_indie as pinguin
+tz = ZoneInfo("Europe/Brussels")
+def at(month,day,hour,minute=0):
+    return datetime(2026,month,day,hour,minute,tzinfo=tz)
+assert pinguin.blocked_slot(at(12,4,22))
+assert pinguin.blocked_slot(at(12,4,21,55))
+assert not pinguin.blocked_slot(at(12,4,21,54))
+assert pinguin.blocked_slot(at(12,5,0))
+assert pinguin.blocked_slot(at(12,5,2,14))
+assert not pinguin.blocked_slot(at(12,5,2,15))
+assert pinguin.blocked_slot(at(7,3,22))
+assert not pinguin.blocked_slot(at(12,7,22))
+assert pinguin.parse_metadata(b"StreamTitle='Fontaines D.C. - Tongue';") == [("Fontaines D.C.","Tongue")]
+assert pinguin.parse_metadata(b"StreamTitle='PINGUINpromo - Aardschok Kort';") == []
+assert pinguin.parse_metadata(b"StreamTitle='Insomnium - Test';") == []
+assert pinguin.parse_metadata(b"invalid") == []
+current=[("new","The Haunted Youth","Emo Song")]
+stamp=at(12,7,19).timestamp()
+assert pinguin.new_arrivals(current,None,None,stamp)==[]
+assert pinguin.new_arrivals(current,["old"],stamp-60,stamp)==current
+assert pinguin.new_arrivals(current,["new"],stamp-60,stamp)==[]
+assert pinguin.new_arrivals(current,["old"],stamp-3600,stamp)==[]
+assert pinguin.new_arrivals(current,["old"],at(12,4,21,59).timestamp(),at(12,4,22).timestamp())==[]
+with patch.object(pinguin,"blocked_slot",return_value=True), patch.object(pinguin.requests,"get") as get:
+    assert pinguin.fetch_tracks()==[]
+    get.assert_not_called()
+payload=b"StreamTitle='Fontaines D.C. - Tongue';"
+payload=payload.ljust((len(payload)+15)//16*16,b"\x00")
+with patch.object(pinguin,"blocked_slot",return_value=False), patch.object(pinguin.requests,"get") as get:
+    resp=get.return_value.__enter__.return_value
+    resp.status_code=200
+    resp.headers={"icy-metaint":"4"}
+    resp.raw=BytesIO(b"aaaa"+bytes([len(payload)//16])+payload)
+    assert pinguin.fetch_tracks()==[("Fontaines D.C.","Tongue")]
+    assert get.call_args.args[0]=="https://streams.pinguinradio.com/PinguinRadio192.mp3"
+    assert get.call_args.kwargs["allow_redirects"] is False
+    resp.raw=BytesIO(b"aaaa"+bytes([len(payload)//16])+payload)
+    with patch.object(pinguin,"blocked_slot",side_effect=[False,True]):
+        assert pinguin.fetch_tracks()==[]
+assert "pinguin_indie" in sources and "pinguin_radio" not in sources
+assert '"pinguin_indie": ("Pinguin Indie", v287.fetch_tracks,' in sync_body
+print("✅ v287: Pinguin Indie isolated; Friday Aardschok and Saturday buffer blocked; no historical import.")
