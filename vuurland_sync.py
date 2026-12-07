@@ -5233,7 +5233,7 @@ def find_spotify_track(
             if not _v238_joint and (len(required) != 2 or credited != required or len(spotify_artists) != 2):
                 v268.reject(matcher_state, item, "explicit_duo_mismatch")
                 continue
-            _v238_complete_duo = True
+            _v238_complete_duo = _v238_joint
 
         # -------------------------------------------------
         # ID-VEILIGE ARTIEST-ALIAS
@@ -5900,6 +5900,11 @@ def find_spotify_track(
         spotify_version = spotify_candidate_version(item)
         if v277_bonus and spotify_version is None:
             spotify_version = "bonus track"
+        # Newly supported single joint catalog projects must not silently
+        # substitute a live, demo, remix or acoustic take for an ordinary song.
+        if _v238_complete_duo and wanted_version is None and spotify_version not in (None, "remaster"):
+            v268.reject(matcher_state, item, "joint_duo_unrequested_version")
+            continue
         if featured_bare_remix:
             candidate_remix_core = v265.featured_remix_core(item.get("name", ""))
             requested_remix_core = v265.featured_remix_core(title)
