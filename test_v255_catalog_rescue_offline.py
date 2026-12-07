@@ -126,3 +126,14 @@ assert v281_retry_relevant("GusGus", "Blue Mug (Demo Version)")
 assert not v281_retry_relevant("Example", "Song (Live)")
 assert '"v281_general_metadata_recovery"' in r
 print("v281 general metadata regression cases passed.")
+
+# Dec 7: exact verified catalog spelling and aliases, preserve versions and guest.
+assert metadata("Bon Iver", "Roslyn (with St. Vincent)") == ("Bon Iver", "Rosyln (feat. St. Vincent)")
+assert metadata("The Ocean Collective", "Permian / The Great Dying") == ("The Ocean", "Permian: The Great Dying")
+from v203_matcher_upgrade_requeue import applicable_rules
+for a, t in [("Bon Iver", "Roslyn (with St. Vincent)"), ("The Ocean Collective", "Permian / The Great Dying")]:
+    assert retry(a, t)
+    assert "v283_verified_dec7_metadata" in applicable_rules(a, t)
+for a, t in [("Bon Iver", "Roslyn (with Other Artist)"), ("Other Artist", "Roslyn (with St. Vincent)"), ("The Ocean Collective", "Permian / The Great Dying (Live)"), ("Kokomo", "Rund um den Tegernsee")]:
+    assert metadata(a, t) == (a, t)
+    assert "v283_verified_dec7_metadata" not in applicable_rules(a, t)
