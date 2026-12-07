@@ -104,3 +104,9 @@ def check_locator(a, t, catalog_id, catalog_title, credits, expected):
 check_locator("Oh Hiroshima", "Holding Rivers", "2hePbgQ0agdXo3bVw5WI2u", "Holding Rivers", ["Oh Hiroshima"], True)
 check_locator("Charli xcx", "Guess (f Billie Eilish)", "0Do1AZJJ03M0g8MmzUXLYf", "Guess featuring billie eilish", ["Charli xcx", "Billie Eilish"], True)
 check_locator("Charli xcx", "Guess (f Billie Eilish)", "0Do1AZJJ03M0g8MmzUXLYf", "Guess", ["Charli xcx"], False)
+
+# General short-title rescue, not a Charli-specific exception.
+featured = row("Stay featuring Guest Name", ["Example Band", "Guest Name"], "10")
+check("Example Band", "Stay (f Guest Name)", [featured], featured["uri"])
+check("Example Band", "Stay (f Guest Name)", [row("Stay featuring Other Guest", ["Example Band", "Other Guest"], "11")], None)
+check("Example Band", "Stay (f Guest Name)", [row("Away featuring Guest Name", ["Example Band", "Guest Name"], "12")], None)
