@@ -8,9 +8,9 @@ assignment = next(node for node in tree.body if isinstance(node, ast.Assign)
                   and any(isinstance(t, ast.Name) and t.id == "RADIO_SOURCE_ORDER"
                           for t in node.targets))
 sources = ast.literal_eval(assignment.value)
-assert len(sources) == 21
+assert len(sources) == 22
 assert sources[8:10] == ("dkfm_shoegaze", "dkfm_classic")
-assert sources[10:] == ("egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal")
+assert sources[10:] == ("egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "laut_fm_diiv")
 assert "duyster" not in sources
 assert "radio_x_main" not in sources
 
@@ -33,3 +33,21 @@ assert "SPOTIFY_SEARCH_HTTP_LIMIT = 1" in src
 assert "max_additions_per_round = 1" in sync
 assert 'if item.get("source") == "dark_edge" and not dark_edge_track_allowed(artist, title):' in sync
 print("✅ 21 bronnen, DKFM-feeds en egoFM actief; veilige nulmeting, Duyster en Spotify-limieten behouden.")
+
+# DIIV Radio: official last_songs API, safe parsing and failure isolation.
+import requests
+from unittest.mock import Mock, patch
+import vuurland_sync as sync
+response = Mock()
+response.json.return_value = [
+    {"artist": {"name": "DIIV"}, "title": "Doused", "started_at": "2026-12-07T12:24:00Z"},
+    {"artist": {"name": "Wild Nothing"}, "title": "Paradise", "started_at": "2026-12-07T12:20:00Z"},
+    {"artist": None, "title": "Invalid"},
+]
+with patch.object(sync.requests, "get", return_value=response) as get:
+    assert sync.get_laut_fm_diiv_tracks() == [("DIIV", "Doused"), ("Wild Nothing", "Paradise")]
+    assert get.call_args.args[0] == "https://api.laut.fm/station/diiv-radio/last_songs"
+with patch.object(sync.requests, "get", side_effect=requests.Timeout):
+    assert sync.get_laut_fm_diiv_tracks() == []
+assert sync.RADIO_SOURCE_ORDER[-1] == "laut_fm_diiv"
+print("DIIV Radio: official history and safe polling OK")
