@@ -137123,12 +137123,6 @@
     "_v116_fifo_seq": 47105
   },
   {
-    "artist": "The Ocean Collective",
-    "title": "Permian / The Great Dying",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 47106
-  },
-  {
     "artist": "Postvorta",
     "title": "We Are Nothing",
     "source": "caprice_post_metal",
@@ -137399,5 +137393,137 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796658986
+  },
+  {
+    "artist": "Pale Shade",
+    "title": "Speed Trials",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 47115
+  },
+  {
+    "artist": "The Ocean Collective",
+    "title": "Permian / The Great Dying",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 47106,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5cFccazWQdpgSdFDOquzqG",
+          "title": "Permian: The Great Dying",
+          "artists": [
+            "The Ocean"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GDIZO71jiE1FEcHEJh3RH",
+          "title": "The Mariner's Revenge Song",
+          "artists": [
+            "The Decemberists"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1r1bDBlqwIqxE6GeQrQ4H6",
+          "title": "Permian: The Great Dying",
+          "artists": [
+            "The Ocean"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7fBMjalh4bRnOSNH7NOtbs",
+          "title": "Lord Of The Ages - 2012 Remastered",
+          "artists": [
+            "Magna Carta"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4QO542IqYFpwIYD4hjdXwS",
+          "title": "Lord Of The Ages",
+          "artists": [
+            "Magna Carta"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5fvyyqxj94L7DWA51qMqIo",
+          "title": "There Will Come a Time - Bonus Track",
+          "artists": [
+            "Orbital"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1rtDJfjzsAGAPdqe6FH2YW",
+          "title": "The Vast Spoils Of America (From The Badlands Through The Ocean)",
+          "artists": [
+            "Saves The Day"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2byqEocquucwNHWmSkIJtj",
+          "title": "Lights Off",
+          "artists": [
+            "The Four Owls"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2D6yVDaiWBAfV4nuM4bl0l",
+          "title": "Mighty Day (Live)",
+          "artists": [
+            "Bob Gibson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0bQiutcLLWjS2kLadu5uBZ",
+          "title": "Terrestrial Tango",
+          "artists": [
+            "Mihali"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Ocean Collective Permian The Great Dying"
+      ],
+      "request_kind": "search",
+      "replay_query": "Ocean Collective Permian The Great Dying",
+      "hints": [
+        {
+          "title": "Permian: The Great Dying",
+          "artists": [
+            "The Ocean"
+          ],
+          "id": "5cFccazWQdpgSdFDOquzqG",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Permian: The Great Dying",
+          "artists": [
+            "The Ocean"
+          ],
+          "id": "1r1bDBlqwIqxE6GeQrQ4H6",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Ocean Collective Permian The Great Dying"
+      ],
+      "at": 1796655585,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796659185
   }
 ]
