@@ -1,0 +1,20 @@
+name: Laut.fm public source audit
+on:
+  pull_request:
+    paths:
+      - 'v285_lautfm_audit.py'
+      - '.github/workflows/lautfm_audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python3 -u v285_lautfm_audit.py

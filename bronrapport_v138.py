@@ -27,6 +27,55 @@ ACTIVE_SOURCES = {
  'laut_fm_post_rock':'laut.fm Post Rock',
  'caprice_post_metal':'Radio Caprice - Post Metal',
  'laut_fm_diiv':'laut.fm DIIV Radio',
+ 'laut_fm_the_cure_radio':'laut.fm The Cure Radio',
+ 'laut_fm_radiohead_radio':'laut.fm Radiohead Radio',
+ 'laut_fm_my_bloody_valentine_radio':'laut.fm My Bloody Valentine Radio',
+ 'laut_fm_the_smiths_radio':'laut.fm The Smiths Radio',
+ 'laut_fm_death_cab_for_cutie_radio':'laut.fm Death Cab For Cutie Radio',
+ 'laut_fm_tame_impala_radio':'laut.fm Tame Impala Radio',
+ 'laut_fm_indie_experience':'laut.fm Indie Experience',
+ 'laut_fm_beach_house_radio':'laut.fm Beach House Radio',
+ 'laut_fm_slowdive_radio':'laut.fm Slowdive Radio',
+ 'laut_fm_cocteau_twins_radio':'laut.fm Cocteau Twins Radio',
+ 'laut_fm_current_joys_radio':'laut.fm Current Joys Radio',
+ 'laut_fm_mazzy_star_radio':'laut.fm Mazzy Star Radio',
+ 'laut_fm_cigarettes_after_sex_radio':'laut.fm Cigarettes After Sex Radio',
+ 'laut_fm_m83_radio':'laut.fm M83 Radio',
+ 'laut_fm_beabadoobee_radio':'laut.fm Beabadoobee Radio',
+ 'laut_fm_alex_g_radio':'laut.fm Alex G Radio',
+ 'laut_fm_mac_demarco_radio':'laut.fm Mac Demarco Radio',
+ 'laut_fm_editors_radio':'laut.fm Editors Radio',
+ 'laut_fm_interpol_radio':'laut.fm Interpol Radio',
+ 'laut_fm_fontaines_d_c_radio':'laut.fm Fontaines D C Radio',
+ 'laut_fm_placebo_radio':'laut.fm Placebo Radio',
+ 'laut_fm_joy_division_radio':'laut.fm Joy Division Radio',
+ 'laut_fm_new_order_radio':'laut.fm New Order Radio',
+ 'laut_fm_nothing_but_thieves_radio':'laut.fm Nothing But Thieves Radio',
+ 'laut_fm_depeche_mode_radio':'laut.fm Depeche Mode Radio',
+ 'laut_fm_black_country_new_road_radio':'laut.fm Black Country New Road Radio',
+ 'laut_fm_bon_iver_radio':'laut.fm Bon Iver Radio',
+ 'laut_fm_big_thief_radio':'laut.fm Big Thief Radio',
+ 'laut_fm_phoebe_bridgers_radio':'laut.fm Phoebe Bridgers Radio',
+ 'laut_fm_boygenius_radio':'laut.fm Boygenius Radio',
+ 'laut_fm_sufjan_stevens_radio':'laut.fm Sufjan Stevens Radio',
+ 'laut_fm_elliott_smith_radio':'laut.fm Elliott Smith Radio',
+ 'laut_fm_jeff_buckley_radio':'laut.fm Jeff Buckley Radio',
+ 'laut_fm_mitski_radio':'laut.fm Mitski Radio',
+ 'laut_fm_hozier_radio':'laut.fm Hozier Radio',
+ 'laut_fm_michael_kiwanuka_radio':'laut.fm Michael Kiwanuka Radio',
+ 'laut_fm_massive_attack_radio':'laut.fm Massive Attack Radio',
+ 'laut_fm_portishead_radio':'laut.fm Portishead Radio',
+ 'laut_fm_blood_orange_radio':'laut.fm Blood Orange Radio',
+ 'laut_fm_boards_of_canada_radio':'laut.fm Boards Of Canada Radio',
+ 'laut_fm_alt_j_radio':'laut.fm Alt J Radio',
+ 'laut_fm_clairo_radio':'laut.fm Clairo Radio',
+ 'laut_fm_mgmt_radio':'laut.fm Mgmt Radio',
+ 'laut_fm_popklub':'laut.fm Popklub',
+ 'laut_fm_a_passing_feeling':'laut.fm A Passing Feeling',
+ 'laut_fm_indieandmore':'laut.fm Indieandmore',
+ 'laut_fm_schallgrenzen':'laut.fm Schallgrenzen',
+ 'laut_fm_radioaktiv':'laut.fm Radioaktiv',
+ 'laut_fm_herzrasenfm':'laut.fm Herzrasenfm',
 }
 # Duyster is a separate archive workflow, not a live RadioBox feed.
 ARCHIVE_SOURCES = {
@@ -39,9 +88,9 @@ LEGACY_SOURCES = {
  'radio_indie_alternative':'Radio Indie Alternative (historische wachtrij)',
 }
 SOURCES = {**ACTIVE_SOURCES, **ARCHIVE_SOURCES, **LEGACY_SOURCES}
-SELECT=re.compile(r'(?:gezamenlijke FIFO|v221 bronrotatie): (?:FIFO-)?volgnummer\s+\d+\s+geselecteerd\s*\(bron:\s*([a-z_]+)\)')
-SEARCH=re.compile(r'v224 Spotify-zoekbeurt:\s*([a-z_]+)')
-ADD_SOURCE=re.compile(r'v224 Spotify-toevoegbeurt:\s*([a-z_]+)')
+SELECT=re.compile(r'(?:gezamenlijke FIFO|v221 bronrotatie): (?:FIFO-)?volgnummer\s+\d+\s+geselecteerd\s*\(bron:\s*([a-z0-9_]+)\)')
+SEARCH=re.compile(r'v224 Spotify-zoekbeurt:\s*([a-z0-9_]+)')
+ADD_SOURCE=re.compile(r'v224 Spotify-toevoegbeurt:\s*([a-z0-9_]+)')
 NO_MATCH=re.compile(r'Geen betrouwbare Spotify-match gevonden:')
 COUNT=re.compile(r'^(.+?):\s+(\d+) nummers gevonden\.')
 ADD=re.compile(r'^✅ Toegevoegd:')

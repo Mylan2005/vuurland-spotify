@@ -198,7 +198,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "laut_fm_diiv")  # 22 live bronnen; Radio X main blijft uit.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "laut_fm_diiv", "laut_fm_beach_house_radio", "laut_fm_slowdive_radio", "laut_fm_cocteau_twins_radio", "laut_fm_current_joys_radio", "laut_fm_mazzy_star_radio", "laut_fm_cigarettes_after_sex_radio", "laut_fm_m83_radio", "laut_fm_beabadoobee_radio", "laut_fm_alex_g_radio", "laut_fm_mac_demarco_radio", "laut_fm_editors_radio", "laut_fm_interpol_radio", "laut_fm_fontaines_d_c_radio", "laut_fm_placebo_radio", "laut_fm_joy_division_radio", "laut_fm_new_order_radio", "laut_fm_nothing_but_thieves_radio", "laut_fm_depeche_mode_radio", "laut_fm_black_country_new_road_radio", "laut_fm_bon_iver_radio", "laut_fm_big_thief_radio", "laut_fm_phoebe_bridgers_radio", "laut_fm_boygenius_radio", "laut_fm_sufjan_stevens_radio", "laut_fm_elliott_smith_radio", "laut_fm_jeff_buckley_radio", "laut_fm_mitski_radio", "laut_fm_hozier_radio", "laut_fm_michael_kiwanuka_radio", "laut_fm_massive_attack_radio", "laut_fm_portishead_radio", "laut_fm_blood_orange_radio", "laut_fm_boards_of_canada_radio", "laut_fm_alt_j_radio", "laut_fm_clairo_radio", "laut_fm_mgmt_radio", "laut_fm_popklub", "laut_fm_a_passing_feeling", "laut_fm_indieandmore", "laut_fm_schallgrenzen", "laut_fm_radioaktiv", "laut_fm_herzrasenfm", "laut_fm_the_cure_radio", "laut_fm_radiohead_radio", "laut_fm_my_bloody_valentine_radio", "laut_fm_the_smiths_radio", "laut_fm_death_cab_for_cutie_radio", "laut_fm_tame_impala_radio", "laut_fm_indie_experience")  # 71 live bronnen; Radio X main blijft uit.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -1801,6 +1801,36 @@ def get_laut_fm_diiv_tracks():
         return [(artist, title) for _, artist, title in rows]
     except (requests.RequestException, ValueError) as error:
         print(f"⚠️ laut.fm DIIV Radio: API niet beschikbaar ({type(error).__name__}); vorige stand behouden.")
+        return []
+
+def get_laut_fm_station_tracks(slug, name):
+    """Official laut.fm public history; fail safely on network/schema errors."""
+    url = f"https://api.laut.fm/station/{slug}/last_songs"
+    try:
+        response = requests.get(url, timeout=(5, 12), headers={"Accept": "application/json"})
+        response.raise_for_status()
+        payload = response.json()
+        if not isinstance(payload, list):
+            return []
+        rows = []
+        for entry in payload:
+            if not isinstance(entry, dict):
+                continue
+            artist = entry.get("artist")
+            if isinstance(artist, dict):
+                artist = artist.get("name")
+            title = entry.get("title")
+            if not isinstance(artist, str) or not isinstance(title, str):
+                continue
+            artist, title = artist.strip(), title.strip()
+            if not artist or not title or len(artist) > 150 or len(title) > 300:
+                continue
+            rows.append((str(entry.get("started_at") or ""), artist, title))
+        if rows and all(row[0] for row in rows):
+            rows.sort(key=lambda row: row[0], reverse=True)
+        return [(artist, title) for _, artist, title in rows]
+    except (requests.RequestException, ValueError) as error:
+        print(f"⚠️ {name}: API niet beschikbaar ({type(error).__name__}); vorige stand behouden.")
         return []
 
 
@@ -8260,6 +8290,55 @@ def sync():
         "laut_fm_post_rock": ("laut.fm Post Rock", get_laut_fm_post_rock_tracks, "__last_radio_key_laut_fm_post_rock"),
         "caprice_post_metal": ("Radio Caprice - Post Metal", v282.fetch_tracks, "__last_radio_key_caprice_post_metal"),
         "laut_fm_diiv": ("laut.fm DIIV Radio", get_laut_fm_diiv_tracks, "__last_radio_key_laut_fm_diiv"),
+        "laut_fm_beach_house_radio": ("laut.fm Beach House Radio", lambda: get_laut_fm_station_tracks("beach-house-radio", "laut.fm Beach House Radio"), "__last_radio_key_laut_fm_beach_house_radio"),
+        "laut_fm_slowdive_radio": ("laut.fm Slowdive Radio", lambda: get_laut_fm_station_tracks("slowdive-radio", "laut.fm Slowdive Radio"), "__last_radio_key_laut_fm_slowdive_radio"),
+        "laut_fm_cocteau_twins_radio": ("laut.fm Cocteau Twins Radio", lambda: get_laut_fm_station_tracks("cocteau-twins-radio", "laut.fm Cocteau Twins Radio"), "__last_radio_key_laut_fm_cocteau_twins_radio"),
+        "laut_fm_current_joys_radio": ("laut.fm Current Joys Radio", lambda: get_laut_fm_station_tracks("current-joys-radio", "laut.fm Current Joys Radio"), "__last_radio_key_laut_fm_current_joys_radio"),
+        "laut_fm_mazzy_star_radio": ("laut.fm Mazzy Star Radio", lambda: get_laut_fm_station_tracks("mazzy-star-radio", "laut.fm Mazzy Star Radio"), "__last_radio_key_laut_fm_mazzy_star_radio"),
+        "laut_fm_cigarettes_after_sex_radio": ("laut.fm Cigarettes After Sex Radio", lambda: get_laut_fm_station_tracks("cigarettes-after-sex-radio", "laut.fm Cigarettes After Sex Radio"), "__last_radio_key_laut_fm_cigarettes_after_sex_radio"),
+        "laut_fm_m83_radio": ("laut.fm M83 Radio", lambda: get_laut_fm_station_tracks("m83-radio", "laut.fm M83 Radio"), "__last_radio_key_laut_fm_m83_radio"),
+        "laut_fm_beabadoobee_radio": ("laut.fm Beabadoobee Radio", lambda: get_laut_fm_station_tracks("beabadoobee-radio", "laut.fm Beabadoobee Radio"), "__last_radio_key_laut_fm_beabadoobee_radio"),
+        "laut_fm_alex_g_radio": ("laut.fm Alex G Radio", lambda: get_laut_fm_station_tracks("alex-g-radio", "laut.fm Alex G Radio"), "__last_radio_key_laut_fm_alex_g_radio"),
+        "laut_fm_mac_demarco_radio": ("laut.fm Mac Demarco Radio", lambda: get_laut_fm_station_tracks("mac-demarco-radio", "laut.fm Mac Demarco Radio"), "__last_radio_key_laut_fm_mac_demarco_radio"),
+        "laut_fm_editors_radio": ("laut.fm Editors Radio", lambda: get_laut_fm_station_tracks("editors-radio", "laut.fm Editors Radio"), "__last_radio_key_laut_fm_editors_radio"),
+        "laut_fm_interpol_radio": ("laut.fm Interpol Radio", lambda: get_laut_fm_station_tracks("interpol-radio", "laut.fm Interpol Radio"), "__last_radio_key_laut_fm_interpol_radio"),
+        "laut_fm_fontaines_d_c_radio": ("laut.fm Fontaines D C Radio", lambda: get_laut_fm_station_tracks("fontaines-d-c-radio", "laut.fm Fontaines D C Radio"), "__last_radio_key_laut_fm_fontaines_d_c_radio"),
+        "laut_fm_placebo_radio": ("laut.fm Placebo Radio", lambda: get_laut_fm_station_tracks("placebo-radio", "laut.fm Placebo Radio"), "__last_radio_key_laut_fm_placebo_radio"),
+        "laut_fm_joy_division_radio": ("laut.fm Joy Division Radio", lambda: get_laut_fm_station_tracks("joy-division-radio", "laut.fm Joy Division Radio"), "__last_radio_key_laut_fm_joy_division_radio"),
+        "laut_fm_new_order_radio": ("laut.fm New Order Radio", lambda: get_laut_fm_station_tracks("new-order-radio", "laut.fm New Order Radio"), "__last_radio_key_laut_fm_new_order_radio"),
+        "laut_fm_nothing_but_thieves_radio": ("laut.fm Nothing But Thieves Radio", lambda: get_laut_fm_station_tracks("nothing-but-thieves-radio", "laut.fm Nothing But Thieves Radio"), "__last_radio_key_laut_fm_nothing_but_thieves_radio"),
+        "laut_fm_depeche_mode_radio": ("laut.fm Depeche Mode Radio", lambda: get_laut_fm_station_tracks("depeche-mode-radio", "laut.fm Depeche Mode Radio"), "__last_radio_key_laut_fm_depeche_mode_radio"),
+        "laut_fm_black_country_new_road_radio": ("laut.fm Black Country New Road Radio", lambda: get_laut_fm_station_tracks("black-country-new-road-radio", "laut.fm Black Country New Road Radio"), "__last_radio_key_laut_fm_black_country_new_road_radio"),
+        "laut_fm_bon_iver_radio": ("laut.fm Bon Iver Radio", lambda: get_laut_fm_station_tracks("bon-iver-radio", "laut.fm Bon Iver Radio"), "__last_radio_key_laut_fm_bon_iver_radio"),
+        "laut_fm_big_thief_radio": ("laut.fm Big Thief Radio", lambda: get_laut_fm_station_tracks("big-thief-radio", "laut.fm Big Thief Radio"), "__last_radio_key_laut_fm_big_thief_radio"),
+        "laut_fm_phoebe_bridgers_radio": ("laut.fm Phoebe Bridgers Radio", lambda: get_laut_fm_station_tracks("phoebe-bridgers-radio", "laut.fm Phoebe Bridgers Radio"), "__last_radio_key_laut_fm_phoebe_bridgers_radio"),
+        "laut_fm_boygenius_radio": ("laut.fm Boygenius Radio", lambda: get_laut_fm_station_tracks("boygenius-radio", "laut.fm Boygenius Radio"), "__last_radio_key_laut_fm_boygenius_radio"),
+        "laut_fm_sufjan_stevens_radio": ("laut.fm Sufjan Stevens Radio", lambda: get_laut_fm_station_tracks("sufjan-stevens-radio", "laut.fm Sufjan Stevens Radio"), "__last_radio_key_laut_fm_sufjan_stevens_radio"),
+        "laut_fm_elliott_smith_radio": ("laut.fm Elliott Smith Radio", lambda: get_laut_fm_station_tracks("elliott-smith-radio", "laut.fm Elliott Smith Radio"), "__last_radio_key_laut_fm_elliott_smith_radio"),
+        "laut_fm_jeff_buckley_radio": ("laut.fm Jeff Buckley Radio", lambda: get_laut_fm_station_tracks("jeff-buckley-radio", "laut.fm Jeff Buckley Radio"), "__last_radio_key_laut_fm_jeff_buckley_radio"),
+        "laut_fm_mitski_radio": ("laut.fm Mitski Radio", lambda: get_laut_fm_station_tracks("mitski-radio", "laut.fm Mitski Radio"), "__last_radio_key_laut_fm_mitski_radio"),
+        "laut_fm_hozier_radio": ("laut.fm Hozier Radio", lambda: get_laut_fm_station_tracks("hozier-radio", "laut.fm Hozier Radio"), "__last_radio_key_laut_fm_hozier_radio"),
+        "laut_fm_michael_kiwanuka_radio": ("laut.fm Michael Kiwanuka Radio", lambda: get_laut_fm_station_tracks("michael-kiwanuka-radio", "laut.fm Michael Kiwanuka Radio"), "__last_radio_key_laut_fm_michael_kiwanuka_radio"),
+        "laut_fm_massive_attack_radio": ("laut.fm Massive Attack Radio", lambda: get_laut_fm_station_tracks("massive-attack-radio", "laut.fm Massive Attack Radio"), "__last_radio_key_laut_fm_massive_attack_radio"),
+        "laut_fm_portishead_radio": ("laut.fm Portishead Radio", lambda: get_laut_fm_station_tracks("portishead-radio", "laut.fm Portishead Radio"), "__last_radio_key_laut_fm_portishead_radio"),
+        "laut_fm_blood_orange_radio": ("laut.fm Blood Orange Radio", lambda: get_laut_fm_station_tracks("blood-orange-radio", "laut.fm Blood Orange Radio"), "__last_radio_key_laut_fm_blood_orange_radio"),
+        "laut_fm_boards_of_canada_radio": ("laut.fm Boards Of Canada Radio", lambda: get_laut_fm_station_tracks("boards-of-canada-radio", "laut.fm Boards Of Canada Radio"), "__last_radio_key_laut_fm_boards_of_canada_radio"),
+        "laut_fm_alt_j_radio": ("laut.fm Alt J Radio", lambda: get_laut_fm_station_tracks("alt-j-radio", "laut.fm Alt J Radio"), "__last_radio_key_laut_fm_alt_j_radio"),
+        "laut_fm_clairo_radio": ("laut.fm Clairo Radio", lambda: get_laut_fm_station_tracks("clairo-radio", "laut.fm Clairo Radio"), "__last_radio_key_laut_fm_clairo_radio"),
+        "laut_fm_mgmt_radio": ("laut.fm Mgmt Radio", lambda: get_laut_fm_station_tracks("mgmt-radio", "laut.fm Mgmt Radio"), "__last_radio_key_laut_fm_mgmt_radio"),
+        "laut_fm_popklub": ("laut.fm Popklub", lambda: get_laut_fm_station_tracks("popklub", "laut.fm Popklub"), "__last_radio_key_laut_fm_popklub"),
+        "laut_fm_a_passing_feeling": ("laut.fm A Passing Feeling", lambda: get_laut_fm_station_tracks("a_passing_feeling", "laut.fm A Passing Feeling"), "__last_radio_key_laut_fm_a_passing_feeling"),
+        "laut_fm_indieandmore": ("laut.fm Indieandmore", lambda: get_laut_fm_station_tracks("indieandmore", "laut.fm Indieandmore"), "__last_radio_key_laut_fm_indieandmore"),
+        "laut_fm_schallgrenzen": ("laut.fm Schallgrenzen", lambda: get_laut_fm_station_tracks("schallgrenzen", "laut.fm Schallgrenzen"), "__last_radio_key_laut_fm_schallgrenzen"),
+        "laut_fm_radioaktiv": ("laut.fm Radioaktiv", lambda: get_laut_fm_station_tracks("radioaktiv", "laut.fm Radioaktiv"), "__last_radio_key_laut_fm_radioaktiv"),
+        "laut_fm_herzrasenfm": ("laut.fm Herzrasenfm", lambda: get_laut_fm_station_tracks("herzrasenfm", "laut.fm Herzrasenfm"), "__last_radio_key_laut_fm_herzrasenfm"),
+        "laut_fm_the_cure_radio": ("laut.fm The Cure Radio", lambda: get_laut_fm_station_tracks("the-cure-radio", "laut.fm The Cure Radio"), "__last_radio_key_laut_fm_the_cure_radio"),
+        "laut_fm_radiohead_radio": ("laut.fm Radiohead Radio", lambda: get_laut_fm_station_tracks("radiohead-radio", "laut.fm Radiohead Radio"), "__last_radio_key_laut_fm_radiohead_radio"),
+        "laut_fm_my_bloody_valentine_radio": ("laut.fm My Bloody Valentine Radio", lambda: get_laut_fm_station_tracks("my-bloody-valentine-radio", "laut.fm My Bloody Valentine Radio"), "__last_radio_key_laut_fm_my_bloody_valentine_radio"),
+        "laut_fm_the_smiths_radio": ("laut.fm The Smiths Radio", lambda: get_laut_fm_station_tracks("the-smiths-radio", "laut.fm The Smiths Radio"), "__last_radio_key_laut_fm_the_smiths_radio"),
+        "laut_fm_death_cab_for_cutie_radio": ("laut.fm Death Cab For Cutie Radio", lambda: get_laut_fm_station_tracks("death-cab-for-cutie-radio", "laut.fm Death Cab For Cutie Radio"), "__last_radio_key_laut_fm_death_cab_for_cutie_radio"),
+        "laut_fm_tame_impala_radio": ("laut.fm Tame Impala Radio", lambda: get_laut_fm_station_tracks("tame-impala-radio", "laut.fm Tame Impala Radio"), "__last_radio_key_laut_fm_tame_impala_radio"),
+        "laut_fm_indie_experience": ("laut.fm Indie Experience", lambda: get_laut_fm_station_tracks("indie_experience", "laut.fm Indie Experience"), "__last_radio_key_laut_fm_indie_experience"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
     radio_sources = v277_fetch_sources(source_catalog, RADIO_SOURCE_ORDER)
