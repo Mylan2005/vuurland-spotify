@@ -21458,12 +21458,6 @@
     "_v116_fifo_seq": 25941
   },
   {
-    "artist": "Moderat",
-    "title": "Sick With It (feat. Dellé)",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 25945
-  },
-  {
     "artist": "Zwan",
     "title": "Desire",
     "source": "ignoreradio_shoegaze",
@@ -135901,5 +135895,142 @@
     },
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796635203
+  },
+  {
+    "artist": "Lana Del Rey",
+    "title": "Lies (with Zach Bryan)",
+    "source": "wbru",
+    "_v116_fifo_seq": 47002
+  },
+  {
+    "artist": "Moderat",
+    "title": "Sick With It (feat. Dellé)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 25945,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4ZqqG38pOwUTqxqqhVgUXR",
+          "title": "Sick with It",
+          "artists": [
+            "Moderat",
+            "Dellé aka Eased from Seeed"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "1fmoCZ6mtMiqA5GHWPcZz9",
+          "title": "A New Error",
+          "artists": [
+            "Moderat"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "6nVrrwgkV6aHeGaxQKte5U",
+          "title": "Feel My Pulse",
+          "artists": [
+            "Electrafixion"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0kb5bl6f1go5nPUrg0Ha6Y",
+          "title": "Sick With It",
+          "artists": [
+            "My Ruin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "40YcuQysJ0KlGQTeGUosTC",
+          "title": "Me, Myself & I",
+          "artists": [
+            "G-Eazy",
+            "Bebe Rexha"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "592nTDJAy8AucV4KKIDCmA",
+          "title": "Generator",
+          "artists": [
+            "Foo Fighters"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "38o4QGAJgtqmhQw3SE0gZR",
+          "title": "Dog Song 2",
+          "artists": [
+            "feeble little horse"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0eobwteHBNR9pwg0LpJ5KR",
+          "title": "Feel My Pulse - Live",
+          "artists": [
+            "Electrafixion"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "15NQ3x1f2GUhqs8oBXhTqp",
+          "title": "Scottie Beam",
+          "artists": [
+            "Freddie Gibbs",
+            "The Alchemist",
+            "Rick Ross"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Sick With It Moderat"
+      ],
+      "request_kind": "search",
+      "replay_query": "Sick With It Moderat",
+      "hints": [
+        {
+          "title": "Sick with It",
+          "artists": [
+            "Moderat",
+            "Dellé aka Eased from Seeed"
+          ],
+          "id": "4ZqqG38pOwUTqxqqhVgUXR",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "A New Error",
+          "artists": [
+            "Moderat"
+          ],
+          "id": "1fmoCZ6mtMiqA5GHWPcZz9",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Sick With It Moderat"
+      ],
+      "at": 1796631757,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796635357
   }
 ]
