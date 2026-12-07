@@ -6280,6 +6280,21 @@ def find_spotify_track(
             )
         )
 
+        # Explicit source and catalog feature suffixes are equivalent only
+        # when both name the identical complete guest credit and Spotify
+        # independently credits that guest. This also handles one-word songs.
+        if (title_feature_artist and primary_artist_exact and not missing_feature_count
+                and not guest_only_catalog_match and not solo_collab_fallback
+                and wanted_version == spotify_version):
+            catalog_core, catalog_guest = split_title_feature(item.get("name", ""))
+            if (catalog_guest
+                    and v263.identity(catalog_guest) == v263.identity(title_feature_artist)
+                    and complete_guest_credit(catalog_guest, [
+                        a.get("name", "") for a in spotify_artist_objects[1:]])
+                    and v263.identity(catalog_core)
+                    and v263.identity(catalog_core) == v263.identity(wanted_title_for_match)):
+                structural_title_match = True
+
         spotify_extension_compacts = {
             title_compact(base)
             for base in title_extension_bases(item.get("name", ""))
