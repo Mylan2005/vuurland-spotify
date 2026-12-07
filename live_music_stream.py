@@ -30,6 +30,8 @@ BRONNEN = {
     'laut_fm_post_rock': 'laut.fm Post Rock',
     'caprice_post_metal': 'Radio Caprice - Post Metal',
     'pinguin_indie': 'Pinguin Indie',
+    'radio_phenix': 'Radio Phenix',
+    'flux_lounge': 'FluxLounge',
 }
 SELECTIE = re.compile(r'(?:gezamenlijke FIFO:|bronrotatie:).*?\(bron:\s*([a-z0-9_]+)\)')
 ZOEKBEURT = re.compile(r'v224 Spotify-zoekbeurt:\s*([a-z0-9_]+)')

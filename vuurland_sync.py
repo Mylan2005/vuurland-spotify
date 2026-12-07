@@ -199,7 +199,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie")  # 22 live bronnen; alleen laut.fm Post Rock blijft actief.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge")  # 24 live bronnen; geen artiestenradio of jazz-only bronnen.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -1590,6 +1590,20 @@ def get_mellow_mix_tracks():
         MELLOW_MIX_SOURCE_URL,
         "Radio Paradise Mellow Mix",
     )
+
+
+def get_radio_phenix_tracks():
+    """Live RadioBox history; first observation is a baseline, not backfill."""
+    return [(a, t) for a, t in get_radiobox_tracks(
+        "https://onlineradiobox.com/fr/phenix927/playlist/?lang=en", "Radio Phenix"
+    ) if not v276_non_music("radio_phenix", a, t)]
+
+
+def get_flux_lounge_tracks():
+    """Live RadioBox history; first observation is a baseline, not backfill."""
+    return [(a, t) for a, t in get_radiobox_tracks(
+        "https://onlineradiobox.com/de/fluxlounge/playlist/?lang=en", "FluxLounge"
+    ) if not v276_non_music("flux_lounge", a, t)]
 
 
 def get_egofm_rnb_tracks():
@@ -8293,6 +8307,8 @@ def sync():
         "laut_fm_post_rock": ("laut.fm Post Rock", get_laut_fm_post_rock_tracks, "__last_radio_key_laut_fm_post_rock"),
         "caprice_post_metal": ("Radio Caprice - Post Metal", v282.fetch_tracks, "__last_radio_key_caprice_post_metal"),
         "pinguin_indie": ("Pinguin Indie", v287.fetch_tracks, "__last_radio_key_pinguin_indie"),
+        "radio_phenix": ("Radio Phenix", get_radio_phenix_tracks, "__last_radio_key_radio_phenix"),
+        "flux_lounge": ("FluxLounge", get_flux_lounge_tracks, "__last_radio_key_flux_lounge"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
     radio_sources = v277_fetch_sources(source_catalog, RADIO_SOURCE_ORDER)
