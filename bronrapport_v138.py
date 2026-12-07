@@ -27,6 +27,11 @@ ACTIVE_SOURCES = {
  'laut_fm_post_rock':'laut.fm Post Rock',
  'caprice_post_metal':'Radio Caprice - Post Metal',
  'pinguin_indie': 'Pinguin Indie',
+ 'radio_phenix': 'Radio Phenix',
+ 'flux_lounge': 'FluxLounge',
+ 'signl': 'SIGNL',
+ 'nicecream_red': 'Nicecream.fm RED',
+ 'flux_alternative': 'Flux Radio Alternative',
 }
 # Duyster is a separate archive workflow, not a live RadioBox feed.
 ARCHIVE_SOURCES = {

@@ -78,3 +78,37 @@ assert 'if v276_non_music(sid, artist, title):' in s
 assert s.count('if v276_clean_radio_queue(live_queue):') >= 2
 assert 'if v276_non_music(item.get("source"), artist, title):' in s
 print("v276: globale jinglefilter en FIFO-opruiming gecontroleerd.")
+
+
+# New independent alternative stations: source-specific jingles and safe live collection.
+from v256_station_hygiene import non_music_fragment
+from unittest.mock import patch
+import os
+os.environ.setdefault("SPOTIFY_CLIENT_ID", "offline-test-no-spotify")
+import vuurland_sync as live_sync
+from bronrapport_v138 import ACTIVE_SOURCES
+from live_music_stream import BRONNEN
+new_stations = [["radio_phenix","Radio Phenix","https://onlineradiobox.com/fr/phenix927/playlist/?lang=en"],["flux_lounge","FluxLounge","https://onlineradiobox.com/de/fluxlounge/playlist/?lang=en"],["signl","SIGNL","https://onlineradiobox.com/us/signl/playlist/?lang=en"],["nicecream_red","Nicecream.fm RED","https://onlineradiobox.com/uk/nicecreamred/playlist/?lang=en"],["flux_alternative","Flux Radio Alternative","https://onlineradiobox.com/de/fluxalternative/playlist/?lang=en"]]
+for sid, name, url in new_stations:
+    assert sid in live_sync.RADIO_SOURCE_ORDER
+    assert ACTIVE_SOURCES[sid] == BRONNEN[sid] == name
+    fetch = getattr(live_sync, "get_" + sid + "_tracks")
+    with patch.object(live_sync, "get_radiobox_tracks", return_value=[
+        ("FKA twigs", "Two Weeks"), ("Loyle Carner", "Ottolenghi"),
+        ("Station ID", "Jingle 2")]) as mocked:
+        assert fetch() == [("FKA twigs", "Two Weeks"), ("Loyle Carner", "Ottolenghi")]
+        mocked.assert_called_once_with(url, name)
+    with patch.object(live_sync, "get_radiobox_tracks", return_value=[]):
+        assert fetch() == []
+for sid, a, t in [
+    ("radio_phenix", "Phénix", "Vivons La Musique Autrement"),
+    ("flux_lounge", "FluxFM", "FluxLounge"),
+    ("flux_alternative", "FluxFM", "Flux Radio Alternative"),
+    ("signl", "SIGNL", "Station ID"),
+    ("nicecream_red", "Nicecream.fm", "RED"),
+]:
+    assert non_music_fragment(sid, a, t)
+    assert not non_music_fragment(sid, "Radiohead", "Jigsaw Falling Into Place")
+    assert not non_music_fragment(sid, "Dave", "Radio")
+assert not non_music_fragment("indie_select", "FluxFM", "FluxLounge")
+print("Five additional live sources: station hygiene, reporting, safe fetch and existing filters.")

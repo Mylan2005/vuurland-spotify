@@ -21,6 +21,28 @@ def non_music_fragment(source, artist, title):
         return True
     if re.fullmatch(station_labels, a) and re.fullmatch(r"(?:station[ -]*)?(?:jingles?|idents?|ids?|promos?|sweepers?)[ _-]*\d*[ _-]*", t):
         return True
+    # Exact station credits and identifiers observed in the new RadioBox feeds.
+    # Restrict to source-specific identities; never blacklist music containing
+    # ordinary words such as radio, signal, lounge or alternative.
+    new_station_labels = {
+        "radio_phenix": {"phénix", "phenix", "radio phénix", "radio phenix"},
+        "flux_lounge": {"fluxfm", "flux fm", "fluxlounge", "flux lounge"},
+        "flux_alternative": {"fluxfm", "flux fm", "flux radio alternative", "flux alternative"},
+        "signl": {"signl", "signl radio"},
+        "nicecream_red": {"nicecream.fm", "nicecream.fm red", "nicecream red", "nicecream"},
+    }
+    labels = new_station_labels.get(source, set())
+    if a in labels:
+        # These are broadcasting pseudo-artist credits, not artist-name
+        # substring matches. Restrict additional blocking to station metadata.
+        if (t in labels or t in {"vivons la musique autrement", "fluxlounge", "flux lounge",
+                                 "flux radio alternative", "flux alternative", "red"}
+                or re.fullmatch(r"(?:station[ -]*)?(?:jingles?|idents?|ids?|promos?|sweepers?|liners?)[ _-]*\d*[ _-]*", t)
+                or re.search(r"\b(?:jingle|ident|station id|sweeper|you.re listening to)\b", t)):
+            return True
+    if labels and (a in {"live365 ad break", "advertising", "advertisement", "commercial break", "station id"}
+                   or t in {"live365 ad break", "silent beep 1500ms", "commercial break", "advertisement"}):
+        return True
     if source == "radio_britannia":
         return a in {"daniel roggiano", "radio britannia"} and bool(re.search(
             r"\b(?:britannia|separador|apertura|estas escuchando|estás escuchando)\b", t
