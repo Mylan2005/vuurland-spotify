@@ -136754,12 +136754,6 @@
     "_v116_fifo_seq": 47109
   },
   {
-    "artist": "Blindead",
-    "title": "Phaze III: A Nice Night For A Walk",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 47110
-  },
-  {
     "artist": "The Kestrels",
     "title": "Suspect",
     "source": "dkfm_shoegaze",
@@ -137548,5 +137542,122 @@
     "title": "Riga",
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 47245
+  },
+  {
+    "artist": "Bush",
+    "title": "Machinehead",
+    "source": "wbru",
+    "_v116_fifo_seq": 47246
+  },
+  {
+    "artist": "The Ever Living",
+    "title": "Foreboding Epiphany",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 47247
+  },
+  {
+    "artist": "Blindead",
+    "title": "Phaze III: A Nice Night For A Walk",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 47110,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2GlV9w8oHSQdiPPk9lxqlp",
+          "title": "Fine",
+          "artists": [
+            "Lemon Demon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6lQfheUKVshHSXHNk6IHAp",
+          "title": "Dancing After All",
+          "artists": [
+            "Faces on TV"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6PcJHazACw6OfR4odQx2mn",
+          "title": "Bed & Breakfast",
+          "artists": [
+            "Isolde Lasoen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ZDp5aQRztj6kfauNSocva",
+          "title": "Summer Breeze",
+          "artists": [
+            "Seals and Crofts"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0oerlffJSzhRVvtDfLcp3N",
+          "title": "Wanted Dead Or Alive",
+          "artists": [
+            "Bon Jovi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4AItZ329ewZOhqmxrSPzDd",
+          "title": "I Walk the Line (2017 Remaster)",
+          "artists": [
+            "Johnny Cash"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5xBt2NjDbjQvS6jLeMoqwp",
+          "title": "Summer Breeze",
+          "artists": [
+            "Seals and Crofts"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "70mYdNGRrS9o7araSWOP6k",
+          "title": "Summer Breeze",
+          "artists": [
+            "Seals and Crofts"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Phaze III: A Nice Night For A Walk Blindead"
+      ],
+      "request_kind": "search",
+      "replay_query": "Phaze III: A Nice Night For A Walk Blindead",
+      "hints": [],
+      "queries": [
+        "Phaze III: A Nice Night For A Walk Blindead"
+      ],
+      "at": 1796664989,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796668589
   }
 ]
