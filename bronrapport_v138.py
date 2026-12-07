@@ -25,6 +25,7 @@ ACTIVE_SOURCES = {
  'indie_x_fm':'INDIE X FM',
  'post_rock_nation':'Post-Rock Nation Radio',
  'laut_fm_post_rock':'laut.fm Post Rock',
+ 'caprice_post_metal':'Radio Caprice - Post Metal',
 }
 # Duyster is a separate archive workflow, not a live RadioBox feed.
 ARCHIVE_SOURCES = {
