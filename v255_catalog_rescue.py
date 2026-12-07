@@ -39,6 +39,64 @@ def v278_metadata(artist, title):
     return _V278_CORRECTIONS.get((a.casefold(), t.casefold()), (a, repeated_track_index(a, t) or t))
 
 
+# v281: exact, independently identified catalog credits; never a URI bypass.
+_V281_CREDITS = {
+    ("the hoops", "gemini"): ("Hoops", "Gemini"),
+    ("hvob", "the lack of you (aut)"): ("HVOB", "The Lack Of You"),
+    ("roedelius & story", "crisscrossing"): ("Roedelius & Tim Story", "Crisscrossing"),
+    ("willow", "meet me at our spot (w/ the anxiety)"): ("THE ANXIETY feat. WILLOW & Tyler Cole", "Meet Me At Our Spot"),
+    ("gorillaz", "orange county (feat. tony allen, bizarrap, kara jackson, anoushka shankar)"): ("Gorillaz", "Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar)"),
+}
+
+def v281_metadata(artist, title):
+    a, t = str(artist or "").strip(), str(title or "").strip()
+    exact = _V281_CREDITS.get((a.casefold(), t.casefold()))
+    if exact:
+        return exact
+    # Short complete feature labels in either bracket style; preserve guests.
+    # An ellipsis is not evidence that a guest credit is complete.
+    def feature(m):
+        guest = m[2].strip()
+        if (not guest or re.search(r"\.{3}|…|\b(?:live|remix|mix|demo|acoustic|version|instrumental|edit|session)\b", guest, re.I)
+                or re.fullmatch(r"(?:major|minor|sharp|flat)(?:\s+.*)?", guest, re.I)):
+            return m[0]
+        return " (feat. " + guest + ")"
+    # Separate patterns ensure closing brackets agree.
+    for opener, closer in ((r"\(", r"\)"), (r"\[", r"\]")):
+        p = r"\s*(" + opener + r")\s*(?:f\.?|ft\.?|w/)\s+([^\[\]()]+?)\s*" + closer + r"$"
+        a, t = re.sub(p, feature, a, flags=re.I), re.sub(p, feature, t, flags=re.I)
+    # Exact recording label equivalence: never turn a demo into studio.
+    t = re.sub(r"\s*\(\s*demo\s+version\s*\)$", " (Demo)", t, flags=re.I)
+    t = re.sub(r"\s+[-–—]\s+demo\s+version$", " - Demo", t, flags=re.I)
+    # Formatting only, preserve both endpoints and the intervening range.
+    t = re.sub(r"\b((?:19|20)\d{2})\s+[-–—]\s+((?:19|20)\d{2})\b", r"\1-\2", t)
+    return a, t
+
+
+def v281_search_options(artist, title):
+    """Search hints only. Never remove constraints from candidate validation."""
+    a, t = str(artist).strip(), str(title).strip()
+    def q(v):
+        return '"' + v.replace('"', ' ').strip() + '"'
+    options = []
+    # Truncated explicit guests can hurt retrieval; the source remains intact.
+    m = re.fullmatch(r"(.+?)\s*[\(\[]\s*(?:f\.?|feat\.?|ft\.?|featuring|w/)\s+([^\[\]()]+(?:\.\.\.|…))\s*[\)\]]", t, re.I)
+    if m and len(re.sub(r"\W", "", m[1])) >= 5:
+        options.append(f"artist:{q(a)} track:{q(m[1])}")
+    # Article changes are search-only, never an artist identity equivalence.
+    if a.casefold().startswith("the ") and len(a[4:].strip()) >= 4:
+        options.append(f"artist:{q(a[4:])} track:{q(t)}")
+    # Country tag may be a genuine title; search without it but do not
+    # approve the result unless the independent matcher confirms identity.
+    m = re.fullmatch(r"(.+?)\s+\((?:AUT|BEL|GBR|USA|CAN|AUS|NZL|NLD|DEU|FRA)\)", t)
+    if m and len(re.sub(r"\W", "", m[1])) >= 5:
+        options.append(f"artist:{q(a)} track:{q(m[1])}")
+    return options
+
+def v281_retry_relevant(artist, title):
+    a, t = str(artist or "").strip(), str(title or "").strip()
+    return v281_metadata(a, t) != (a, t) or bool(v281_search_options(a, t))
+
 def catalog_metadata(artist, title):
     a, t = str(artist or "").strip(), str(title or "").strip()
     if (a.casefold(), t.casefold()) == (
@@ -54,7 +112,7 @@ def catalog_metadata(artist, title):
         "chicane vs. natasha bedingfield", "bruised water (michael woods edit)"
     ):
         return "Chicane feat. Natasha Bedingfield", "Bruised Water - Michael Woods Edit"
-    return v278_metadata(a, t)
+    return v281_metadata(*v278_metadata(a, t))
 
 
 # Spotify's album pages confirm these exact studio recordings.
@@ -100,6 +158,7 @@ def final_search_hint(artist, title, state, attempt, *, protected=False):
     if album:
         options.append(album)
     if not protected:
+        options.extend(v281_search_options(a, t))
         # Explicit cross credits are sometimes a single catalog artist name.
         # Search the full literal artist before trying its individual parts.
         if re.search(r"\s+(?:x|×)\s+", a, re.I):
