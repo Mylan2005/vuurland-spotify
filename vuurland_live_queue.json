@@ -951,15 +951,6 @@
     "_v116_fifo_seq": 15638
   },
   {
-    "artist": "Red House Painters",
-    "title": "Priest Alley Song",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 7288,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794574055,
-    "_v270_retry": true
-  },
-  {
     "artist": "The Killers",
     "title": "When You Where Young",
     "source": "indie_select",
@@ -135070,5 +135061,118 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796624131
+  },
+  {
+    "artist": "Red House Painters",
+    "title": "Priest Alley Song",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 7288,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796642284,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5jxRDkTqc8jFudkWV3yq7m",
+          "title": "Sarah Lawrence College Song",
+          "artists": [
+            "Sun Kil Moon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "65l0YWsaEUPevBulg6lUMC",
+          "title": "Red House",
+          "artists": [
+            "Preston Forrest"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2k9sa2enNhVE6lU7yDpkWx",
+          "title": "Intro - Acoustic",
+          "artists": [
+            "Tyla J. Pallas",
+            "Spike"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3QKXo5IoMxnVwNm2bMRiVc",
+          "title": "Animals (Pt. I) [with Eminem]",
+          "artists": [
+            "JID",
+            "Eminem"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1gcyDDBPLndlG1uzWmbEpu",
+          "title": "Animals (Pt. I) [with Eminem]",
+          "artists": [
+            "JID",
+            "Eminem"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PzF7y3VuhP0tfovZTJltl",
+          "title": "Animals (Pt. 1) [with Eminem] - Pt. I",
+          "artists": [
+            "JID",
+            "Eminem"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1T7F8t0OlK92g05JIPX3jj",
+          "title": "ink",
+          "artists": [
+            "ih8vonnie"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0gp5Bx5sDdxon4eKi5rApG",
+          "title": "Geedorah",
+          "artists": [
+            "The Neverending Mixtape",
+            "YGKTK",
+            "¡kylkenny!",
+            "Stakes",
+            "Brasco"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Xijkj8VOnJ9AndLqNyUNP",
+          "title": "Psalm 4x4",
+          "artists": [
+            "K.T. Reed"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1mZcU3gnfx2JKvS2kvF71t",
+          "title": "They Banned The Bard (But not the Chorus)",
+          "artists": [
+            "kailope"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Red House Painters Priest Alley Song"
+      ],
+      "request_kind": "search",
+      "replay_query": "Red House Painters Priest Alley Song",
+      "hints": [],
+      "queries": [
+        "Red House Painters Priest Alley Song"
+      ],
+      "at": 1796620684,
+      "reason": "neither_identity_found"
+    }
   }
 ]
