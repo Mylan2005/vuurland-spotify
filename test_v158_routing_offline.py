@@ -29,7 +29,7 @@ assert '"big_sonic_heaven": ("Big Sonic Heaven Radio", get_big_sonic_heaven_trac
 assert '"radio_britannia": ("Radio Britannia", get_radio_britannia_tracks,' in body
 assert '"duyster": ("Duyster archief", lambda: [],' in body
 assert "duyster_archive.run(cache, live_queue, duyster_known, _v47_key)" not in body
-assert 'RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock")' in source
+assert 'RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal")' in source
 assert '"dreampop_radio": ("Dreampop Radio", get_dreampop_radio_tracks,' in body
 assert '"indie_select": ("Indie Select", get_indie_select_tracks,' in body
 assert 'if item.get("source") == "indie_select" and indie_select_blocks_german(artist, title):' in body
