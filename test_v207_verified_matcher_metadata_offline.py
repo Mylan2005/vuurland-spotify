@@ -65,3 +65,17 @@ assert not any(x.startswith("v207_") for x in applicable_rules("BALTHAZAR", "On 
 assert not any(x.startswith("v207_") for x in applicable_rules("The Giraffe Told Me in My Dream", "After"))
 
 print("✅ v207: proven artist identity, exact catalog track, Sand Castle Tapes version and all safety gates.")
+
+
+# User-confirmed and publicly documented rename of the same Belgian band.
+assert search("Steak Number Eight", "On The Other Side") == "STAKE"
+assert search("STEAK NUMBER EIGHT", "Another Song") == "STAKE"
+assert identity("Steak Number Eight", "STAKE", "On The Other Side", "On The Other Side")
+assert identity("Steak Number Eight", "STAKE", "Another Song", "Another Song")
+assert not identity("Steak Number Eight", "STAKE", "On The Other Side", "On The Other Side (Live)")
+assert not identity("Steak Number Eight", "STAKE", "On The Other Side", "Another Song")
+assert not identity("Steak Number Eight", "STAKE Tribute", "On The Other Side", "On The Other Side")
+assert search("Steak Number Eight Tribute", "On The Other Side") == "Steak Number Eight Tribute"
+assert "stake_confirmed_artist_rename" in applicable_rules("Steak Number Eight", "On The Other Side")
+assert "stake_confirmed_artist_rename" not in applicable_rules("Other Band", "On The Other Side")
+print("STAKE rename: exact full artist, exact title, targeted retry.")
