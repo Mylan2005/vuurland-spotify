@@ -1887,15 +1887,6 @@
     "_v116_fifo_seq": 16379
   },
   {
-    "artist": "GusGus",
-    "title": "Blue Mug (Demo Version)",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 7531,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794613824,
-    "_v270_retry": true
-  },
-  {
     "artist": "Trillion",
     "title": "When it Comes to You",
     "source": "dkfm_shoegaze",
@@ -136451,5 +136442,29 @@
     "title": "When Will I Change",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 47018
+  },
+  {
+    "artist": "GusGus",
+    "title": "Blue Mug (Demo Version)",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 7531,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796658648,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "specialized",
+      "v272_queries": [
+        "artist:\"GusGus\" track:\"Blue Mug (Demo Version)\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"GusGus\" track:\"Blue Mug (Demo Version)\"",
+      "hints": [],
+      "queries": [
+        "artist:\"GusGus\" track:\"Blue Mug (Demo Version)\""
+      ],
+      "at": 1796637048,
+      "reason": "no_results"
+    }
   }
 ]
