@@ -66,3 +66,47 @@ assert sync.v262_metadata("Other Band", "The Whole Of The Moon 198")[1] == "The 
 assert sync.v262_metadata("Band", "198")[1] == "198"
 assert sync.v262_metadata("The Waterboys", "The Whole Of The Moon 198 (Live)")[1] == "The Whole Of The Moon 198 (Live)"
 print("V280: verified truncated year correction and historical dedupe")
+
+
+# A Spotify project can be one literal combined artist, not two artist IDs.
+assert exact_joint_duo("Stimming x Lambert", ["Stimming x Lambert"])
+assert exact_joint_duo("  Artist A x Artist B ", ["artist a X artist b"])
+assert not exact_joint_duo("Stimming x Lambert", ["Stimming"])
+assert not exact_joint_duo("Stimming x Lambert", ["Lambert"])
+assert not exact_joint_duo("Stimming x Lambert", ["Stimming x Lambert Tribute"])
+assert not exact_joint_duo("Stimming x Lambert", ["Stimming x Lambert", "Other"])
+assert not exact_joint_duo("Stimming x Lambert", ["Stimming & Lambert"])
+joint = row("Trauerweide", ["Stimming x Lambert"], "5")
+wrong_joint = row("Trauerweide", ["Stimming"], "6")
+wrong_title = row("Another Track", ["Stimming x Lambert"], "7")
+check("Stimming x Lambert", "Trauerweide", [wrong_joint, joint], joint["uri"])
+check("Stimming x Lambert", "Trauerweide", [wrong_joint, wrong_title], None)
+check("Stimming x Lambert", "Trauerweide", [row("Trauerweide - Live", ["Stimming x Lambert"], "8")], None)
+assert sync.v81_catalog_locator("Oh Hiroshima", "Holding Rivers") == "2hePbgQ0agdXo3bVw5WI2u"
+assert sync.v81_catalog_locator("Charli xcx", "Guess (f Billie Eilish)") == "0Do1AZJJ03M0g8MmzUXLYf"
+assert not sync.v81_catalog_locator("Charli xcx", "Guess")
+from v203_matcher_upgrade_requeue import applicable_rules
+assert "dec7_exact_joint_catalog_retry" in applicable_rules("Stimming x Lambert", "Trauerweide")
+assert "dec7_exact_joint_catalog_retry" in applicable_rules("Oh Hiroshima", "Holding Rivers")
+assert "dec7_exact_joint_catalog_retry" in applicable_rules("Charli xcx", "Guess (f Billie Eilish)")
+assert "dec7_exact_joint_catalog_retry" not in applicable_rules("Charli xcx", "Guess")
+print("Dec 7 combined duo, verified locator and scoped retry regression tests")
+
+
+# Exercise verified locators through the actual matcher (GET /tracks, not Search).
+def check_locator(a, t, catalog_id, catalog_title, credits, expected):
+    candidate = row(catalog_title, credits, "9")
+    candidate.update(id=catalog_id, uri="spotify:track:" + catalog_id)
+    with patch.object(sync, "spotify_request", return_value=candidate) as request, patch.object(sync, "load_cache", return_value={}):
+        result = sync.find_spotify_track(a, t)
+        assert result == (candidate["uri"] if expected else None), (a, t, result)
+        request.assert_called_once_with("GET", "/tracks/" + catalog_id, params={"market": "from_token"})
+check_locator("Oh Hiroshima", "Holding Rivers", "2hePbgQ0agdXo3bVw5WI2u", "Holding Rivers", ["Oh Hiroshima"], True)
+check_locator("Charli xcx", "Guess (f Billie Eilish)", "0Do1AZJJ03M0g8MmzUXLYf", "Guess featuring billie eilish", ["Charli xcx", "Billie Eilish"], True)
+check_locator("Charli xcx", "Guess (f Billie Eilish)", "0Do1AZJJ03M0g8MmzUXLYf", "Guess", ["Charli xcx"], False)
+
+# General short-title rescue, not a Charli-specific exception.
+featured = row("Stay featuring Guest Name", ["Example Band", "Guest Name"], "10")
+check("Example Band", "Stay (f Guest Name)", [featured], featured["uri"])
+check("Example Band", "Stay (f Guest Name)", [row("Stay featuring Other Guest", ["Example Band", "Other Guest"], "11")], None)
+check("Example Band", "Stay (f Guest Name)", [row("Away featuring Guest Name", ["Example Band", "Guest Name"], "12")], None)
