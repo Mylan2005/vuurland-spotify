@@ -1272,12 +1272,6 @@
     "_v116_fifo_seq": 16001
   },
   {
-    "artist": "SPC ECO",
-    "title": "Break It Out",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 16018
-  },
-  {
     "artist": "The Emerald Down",
     "title": "Choffi",
     "source": "dkfm_classic",
@@ -136282,5 +136276,113 @@
     "_v34_search_variant": 0,
     "_v270_retry": true,
     "_v116_fifo_seq": 47014
+  },
+  {
+    "artist": "SPC ECO",
+    "title": "Break It Out",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 16018,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "70cpuGFNENOHuqNhtLVFJY",
+          "title": "Gonna Leave You",
+          "artists": [
+            "Queens of the Stone Age"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6QeLUyIfNHCJhEMSPGwDgi",
+          "title": "Hey Ya - solo version",
+          "artists": [
+            "Obadiah Parker"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "41jzlZUkgEC9tWQDZ5miJm",
+          "title": "Pacify",
+          "artists": [
+            "Joesef"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "18HC0yqij00KyWuOj3h7j4",
+          "title": "Speak",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6CdgkSWJyGUCJMgfwFAG05",
+          "title": "Blow Up the Speakers - Vocal Radio Edit",
+          "artists": [
+            "The Moon",
+            "DJ Ghost"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1Vp4St7JcXaUoJcIahtf3L",
+          "title": "The New Workout Plan",
+          "artists": [
+            "Kanye West"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0nRYjxQQCzMVyjgpTtKjLt",
+          "title": "crystallized (feat. Inéz) - Subtronics Remix",
+          "artists": [
+            "John Summit",
+            "Subtronics",
+            "Inéz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2J4uYIBiANjhTXkuvBugRn",
+          "title": "Pump It",
+          "artists": [
+            "Black Eyed Peas"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1hH8ByI9BkzG8ASsQJoqcH",
+          "title": "Break ‘Em All",
+          "artists": [
+            "Berre"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "SPC ECO Break It Out"
+      ],
+      "request_kind": "search",
+      "replay_query": "SPC ECO Break It Out",
+      "hints": [],
+      "queries": [
+        "SPC ECO Break It Out"
+      ],
+      "at": 1796635451,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796639051
   }
 ]
