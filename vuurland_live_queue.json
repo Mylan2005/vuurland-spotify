@@ -2229,12 +2229,6 @@
     "_v116_fifo_seq": 16715
   },
   {
-    "artist": "JUSTICE VS. SIMIAN",
-    "title": "We Are Your Friends",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 16716
-  },
-  {
     "artist": "dreamcoaster",
     "title": "I Saw A Butterfly",
     "source": "dkfm_shoegaze",
@@ -137396,12 +137390,6 @@
     "_v116_fifo_seq": 47254
   },
   {
-    "artist": "LANA DEL REY",
-    "title": "Young & Beautiful",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 47255
-  },
-  {
     "artist": "Shady Bug",
     "title": "Lost My Head",
     "source": "dkfm_shoegaze",
@@ -137918,5 +137906,127 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796674411
+  },
+  {
+    "artist": "Tephra",
+    "title": "The Abyss",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 47298
+  },
+  {
+    "artist": "Death Valley Girls",
+    "title": "Message From the Venus Flower",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 47299
+  },
+  {
+    "artist": "JUSTICE VS. SIMIAN",
+    "title": "We Are Your Friends",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 16716,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5f5RzlEgheGXEsYAvmYil8",
+          "title": "We Are Your Friends - Justice Vs Simian",
+          "artists": [
+            "Justice",
+            "Simian"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "596KUmMbTifuYdDC14lQdD",
+          "title": "We Are Your Friends - Justice Vs. Simian Edit",
+          "artists": [
+            "Justice",
+            "Simian"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2BlHlCGAfjf3FLHnrmld61",
+          "title": "We Are Your Friends - Justice Vs Simian",
+          "artists": [
+            "Justice",
+            "Simian"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4eEfLJ4SoEwAV233JCkw9s",
+          "title": "We Are Your Friends - Justice Vs Simian",
+          "artists": [
+            "Justice",
+            "Simian"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7i3F0Zby6JTM9taJVtB1Qm",
+          "title": "Me vs Your Friends",
+          "artists": [
+            "The Flat Stanleys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4EY7LaSa9GqAMi8Nw5DGYD",
+          "title": "We're Happening",
+          "artists": [
+            "The Vaccines"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2rpLKkRDEBKIwgHPPva2oL",
+          "title": "best friend",
+          "artists": [
+            "Kids With Buns"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2tGvwE8GcFKwNdAXMnlbfl",
+          "title": "happier",
+          "artists": [
+            "Olivia Rodrigo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Y9brMHuHhXmvXN1xjUle6",
+          "title": "Let The Good Times Roll (feat. The Offspring)",
+          "artists": [
+            "Electric Callboy",
+            "The Offspring"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "We Are Your Friends JUSTICE VS."
+      ],
+      "request_kind": "search",
+      "replay_query": "We Are Your Friends JUSTICE VS.",
+      "hints": [],
+      "queries": [
+        "We Are Your Friends JUSTICE VS."
+      ],
+      "at": 1796670991,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796674591
   }
 ]
