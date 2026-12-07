@@ -27,9 +27,6 @@ def non_music_fragment(source, artist, title):
     new_station_labels = {
         "radio_phenix": {"phénix", "phenix", "radio phénix", "radio phenix"},
         "flux_lounge": {"fluxfm", "flux fm", "fluxlounge", "flux lounge"},
-        "flux_alternative": {"fluxfm", "flux fm", "flux radio alternative", "flux alternative"},
-        "signl": {"signl", "signl radio"},
-        "nicecream_red": {"nicecream.fm", "nicecream.fm red", "nicecream red", "nicecream"},
     }
     labels = new_station_labels.get(source, set())
     if a in labels:

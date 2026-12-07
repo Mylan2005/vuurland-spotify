@@ -32,9 +32,6 @@ BRONNEN = {
     'pinguin_indie': 'Pinguin Indie',
     'radio_phenix': 'Radio Phenix',
     'flux_lounge': 'FluxLounge',
-    'signl': 'SIGNL',
-    'nicecream_red': 'Nicecream.fm RED',
-    'flux_alternative': 'Flux Radio Alternative',
 }
 SELECTIE = re.compile(r'(?:gezamenlijke FIFO:|bronrotatie:).*?\(bron:\s*([a-z0-9_]+)\)')
 ZOEKBEURT = re.compile(r'v224 Spotify-zoekbeurt:\s*([a-z0-9_]+)')

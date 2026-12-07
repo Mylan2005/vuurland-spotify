@@ -88,7 +88,7 @@ os.environ.setdefault("SPOTIFY_CLIENT_ID", "offline-test-no-spotify")
 import vuurland_sync as live_sync
 from bronrapport_v138 import ACTIVE_SOURCES
 from live_music_stream import BRONNEN
-new_stations = [["radio_phenix","Radio Phenix","https://onlineradiobox.com/fr/phenix927/playlist/?lang=en"],["flux_lounge","FluxLounge","https://onlineradiobox.com/de/fluxlounge/playlist/?lang=en"],["signl","SIGNL","https://onlineradiobox.com/us/signl/playlist/?lang=en"],["nicecream_red","Nicecream.fm RED","https://onlineradiobox.com/uk/nicecreamred/playlist/?lang=en"],["flux_alternative","Flux Radio Alternative","https://onlineradiobox.com/de/fluxalternative/playlist/?lang=en"]]
+new_stations = [["radio_phenix","Radio Phenix","https://onlineradiobox.com/fr/phenix927/playlist/?lang=en"],["flux_lounge","FluxLounge","https://onlineradiobox.com/de/fluxlounge/playlist/?lang=en"]]
 for sid, name, url in new_stations:
     assert sid in live_sync.RADIO_SOURCE_ORDER
     assert ACTIVE_SOURCES[sid] == BRONNEN[sid] == name
@@ -103,12 +103,12 @@ for sid, name, url in new_stations:
 for sid, a, t in [
     ("radio_phenix", "Phénix", "Vivons La Musique Autrement"),
     ("flux_lounge", "FluxFM", "FluxLounge"),
-    ("flux_alternative", "FluxFM", "Flux Radio Alternative"),
-    ("signl", "SIGNL", "Station ID"),
-    ("nicecream_red", "Nicecream.fm", "RED"),
 ]:
     assert non_music_fragment(sid, a, t)
     assert not non_music_fragment(sid, "Radiohead", "Jigsaw Falling Into Place")
     assert not non_music_fragment(sid, "Dave", "Radio")
 assert not non_music_fragment("indie_select", "FluxFM", "FluxLounge")
-print("Five additional live sources: station hygiene, reporting, safe fetch and existing filters.")
+print("Two additional live sources: station hygiene, reporting, safe fetch and existing filters.")
+
+assert set(("signl", "nicecream_red", "flux_alternative")).isdisjoint(live_sync.RADIO_SOURCE_ORDER)
+assert set(("signl", "nicecream_red", "flux_alternative")).isdisjoint(ACTIVE_SOURCES)
