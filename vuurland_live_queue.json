@@ -1686,15 +1686,6 @@
     "_v116_fifo_seq": 16213
   },
   {
-    "artist": "Hartfield",
-    "title": "Blow Away",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 7477,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794605199,
-    "_v270_retry": true
-  },
-  {
     "artist": "Tamaryn",
     "title": "Cranekiss",
     "source": "dkfm_shoegaze",
@@ -135682,5 +135673,136 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796630276
+  },
+  {
+    "artist": "Life on Venus",
+    "title": "Glass Gardens",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 46981
+  },
+  {
+    "artist": "The English Beat",
+    "title": "The Tears Of A Clown",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 46982
+  },
+  {
+    "artist": "Hartfield",
+    "title": "Blow Away",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 7477,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796648431,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4Qzx5fRypU4q1wEaYwHpnr",
+          "title": "Harmonia's Dream",
+          "artists": [
+            "The War On Drugs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3meidwPTWoJ5SwszG5jm6S",
+          "title": "California",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2TKmuTNwOwKEQURymRd6qz",
+          "title": "Lost & Blown Away",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2qUnskePLza0G1bD4LDrxK",
+          "title": "Blow Away",
+          "artists": [
+            "George Harrison"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1mnkfWCLIN3QSfbasz9aDR",
+          "title": "Blown Away",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1M6lHIdgbY6i1VN8DHOvt7",
+          "title": "Either Way",
+          "artists": [
+            "Wilco"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6CdgkSWJyGUCJMgfwFAG05",
+          "title": "Blow Up the Speakers - Vocal Radio Edit",
+          "artists": [
+            "The Moon",
+            "DJ Ghost"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4aQVmxRFRT0EhGNkLyzUXJ",
+          "title": "End of Time",
+          "artists": [
+            "Olive Jones"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1Uxk2dxmATlKH5quLX2iFG",
+          "title": "If I Can Dream - Live from the '68 Comeback Special",
+          "artists": [
+            "Elvis Presley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3BvaeM6XzhAcEQn836FJzo",
+          "title": "Open Your Eyes - 2009 Remaster",
+          "artists": [
+            "At The Villa People",
+            "Etienne Vandewiele",
+            "Bruno Quartier"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Hartfield Blow Away"
+      ],
+      "request_kind": "search",
+      "replay_query": "Hartfield Blow Away",
+      "hints": [
+        {
+          "title": "Blow Away",
+          "artists": [
+            "George Harrison"
+          ],
+          "id": "2qUnskePLza0G1bD4LDrxK",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Hartfield Blow Away"
+      ],
+      "at": 1796626831,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
