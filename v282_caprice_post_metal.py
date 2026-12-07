@@ -6,6 +6,7 @@ import time
 from pathlib import Path
 from urllib.parse import urlparse
 import requests
+from urllib3.exceptions import HTTPError
 
 NAME = "Radio Caprice - Post Metal"
 STATE = "__v282_caprice_cursor_ns"
@@ -99,7 +100,7 @@ def fetch_tracks():
     if path:
         return load_spool(path)
     # A runner using the previous workflow still has a direct snapshot.
-    for url in stream_urls():
+    for url in stream_urls()[:2]:
         try:
             tracks = icy_tracks(url, deadline=time.monotonic()+15)
             try:
@@ -108,7 +109,7 @@ def fetch_tracks():
                     return Plays([(time.time_ns(), *pair)])
             finally:
                 tracks.close()
-        except (requests.RequestException, OSError, ValueError):
+        except (requests.RequestException, HTTPError, OSError, ValueError):
             continue
     return Plays()
 
@@ -144,7 +145,7 @@ def monitor(path):
                         os.fsync(f.fileno())
                     last = pair
                     print(f"Caprice capture: {pair[0]} — {pair[1]}", flush=True)
-            except (requests.RequestException, OSError, ValueError) as error:
+            except (requests.RequestException, HTTPError, OSError, ValueError) as error:
                 print(f"Caprice capture interrupted: {type(error).__name__}", flush=True)
             time.sleep(3)
         time.sleep(5)
