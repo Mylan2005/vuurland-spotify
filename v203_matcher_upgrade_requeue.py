@@ -30,7 +30,7 @@ from v235_general_search_rescue import catalog_search_artist, split_compound_lig
 from v209_verified_source_title import verified_emily_live_source_title
 from v216_report_metadata import has_report_correction
 from v254_verified_report_metadata import has_report_correction as has_v254_report_correction
-from v255_catalog_rescue import catalog_verified_retry as v255_catalog_verified_retry, v281_retry_relevant
+from v255_catalog_rescue import catalog_verified_retry as v255_catalog_verified_retry, v281_retry_relevant, dec7_retry_relevant
 from v217_report_search import has_report_search_rescue
 from v207_verified_matcher_metadata import (
     verified_artist_search_name,
@@ -59,6 +59,7 @@ MATCHER_RETRY_RULES = (
     "v255_catalog_verified_retry",
     "v281_general_metadata_recovery",
     "v283_verified_dec7_metadata",
+    "dec7_late_catalog_recovery",
     "v217_report_independent_third_search",
     "v238_general_radio_metadata",
     "v238_spotify_search_spelling",
@@ -87,6 +88,8 @@ def applicable_rules(artist, title):
     if not artist.strip() or not title.strip():
         return ()
     hits = []
+    if dec7_retry_relevant(artist, title):
+        hits.append("dec7_late_catalog_recovery")
     if (artist.strip().casefold(), title.strip().casefold()) in {
         ("bon iver", "roslyn (with st. vincent)"),
         ("the ocean collective", "permian / the great dying"),

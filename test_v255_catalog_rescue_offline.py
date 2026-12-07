@@ -142,3 +142,39 @@ assert final_search_hint("Example", "Another Song (with Guest Artist)", {}, 1) =
 assert final_search_hint("Example", "Opening / Second Chapter", {}, 1) == 'artist:"Example" track:"Opening: Second Chapter"'
 assert final_search_hint("Example", "Opening / Second Chapter (Live)", {}, 1) is None
 assert final_search_hint("Example", "Opening / Second Chapter", {}, 1, protected=True) is None
+
+
+# Dec 7 late report: exact artist/title repairs and album-focused search only.
+from v255_catalog_rescue import dec7_retry_relevant
+for a,t,ca,ct in [
+    ("JUSTICE VS. SIMIAN","We Are Your Friends","Justice feat. Simian","We Are Your Friends - Justice Vs Simian"),
+    ("May & Robot Koch","Bad Kingdom","May The Muse feat. Robot Koch","Bad Kingdom"),
+    ("UpcDowncLeftcRightcAbc + Start","The Creeping Fear","Upcdownc","The Creeping Fear"),
+]:
+    assert metadata(a,t) == (ca,ct)
+    assert dec7_retry_relevant(a,t)
+    assert "dec7_late_catalog_recovery" in applicable_rules(a,t)
+for a,t,sa,album in [
+    ("Buffalo Rodeo","Compass","Buffalo Rodeo","Home Videos"),
+    ("Avalyn","When We Were Nothing","Avalyn","When We Were Nothing"),
+    ("UpcDowncLeftcRightcAbc + Start","The Creeping Fear","Upcdownc","Embers"),
+    ("Glasvegas","Please Come Back Home","Glasvegas","A Snowflake Fell (And It Felt Like A Kiss)"),
+    ("May & Robot Koch","Bad Kingdom","May The Muse","Gold"),
+    ("Mantis","Malpurajo","Mantis","Magnolia"),
+    ("Stars","From The Night","Stars","No One Is Lost"),
+    ("Stimming x Lambert","Trauerweide","Stimming x Lambert","Exodus"),
+]:
+    assert query(a,t,0) is None
+    assert query(a,t,1) == f'"{sa}" "{t}" "{album}"'
+    assert "dec7_late_catalog_recovery" in applicable_rules(a,t)
+for a,t in [
+    ("Justice vs. Simian","We Are Your Friends (Live)"),
+    ("May & Robot Koch","Bad Kingdom (Remix)"),
+    ("Other Band","Compass"),
+    ("Stars","From The Night (Acoustic)"),
+    ("Mr. Probz","Waves (Robin Schulz )"),
+]:
+    assert metadata(a,t) == (a,t)
+    assert not dec7_retry_relevant(a,t)
+    assert query(a,t,1) is None
+print("Dec 7 late report: exact corrections, album hints and scoped retries.")
