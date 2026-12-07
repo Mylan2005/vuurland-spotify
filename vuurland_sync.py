@@ -2767,6 +2767,10 @@ def v101_safe_title_spelling(title):
 # doorloopt de kandidaat dezelfde artiest-, titel-, regio- en versietoetsen.
 # Geen vrij toepasbare fuzzy uitzondering en geen tweede Spotify Search.
 V81_VERIFIED_CATALOG_TRACKS = {
+    # Public catalog locators, not match approvals: full validation remains mandatory.
+    ("oh hiroshima", "holding rivers"): "2hePbgQ0agdXo3bVw5WI2u",
+    ("charli xcx", "guess (f billie eilish)"): "0Do1AZJJ03M0g8MmzUXLYf",
+    ("charli xcx", "guess (feat. billie eilish)"): "0Do1AZJJ03M0g8MmzUXLYf",
     # v229: door gebruiker expliciet bevestigde Spotify-URI voor DKFM Edge.
     # De ID is alleen een locator: volledige artiest/titel/versie/regio-guards blijven gelden.
     ("wolfman feat. pete doherty", "for lovers"): "1wOqPAhGS6Xk58c9vD42vp",
@@ -5216,15 +5220,20 @@ def find_spotify_track(
         # v238: bij A x B moet Spotify precies de twee VOLLEDIGE artiesten
         # als afzonderlijke artist objects hebben. Geen solo-fallback en
         # geen ontbrekende featuring-credits, ongeacht de titelscore.
+        _v238_complete_duo = False
         if _v238_radio_duo:
             required = {
                 alias_key(_v238_radio_duo.group(1).strip()),
                 alias_key(_v238_radio_duo.group(2).strip()),
             }
             credited = {alias_key(name) for name in spotify_artists}
-            if len(required) != 2 or credited != required or len(spotify_artists) != 2:
+            # A joint catalog artist may retain the entire literal A x B credit.
+            # Never accept A alone, B alone, a prefix or an unrelated third artist.
+            _v238_joint = v271.exact_joint_duo(_v238_radio_duo.group(0), [a.get("name", "") for a in spotify_artist_objects])
+            if not _v238_joint and (len(required) != 2 or credited != required or len(spotify_artists) != 2):
                 v268.reject(matcher_state, item, "explicit_duo_mismatch")
                 continue
+            _v238_complete_duo = True
 
         # -------------------------------------------------
         # ID-VEILIGE ARTIEST-ALIAS
@@ -5319,7 +5328,7 @@ def find_spotify_track(
         v271_complete_credit = v271.complete_credit(artist, [a.get("name", "") for a in spotify_artist_objects]) or v272_unseparated
         v265_collaboration = v267_semicolon_match or v265.exact_collaboration(artist, spotify_artists) or v271_complete_credit
         v_cross_credit = v265.explicit_cross_credit(artist, [a.get("name", "") for a in spotify_artist_objects], title, item.get("name", ""))
-        v265_collaboration = v265_collaboration or v_cross_credit
+        v265_collaboration = v265_collaboration or v_cross_credit or _v238_complete_duo
         primary_artist_score = SequenceMatcher(
             None,
             primary_wanted_artist,
@@ -5811,6 +5820,9 @@ def find_spotify_track(
             matched_feature_count = explicit_feature_count
         if v_cross_credit and not title_feature_artist and not with_credit:
             explicit_feature_count = len(v265.credit_parts(artist)) - 1
+            matched_feature_count = explicit_feature_count
+        if _v238_complete_duo and not title_feature_artist and not with_credit:
+            explicit_feature_count = max(1, explicit_feature_count)
             matched_feature_count = explicit_feature_count
         missing_feature_count = max(0, explicit_feature_count - matched_feature_count)
         if guest_only_catalog_match:
