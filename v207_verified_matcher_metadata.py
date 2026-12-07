@@ -16,6 +16,9 @@ import re
 # title is still mandatory in the general matcher.
 _EXACT_ARTIST_EQUIVALENTS = {
     "tora": "Tora-i",
+    # Same Belgian band since 2018; Spotify also credits On The Other Side
+    # to STAKE. https://busker.be/nl/artists/stake
+    "steak number eight": "STAKE",
     "fink (uk)": "Fink",
     "the giraffe told me in my dream": "我夢見長頸鹿對我說",
 }
@@ -24,6 +27,8 @@ _EXACT_ARTIST_EQUIVALENTS = {
 def verified_artist_search_name(artist, title):
     """Only an exact complete source credit has an alternative search form."""
     raw = str(artist or "").strip()
+    if raw.casefold() == "steak number eight":
+        return "STAKE"
     if raw.casefold() == "tora":
         return "Tora-i"
     if raw.casefold() == "fink (uk)" and str(title or "").strip().casefold() == "looking too closely":
@@ -45,7 +50,7 @@ def verified_artist_identity(source_artist, spotify_primary, source_title, spoti
         return False
     # User explicitly confirms Tora is Tora-i for all songs in this feed.
     # Keep exact title validation; all other aliases remain track-specific.
-    return (raw == "tora" and bool(requested) and requested == catalog_title) or (raw == "fink (uk)" and requested == "looking too closely"
+    return (raw in {"tora", "steak number eight"} and bool(requested) and requested == catalog_title) or (raw == "fink (uk)" and requested == "looking too closely"
             and catalog_title == "looking too closely") or (
         raw == "the giraffe told me in my dream" and requested == "before"
         and catalog_title == "before"

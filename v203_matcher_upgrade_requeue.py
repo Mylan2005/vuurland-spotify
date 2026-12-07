@@ -73,6 +73,7 @@ MATCHER_RETRY_RULES = (
     "v277_short_feature_credit",
     "lorelei_user_requested_retry",
     "lorelei_salone_confirmed_alias",
+    "stake_confirmed_artist_rename",
 )
 _RULE_HISTORY = "__v203_matcher_upgrade_retried_rules"
 _LAST_RELEASE = "__v203_matcher_upgrade_last_release"
@@ -88,6 +89,8 @@ def applicable_rules(artist, title):
     if not artist.strip() or not title.strip():
         return ()
     hits = []
+    if artist.strip().casefold() == "steak number eight":
+        hits.append("stake_confirmed_artist_rename")
     if dec7_retry_relevant(artist, title):
         hits.append("dec7_late_catalog_recovery")
     if (artist.strip().casefold(), title.strip().casefold()) in {
