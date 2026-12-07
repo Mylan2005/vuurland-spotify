@@ -198,7 +198,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal")  # 21 live bronnen; Radio X main blijft uit.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "laut_fm_diiv")  # 22 live bronnen; Radio X main blijft uit.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -1771,6 +1771,36 @@ def get_laut_fm_post_rock_tracks():
         return [(artist, title) for _, artist, title in rows]
     except (requests.RequestException, ValueError) as error:
         print(f"⚠️ laut.fm Post Rock: API niet beschikbaar ({type(error).__name__}); vorige stand behouden.")
+        return []
+
+def get_laut_fm_diiv_tracks():
+    """Official laut.fm public history; fail safely on network/schema errors."""
+    url = "https://api.laut.fm/station/diiv-radio/last_songs"
+    try:
+        response = requests.get(url, timeout=(5, 12), headers={"Accept": "application/json"})
+        response.raise_for_status()
+        payload = response.json()
+        if not isinstance(payload, list):
+            return []
+        rows = []
+        for entry in payload:
+            if not isinstance(entry, dict):
+                continue
+            artist = entry.get("artist")
+            if isinstance(artist, dict):
+                artist = artist.get("name")
+            title = entry.get("title")
+            if not isinstance(artist, str) or not isinstance(title, str):
+                continue
+            artist, title = artist.strip(), title.strip()
+            if not artist or not title or len(artist) > 150 or len(title) > 300:
+                continue
+            rows.append((str(entry.get("started_at") or ""), artist, title))
+        if rows and all(row[0] for row in rows):
+            rows.sort(key=lambda row: row[0], reverse=True)
+        return [(artist, title) for _, artist, title in rows]
+    except (requests.RequestException, ValueError) as error:
+        print(f"⚠️ laut.fm DIIV Radio: API niet beschikbaar ({type(error).__name__}); vorige stand behouden.")
         return []
 
 
@@ -8229,6 +8259,7 @@ def sync():
         "post_rock_nation": ("Post-Rock Nation Radio", v275.fetch_tracks, "__last_radio_key_post_rock_nation"),
         "laut_fm_post_rock": ("laut.fm Post Rock", get_laut_fm_post_rock_tracks, "__last_radio_key_laut_fm_post_rock"),
         "caprice_post_metal": ("Radio Caprice - Post Metal", v282.fetch_tracks, "__last_radio_key_caprice_post_metal"),
+        "laut_fm_diiv": ("laut.fm DIIV Radio", get_laut_fm_diiv_tracks, "__last_radio_key_laut_fm_diiv"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
     radio_sources = v277_fetch_sources(source_catalog, RADIO_SOURCE_ORDER)
