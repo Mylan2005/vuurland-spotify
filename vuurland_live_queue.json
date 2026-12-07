@@ -71136,12 +71136,6 @@
     "_v116_fifo_seq": 36620
   },
   {
-    "artist": "Kurt Vile",
-    "title": "Run Run Run",
-    "source": "indie_x_fm",
-    "_v116_fifo_seq": 36621
-  },
-  {
     "artist": "Chapterhouse",
     "title": "Ocean Arms (demo)",
     "source": "ignoreradio_shoegaze",
@@ -135779,5 +135773,137 @@
       "at": 1796630220,
       "reason": "artist_found_title_differs"
     }
+  },
+  {
+    "artist": "Lightning Bug",
+    "title": "The Onely Ones",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 46995
+  },
+  {
+    "artist": "Kurt Vile",
+    "title": "Run Run Run",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 36621,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6HPaL50EYgABZSHM3xt0ju",
+          "title": "Runner Ups",
+          "artists": [
+            "Kurt Vile"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "7q3qS13rdkJIgx3OClBnNK",
+          "title": "Never Run Away",
+          "artists": [
+            "Kurt Vile"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "7dSCxR4LqkmxoBrq9MzVSD",
+          "title": "Psycho Killer",
+          "artists": [
+            "Talking Heads"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0YMFcrMtBowDdD5bPz0cgy",
+          "title": "Talkin' Bout a Revolution",
+          "artists": [
+            "Tracy Chapman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7w87IxuO7BDcJ3YUqCyMTT",
+          "title": "Pumped Up Kicks",
+          "artists": [
+            "Foster The People"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2T42dHq61RCZKioz0Cn0vR",
+          "title": "Psycho Killer - 2024 Remaster",
+          "artists": [
+            "Talking Heads"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "11H5akLMxz4LK6UVHRS2QT",
+          "title": "Run Against the Stream",
+          "artists": [
+            "Faces on TV"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "16of4ixTYvWgVDyEtT3d2u",
+          "title": "As the Bottle Runs Dry - 1994 Remaster",
+          "artists": [
+            "The Wolf Banes"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Kurt Vile Run Run Run"
+      ],
+      "request_kind": "search",
+      "replay_query": "Kurt Vile Run Run Run",
+      "hints": [
+        {
+          "title": "Runner Ups",
+          "artists": [
+            "Kurt Vile"
+          ],
+          "id": "6HPaL50EYgABZSHM3xt0ju",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Never Run Away",
+          "artists": [
+            "Kurt Vile"
+          ],
+          "id": "7q3qS13rdkJIgx3OClBnNK",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Kurt Vile Run Run Run"
+      ],
+      "at": 1796630375,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796633975
   }
 ]
