@@ -1278,12 +1278,6 @@
     "_v116_fifo_seq": 16001
   },
   {
-    "artist": "Averkiou",
-    "title": "Go Matsumoto!",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 16005
-  },
-  {
     "artist": "SPC ECO",
     "title": "Break It Out",
     "source": "dkfm_shoegaze",
@@ -134127,12 +134121,6 @@
     "_v116_fifo_seq": 46953
   },
   {
-    "artist": "hazy waters",
-    "title": "are you there",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 46954
-  },
-  {
     "artist": "Curve",
     "title": "Hung Up",
     "source": "big_sonic_heaven",
@@ -135978,5 +135966,110 @@
     "title": "Same But Different Now",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 47005
+  },
+  {
+    "artist": "Averkiou",
+    "title": "Go Matsumoto!",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 16005,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2SYt0Vgy9KHDNSzUXtq7vN",
+          "title": "Alive",
+          "artists": [
+            "BLUAI"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5Fq5CHM2WbiHQZPR8CrqW9",
+          "title": "Goddess",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6jxYP7X3gz6KH54CZoosug",
+          "title": "Avó",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1DlnsS77uGeGCzajiyQgAW",
+          "title": "#1090 ～Thousand Dreams～",
+          "artists": [
+            "Tak Matsumoto"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "32raKMm4ApNqkHBsK8RO5n",
+          "title": "Hiroshima",
+          "artists": [
+            "Rasharn Powell"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4zPKBAhbezknqafISJN39C",
+          "title": "Deal with the Devil",
+          "artists": [
+            "Dope D.O.D."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1V7sNlhbDeAcgX0Hp5NkJw",
+          "title": "Hiroshima",
+          "artists": [
+            "Rasharn Powell"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0JROgvDlcMyauibv8rreMV",
+          "title": "1000 Wives",
+          "artists": [
+            "Charlington Texas"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Go Matsumoto! Averkiou"
+      ],
+      "request_kind": "search",
+      "replay_query": "Go Matsumoto! Averkiou",
+      "hints": [],
+      "queries": [
+        "Go Matsumoto! Averkiou"
+      ],
+      "at": 1796633443,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796637043
   }
 ]
