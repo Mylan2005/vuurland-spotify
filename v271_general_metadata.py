@@ -105,3 +105,15 @@ def bonus_match_core(source_artist, source_title, candidate_title, candidate_cre
     if not core or key(core) != key(source_title):
         return None
     return core
+
+
+def exact_joint_duo(source, credits):
+    """Accept only a literal complete A x B catalog project, never a solo."""
+    import unicodedata
+    def literal(value):
+        return " ".join(unicodedata.normalize("NFKC", str(value or "")).casefold().split())
+    raw = literal(source)
+    parts = re.split(r"\s+[x×]\s+", raw)
+    return bool(len(parts) == 2 and all(len(p) >= 2 for p in parts)
+                and parts[0] != parts[1] and len(credits) == 1
+                and literal(credits[0]) == raw)
