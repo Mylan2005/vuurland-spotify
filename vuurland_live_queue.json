@@ -118550,12 +118550,6 @@
     "_v116_fifo_seq": 45431
   },
   {
-    "artist": "In The Wake Of Giants",
-    "title": "To Challange The Cult Of Speed",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 45432
-  },
-  {
     "artist": "Shlomi Aber",
     "title": "Sekur - Original Mix",
     "source": "dj_neihtul",
@@ -134966,5 +134960,115 @@
       "at": 1796618695,
       "reason": "title_found_credit_differs"
     }
+  },
+  {
+    "artist": "In The Wake Of Giants",
+    "title": "To Challange The Cult Of Speed",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 45432,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "08KTQSs3ickNki7FFTb6fY",
+          "title": "The Cult of Dionysus",
+          "artists": [
+            "The Orion Experience",
+            "ORION",
+            "Linda XO"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1B6DhUZm1sdtqInjD6yP0t",
+          "title": "Free to Love",
+          "artists": [
+            "Tommye John"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2EN8smbzD2K71Pr8lNLFT6",
+          "title": "Some People",
+          "artists": [
+            "Robert Sin",
+            "the huckleberries"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5LtRj9ZYMqlbYCc95HUCNB",
+          "title": "Black Fuel",
+          "artists": [
+            "Channel Zero"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6pPn33j2BEKScqMDExnjM8",
+          "title": "bushwick",
+          "artists": [
+            "Magic Toaster"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ehpBUGTWHY2rdssEwjpPP",
+          "title": "Help",
+          "artists": [
+            "Channel Zero"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2HDhsfCmbVjLHYXK32jaCC",
+          "title": "Waves [feat. Chris Brown & T.I.] - Robin Schulz Remix",
+          "artists": [
+            "Mr. Probz",
+            "Chris Brown",
+            "T.I."
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "To Challange The Cult Of Speed In Wake"
+      ],
+      "request_kind": "search",
+      "replay_query": "To Challange The Cult Of Speed In Wake",
+      "hints": [],
+      "queries": [
+        "To Challange The Cult Of Speed In Wake"
+      ],
+      "at": 1796620531,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796624131
   }
 ]
