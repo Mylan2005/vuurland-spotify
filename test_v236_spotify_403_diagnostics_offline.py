@@ -28,3 +28,22 @@ assert "raise SystemExit(75)" in source
 assert "SPOTIFY_SEARCH_HTTP_LIMIT = 1" in source
 assert "max_additions_per_round = 1" in source
 print("✅ v236: foutendpoint geanonimiseerd + 60m cooldown + succesvolle hervatting bewaakt.")
+
+# Exercise the actual top-level exception handler rather than checking a string only.
+import time
+main = next(n for n in ast.parse(source).body if isinstance(n, ast.If) and ast.unparse(n.test) == "__name__ == '__main__'")
+handler = next(n for n in main.body if isinstance(n, ast.Try))
+compiled = compile(ast.Module(body=[handler], type_ignores=[]), "<403 recovery>", "exec")
+message = "Spotify HTTP 403 bij POST /playlists/{id}/items: toegangsweigering; 60 minuten Spotify-pauze, radiowachtrij bewaren."
+def sync():
+    raise RuntimeError(message)
+for expiry in (time.time() + 3600, time.time() - 1):
+    env = {"sync": sync, "load_cache": lambda: {"__spotify_server_error_until": expiry}, "time": time}
+    try:
+        exec(compiled, env)
+    except SystemExit as exc:
+        assert expiry > time.time() and exc.code == 75
+    except RuntimeError as exc:
+        assert expiry <= time.time() and str(exc) == message
+    else:
+        raise AssertionError("403 must not be silently ignored")
