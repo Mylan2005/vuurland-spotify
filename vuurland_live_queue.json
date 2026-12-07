@@ -113570,12 +113570,6 @@
     "_v116_fifo_seq": 44973
   },
   {
-    "artist": "Oh Hiroshima",
-    "title": "Holding Rivers",
-    "source": "post_rock_nation",
-    "_v116_fifo_seq": 44974
-  },
-  {
     "artist": "Letting Up Despite Great Faults",
     "title": "Sun Drips",
     "source": "ignoreradio_shoegaze",
@@ -138711,5 +138705,110 @@
     "title": "Eastern Era",
     "source": "caprice_post_metal",
     "_v116_fifo_seq": 47369
+  },
+  {
+    "artist": "Oh Hiroshima",
+    "title": "Holding Rivers",
+    "source": "post_rock_nation",
+    "_v116_fifo_seq": 44974,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3P4PFBvooKQCnKLml7ekdO",
+          "title": "Holding",
+          "artists": [
+            "Grouper"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0BqYg0nJ8fATKAqqmxgi5x",
+          "title": "The Age of Believing",
+          "artists": [
+            "Aron Wright"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "77wAbXWeBBK3A6EYV7IuDW",
+          "title": "Snow on The Bluff",
+          "artists": [
+            "Evening Elephants"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "083LM23MmqS8HTTYZQrYxG",
+          "title": "Wreckage",
+          "artists": [
+            "Pearl Jam"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1TY8GLN78HHFa8hRWDWnEJ",
+          "title": "Oorlogsgeleerden",
+          "artists": [
+            "Roland & Wannes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0Jspxf6aQbVmZo0o6TSm00",
+          "title": "Snow on The Bluff",
+          "artists": [
+            "Evening Elephants"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4vSzVckFVaZAlI8BLhPEOR",
+          "title": "Let's Go Hiroshima",
+          "artists": [
+            "Motet Duke"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Oh Hiroshima Holding Rivers"
+      ],
+      "request_kind": "search",
+      "replay_query": "Oh Hiroshima Holding Rivers",
+      "hints": [],
+      "queries": [
+        "Oh Hiroshima Holding Rivers"
+      ],
+      "at": 1796678435,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796682035
   }
 ]
