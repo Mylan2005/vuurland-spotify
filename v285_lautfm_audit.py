@@ -6,7 +6,14 @@ ACTIVE = ["beach-house-radio","slowdive-radio","cocteau-twins-radio","current-jo
 TRIAL = ["ruleofthree","fka-twigs-radio","bjoerk-radio","championshipvinyl","1000indie","indie_experience","the-cure-radio","cure","radiohead-radio","my-bloody-valentine-radio","the-smiths-radio","death-cab-for-cutie-radio","tame-impala-radio"]
 
 def main():
+    import os
+    # The sync module requires a client ID on import; no real credentials are supplied.
+    os.environ['SPOTIFY_CLIENT_ID'] = 'public-radio-audit-no-spotify'
+    os.environ.pop('SPOTIFY_REFRESH_TOKEN', None)
     import vuurland_sync as sync
+    def no_spotify(*args, **kwargs):
+        raise AssertionError('Spotify is forbidden in the public radio audit')
+    sync.spotify_request = no_spotify
     from vuurland_music_policy import global_music_reject_reason
     def inspect(pair):
         group, slug = pair
@@ -25,8 +32,11 @@ def main():
                 "accepted":len(accepted),"rejected":len(rejected),"examples":accepted[:15],
                 "rejected_examples":rejected[:8]}
     with ThreadPoolExecutor(max_workers=5) as pool:
-        for result in pool.map(inspect, [("active",s) for s in ACTIVE]+[("trial",s) for s in TRIAL]):
-            print("LAUTFM_AUDIT "+json.dumps(result,ensure_ascii=False),flush=True)
+        results = list(pool.map(inspect, [("active",s) for s in ACTIVE]+[("trial",s) for s in TRIAL]))
+    for result in results:
+        print("LAUTFM_AUDIT "+json.dumps(result,ensure_ascii=False),flush=True)
+    assert len(results) == len(ACTIVE) + len(TRIAL)
+    print('LAUTFM_AUDIT_COMPLETE', len(results), flush=True)
 
 if __name__ == "__main__":
     main()

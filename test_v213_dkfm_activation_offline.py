@@ -37,6 +37,8 @@ print("✅ 70 bronnen, DKFM-feeds en egoFM actief; veilige nulmeting, Duyster en
 # DIIV Radio: official last_songs API, safe parsing and failure isolation.
 import requests
 from unittest.mock import Mock, patch
+import os
+os.environ.setdefault('SPOTIFY_CLIENT_ID', 'offline-test-no-spotify')
 import vuurland_sync as sync
 response = Mock()
 response.json.return_value = [
