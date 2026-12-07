@@ -62286,15 +62286,6 @@
     "_v116_fifo_seq": 34097
   },
   {
-    "artist": "Charli xcx",
-    "title": "Guess (f Billie Eilish)",
-    "source": "wbru",
-    "_v116_fifo_seq": 27814,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795570063,
-    "_v270_retry": true
-  },
-  {
     "artist": "RODRIGO AMARANTE",
     "title": "Hourglass",
     "source": "dark_edge",
@@ -136778,5 +136769,151 @@
     "title": "chelsea",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 47072
+  },
+  {
+    "artist": "Aereogramme",
+    "title": "Indiscretion No 243",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 47073
+  },
+  {
+    "artist": "Charli xcx",
+    "title": "Guess (f Billie Eilish)",
+    "source": "wbru",
+    "_v116_fifo_seq": 27814,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796669163,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0IsIY8pfu1yaGkPUD7pkDx",
+          "title": "Guess featuring billie eilish",
+          "artists": [
+            "Charli xcx",
+            "Billie Eilish"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "3WOhcATHxK2SLNeP5W3v1v",
+          "title": "Guess featuring billie eilish",
+          "artists": [
+            "Charli xcx",
+            "Billie Eilish"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "3xz1rvRvprymW60s8GQuW7",
+          "title": "Guess",
+          "artists": [
+            "Charli xcx"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "66PT7opwow0PfydqjesZ3U",
+          "title": "Guess",
+          "artists": [
+            "Charli xcx"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "0Do1AZJJ03M0g8MmzUXLYf",
+          "title": "Guess featuring billie eilish",
+          "artists": [
+            "Charli xcx",
+            "Billie Eilish"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "0xzBmAsCfu3AzX1W0GYtMJ",
+          "title": "Guess",
+          "artists": [
+            "Charli xcx"
+          ],
+          "reason": "mandatory_guest_missing"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "artist:\"Charli xcx\" track:\"Guess\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Charli xcx\" track:\"Guess\"",
+      "hints": [
+        {
+          "title": "Guess featuring billie eilish",
+          "artists": [
+            "Charli xcx",
+            "Billie Eilish"
+          ],
+          "id": "0IsIY8pfu1yaGkPUD7pkDx",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Guess featuring billie eilish",
+          "artists": [
+            "Charli xcx",
+            "Billie Eilish"
+          ],
+          "id": "3WOhcATHxK2SLNeP5W3v1v",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Guess",
+          "artists": [
+            "Charli xcx"
+          ],
+          "id": "3xz1rvRvprymW60s8GQuW7",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Guess",
+          "artists": [
+            "Charli xcx"
+          ],
+          "id": "66PT7opwow0PfydqjesZ3U",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Guess featuring billie eilish",
+          "artists": [
+            "Charli xcx",
+            "Billie Eilish"
+          ],
+          "id": "0Do1AZJJ03M0g8MmzUXLYf",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Guess",
+          "artists": [
+            "Charli xcx"
+          ],
+          "id": "0xzBmAsCfu3AzX1W0GYtMJ",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Charli xcx\" track:\"Guess\""
+      ],
+      "at": 1796647563,
+      "reason": "artist_found_title_differs"
+    }
   }
 ]
