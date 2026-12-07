@@ -897,15 +897,6 @@
     "_v116_fifo_seq": 15601
   },
   {
-    "artist": "Curve",
-    "title": "Hung Up",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 7277,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794571744,
-    "_v270_retry": true
-  },
-  {
     "artist": "Flora Lux Victoria",
     "title": "Let Them Devour Me",
     "source": "dkfm_shoegaze",
@@ -135051,5 +135042,121 @@
     "title": "All I Need",
     "source": "egofm_chillout",
     "_v116_fifo_seq": 46956
+  },
+  {
+    "artist": "Curve",
+    "title": "Hung Up",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 7277,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796640295,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1fIfAzuhDXMcjdFGdbAiWW",
+          "title": "Hung Up On You",
+          "artists": [
+            "Fountains Of Wayne"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1Ov6WbhK3JIk7jwO0FYvgI",
+          "title": "Mind If I Stay",
+          "artists": [
+            "Kadebostany"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Me8qiJo2j9CZDMM2UxAJm",
+          "title": "The Architect",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "149ZWdlGmAcUAVtTCKpbKO",
+          "title": "Hung Up",
+          "artists": [
+            "Madonna"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2RwHlW9DK3fiSDBPXODUft",
+          "title": "Of Course We Love You, But Now We're Going To Love You With The Phone Hung Up",
+          "artists": [
+            "The Campaign For Real-Time"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0MCMJb3nSrs5ioE6DudxNl",
+          "title": "Young Hearts Run Free",
+          "artists": [
+            "Candi Staton"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6lJrZhRoztF4pcOWI33ZH9",
+          "title": "And Then I Woke Up",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5BCCOdNoPVW8J6NjWevOr4",
+          "title": "The Face Of The Planet",
+          "artists": [
+            "The Subs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7t6PiXtldHUyVEguxaDT2y",
+          "title": "Monday Mornings",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5IFfgAeAw566eICWA5or9L",
+          "title": "Hung Up - Radio Version",
+          "artists": [
+            "Madonna"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Curve Hung Up"
+      ],
+      "request_kind": "search",
+      "replay_query": "Curve Hung Up",
+      "hints": [
+        {
+          "title": "Hung Up",
+          "artists": [
+            "Madonna"
+          ],
+          "id": "149ZWdlGmAcUAVtTCKpbKO",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Curve Hung Up"
+      ],
+      "at": 1796618695,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
