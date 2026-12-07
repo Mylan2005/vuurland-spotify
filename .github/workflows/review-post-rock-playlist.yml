@@ -1,0 +1,51 @@
+name: Read-only public playlist review
+on:
+  push:
+    branches: [review-post-rock-playlist-2i76]
+    paths: ['.github/workflows/review-post-rock-playlist.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read public playlist only
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import urllib.request as u, urllib.parse as p, json, os, time
+          pid = '2i76MWGXRQ3fOqAdM7jnWw'
+          def get(url, data=None, token=None):
+              req = u.Request(url, data=data, headers={'Authorization':'Bearer '+token} if token else {})
+              with u.urlopen(req,timeout=25) as r:
+                  return json.load(r)
+          auth = get('https://accounts.spotify.com/api/token',p.urlencode({'grant_type':'refresh_token','refresh_token':os.environ['SPOTIFY_REFRESH_TOKEN'],'client_id':os.environ['SPOTIFY_CLIENT_ID']}).encode())
+          token = auth['access_token']
+          root = 'https://api.spotify.com/v1/playlists/'+pid
+          info = get(root,token=token)
+          if info.get('public') is not True:
+              raise SystemExit('Not confirmed public; no playlist data logged.')
+          offset=0
+          expected=None
+          out=[]
+          while True:
+              page=get(root+'/items?'+p.urlencode({'limit':50,'offset':offset}),token=token)
+              rows=page.get('items')
+              total=page.get('total')
+              if not isinstance(rows,list) or type(total) is not int or (not rows and offset<total):
+                  raise SystemExit('Invalid or incomplete response')
+              if expected is None: expected=total
+              if expected!=total: raise SystemExit('Playlist changed during reading')
+              for row in rows:
+                  t=row.get('item') or row.get('track') or {}
+                  out.append([', '.join(a.get('name','') for a in t.get('artists',[])),t.get('name','')])
+              offset+=len(rows)
+              if offset>=total: break
+              time.sleep(1)
+          if offset!=expected: raise SystemExit('Incomplete playlist')
+          print('REVIEW_TOTAL',expected)
+          for row in out: print('REVIEW_TRACK',json.dumps(row,ensure_ascii=False))
+          PY
