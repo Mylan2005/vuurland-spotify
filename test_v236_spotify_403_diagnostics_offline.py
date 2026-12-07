@@ -1,5 +1,7 @@
 """Offline safety: 403 endpoint/metadata privacy, cooldown, queue preservation."""
 import ast
+from contextlib import redirect_stdout
+from io import StringIO
 from pathlib import Path
 from v236_spotify_403_diagnostics import safe_spotify_endpoint, safe_403_detail
 
@@ -39,11 +41,20 @@ def sync():
     raise RuntimeError(message)
 for expiry in (time.time() + 3600, time.time() - 1):
     env = {"sync": sync, "load_cache": lambda: {"__spotify_server_error_until": expiry}, "time": time}
-    try:
-        exec(compiled, env)
-    except SystemExit as exc:
-        assert expiry > time.time() and exc.code == 75
-    except RuntimeError as exc:
-        assert expiry <= time.time() and str(exc) == message
-    else:
-        raise AssertionError("403 must not be silently ignored")
+    # Only this deliberately injected exception is captured. Real production
+    # errors still go through the unchanged live_music_stream error handler.
+    # An unexpected exception/assertion still fails the preflight visibly.
+    simulated_output = StringIO()
+    with redirect_stdout(simulated_output):
+        try:
+            exec(compiled, env)
+        except SystemExit as exc:
+            assert expiry > time.time() and exc.code == 75
+        except RuntimeError as exc:
+            assert expiry <= time.time() and str(exc) == message
+        else:
+            raise AssertionError("403 must not be silently ignored")
+    captured = simulated_output.getvalue()
+    assert "❌ Er ging iets mis:" in captured
+    assert message in captured
+print("✅ v236: beide gesimuleerde 403-scenario's getest; geen echte Spotify-aanroep.")
