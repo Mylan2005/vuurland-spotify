@@ -33,6 +33,7 @@ import v273_evidence_learning as v273
 import v274_playlist_source as v274
 import v275_post_rock_nation as v275
 import v282_caprice_post_metal as v282
+import v287_pinguin_indie as v287
 from v258_matcher_triage import (classify_candidates as v258_classify, early_park_after_weak_results as v258_early_park, record_miss as v258_record_miss)
 from v250_cure_album_version import owner_approved_album_version
 from v252_unavailable_radio_x import skip_unavailable_radio_x_recording
@@ -198,7 +199,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal")  # 21 live bronnen; alleen laut.fm Post Rock blijft actief.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie")  # 22 live bronnen; alleen laut.fm Post Rock blijft actief.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -7489,6 +7490,8 @@ def v96_collect_live_plays(radio_sources, cache, seen, live_queue,
             arrivals = v275.new_arrivals(source["tracks"], current, cache)
         elif sid == "caprice_post_metal":
             arrivals = v282.new_arrivals(source["tracks"], current, cache)
+        elif sid == "pinguin_indie":
+            arrivals = v287.new_arrivals(current, old, snapshot_times.get(sid), source.get("polled_at", time.time()))
         elif not isinstance(old, list):
             if sid in RADIO_SOURCE_ORDER:
                 arrivals = []
@@ -8289,6 +8292,7 @@ def sync():
         "post_rock_nation": ("Post-Rock Nation Radio", v275.fetch_tracks, "__last_radio_key_post_rock_nation"),
         "laut_fm_post_rock": ("laut.fm Post Rock", get_laut_fm_post_rock_tracks, "__last_radio_key_laut_fm_post_rock"),
         "caprice_post_metal": ("Radio Caprice - Post Metal", v282.fetch_tracks, "__last_radio_key_caprice_post_metal"),
+        "pinguin_indie": ("Pinguin Indie", v287.fetch_tracks, "__last_radio_key_pinguin_indie"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
     radio_sources = v277_fetch_sources(source_catalog, RADIO_SOURCE_ORDER)
