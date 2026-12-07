@@ -136323,12 +136323,6 @@
     "_v116_fifo_seq": 47122
   },
   {
-    "artist": "Apocalipsis",
-    "title": "Siglos De Continuas Matanzas",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 47124
-  },
-  {
     "artist": "Rosetta",
     "title": "Au Pays Natal",
     "source": "caprice_post_metal",
@@ -138757,5 +138751,144 @@
     "title": "Waiting In Vain",
     "source": "flux_lounge",
     "_v116_fifo_seq": 47409
+  },
+  {
+    "artist": "Bored at My Grandmas House",
+    "title": "Skin",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 47410
+  },
+  {
+    "artist": "Dance 2 Trance",
+    "title": "We Came In Peace (Remix)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 47411
+  },
+  {
+    "artist": "Christian Jay Bolland",
+    "title": "Space invader",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 47412
+  },
+  {
+    "artist": "Beach House",
+    "title": "April Suzanne",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 47413
+  },
+  {
+    "artist": "Dreamer Isioma",
+    "title": "Valentina",
+    "source": "flux_lounge",
+    "_v116_fifo_seq": 47414
+  },
+  {
+    "artist": "Apocalipsis",
+    "title": "Siglos De Continuas Matanzas",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 47124,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5bMyN3AEGrmJLpfnPuxXQv",
+          "title": "Agnus Dei",
+          "artists": [
+            "Samuel Barber",
+            "Vlaams Radiokoor",
+            "Bart Van Reyn"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "41aw06k1essSHJoLakIonb",
+          "title": "Epocalipsis",
+          "artists": [
+            "Virus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3KJ9X26d8RBmOizp52ZfL3",
+          "title": "Luchtbegrafenis",
+          "artists": [
+            "Aufhebung"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4OX6SDwR3qw6GgwG7T8NVI",
+          "title": "Aan De Congostroom (Bonobo!) [feat. Hannelore Bedert]",
+          "artists": [
+            "Radio Oorwoud",
+            "Hannelore Bedert"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2MDlJpVSmm0NHEIDnyRELU",
+          "title": "Nadie Como Tú",
+          "artists": [
+            "JB Lopez"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6wl2rpks0hkq0IvSEfvmqE",
+          "title": "Impacto",
+          "artists": [
+            "Enzo Bussi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6ZTAkqMSmefoVAfzcSCjxX",
+          "title": "Malicia",
+          "artists": [
+            "Mägo de Oz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0l7mPqnccMAWp66vdn1DPx",
+          "title": "Malicia",
+          "artists": [
+            "Mägo de Oz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7EBnsU04sQqDoXb3fnkQxJ",
+          "title": "El cobrador",
+          "artists": [
+            "Jerenomuere",
+            "Dj Alkalina"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Bx8Bx5limYNhs4s1JjBRm",
+          "title": "Sentido",
+          "artists": [
+            "Big K El Farsante"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Siglos De Continuas Matanzas Apocalipsis"
+      ],
+      "request_kind": "search",
+      "replay_query": "Siglos De Continuas Matanzas Apocalipsis",
+      "hints": [],
+      "queries": [
+        "Siglos De Continuas Matanzas Apocalipsis"
+      ],
+      "at": 1796681558,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796685158
   }
 ]
