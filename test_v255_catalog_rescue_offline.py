@@ -137,3 +137,8 @@ for a, t in [("Bon Iver", "Roslyn (with St. Vincent)"), ("The Ocean Collective",
 for a, t in [("Bon Iver", "Roslyn (with Other Artist)"), ("Other Artist", "Roslyn (with St. Vincent)"), ("The Ocean Collective", "Permian / The Great Dying (Live)"), ("Kokomo", "Rund um den Tegernsee")]:
     assert metadata(a, t) == (a, t)
     assert "v283_verified_dec7_metadata" not in applicable_rules(a, t)
+
+assert final_search_hint("Example", "Another Song (with Guest Artist)", {}, 1) == 'artist:"Example" track:"Another Song"'
+assert final_search_hint("Example", "Opening / Second Chapter", {}, 1) == 'artist:"Example" track:"Opening: Second Chapter"'
+assert final_search_hint("Example", "Opening / Second Chapter (Live)", {}, 1) is None
+assert final_search_hint("Example", "Opening / Second Chapter", {}, 1, protected=True) is None
