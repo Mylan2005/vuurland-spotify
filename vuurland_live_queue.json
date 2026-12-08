@@ -1275,12 +1275,6 @@
     "_v116_fifo_seq": 16291
   },
   {
-    "artist": "VIM",
-    "title": "Down",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 16292
-  },
-  {
     "artist": "Bleach Dream",
     "title": "Bayshore",
     "source": "dkfm_shoegaze",
@@ -147389,13 +147383,6 @@
     "_v116_fifo_seq": 49052
   },
   {
-    "artist": "Asobi Seksu",
-    "title": "Strings",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 16289,
-    "_v34_retry_at": 1796767599
-  },
-  {
     "artist": "Yndi Halda",
     "title": "We Flood Empty Lakes",
     "source": "laut_fm_post_rock",
@@ -147905,5 +147892,173 @@
     "title": "Mone",
     "source": "soma_n5md",
     "_v116_fifo_seq": 49137
+  },
+  {
+    "artist": "RY X",
+    "title": "Sweat - Dusk Session",
+    "source": "dreampop_radio",
+    "_v116_fifo_seq": 49138
+  },
+  {
+    "artist": "Tars",
+    "title": "Hab 100-g",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 49140
+  },
+  {
+    "artist": "Rounhaa",
+    "title": "BALTIGO",
+    "source": "radio_phenix",
+    "_v116_fifo_seq": 49141
+  },
+  {
+    "artist": "Canyon City",
+    "title": "So Are We",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 49142
+  },
+  {
+    "artist": "The Walkabouts",
+    "title": "Straight to the Stars",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 49143
+  },
+  {
+    "artist": "dreissk",
+    "title": "shadow fall",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 49144
+  },
+  {
+    "artist": "the lily robinsons",
+    "title": "New Glasses",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 49145
+  },
+  {
+    "artist": "Asobi Seksu",
+    "title": "Strings",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 16289,
+    "_v34_retry_at": 1796771562
+  },
+  {
+    "artist": "VIM",
+    "title": "Down",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 16292,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "64LUZSKpiD8SiGg5fPmkDz",
+          "title": "Falling Down",
+          "artists": [
+            " Icare Sandilas"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "02TBcNZp9UljMpxnMLwnOf",
+          "title": "Odsjaji",
+          "artists": [
+            "Vimoksha"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3HqMNVLHaDeZKEZpkKDsID",
+          "title": "Going Down",
+          "artists": [
+            "Vimse Yx"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0FcLmvpTzalav357RTyIhJ",
+          "title": "Upside Down",
+          "artists": [
+            "Vim"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3adVmjZTOjUGeDL1PULu1u",
+          "title": "Ten Feet Down",
+          "artists": [
+            "Lily J",
+            "Vimoksha"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3mHGwWHpPxxjuxejo6NpWN",
+          "title": "Downtime - Vimes Remix",
+          "artists": [
+            "Kat Vinter",
+            "VIMES"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "634ekSx70Ic3mzybs03AsK",
+          "title": "Down Here",
+          "artists": [
+            "ViMa"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1mycJG1VSfWiraEP1bKoGN",
+          "title": "DOWNTOWN",
+          "artists": [
+            "Vimmy",
+            "Ben Larson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "13ORmUFSdzzSHCi6LLRJiy",
+          "title": "Downtown",
+          "artists": [
+            "Lux Vimdor"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0IUvPuzX425x6lgL5JiQTG",
+          "title": "Lie Down Low",
+          "artists": [
+            "Vim Cortez"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"VIM\" track:\"Down\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"VIM\" track:\"Down\"",
+      "hints": [
+        {
+          "title": "Upside Down",
+          "artists": [
+            "Vim"
+          ],
+          "id": "0FcLmvpTzalav357RTyIhJ",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"VIM\" track:\"Down\""
+      ],
+      "at": 1796767966,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796771566
   }
 ]
