@@ -126,13 +126,29 @@ _DEC7_ALBUMS = {
     ("stimming x lambert", "trauerweide"): "Exodus",
 }
 
+# Dec 8: exact translated radio title and verified release search hints.
+# https://open.spotify.com/embed/artist/1Xl5hsislt88ijOD3EZsOY?theme=0
+# https://open.spotify.com/embed/artist/17o6H1EQGD90TQxJ4pErIU
+# https://varnishlapiscine.bandcamp.com/album/lets-talk
+_DEC8_CREDITS = {
+    ("samaris", "i would come to be happy"): ("Samaris", "Ég Vildi Fegin Verða"),
+}
+_DEC8_ALBUMS = {
+    ("samaris", "ég vildi fegin verða"): "Silkidrangar",
+    ("varnish la piscine", "lets talk"): "LETS TALK",
+}
+
+def dec8_retry_relevant(artist, title):
+    key = (str(artist or "").strip().casefold(), str(title or "").strip().casefold())
+    return key in _DEC8_CREDITS or key in _DEC8_ALBUMS
+
 def dec7_retry_relevant(artist, title):
     key = (str(artist or "").strip().casefold(), str(title or "").strip().casefold())
     return key in _DEC7_CREDITS or key in _DEC7_ALBUMS
 
 def catalog_metadata(artist, title):
     a, t = str(artist or "").strip(), str(title or "").strip()
-    exact = _DEC7_CREDITS.get((a.casefold(), t.casefold()))
+    exact = _DEC8_CREDITS.get((a.casefold(), t.casefold())) or _DEC7_CREDITS.get((a.casefold(), t.casefold()))
     if exact:
         return exact
     if (a.casefold(), t.casefold()) == (
@@ -169,8 +185,8 @@ def safe_catalog_album_query(artist, title, variant):
     artist, title = v278_metadata(artist, title)
     key = (artist.casefold(), title.casefold())
     # Resolve exact source credits before using the independently known album.
-    a2, t2 = _DEC7_CREDITS.get(key, (artist, title))
-    album = _ALBUMS.get(key) or _DEC7_ALBUMS.get((a2.casefold(), t2.casefold()))
+    a2, t2 = _DEC8_CREDITS.get(key) or _DEC7_CREDITS.get(key, (artist, title))
+    album = _ALBUMS.get(key) or _DEC8_ALBUMS.get((a2.casefold(), t2.casefold())) or _DEC7_ALBUMS.get((a2.casefold(), t2.casefold()))
     if (a2, t2) != (artist, title):
         artist, title = a2, t2
     # Preserve the complete candidate credits in the validator, but use the
@@ -203,6 +219,17 @@ def final_search_hint(artist, title, state, attempt, *, protected=False):
         options.append(album)
     if not protected:
         options.extend(v281_search_options(a, t))
+        # Search-only apostrophe variants for unambiguous English contractions.
+        # Full artist/title/edition guards still decide the candidate identity.
+        if not re.search(r"\b(?:live|remix|mix|edit|demo|acoustic|version|session|instrumental|feat|featuring|ft)\b", t, re.I):
+            alternate = re.sub(r"(?<=\w)['’](?=\w)", "", t)
+            if alternate == t:
+                contractions = {"lets": "let's", "dont": "don't", "doesnt": "doesn't",
+                                "cant": "can't", "wont": "won't", "isnt": "isn't"}
+                alternate = re.sub(r"\b(?:lets|dont|doesnt|cant|wont|isnt)\b",
+                                   lambda m: contractions[m[0].casefold()], t, flags=re.I)
+            if alternate != t:
+                options.append(f"artist:{quote(a)} track:{quote(alternate)}")
         # Explicit cross credits are sometimes a single catalog artist name.
         # Search the full literal artist before trying its individual parts.
         if re.search(r"\s+(?:x|×)\s+", a, re.I):

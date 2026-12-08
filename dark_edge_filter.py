@@ -64,6 +64,8 @@ DARK_EDGE_USER_BLOCKED_TRACKS = (
 
 # Bevestigd Roemeenstalige opnames blijven geweerd.
 DARK_EDGE_BLOCKED_RECORDINGS = frozenset({
+    # Confirmed German-language recording observed 2026-12-08; no artist-wide ban.
+    ("peter fox", "alles neu"),
     ("travka", "distante"),
     ("grimus", "priveste-ma"),
 })
@@ -129,6 +131,8 @@ def dark_edge_reject_reason(artist, title):
         return "bevestigd Roemeenstalige opname"
     if (a, t) in DARK_EDGE_BLOCKED_RECORDINGS:
         return "expliciet uitgesloten opname"
+    if a == "peter fox" and re.match(r"^alles neu(?:\s*\(|\s+[-–—]\s+)", t):
+        return "bevestigd Duitstalige opname"
 
     # Explicit feat./ft./featuring/with, also within parentheses.
     # 'Sam Smiths' is not 'Sam Smith' and may safely pass.

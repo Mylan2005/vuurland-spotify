@@ -178,3 +178,23 @@ for a,t in [
     assert not dec7_retry_relevant(a,t)
     assert query(a,t,1) is None
 print("Dec 7 late report: exact corrections, album hints and scoped retries.")
+
+# Dec 8 verified metadata; no guessed title for numbered radio placeholders.
+from v255_catalog_rescue import dec8_retry_relevant
+from dark_edge_filter import dark_edge_reject_reason
+from vuurland_music_policy import global_music_reject_reason
+assert metadata("Samaris", "I Would Come To Be Happy") == ("Samaris", "Ég Vildi Fegin Verða")
+assert query("Samaris", "I Would Come To Be Happy", 1) == '"Samaris" "Ég Vildi Fegin Verða" "Silkidrangar"'
+assert query("Varnish La Piscine", "LETS TALK", 1) == '"Varnish La Piscine" "LETS TALK" "LETS TALK"'
+for a, t in [("Samaris", "I Would Come To Be Happy"), ("Varnish La Piscine", "LETS TALK")]:
+    assert dec8_retry_relevant(a, t)
+    assert "dec8_exact_catalog_recovery" in applicable_rules(a, t)
+assert metadata("Moon Wiring Club", "Track 03") == ("Moon Wiring Club", "Track 03")
+assert not dec8_retry_relevant("Moon Wiring Club", "Track 03")
+assert metadata("Samaris", "I Would Come To Be Happy (Live)") == ("Samaris", "I Would Come To Be Happy (Live)")
+assert final_search_hint("Example", "Dont Go", {}, 1) == 'artist:"Example" track:"don\'t Go"'
+assert final_search_hint("Example", "Dont Go (Live)", {}, 1, protected=True) is None
+assert dark_edge_reject_reason("PETER FOX", "Alles neu")
+assert global_music_reject_reason("Peter Fox", "Alles neu (Remaster)")
+assert not dark_edge_reject_reason("Other Artist", "Alles neu")
+print("Dec 8 exact catalog metadata, search typography and German recording guard passed.")
