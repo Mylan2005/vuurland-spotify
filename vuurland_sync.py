@@ -199,7 +199,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge")  # 24 live bronnen; geen artiestenradio of jazz-only bronnen.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md")  # 27 live bronnen; geen artiestenradio of jazz-only bronnen.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -1568,6 +1568,15 @@ def get_soma_digitalis_tracks():
 
 def get_soma_folkfwd_tracks():
     return get_somafm_tracks("folkfwd", "SomaFM Folk Forward")
+
+
+def get_soma_n5md_tracks():
+    return get_somafm_tracks("n5md", "SomaFM n5MD")
+
+
+def get_caprice_indie_folk_tracks():
+    from v290_caprice_indie_folk import fetch_tracks
+    return fetch_tracks()
 
 
 def get_soma_lush_tracks():
@@ -8341,6 +8350,9 @@ def sync():
         "pinguin_indie": ("Pinguin Indie", v287.fetch_tracks, "__last_radio_key_pinguin_indie"),
         "radio_phenix": ("Radio Phenix", get_radio_phenix_tracks, "__last_radio_key_radio_phenix"),
         "flux_lounge": ("FluxLounge", get_flux_lounge_tracks, "__last_radio_key_flux_lounge"),
+        "soma_folkfwd": ("SomaFM Folk Forward", get_soma_folkfwd_tracks, "__last_radio_key_soma_folkfwd"),
+        "caprice_indie_folk": ("Radio Caprice - Indie Folk", get_caprice_indie_folk_tracks, "__last_radio_key_caprice_indie_folk"),
+        "soma_n5md": ("SomaFM n5MD", get_soma_n5md_tracks, "__last_radio_key_soma_n5md"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
     radio_sources = v277_fetch_sources(source_catalog, RADIO_SOURCE_ORDER)

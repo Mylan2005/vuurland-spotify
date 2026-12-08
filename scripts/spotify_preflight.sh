@@ -103,3 +103,5 @@ python3 test_v277_parallel_sources_offline.py
 echo "✅ Volledige offline veiligheidstests geslaagd."
 
 python3 test_v282_caprice_post_metal_offline.py
+
+python3 test_v290_new_sources_offline.py

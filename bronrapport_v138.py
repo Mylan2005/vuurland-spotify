@@ -29,6 +29,9 @@ ACTIVE_SOURCES = {
  'pinguin_indie': 'Pinguin Indie',
  'radio_phenix': 'Radio Phenix',
  'flux_lounge': 'FluxLounge',
+ 'soma_folkfwd': 'SomaFM Folk Forward',
+ 'caprice_indie_folk': 'Radio Caprice - Indie Folk',
+ 'soma_n5md': 'SomaFM n5MD',
 }
 # Duyster is a separate archive workflow, not a live RadioBox feed.
 ARCHIVE_SOURCES = {
