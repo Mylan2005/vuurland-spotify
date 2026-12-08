@@ -4088,6 +4088,37 @@ def find_spotify_track(
         elif _v279_album and search_variant == 1:
             query = f'artist:"Lorelei" track:"{_v279_title}" album:"{_v279_album}"'
         v272.remember_query(matcher_state, query)
+    # Final retry diversification: use the ACTUAL previous Spotify queries
+    # (v264 records them after the response), not intermediate planner guesses.
+    # Preserve the first search, catalog locators and all acceptance guards.
+    if not catalog_id and search_variant >= 1:
+        def _v292_query_key(value):
+            value = " ".join(str(value or "").casefold().split())
+            # Reversing two exact field filters is not a new search strategy.
+            fields = re.findall(r'(?:artist|track):"[^"]+"', value)
+            if len(fields) == 2 and not re.sub(r'(?:artist|track):"[^"]+"', '', value).strip():
+                return " ".join(sorted(fields))
+            return value
+
+        _v292_seen = {_v292_query_key(q) for q in matcher_state.get("queries", [])}
+        if _v292_query_key(query) in _v292_seen:
+            _v292_a = " ".join(str(spotify_search_artist or artist).replace('"', ' ').split())
+            # Protected editions retain their full source title in rescue searches.
+            _v292_t = " ".join(str(title if protected_query else search_title).replace('"', ' ').split())
+            _v292_options = [
+                f'artist:"{_v292_a}" track:"{_v292_t}"',
+                f'track:"{_v292_t}" {_v292_a}',
+                f'"{_v292_t}" "{_v292_a}"',
+                f'artist:"{_v292_a}" {_v292_t}',
+                f'{_v292_a} {_v292_t}',
+                f'{_v292_t} {_v292_a}',
+            ] if _v292_a and _v292_t else []
+            _v292_fresh = next((q for q in _v292_options if _v292_query_key(q) not in _v292_seen), None)
+            if _v292_fresh:
+                query = _v292_fresh
+                matcher_state["strategy"] = "distinct_final_retry"
+                print("🔎 v292: herhaalde zoekquery vervangen door een nieuwe strategie.")
+                v272.remember_query(matcher_state, query)
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
         print(f"📀 {catalog_reason} cataloguscontrole: {artist} — {title} (geen Search nodig; volledige validatie)")
@@ -10447,7 +10478,7 @@ def sync():
                 v258_record_miss(
                     cache, key, failed_source, artist, title,
                     triage_kind, triage_candidates, item.get("_v34_search_variant", 0))
-                if v258_should_park and int(item.get("_v34_search_variant", 0) or 0) >= 1:
+                if v258_should_park and int(item.get("_v34_search_variant", 0) or 0) >= 2:
                     v51_radio_park(cache, artist, title, failed_source, count)
                     # Keep clear diagnostic evidence even after parking.
                     cache.setdefault("__v51_radio_unmatched", {}).setdefault(key, {})[
@@ -10455,7 +10486,7 @@ def sync():
                     live_queue.pop(0)
                     atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
                     save_cache(cache)
-                    print(f"🗃️ v258 weinig relevante resultaten na twee zoekstrategieën; "
+                    print(f"🗃️ v292 weinig relevante resultaten na de laatste zoekstrategie; "
                           f"geparkeerd: {artist} - {title}. Bronbeurt blijft eerlijk.")
                     continue
                 if triage_kind == "promising":
