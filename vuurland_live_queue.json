@@ -69573,15 +69573,6 @@
     "_v116_fifo_seq": 36453
   },
   {
-    "artist": "Geese",
-    "title": "Love Takes Miles (Cameron Winter solo)",
-    "source": "wbru",
-    "_v116_fifo_seq": 28811,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795688659,
-    "_v270_retry": true
-  },
-  {
     "artist": "BLUE PILOTS PROJECT",
     "title": "Reboot",
     "source": "dark_edge",
@@ -139302,5 +139293,128 @@
     "title": "Paris",
     "source": "flux_lounge",
     "_v116_fifo_seq": 47568
+  },
+  {
+    "artist": "Condre Scr",
+    "title": "Jerome",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 47569
+  },
+  {
+    "artist": "Oddisee",
+    "title": "Still Strange (feat. Priya Ragu & Sainte Ezekiel)",
+    "source": "radio_phenix",
+    "_v116_fifo_seq": 47570
+  },
+  {
+    "artist": "Slenderbodies",
+    "title": "Gray",
+    "source": "flux_lounge",
+    "_v116_fifo_seq": 47571
+  },
+  {
+    "artist": "Geese",
+    "title": "Love Takes Miles (Cameron Winter solo)",
+    "source": "wbru",
+    "_v116_fifo_seq": 28811,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796712184,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1DAYo6k16QPxLHxWneor18",
+          "title": "Seasons",
+          "artists": [
+            "Naomi Lewis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0mjB0AWAsneHqT1H2cOisO",
+          "title": "Tear You Up",
+          "artists": [
+            "Iskander Moon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1zOlQKRnYco58cuTDsP14r",
+          "title": "Without You",
+          "artists": [
+            "Silverchair"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5OtkXU388pR7gxmR4Niz9Z",
+          "title": "Teenage Love Made Me Insane",
+          "artists": [
+            "The High Dials"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1qFDtIHXmQvOqXPtiVurYX",
+          "title": "LY",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Ssh0pZhQKKPxnTiwcceLb",
+          "title": "Live Your Truth (The Cousin's Song)",
+          "artists": [
+            "Leroy McCarty"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7a5EuGwshF572Lk8Ry53wT",
+          "title": "Where The Angel Meets The Blue",
+          "artists": [
+            "Namoratron"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "06YNVgNe0hpwuDMm53xiNi",
+          "title": "Flashbacks",
+          "artists": [
+            "Rabbi Darkside"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Geese Love Takes Miles (Cameron Winter solo)"
+      ],
+      "request_kind": "search",
+      "replay_query": "Geese Love Takes Miles (Cameron Winter solo)",
+      "hints": [],
+      "queries": [
+        "Geese Love Takes Miles (Cameron Winter solo)"
+      ],
+      "at": 1796690584,
+      "reason": "neither_identity_found"
+    }
   }
 ]
