@@ -1,0 +1,64 @@
+name: Remove KISS - Strutter (explicit user request)
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/remove-kiss-strutter.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: vuurland-remove-kiss-strutter
+  cancel-in-progress: false
+jobs:
+  remove:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Remove only the confirmed KISS recording from recent Vuurland additions
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+          VUURLAND_DATA_DIR: ${{ github.workspace }}
+        run: |
+          python3 - <<'PY'
+          import re
+          from vuurland_sync import load_cache, spotify_request, remove_tracks
+          cache = load_cache()
+          volume = int(cache.get("__vuurland_active_volume", 0))
+          mapping = cache.get("__vuurland_volume_playlists", {})
+          ids = list(dict.fromkeys(mapping.get(str(n)) for n in (volume, volume-1) if n >= 1))
+          ids = [p for p in ids if isinstance(p, str) and re.fullmatch(r"[A-Za-z0-9]{22}", p)]
+          if not ids:
+              raise RuntimeError("Geen gecontroleerde Vuurland volume-ID.")
+          def recent(pid):
+              endpoint = f"/playlists/{pid}/items"
+              first = spotify_request("GET", endpoint, params={"limit": 1, "offset": 0})
+              total = first["total"]
+              found = set()
+              for offset in range(max(0, total - 200), total, 50):
+                  data = spotify_request("GET", endpoint, params={"limit": 50, "offset": offset})
+                  for row in data.get("items", []):
+                      track = row.get("item") or row.get("track") or {}
+                      names = [str(a.get("name", "")).strip().casefold() for a in track.get("artists", [])]
+                      uri = str(track.get("uri") or "")
+                      if names == ["kiss"] and str(track.get("name", "")).strip().casefold() == "strutter" and re.fullmatch(r"spotify:track:[A-Za-z0-9]{22}", uri):
+                          found.add(uri)
+              return found
+          removed = 0
+          for pid in ids:
+              targets = recent(pid)
+              if targets:
+                  remove_tracks(pid, sorted(targets))
+                  if recent(pid) & targets:
+                      raise RuntimeError("Verwijdering niet bevestigd.")
+                  removed += len(targets)
+                  print(f"Bevestigd verwijderd: KISS - Strutter, volume playlist {pid}")
+                  break
+          if not removed:
+              raise RuntimeError("Exacte opname niet gevonden in de recente playlistnummers; niets verwijderd.")
+          PY
