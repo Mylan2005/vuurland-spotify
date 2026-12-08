@@ -135029,12 +135029,6 @@
     "_v116_fifo_seq": 47142
   },
   {
-    "artist": "Cavernlight",
-    "title": "Lay Your Woes Upon the Ground & Know That the End Will Soon Swallow You",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 47145
-  },
-  {
     "artist": "Day Wave",
     "title": "Where Do You Go",
     "source": "indie_x_fm",
@@ -141607,5 +141601,128 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796714337
+  },
+  {
+    "artist": "Distances",
+    "title": "Centrifuge",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 47978
+  },
+  {
+    "artist": "Vacations",
+    "title": "So Suddenly",
+    "source": "radio_phenix",
+    "_v116_fifo_seq": 47979
+  },
+  {
+    "artist": "Sylvan Esso",
+    "title": "Frequency",
+    "source": "flux_lounge",
+    "_v116_fifo_seq": 47980
+  },
+  {
+    "artist": "Cavernlight",
+    "title": "Lay Your Woes Upon the Ground & Know That the End Will Soon Swallow You",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 47145,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0mydUN9EhC55Hek8bqxYWG",
+          "title": "End of the Line",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0Im7kWZ0v2rFZyn7zy55FP",
+          "title": "Dawn of the Freak",
+          "artists": [
+            "The Haunted Youth"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2d0Px37mR8UV8xtB4wgBap",
+          "title": "Orange",
+          "artists": [
+            "Metal Molly"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5QtENeGhdfTqLv5HdJ6PHd",
+          "title": "Everglades",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "07dMoh9gW06wTuiCmy5xg0",
+          "title": "Reveal",
+          "artists": [
+            "Emmy d'Arc"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Lay Your Woes Upon the Ground & Know That the End Will Soon Swallow You Cavernlight"
+      ],
+      "request_kind": "search",
+      "replay_query": "Lay Your Woes Upon the Ground & Know That the End Will Soon Swallow You Cavernlight",
+      "hints": [],
+      "queries": [
+        "Lay Your Woes Upon the Ground & Know That the End Will Soon Swallow You Cavernlight"
+      ],
+      "at": 1796710922,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796714522
   }
 ]
