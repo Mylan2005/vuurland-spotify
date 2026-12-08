@@ -198,3 +198,25 @@ assert dark_edge_reject_reason("PETER FOX", "Alles neu")
 assert global_music_reject_reason("Peter Fox", "Alles neu (Remaster)")
 assert not dark_edge_reject_reason("Other Artist", "Alles neu")
 print("Dec 8 exact catalog metadata, search typography and German recording guard passed.")
+
+# Dec 8 evening: verified exact release hints and guarded chapter retrieval.
+from v255_catalog_rescue import dec8_evening_retry_relevant
+for a,t,album in [
+    ("The Ocean","Islands I","Islands / Tides"),
+    ("Nerina Pallot","Blood Is Blood","Dear Frustrated Superstar"),
+    ("William Orbit","Bubble Universe","Hello Waveforms"),
+]:
+    assert query(a,t,0) is None
+    assert query(a,t,1)==f'"{a}" "{t}" "{album}"'
+    assert dec8_evening_retry_relevant(a,t)
+    assert "dec8_evening_verified_release" in applicable_rules(a,t)
+for a,t in [("The Ocean","Islands II"),("William Orbit","Bubble Universe (Instrumental)"),("Nerina Pallot","Blood Is Blood (Live)"),("Hozier","Someone")]:
+    assert metadata(a,t)==(a,t)
+    assert not dec8_evening_retry_relevant(a,t)
+    assert query(a,t,1) is None
+assert final_search_hint("The Ocean","Islands I",{"queries":['"The Ocean" "Islands I" "Islands / Tides"']},2)=='artist:"The Ocean" track:"Islands 1"'
+assert final_search_hint("Example","Long Chapter III",{},1)=='artist:"Example" track:"Long Chapter 3"'
+assert final_search_hint("Example","Who Am I",{},1) is None
+assert final_search_hint("Example","Long Chapter III",{},1,protected=True) is None
+assert '("nerina pallot", "blood is blood"): "3wiVjOemlYSXKWWaTcTm6n"' in src
+print("Dec 8 evening: exact albums, Spotify locator and chapter retrieval guards passed.")

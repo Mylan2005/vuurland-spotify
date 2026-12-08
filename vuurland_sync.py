@@ -2782,6 +2782,8 @@ def v101_safe_title_spelling(title):
 # doorloopt de kandidaat dezelfde artiest-, titel-, regio- en versietoetsen.
 # Geen vrij toepasbare fuzzy uitzondering en geen tweede Spotify Search.
 V81_VERIFIED_CATALOG_TRACKS = {
+    # Exact public Spotify locator; full artist/title/market checks remain.
+    ("nerina pallot", "blood is blood"): "3wiVjOemlYSXKWWaTcTm6n",
     # Public catalog locators, not match approvals: full validation remains mandatory.
     ("oh hiroshima", "holding rivers"): "2hePbgQ0agdXo3bVw5WI2u",
     ("charli xcx", "guess (f billie eilish)"): "0Do1AZJJ03M0g8MmzUXLYf",

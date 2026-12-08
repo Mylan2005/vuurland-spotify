@@ -138,6 +138,20 @@ _DEC8_ALBUMS = {
     ("varnish la piscine", "lets talk"): "LETS TALK",
 }
 
+# Dec 8 evening: verified releases, not proof of Spotify availability.
+# https://www.metal-archives.com/albums/The_Ocean_Collective/Islands_-_Tides/55280
+# https://open.spotify.com/track/3wiVjOemlYSXKWWaTcTm6n
+# https://musicbrainz.org/release/d4589be6-2848-3f0b-8770-5498a4a419e6
+_DEC8_EVENING_ALBUMS = {
+    ("the ocean", "islands i"): "Islands / Tides",
+    ("nerina pallot", "blood is blood"): "Dear Frustrated Superstar",
+    ("william orbit", "bubble universe"): "Hello Waveforms",
+}
+
+def dec8_evening_retry_relevant(artist, title):
+    key = (str(artist or "").strip().casefold(), str(title or "").strip().casefold())
+    return key in _DEC8_EVENING_ALBUMS
+
 def dec8_retry_relevant(artist, title):
     key = (str(artist or "").strip().casefold(), str(title or "").strip().casefold())
     return key in _DEC8_CREDITS or key in _DEC8_ALBUMS
@@ -186,7 +200,7 @@ def safe_catalog_album_query(artist, title, variant):
     key = (artist.casefold(), title.casefold())
     # Resolve exact source credits before using the independently known album.
     a2, t2 = _DEC8_CREDITS.get(key) or _DEC7_CREDITS.get(key, (artist, title))
-    album = _ALBUMS.get(key) or _DEC8_ALBUMS.get((a2.casefold(), t2.casefold())) or _DEC7_ALBUMS.get((a2.casefold(), t2.casefold()))
+    album = _ALBUMS.get(key) or _DEC8_EVENING_ALBUMS.get(key) or _DEC8_ALBUMS.get((a2.casefold(), t2.casefold())) or _DEC7_ALBUMS.get((a2.casefold(), t2.casefold()))
     if (a2, t2) != (artist, title):
         artist, title = a2, t2
     # Preserve the complete candidate credits in the validator, but use the
@@ -219,6 +233,14 @@ def final_search_hint(artist, title, state, attempt, *, protected=False):
         options.append(album)
     if not protected:
         options.extend(v281_search_options(a, t))
+        # Search-only spelling of explicit terminal chapter numbers II-X.
+        # Avoid lone Roman I (pronoun) except the verified Islands I case.
+        # Never change source identity or accept a different part.
+        roman = {"I":"1","II":"2","III":"3","IV":"4","V":"5",
+                 "VI":"6","VII":"7","VIII":"8","IX":"9","X":"10"}
+        chapter = re.fullmatch(r"(.{5,})\s+(I|II|III|IV|V|VI|VII|VIII|IX|X)", t)
+        if chapter and (chapter[2] != "I" or (a.casefold(),t.casefold()) == ("the ocean","islands i")) and not re.search(r"\b(?:live|remix|mix|edit|demo|acoustic|version|session|instrumental|feat|featuring|ft)\b", t, re.I):
+            options.append(f"artist:{quote(a)} track:{quote(chapter[1] + ' ' + roman[chapter[2]])}")
         # Search-only apostrophe variants for unambiguous English contractions.
         # Full artist/title/edition guards still decide the candidate identity.
         if not re.search(r"\b(?:live|remix|mix|edit|demo|acoustic|version|session|instrumental|feat|featuring|ft)\b", t, re.I):
