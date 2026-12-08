@@ -6,7 +6,7 @@ from live_music_stream import BRONNEN
 from v290_caprice_indie_folk import parse_history, fetch_tracks
 import requests
 expected={"soma_folkfwd":"SomaFM Folk Forward","caprice_indie_folk":"Radio Caprice - Indie Folk","soma_n5md":"SomaFM n5MD"}
-assert s.RADIO_SOURCE_ORDER[-3:] == tuple(expected)
+assert tuple(x for x in s.RADIO_SOURCE_ORDER if x in expected) == tuple(expected)
 for key,name in expected.items():
     assert ACTIVE_SOURCES[key] == BRONNEN[key] == name
 with patch.object(s,"get_somafm_tracks",return_value=[("Test","Song")]) as getter:

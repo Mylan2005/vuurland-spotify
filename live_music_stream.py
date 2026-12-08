@@ -35,6 +35,7 @@ BRONNEN = {
     'soma_folkfwd': 'SomaFM Folk Forward',
     'caprice_indie_folk': 'Radio Caprice - Indie Folk',
     'soma_n5md': 'SomaFM n5MD',
+    'rtbf_jam': 'RTBF JAM',
 }
 SELECTIE = re.compile(r'(?:gezamenlijke FIFO:|bronrotatie:).*?\(bron:\s*([a-z0-9_]+)\)')
 ZOEKBEURT = re.compile(r'v224 Spotify-zoekbeurt:\s*([a-z0-9_]+)')
