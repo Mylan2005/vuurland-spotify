@@ -116946,12 +116946,6 @@
     "_v116_fifo_seq": 45705
   },
   {
-    "artist": "Mantis",
-    "title": "Must put horns on it",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 45706
-  },
-  {
     "artist": "Twin Oaks",
     "title": "Rumors",
     "source": "dkfm_shoegaze",
@@ -147082,5 +147076,143 @@
     "title": "Carottes",
     "source": "rtbf_jam",
     "_v116_fifo_seq": 48990
+  },
+  {
+    "artist": "Transmission0",
+    "title": "Vs. Vampire",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48991
+  },
+  {
+    "artist": "Ruti",
+    "title": "Monster (Mala Remix)",
+    "source": "radio_phenix",
+    "_v116_fifo_seq": 48992
+  },
+  {
+    "artist": "The Supremes",
+    "title": "I Can't Help Myself",
+    "source": "radio_phenix",
+    "_v116_fifo_seq": 48993
+  },
+  {
+    "artist": "Idlefon",
+    "title": "Wreck",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 48994
+  },
+  {
+    "artist": "Mantis",
+    "title": "Must put horns on it",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 45706,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0RwUOlZ1XXtFCszhiQSBxN",
+          "title": "Mantis",
+          "artists": [
+            "John Digweed",
+            "Nick Muir",
+            "Christian Smith",
+            "Wehbba"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5L8Nn8za5i0V2oThsqLnBU",
+          "title": "Mantis",
+          "artists": [
+            "Magnetude"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "7haFcQaoTBr2qY6G0r4JSH",
+          "title": "I Say a Little Prayer",
+          "artists": [
+            "Aretha Franklin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ZczOoLuCyDO5dKUPndxf5",
+          "title": "Say a Little Prayer - Live",
+          "artists": [
+            "Lianne La Havas"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5nVE45ithgyVocZp5XLAk6",
+          "title": "The Bug Collector",
+          "artists": [
+            "Haley Heynderickx"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3NfxSdJnVdon1axzloJgba",
+          "title": "I Say a Little Prayer",
+          "artists": [
+            "Aretha Franklin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "51yqYyIWI4ZyxwrPAY7FDL",
+          "title": "Mantis - Ian O’Donovan Remix",
+          "artists": [
+            "John Digweed",
+            "Nick Muir",
+            "Christian Smith",
+            "Wehbba",
+            "Ian O'Donovan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2gNvWEzTJ5pP6Mt1Hjnoai",
+          "title": "Talkin the Hardest",
+          "artists": [
+            "Giggs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3MTZVOfDaxeSSP2cjSbHtD",
+          "title": "To The Bone",
+          "artists": [
+            "Quavo",
+            "Takeoff",
+            "YoungBoy Never Broke Again"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Must put horns on it Mantis"
+      ],
+      "request_kind": "search",
+      "replay_query": "Must put horns on it Mantis",
+      "hints": [],
+      "queries": [
+        "Must put horns on it Mantis"
+      ],
+      "at": 1796761483,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796765083
   }
 ]
