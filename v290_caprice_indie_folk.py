@@ -1,45 +1,54 @@
-"""Indie Folk history, separate from the Post Metal recorder.
-Read public recently played metadata only. Unavailable or stale feeds fail closed.
-No Spotify API calls, no fabricated tracks, no retrospective backfill.
-"""
-import re
-import requests
-from bs4 import BeautifulSoup
-URL = "https://fulldial.com/radio-caprice-indie-folk-ru/playlist/"
+"""Radio Caprice Indie Folk, independent ICY monitor and FIFO cursor.
 
-def parse_history(html):
-    soup = BeautifulSoup(html, "html.parser")
-    heading = next((h for h in soup.find_all(["h1", "h2"]) if "recently played on radio caprice - indie folk" in h.get_text(" ", strip=True).casefold()), None)
-    if heading is None:
-        return []
-    if "stream unavailable right now" in soup.get_text(" ", strip=True).casefold():
-        return []
-    table = heading.find_next("table")
-    if table is None:
-        return []
-    out, seen = [], set()
-    for tr in table.find_all("tr"):
-        cells = tr.find_all("td", recursive=False)
-        if len(cells) != 3:
-            continue
-        stamp, a, t = [c.get_text(" ", strip=True) for c in cells]
-        if not re.fullmatch(r"\d{1,2}:\d{2}(?:\s*[AP]M)?", stamp, re.I):
-            continue
-        if not a or not t or len(a)>150 or len(t)>300:
-            continue
-        if a.casefold() in {"radio caprice", "radio caprice - indie folk", "station id", "jingle"} or t.casefold() in {"jingle", "station id", "advertisement"}:
-            continue
-        key = (a.casefold(), t.casefold())
-        if key not in seen:
-            seen.add(key)
-            out.append((a,t))
-    return out[:40]
+No dependency on third-party web history. Shares the Post Metal recorder.
+Never writes audio or calls Spotify. First observation is a live snapshot.
+"""
+import os
+import re
+import time
+import requests
+from urllib3.exceptions import HTTPError
+import v282_caprice_post_metal as cap
+
+NAME = "Radio Caprice - Indie Folk"
+STATE = "__v292_caprice_indie_folk_cursor_ns"
+SPOOL_ENV = "VUURLAND_CAPRICE_FOLK_SPOOL"
+# Historical exact station stream from the broadcaster playlist directory;
+# prefer fresh exact-name Radio Browser results before this fallback.
+LEGACY = "http://79.111.14.76:9117/"
+
+def stream_urls():
+    return cap.stream_urls((NAME, "RadCap - Indie Folk", "Radio Caprice Indie Folk"), LEGACY)
+
+def valid(artist, title):
+    a,t = artist.strip().casefold(),title.strip().casefold()
+    return bool(a and t and not re.match(r"^(?:radio\s*caprice|radcap|station\s*id|jingle|advertisement)\b", a)
+                and t not in {"jingle","station id","advertisement"})
 
 def fetch_tracks():
-    try:
-        r = requests.get(URL, headers={"User-Agent":"VuurlandSpotifySync/1.0"}, timeout=(5,10))
-        r.raise_for_status()
-        return parse_history(r.text)
-    except (requests.RequestException, ValueError, TypeError) as error:
-        print(f"Radio Caprice Indie Folk: bron tijdelijk onbereikbaar ({type(error).__name__})")
-        return []
+    path = os.environ.get(SPOOL_ENV)
+    if path:
+        return cap.load_spool(path)
+    # Safe compatibility with the current runner until it is restarted.
+    for url in stream_urls()[:2]:
+        try:
+            tracks = cap.icy_tracks(url, deadline=time.monotonic()+15)
+            try:
+                pair = next(tracks, None)
+                if pair and valid(*pair):
+                    return cap.Plays([(time.time_ns(), *pair)])
+            finally:
+                tracks.close()
+        except (requests.RequestException, HTTPError, OSError, ValueError):
+            continue
+    return cap.Plays()
+
+def new_arrivals(tracks, current, cache):
+    return cap.new_arrivals(tracks, current, cache, state=STATE)
+
+def monitor(path):
+    cap.monitor(path, urls=stream_urls, accept=valid)
+
+if __name__ == "__main__":
+    import sys
+    monitor(sys.argv[1])

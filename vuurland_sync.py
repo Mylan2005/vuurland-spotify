@@ -7553,6 +7553,9 @@ def v96_collect_live_plays(radio_sources, cache, seen, live_queue,
             arrivals = v275.new_arrivals(source["tracks"], current, cache)
         elif sid == "caprice_post_metal":
             arrivals = v282.new_arrivals(source["tracks"], current, cache)
+        elif sid == "caprice_indie_folk":
+            from v290_caprice_indie_folk import new_arrivals as folk_arrivals
+            arrivals = folk_arrivals(source["tracks"], current, cache)
         elif sid == "pinguin_indie":
             arrivals = v287.new_arrivals(current, old, snapshot_times.get(sid), source.get("polled_at", time.time()))
         elif not isinstance(old, list):

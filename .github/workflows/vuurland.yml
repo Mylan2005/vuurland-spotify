@@ -11,6 +11,9 @@ on:
       - '.github/workflows/vuurland.yml'
       - 'scripts/spotify_preflight.sh'
       - 'vuurland_sync.py'
+      - 'v290_caprice_indie_folk.py'
+      - 'v282_caprice_post_metal.py'
+      - 'test_v290_new_sources_offline.py'
       - 'bronrapport_v138.py'
       - 'live_music_stream.py'
       - 'test_v158_routing_offline.py'
@@ -81,7 +84,9 @@ jobs:
           SYNC_EXIT=0
           export VUURLAND_CAPRICE_SPOOL="$RUNNER_TEMP/caprice_post_metal_${GITHUB_RUN_ID}.jsonl"
           CAPRICE_PID=""
-          trap 'if [ -n "$CAPRICE_PID" ]; then kill "$CAPRICE_PID" 2>/dev/null || true; fi' EXIT
+          export VUURLAND_CAPRICE_FOLK_SPOOL="$RUNNER_TEMP/caprice_indie_folk_${GITHUB_RUN_ID}.jsonl"
+          CAPRICE_FOLK_PID=""
+          trap 'if [ -n "$CAPRICE_PID" ]; then kill "$CAPRICE_PID" 2>/dev/null || true; fi; if [ -n "$CAPRICE_FOLK_PID" ]; then kill "$CAPRICE_FOLK_PID" 2>/dev/null || true; fi' EXIT
 
           # Houd een lokale herstelkopie bij als een statuspush botst met
           # wijzigingen op GitHub. Nooit automatisch queue-JSON overschrijven.
@@ -216,6 +221,10 @@ jobs:
             if [ -z "$CAPRICE_PID" ] || ! kill -0 "$CAPRICE_PID" 2>/dev/null; then
               python3 -u v282_caprice_post_metal.py "$VUURLAND_CAPRICE_SPOOL" > "$RUNNER_TEMP/caprice_capture.log" 2>&1 &
               CAPRICE_PID=$!
+            fi
+            if [ -z "$CAPRICE_FOLK_PID" ] || ! kill -0 "$CAPRICE_FOLK_PID" 2>/dev/null; then
+              python3 -u v290_caprice_indie_folk.py "$VUURLAND_CAPRICE_FOLK_SPOOL" > "$RUNNER_TEMP/caprice_folk_capture.log" 2>&1 &
+              CAPRICE_FOLK_PID=$!
             fi
             python3 -u vuurland_sync.py 2>&1 | tee -a vuurland_matcher_sync.log | tee vuurland_ronde.log
             SYNC_EXIT=${PIPESTATUS[0]}

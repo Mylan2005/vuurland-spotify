@@ -20,10 +20,10 @@ class Plays(list):
         self.rows = sorted(rows, reverse=True)
         super().__init__((a, t) for _, a, t in self.rows)
 
-def stream_urls():
+def stream_urls(names=("Radio Caprice - Post Metal", "RadCap - Post Metal"), legacy=LEGACY):
     """Prefer a low-bandwidth exact-name public directory listing."""
     found = []
-    for name in ("Radio Caprice - Post Metal", "RadCap - Post Metal"):
+    for name in names:
         try:
             r = requests.get(DIRECTORY + requests.utils.quote(name), timeout=(4, 6),
                              headers={"User-Agent": HEADERS["User-Agent"]})
@@ -37,7 +37,7 @@ def stream_urls():
                     found.append((not bool(item.get("lastcheckok")), int(item.get("bitrate") or 999), u))
         except (requests.RequestException, ValueError, TypeError, AttributeError):
             continue
-    return list(dict.fromkeys([x[2] for x in sorted(found)] + [LEGACY]))
+    return list(dict.fromkeys([x[2] for x in sorted(found)] + ([legacy] if legacy else [])))
 
 def parse_metadata(block):
     if not block:
@@ -113,19 +113,19 @@ def fetch_tracks():
             continue
     return Plays()
 
-def new_arrivals(tracks, current, cache):
+def new_arrivals(tracks, current, cache, *, state=STATE):
     rows = getattr(tracks, "rows", [])
     if not rows or len(rows) != len(current):
         return []
-    cursor = cache.get(STATE, 0)
+    cursor = cache.get(state, 0)
     if not isinstance(cursor, int):
         cursor = 0
     pairs = [item for row, item in zip(rows, current) if row[0] > cursor]
-    cache[STATE] = max(cursor, rows[0][0])
+    cache[state] = max(cursor, rows[0][0])
     # Existing collector reverses newest-first into chronological FIFO.
     return pairs
 
-def monitor(path):
+def monitor(path, *, urls=None, accept=None):
     """Run independently of slow Spotify calls, reconnect and journal transitions."""
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -134,10 +134,10 @@ def monitor(path):
     if previous.rows:
         last = previous.rows[0][1:]
     while True:
-        for url in stream_urls():
+        for url in (urls or stream_urls)():
             try:
                 for pair in icy_tracks(url, deadline=time.monotonic()+1800):
-                    if pair == last:
+                    if pair == last or (accept is not None and not accept(*pair)):
                         continue
                     with path.open("a", encoding="utf-8") as f:
                         f.write(json.dumps([time.time_ns(), *pair], ensure_ascii=False)+"\n")
