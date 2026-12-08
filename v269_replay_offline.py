@@ -34,7 +34,13 @@ def run(cache):
                 state={}
                 uri=sync.find_spotify_track(case["artist"],case["title"],
                     search_variant=int(case.get("attempt",0)),matcher_state=state)
-            if case.get("expected_uri"):
+            # A previously matched recording may be explicitly rejected later.
+            # In that case the live matcher's rejection is the new expected
+            # result; keep running the matcher and assert that it really blocks.
+            explicitly_excluded = sync.v101_radio_key(case["artist"], case["title"]) in sync.V101_EXCLUDED_RADIO_TRACKS
+            if explicitly_excluded:
+                assert uri is None, ("excluded recording replay accepted", case["artist"], case["title"], uri)
+            elif case.get("expected_uri"):
                 expected = next((x for x in items if x.get("uri")==case["expected_uri"]), {})
                 actual = next((x for x in items if x.get("uri")==uri), {})
                 code = (expected.get("external_ids") or {}).get("isrc")
@@ -51,7 +57,7 @@ def run(cache):
                     assert (selected.get("restrictions") or {}).get("reason")!="market"
                     outcome="candidate_for_review"
             else:
-                outcome="still_rejected"
+                outcome="explicitly_excluded" if explicitly_excluded else "still_rejected"
             reports.append({"artist":case["artist"],"title":case["title"],
                             "outcome":outcome,"reason":state.get("reason")})
         return reports

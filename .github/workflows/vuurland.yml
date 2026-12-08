@@ -26,6 +26,9 @@ on:
       - 'test_v233_general_radio_metadata_offline.py'
       - 'v239_structural_title_rescue.py'
       - 'v239_reported_miss_retries.py'
+      - 'v269_replay_offline.py'
+      - 'test_v269_candidate_pipeline_offline.py'
+      - 'vuurland_user_exclusions.json'
       - 'test_v239_structural_title_rescue_offline.py'
       - 'test_v239_reported_miss_retries_offline.py'
   schedule:
