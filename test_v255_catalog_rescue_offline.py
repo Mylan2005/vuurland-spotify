@@ -210,7 +210,7 @@ for a,t,album in [
     assert query(a,t,1)==f'"{a}" "{t}" "{album}"'
     assert dec8_evening_retry_relevant(a,t)
     assert "dec8_evening_verified_release" in applicable_rules(a,t)
-for a,t in [("The Ocean","Islands II"),("William Orbit","Bubble Universe (Instrumental)"),("Nerina Pallot","Blood Is Blood (Live)"),("Hozier","Someone")]:
+for a,t in [("The Ocean","Islands II"),("William Orbit","Bubble Universe (Instrumental)"),("Nerina Pallot","Blood Is Blood (Live)")]:
     assert metadata(a,t)==(a,t)
     assert not dec8_evening_retry_relevant(a,t)
     assert query(a,t,1) is None
@@ -220,3 +220,21 @@ assert final_search_hint("Example","Who Am I",{},1) is None
 assert final_search_hint("Example","Long Chapter III",{},1,protected=True) is None
 assert '("nerina pallot", "blood is blood"): "3wiVjOemlYSXKWWaTcTm6n"' in src
 print("Dec 8 evening: exact albums, Spotify locator and chapter retrieval guards passed.")
+
+# Exact user-confirmed correction; no general guessing of short titles.
+assert metadata("HOZIER","Someone")==("Hozier","Someone New")
+assert query("Hozier","Someone",1)=='"Hozier" "Someone New" "Hozier"'
+assert "dec8_hozier_user_confirmed_title" in applicable_rules("Hozier","Someone")
+for a,t in [("Other Artist","Someone"),("Hozier","Someone (Live)"),("Hozier","Someone (Remix)"),("Hozier","Someone Else")]:
+    assert metadata(a,t)==(a,t)
+    assert "dec8_hozier_user_confirmed_title" not in applicable_rules(a,t)
+    assert query(a,t,1) is None
+q1='artist:"Example Artist" "A Distinctive Long Song"'
+q2='"Example Artist" A Distinctive Long Song'
+assert final_search_hint("Example Artist","A Distinctive Long Song…",{},1)==q1
+assert final_search_hint("Example Artist","A Distinctive Long Song...",{"queries":[q1]},2)==q2
+assert final_search_hint("Example Artist","A Distinctive Long Song",{},1) is None
+assert final_search_hint("Example Artist","Someone...",{},1) is None
+assert final_search_hint("Example Artist","A Distinctive Long Song (Live)...",{},1) is None
+assert final_search_hint("Example Artist","A Distinctive Long Song…",{},1,protected=True) is None
+print("Confirmed Hozier correction and bounded explicit truncation searches passed.")

@@ -31,7 +31,7 @@ from v235_general_search_rescue import catalog_search_artist, split_compound_lig
 from v209_verified_source_title import verified_emily_live_source_title
 from v216_report_metadata import has_report_correction
 from v254_verified_report_metadata import has_report_correction as has_v254_report_correction
-from v255_catalog_rescue import catalog_verified_retry as v255_catalog_verified_retry, v281_retry_relevant, dec7_retry_relevant, dec8_retry_relevant, dec8_evening_retry_relevant
+from v255_catalog_rescue import catalog_verified_retry as v255_catalog_verified_retry, v281_retry_relevant, dec7_retry_relevant, dec8_retry_relevant, dec8_evening_retry_relevant, dec8_hozier_confirmed_retry
 from v217_report_search import has_report_search_rescue
 from v207_verified_matcher_metadata import (
     verified_artist_search_name,
@@ -63,6 +63,7 @@ MATCHER_RETRY_RULES = (
     "dec7_late_catalog_recovery",
     "dec8_exact_catalog_recovery",
     "dec8_evening_verified_release",
+    "dec8_hozier_user_confirmed_title",
     "dec7_exact_joint_catalog_retry",
     "v217_report_independent_third_search",
     "v238_general_radio_metadata",
@@ -101,6 +102,8 @@ def applicable_rules(artist, title):
         hits.append("dec7_exact_joint_catalog_retry")
     if artist.strip().casefold() == "steak number eight":
         hits.append("stake_confirmed_artist_rename")
+    if dec8_hozier_confirmed_retry(artist, title):
+        hits.append("dec8_hozier_user_confirmed_title")
     if dec8_evening_retry_relevant(artist, title):
         hits.append("dec8_evening_verified_release")
     if dec8_retry_relevant(artist, title):

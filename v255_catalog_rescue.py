@@ -131,9 +131,12 @@ _DEC7_ALBUMS = {
 # https://open.spotify.com/embed/artist/17o6H1EQGD90TQxJ4pErIU
 # https://varnishlapiscine.bandcamp.com/album/lets-talk
 _DEC8_CREDITS = {
+    # Explicit user confirmation, Dec 8; exact artist and source title only.
+    ("hozier", "someone"): ("Hozier", "Someone New"),
     ("samaris", "i would come to be happy"): ("Samaris", "Ég Vildi Fegin Verða"),
 }
 _DEC8_ALBUMS = {
+    ("hozier", "someone new"): "Hozier",
     ("samaris", "ég vildi fegin verða"): "Silkidrangar",
     ("varnish la piscine", "lets talk"): "LETS TALK",
 }
@@ -151,6 +154,9 @@ _DEC8_EVENING_ALBUMS = {
 def dec8_evening_retry_relevant(artist, title):
     key = (str(artist or "").strip().casefold(), str(title or "").strip().casefold())
     return key in _DEC8_EVENING_ALBUMS
+
+def dec8_hozier_confirmed_retry(artist, title):
+    return (str(artist or "").strip().casefold(), str(title or "").strip().casefold()) == ("hozier", "someone")
 
 def dec8_retry_relevant(artist, title):
     key = (str(artist or "").strip().casefold(), str(title or "").strip().casefold())
@@ -232,7 +238,6 @@ def final_search_hint(artist, title, state, attempt, *, protected=False):
     if album:
         options.append(album)
     if not protected:
-        options.extend(v281_search_options(a, t))
         # Search-only spelling of explicit terminal chapter numbers II-X.
         # Avoid lone Roman I (pronoun) except the verified Islands I case.
         # Never change source identity or accept a different part.
@@ -241,6 +246,20 @@ def final_search_hint(artist, title, state, attempt, *, protected=False):
         chapter = re.fullmatch(r"(.{5,})\s+(I|II|III|IV|V|VI|VII|VIII|IX|X)", t)
         if chapter and (chapter[2] != "I" or (a.casefold(),t.casefold()) == ("the ocean","islands i")) and not re.search(r"\b(?:live|remix|mix|edit|demo|acoustic|version|session|instrumental|feat|featuring|ft)\b", t, re.I):
             options.append(f"artist:{quote(a)} track:{quote(chapter[1] + ' ' + roman[chapter[2]])}")
+        # Explicit truncation: search the distinctive visible prefix without
+        # requiring Spotify to index the literal ellipsis. Keep every visible
+        # word and leave the existing independent candidate guards intact.
+        # Plain one-word titles are NEVER expanded by this general rule.
+        truncated = re.fullmatch(r"(.+?)(?:\.{3}|…)", t)
+        if truncated:
+            prefix = truncated[1].strip()
+            words = re.findall(r"[^\W_]+", prefix, re.UNICODE)
+            if (len(words) >= 4 and len("".join(words)) >= 18
+                    and not re.search(r"\b(?:feat|featuring|ft|with|live|remix|mix|edit|demo|acoustic|version|session|instrumental|remaster\w*)\b", a + " " + prefix, re.I)
+                    and not re.search(r"[\[\]()]", prefix)):
+                options.append(f"artist:{quote(a)} {quote(prefix)}")
+                options.append(f"{quote(a)} {prefix}")
+        options.extend(v281_search_options(a, t))
         # Search-only apostrophe variants for unambiguous English contractions.
         # Full artist/title/edition guards still decide the candidate identity.
         if not re.search(r"\b(?:live|remix|mix|edit|demo|acoustic|version|session|instrumental|feat|featuring|ft)\b", t, re.I):
