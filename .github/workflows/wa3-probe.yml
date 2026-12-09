@@ -16,19 +16,19 @@ jobs:
       - name: Read public completed Psyrock programme without Spotify
         run: |
           python3 - <<'PY'
-          import json, urllib.request, collections
-          req=urllib.request.Request("https://wa3.live/api/program-fresh?ch=Random",headers={"User-Agent":"Mozilla/5.0","Referer":"https://wa3.live/"})
-          with urllib.request.urlopen(req,timeout=12) as r: d=json.load(r)
-          print("updated",d["updated"],"week",d["week"],"tz",d["tz"])
-          music={m["src"]:m for m in d["library"]["music"]}
-          for x in d["weekShows"]:
-              if x.get("name")!="Yellow Submarine":continue
-              print("SHOW",x)
-              def sec(t):
-                  h,m=map(int,t.split(":"));return h*3600+m*60
-              day=x["day"];lo=day*86400+sec(x["t"]);hi=day*86400+sec(x["end"])
-              rows=[music[s] for t,s in zip(d["starts"],d["order"]) if lo<=t<hi and s in music]
-              print("TRACKS",len(rows),"FOLDERS",collections.Counter(m["src"].split("/")[1] for m in rows))
-              print("ARTISTS",collections.Counter(m.get("artist") for m in rows).most_common(10))
-              print("SONGS",[(m.get("artist"),m.get("title")) for m in rows])
+          import json, urllib.request, urllib.parse
+          root="https://api.kexp.org/v2/"
+          def get(path,params=None):
+              url=root+path+("?" + urllib.parse.urlencode(params) if params else "")
+              req=urllib.request.Request(url,headers={"User-Agent":"Vuurland radio metadata research","Accept":"application/json"})
+              with urllib.request.urlopen(req,timeout=12) as r: return json.load(r)
+          for path,params in [("plays/",{"limit":1}),("shows/",{"limit":1}),("shows/",{"limit":25,"start_time_after":"2026-12-03T02:50:00Z","start_time_before":"2026-12-03T03:10:00Z"}),("plays/",{"limit":100,"airdate_after":"2026-12-03T03:00:00Z","airdate_before":"2026-12-03T06:00:00Z"})]:
+              try:
+                  d=get(path,params); rows=d.get("results",[])
+                  print("RESULT",path,params,"count",d.get("count"),"next",d.get("next"),"returned",len(rows))
+                  if rows:
+                      print("FIRST",rows[0]);print("LAST",rows[-1])
+                      if path=="plays/" and len(rows)>1:
+                          for row in rows: print("PLAY",row.get("airdate"),row.get("show"),row.get("show_uri"),row.get("artist"),row.get("song"),row.get("play_type"))
+              except Exception as e: print("ERROR",path,type(e).__name__,str(e))
           PY
