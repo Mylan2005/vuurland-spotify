@@ -37,6 +37,33 @@ class Inventory(unittest.TestCase):
         self.assertFalse(v.prepare(c,req,lambda _:[],lambda _:None))
         self.assertEqual(c[v.STATE]["offset"],0)
         self.assertNotIn("total",c[v.STATE])
+    def test_resume_verified_checkpoint(self):
+        c={"__vuurland_active_volume":3,
+           "__vuurland_active_playlist_id":old.VOLUME3,
+           "__vuurland_active_playlist_count":9358,
+           "__playlist_uris":["historical"+str(i) for i in range(9352)],
+           "__playlist_keys":["removed"],"__playlist_isrcs":["OLD"],
+           "__v296_owner_vol4_handoff":{"phase":3,"offset":9402,"total":10000},
+           v.STATE:{"phase":3,"offset":3100,"total":10000,"totals":{}}}
+        calls=[]
+        def req(method,path,params):
+            off=params["offset"]; calls.append(off)
+            return {"total":10000,"items":[{}]*min(50,10000-off)}
+        self.assertFalse(v.prepare(c,req,lambda _:[],lambda _:None))
+        self.assertEqual(calls,[9402])
+        self.assertEqual(c[v.STATE]["offset"],9452)
+        self.assertIn("historical0",c["__playlist_uris"])
+        self.assertIn("removed",c["__playlist_keys"])
+        self.assertIn("OLD",c["__playlist_isrcs"])
+        def changed(method,path,params):
+            return {"total":10001,"items":[{}]*50}
+        self.assertFalse(v.prepare(c,changed,lambda _:[],lambda _:None))
+        self.assertEqual(c[v.STATE]["offset"],0)
+        def restarted(method,path,params):
+            self.assertEqual(params["offset"],0)
+            return {"total":10001,"items":[{}]*50}
+        self.assertFalse(v.prepare(c,restarted,lambda _:[],lambda _:None))
+
     def test_conflict(self):
         with self.assertRaises(RuntimeError):
             v.prepare({"__vuurland_volume_playlists":{"4":"wrong"}},None,None,None)

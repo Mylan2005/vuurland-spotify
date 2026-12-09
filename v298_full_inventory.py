@@ -20,6 +20,28 @@ def prepare(cache, request, make_keys, save):
     phase=stage["phase"]
     offset=stage["offset"]
     pid=mapping[str(phase)]
+    # Owner explicitly requested an incremental resume rather than another
+    # complete reread. Reuse only the durable v296 append-only checkpoint,
+    # whose prefix was already covered by the backed-up dedupe inventory.
+    # Require consistent playlist identity, totals and nonempty dedupe data.
+    prior=cache.get("__v296_owner_vol4_handoff") or {}
+    checkpoint=prior.get("offset")
+    if (phase==3 and not stage.get("v304_checkpoint_checked")
+            and prior.get("phase")==3
+            and type(checkpoint) is int
+            and type(stage.get("total")) is int
+            and stage["total"]==prior.get("total")
+            and 9352<=checkpoint<=stage["total"]
+            and cache.get("__vuurland_active_volume")==3
+            and cache.get("__vuurland_active_playlist_id")==pid
+            and type(cache.get("__vuurland_active_playlist_count")) is int
+            and cache["__vuurland_active_playlist_count"]>=9352
+            and len(cache.get("__playlist_uris",[]))>=9352
+            and cache.get("__playlist_keys")):
+        stage["v304_checkpoint_checked"]=True
+        if checkpoint>offset:
+            print(f"v304: bestaande Vol 3 dedupe-checkpoint hergebruikt: {offset} -> {checkpoint}.")
+            offset=checkpoint
     rows,total=v274.page(request,pid,offset)
     if "total" in stage and stage["total"]!=total:
         stage["offset"]=0
