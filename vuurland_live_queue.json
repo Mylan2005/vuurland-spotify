@@ -135031,12 +135031,6 @@
     "_v116_fifo_seq": 47537
   },
   {
-    "artist": "Msaki x Tubatsi",
-    "title": "Madonna",
-    "source": "radio_phenix",
-    "_v116_fifo_seq": 47538
-  },
-  {
     "artist": "Thomie",
     "title": "WHAT AM I S'POSED TO DO?",
     "source": "flux_lounge",
@@ -153610,5 +153604,141 @@
     "title": "No Longer Waiting",
     "source": "soma_folkfwd",
     "_v116_fifo_seq": 50050
+  },
+  {
+    "artist": "The Sewing Club",
+    "title": "Pocket",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 50051
+  },
+  {
+    "artist": "1476",
+    "title": "Sorgen (Sunwheels)",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 50052
+  },
+  {
+    "artist": "Puss N Boots",
+    "title": "Lucky",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 50053
+  },
+  {
+    "artist": "Grizzly Bear",
+    "title": "Cut-Out",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 50054
+  },
+  {
+    "artist": "Tobias Lilja",
+    "title": "No Death Star",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 50055
+  },
+  {
+    "artist": "Msaki x Tubatsi",
+    "title": "Madonna",
+    "source": "radio_phenix",
+    "_v116_fifo_seq": 47538,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5NStg1mD1awQmu0GRVX0Gd",
+          "title": "Madonna",
+          "artists": [
+            "Msaki",
+            "Tubatsi Mpho Moloi"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "152r40YkplZWECHc392lTa",
+          "title": "Madonna",
+          "artists": [
+            "Msaki",
+            "Tubatsi Mpho Moloi"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "3NyNhCNfk1r1fC03T4VSDE",
+          "title": "Mars Needs Woman",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "11vZ8s5Cgf0J4YXf3kFW7c",
+          "title": "Moskow Diskow - 2021 Remaster",
+          "artists": [
+            "Telex"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "2FhAcW8SBH11S7s0BQbUXP",
+          "title": "Madonna Tapes",
+          "artists": [
+            "Natalia"
+          ],
+          "reason": "explicit_duo_mismatch"
+        },
+        {
+          "id": "5VTzQmCmRbOzECwAke7rsr",
+          "title": "Higher Than The Sun",
+          "artists": [
+            "Natalia"
+          ],
+          "reason": "explicit_duo_mismatch"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "\"Msaki\" Madonna"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"Msaki\" Madonna",
+      "hints": [
+        {
+          "title": "Madonna",
+          "artists": [
+            "Msaki",
+            "Tubatsi Mpho Moloi"
+          ],
+          "id": "5NStg1mD1awQmu0GRVX0Gd",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Madonna",
+          "artists": [
+            "Msaki",
+            "Tubatsi Mpho Moloi"
+          ],
+          "id": "152r40YkplZWECHc392lTa",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Msaki\" Madonna"
+      ],
+      "at": 1796802892,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796806492
   }
 ]
