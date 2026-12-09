@@ -110,3 +110,5 @@ python3 test_v291_rtbf_jam_offline.py
 
 # v293: complete-credit and number spelling; reject unrelated historical retries.
 python3 test_v293_matcher_recovery_offline.py
+
+python3 test_v295_catalog_audit_offline.py

@@ -11,6 +11,7 @@ from v265_credit_search import retry_relevant as v265_retry_relevant
 from v268_matcher_observability import observed_retry_relevant
 from v263_matcher_core import identity
 from v271_general_metadata import short_feature
+from v295_catalog_audit import verified_retry as v295_verified_retry
 from v293_matcher_recovery import retry_relevant as v293_retry_relevant, original_mix_core
 
 
@@ -82,6 +83,7 @@ MATCHER_RETRY_RULES = (
     "stake_confirmed_artist_rename",
     "v293_complete_credit_title_recovery",
     "v294_original_mix_retrieval",
+    "v295_live_audit_confirmed",
 )
 _RULE_HISTORY = "__v203_matcher_upgrade_retried_rules"
 _LAST_RELEASE = "__v203_matcher_upgrade_last_release"
@@ -282,6 +284,8 @@ def release_for_matcher_upgrades(
         if make_key(artist, title) != key:
             continue  # never use corrupt/historical mismatched identities
         rules = applicable_rules(artist, title)
+        if v295_verified_retry(cache,key):
+            rules += ("v295_live_audit_confirmed",)
         replay = cache.get("__v268_replay", {})
         evidence = replay.get(identity(artist)+"|"+identity(title), {}) if isinstance(replay, dict) else {}
         if isinstance(evidence, dict) and evidence.get("source") == entry.get("source") and observed_retry_relevant(artist, title, evidence):

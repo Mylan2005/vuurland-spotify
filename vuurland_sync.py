@@ -30,6 +30,7 @@ import v270_retry_isolation as v270
 import v271_general_metadata as v271
 import v272_general_recovery as v272
 import v293_matcher_recovery as v293
+import v295_catalog_audit as v295
 import v273_evidence_learning as v273
 import v274_playlist_source as v274
 import v275_post_rock_nation as v275
@@ -4090,6 +4091,10 @@ def find_spotify_track(
         if _v294_mix_hint:
             query = _v294_mix_hint
             matcher_state["strategy"] = "v294_original_mix_retrieval"
+        _v295_album_query = v295.album_query(load_cache(), artist, title, matcher_state, search_variant)
+        if _v295_album_query:
+            query = _v295_album_query
+            matcher_state["strategy"] = "v295_observed_album_retrieval"
         v272.remember_query(matcher_state, query)
     # v279: try the requested new credit without an extra Spotify request.
     # Known historical songs also get a label-verified original album query.
@@ -9804,7 +9809,32 @@ def sync():
         cache.get("__v224_last_spotify_opportunity_source",
                   cache.get("__v221_last_selected_source")),
     )
-    v270.label_retries(live_queue, cache, _v47_key)
+    # v295: owner requested a complete read-only catalog audit of old misses.
+    # It consumes one of the existing Spotify slots every ten rounds; no
+    # source cursor advancement, playlist writes or queue reorder here.
+    _audit = v295.register(cache, live_queue, _v47_key)
+    _audit_next = v295.choose(_audit)
+    save_cache(cache)
+    if _audit_next:
+        _audit_key, _audit_row = _audit_next
+        _audit_state = dict(_audit_row.get("state", {}))
+        try:
+            _audit_uri = find_spotify_track(
+                _audit_row["artist"], _audit_row["title"],
+                search_variant=int(_audit_row.get("attempts", 0)),
+                matcher_state=_audit_state,
+            )
+        except (RuntimeError, NameError) as _audit_error:
+            # A transport/rate/scope error is NOT evidence that a song is absent.
+            print(f"⚠️ v295 cataloguscontrole uitgesteld: {_audit_error}")
+            atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+            save_cache(cache)
+            return
+        v295.finish(_audit_row, _audit_uri, _audit_state)
+        atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+        save_cache(cache)
+        print(f"🔎 v295 audit: {_audit_row['artist']} — {_audit_row['title']}: {_audit_row['status']}; {v295.counts(_audit)}")
+        return
     turn_source, ready_count = next_source_turn(
         live_queue, source_order, last_turn_source,
         lambda candidate: time.time() >= _v41_cooldown_until(candidate),
