@@ -134477,12 +134477,6 @@
     "_v116_fifo_seq": 47420
   },
   {
-    "artist": "Howling Man, Ty Segall",
-    "title": "30 Century Man",
-    "source": "pinguin_indie",
-    "_v116_fifo_seq": 47422
-  },
-  {
     "artist": "OSNOVA",
     "title": "Verity",
     "source": "dkfm_shoegaze",
@@ -154126,5 +154120,141 @@
     "title": "Corruption",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 50132
+  },
+  {
+    "artist": "Future Nostalgia",
+    "title": "Ode To Andy Brennan",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 50133
+  },
+  {
+    "artist": "Chenayder",
+    "title": "Colors ft. MAVI",
+    "source": "radio_phenix",
+    "_v116_fifo_seq": 50134
+  },
+  {
+    "artist": "Round Mountain",
+    "title": "Mama Sweet Mama",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 50135
+  },
+  {
+    "artist": "Howling Man, Ty Segall",
+    "title": "30 Century Man",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 47422,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6u0EHlRPgUIfER7ZAE4x6Q",
+          "title": "30 Century Man",
+          "artists": [
+            "Scott Walker"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2MfrET7Nc3StKQcGoZKqr9",
+          "title": "21st Century Schizoid Man - Including \"Mirrors\"",
+          "artists": [
+            "King Crimson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5phU2LUvJJkFKv1KWf0hMA",
+          "title": "21st Century Man",
+          "artists": [
+            "Electric Light Orchestra"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "51PIPhV2Vt5niLxhSuXBdf",
+          "title": "Howling At The Moon (Live)",
+          "artists": [
+            "Milow"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6SL8XZMSFweIk7aOF9mXkV",
+          "title": "Howling at the Moon",
+          "artists": [
+            "Milow"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "01wyQSit1329QB8M1lx9sj",
+          "title": "21st Century Schizoid Man [Bonus Track] - Radio Version",
+          "artists": [
+            "King Crimson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0P6AWOA4LG1XOctzaVu5tt",
+          "title": "The Weekend - Funk Wav Remix",
+          "artists": [
+            "SZA",
+            "Calvin Harris",
+            "Funk Wav"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "75ciXSxytDla31QY00mqDk",
+          "title": "COS OF YOU",
+          "artists": [
+            "Morrisson"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "\"Howling Man\" 30 Century Man"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"Howling Man\" 30 Century Man",
+      "hints": [
+        {
+          "title": "30 Century Man",
+          "artists": [
+            "Scott Walker"
+          ],
+          "id": "6u0EHlRPgUIfER7ZAE4x6Q",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Howling Man\" 30 Century Man"
+      ],
+      "at": 1796806533,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796810133
   }
 ]
