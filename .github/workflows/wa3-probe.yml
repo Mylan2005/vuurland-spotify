@@ -20,13 +20,13 @@ jobs:
               with urllib.request.urlopen(req,timeout=12) as r:
                   return r.read(20000000).decode()
           js=get("app.js?v=d93cbfa79d")
-          for pat in [r'function programEdgeUrl',r'function manifestEdgeUrl',r'function fetchChannelProgram',r'function fetchChannelManifest',r'function _parseChannels',r'PROG_STARTS\s*=',r'function todayShows',r'function odFetchPack',r'function fetchChannelSchedule',r'function applyProgram',r'function applyManifest']:
+          for pat in [r"function edgeBase",r"function odPackUrl",r"function programUrl",r"manifestUrl",r"PROG_STARTS = [a-z]",r"function .*Manifest",r"fetchT\(.{0,80}manifest",r"function showSec",r"SHOW_DAY_START ="]:
               for m in list(re.finditer(pat,js))[:1]:print("JS",js[m.start():m.start()+2200])
-          for path in ["api/channels","api/program?ch=Random","api/program?ch=random","programs/Random.json"]:
+          for path in ["api/program-fresh?ch=Random","api/sched?ch=Random"]:
               try:
                   d=json.loads(get(path));print("DATA",path,type(d).__name__)
                   if isinstance(d,dict):
                       for k,v in d.items():
-                          print("KEY",k,len(v) if isinstance(v,(list,dict)) else "",str(v)[:850])
+                          print("KEY",k,len(v) if isinstance(v,(list,dict)) else "",str(v)[:1200])
               except Exception as e:print(path,type(e).__name__,str(e)[:120])
           PY
