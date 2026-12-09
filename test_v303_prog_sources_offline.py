@@ -1,5 +1,7 @@
 """v303: new source registration and station-only hygiene."""
+import os
 from unittest.mock import patch
+os.environ.setdefault('SPOTIFY_CLIENT_ID', 'offline-test-not-a-real-client')
 import vuurland_sync as s
 from bronrapport_v138 import ACTIVE_SOURCES
 from live_music_stream import BRONNEN

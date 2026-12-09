@@ -17,6 +17,7 @@ jobs:
         env:
           SPOTIFY_CLIENT_ID: offline-probe-not-a-real-client
         run: |
+          python3 test_v303_prog_sources_offline.py
           python3 - <<'PY'
           import vuurland_sync as s
           failed = []
@@ -25,5 +26,7 @@ jobs:
               print(name, "music tracks:",len(rows))
               for a,t in rows[:20]: print(a,"—",t)
               if not rows: failed.append(name)
+              if name == "Morow FM":
+                  assert not any(a.casefold().startswith("liner") for a,t in rows), "Station liner escaped filter"
           assert not failed, failed
           PY

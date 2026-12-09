@@ -24,16 +24,16 @@ def non_music_fragment(source, artist, title):
     # v303: Morow's actual RadioBox station liners and promo credits.
     # No music genre, artist or recording-type bans are introduced here.
     if source == "morow_fm":
-        if "jingle" in a or re.search(r"\\bjingles?\\b", t):
+        if "jingle" in a or re.search(r"\bjingles?\b", t):
             return True
-        if re.match(r"^liner(?:\\b|[-_])", a) or re.match(r"^liner(?:\\b|[-_])", t):
+        if re.match(r"^liner(?:\b|[-_])", a) or re.match(r"^liner(?:\b|[-_])", t):
             return True
         if a in {"porcu", "pos", "mysteryhuis", "n m resonance", "nmresonance",
                  "upg long", "donate", "power 2", "pete trewavas", "sb2"}:
             if a == t or a in {"sb2", "mysteryhuis", "upg long", "donate", "power 2"}:
                 return True
-        if re.search(r"\\bmor+ow\\b", a) and (a == t or re.search(
-                r"\\b(?:radio|sing|edit|anthem|power play|shotgun|fresh music|short cut|listen|music|jingle)\\b", a + " " + t)):
+        if re.search(r"\bmor+ow\b", a) and (a == t or re.search(
+                r"\b(?:radio|sing|edit|anthem|power play|shotgun|fresh music|short cut|listen|music|jingle)\b", a + " " + t)):
             return True
         if a == t and ("morow" in a or "prog radio" in a):
             return True
