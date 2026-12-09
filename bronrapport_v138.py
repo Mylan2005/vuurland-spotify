@@ -36,6 +36,7 @@ ACTIVE_SOURCES = {
  'radio_robotic': 'Radio Robotic',
  'eight_radio': '8Radio',
  'wa3_psyrock': 'Wa3 Psyrock',
+ 'kexp_astral_plane': 'KEXP Astral Plane',
 }
 # Duyster is a separate archive workflow, not a live RadioBox feed.
 ARCHIVE_SOURCES = {
