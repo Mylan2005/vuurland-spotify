@@ -205,7 +205,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic")  # 29 live bronnen; geen artiestenradio of jazz-only bronnen.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio")  # 30 live bronnen; geen artiestenradio of jazz-only bronnen.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -1611,6 +1611,14 @@ def get_mellow_mix_tracks():
         MELLOW_MIX_SOURCE_URL,
         "Radio Paradise Mellow Mix",
     )
+
+
+def get_eight_radio_tracks():
+    """8Radio's ordinary artist-title RadioBox history, no new taste filter."""
+    return [(a,t) for a,t in get_radiobox_tracks(
+        "https://onlineradiobox.com/ie/8radio/playlist/?lang=en", "8Radio"
+    ) if a.strip().casefold() not in ("8radio.com", "8radio", "8 radio", "station id", "jingle")
+       and not v276_non_music("eight_radio", a, t)]
 
 
 def get_radio_robotic_tracks():
@@ -8439,6 +8447,7 @@ def sync():
         "soma_n5md": ("SomaFM n5MD", get_soma_n5md_tracks, "__last_radio_key_soma_n5md"),
         "rtbf_jam": ("RTBF JAM", get_rtbf_jam_tracks, "__last_radio_key_rtbf_jam"),
         "radio_robotic": ("Radio Robotic", get_radio_robotic_tracks, "__last_radio_key_radio_robotic"),
+        "eight_radio": ("8Radio", get_eight_radio_tracks, "__last_radio_key_eight_radio"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
     radio_sources = v277_fetch_sources(source_catalog, RADIO_SOURCE_ORDER)
