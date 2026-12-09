@@ -11,38 +11,22 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - name: Inspect exact public programme schema
+      - name: Inspect public programme data
         run: |
           python3 - <<'PY'
           import urllib.request,json,re
           def get(path):
-              with urllib.request.urlopen(urllib.request.Request("https://wa3.live/"+path,headers={"User-Agent":"Mozilla/5.0","Referer":"https://wa3.live/"}),timeout=12) as r:
-                  return r.read(10000000).decode()
-          def describe(x,depth=0):
-              if isinstance(x,dict):
-                  print(" "*depth,"DICT",list(x)[:35])
-                  if depth<3:
-                      for k,v in list(x.items())[:12]:
-                          print(" "*depth,k)
-                          describe(v,depth+1)
-              elif isinstance(x,list):
-                  print(" "*depth,"LIST",len(x),str(x[:1])[:650])
-              else:print(" "*depth,str(x)[:250])
-          for path in ["k7/cd/cd.json","k7/sched/sched.json"]:
-              try:
-                  d=json.loads(get(path));print("PATH",path);describe(d)
-                  def walk(x,p=""):
-                      if isinstance(x,dict):
-                          if any(isinstance(v,str) and v.casefold()=="psyrock" for v in x.values()) or "psyrock" in [str(k).casefold() for k in x]:
-                              print("PSY",p,str(x)[:2500])
-                          for k,v in x.items():
-                              if isinstance(v,(dict,list)):walk(v,p+"/"+str(k))
-                      elif isinstance(x,list):
-                          for i,v in enumerate(x):
-                              if isinstance(v,(dict,list)):walk(v,p+"/"+str(i))
-                  walk(d)
-              except Exception as e:print(type(e).__name__,e)
+              req=urllib.request.Request("https://wa3.live/"+path,headers={"User-Agent":"Mozilla/5.0","Referer":"https://wa3.live/"})
+              with urllib.request.urlopen(req,timeout=12) as r:
+                  return r.read(20000000).decode()
           js=get("app.js?v=d93cbfa79d")
-          for pat in [r'function currentShow\(',r'function showsList\(',r'function livePos\(',r'function buildSeq',r'function odKeyOf',r'OD_INDEX\s*=',r'function stationSecondsOfDay',r'function loadChannel',r'NOW_SONG\s*=',r'function ftype\(',r'k7/cd',r'function songMeta']:
-              for m in list(re.finditer(pat,js))[:2]:print("JS",js[m.start():m.start()+1800])
+          for pat in [r'function programEdgeUrl',r'function manifestEdgeUrl',r'function fetchChannelProgram',r'function fetchChannelManifest',r'function _parseChannels',r'PROG_STARTS\s*=',r'function todayShows',r'function odFetchPack',r'function fetchChannelSchedule',r'function applyProgram',r'function applyManifest']:
+              for m in list(re.finditer(pat,js))[:1]:print("JS",js[m.start():m.start()+2200])
+          for path in ["api/channels","api/program?ch=Random","api/program?ch=random","programs/Random.json"]:
+              try:
+                  d=json.loads(get(path));print("DATA",path,type(d).__name__)
+                  if isinstance(d,dict):
+                      for k,v in d.items():
+                          print("KEY",k,len(v) if isinstance(v,(list,dict)) else "",str(v)[:850])
+              except Exception as e:print(path,type(e).__name__,str(e)[:120])
           PY
