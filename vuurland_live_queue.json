@@ -7991,12 +7991,6 @@
     "_v116_fifo_seq": 20282
   },
   {
-    "artist": "White Powder Gold",
-    "title": "Can't Stop Me Now",
-    "source": "indie_select",
-    "_v116_fifo_seq": 20299
-  },
-  {
     "artist": "highspire",
     "title": "swallowed sunsets",
     "source": "dkfm_shoegaze",
@@ -147189,12 +147183,6 @@
     "_v116_fifo_seq": 49187
   },
   {
-    "artist": "The Cure",
-    "title": "Lament",
-    "source": "indie_select",
-    "_v116_fifo_seq": 49188
-  },
-  {
     "artist": "The Toasters",
     "title": "Rudy Christmas A Jail",
     "source": "indie_x_fm",
@@ -153134,5 +153122,149 @@
     "title": "Deep",
     "source": "soma_n5md",
     "_v116_fifo_seq": 49994
+  },
+  {
+    "artist": "Blushing",
+    "title": "Secrets",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 49995
+  },
+  {
+    "artist": "Switchblade",
+    "title": "08:41",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 49996
+  },
+  {
+    "artist": "The Tibbs",
+    "title": "For Lack of Better Words",
+    "source": "radio_phenix",
+    "_v116_fifo_seq": 49997
+  },
+  {
+    "artist": "White Powder Gold",
+    "title": "Can't Stop Me Now",
+    "source": "indie_select",
+    "_v116_fifo_seq": 20299,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5fVLBRL0DHC53npN7auCUo",
+          "title": "Can't Stop Me Now",
+          "artists": [
+            "GOOSE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0YiTclljo7LMSGyNmtbpzh",
+          "title": "Can't Stop Me Now",
+          "artists": [
+            "GOOSE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6LQ3yf5WVLOCmtiYWewfWZ",
+          "title": "Chelsea Girls",
+          "artists": [
+            "Nico"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5a1RHWu2BbmqVh9vl2tULE",
+          "title": "Stop Met Wenen",
+          "artists": [
+            "Kaat Van Stralen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Umb6gglUjvJJSe1k41SAl",
+          "title": "Victory",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2KztZVOEdCkJJHIXcdy6lM",
+          "title": "Power",
+          "artists": [
+            "Young Thug"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "761FbINDmXnNgXCpPe50NQ",
+          "title": "Dynamo",
+          "artists": [
+            "Puppet"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3mRNVlRKAgymByDGPqV7Sw",
+          "title": "Higher",
+          "artists": [
+            "Laura Tesoro"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "29AKpZAZpt8FzlXQUttgKA",
+          "title": "DIS SUBSTANCE",
+          "artists": [
+            "Terror Reid"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Can't Stop Me Now White Powder"
+      ],
+      "request_kind": "search",
+      "replay_query": "Can't Stop Me Now White Powder",
+      "hints": [
+        {
+          "title": "Can't Stop Me Now",
+          "artists": [
+            "GOOSE"
+          ],
+          "id": "5fVLBRL0DHC53npN7auCUo",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Can't Stop Me Now",
+          "artists": [
+            "GOOSE"
+          ],
+          "id": "0YiTclljo7LMSGyNmtbpzh",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Can't Stop Me Now White Powder"
+      ],
+      "at": 1796800400,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796804000
   }
 ]
