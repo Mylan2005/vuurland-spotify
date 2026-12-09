@@ -16,10 +16,19 @@ jobs:
       - name: Read public completed Psyrock programme without Spotify
         run: |
           python3 - <<'PY'
-          import v301_wa3_psyrock as w
-          rows=w.fetch_tracks()
-          print("Published elapsed Psyrock titles:",len(rows))
-          for a,t in rows: print(a,"—",t)
-          if not rows:
-              print("No eligible elapsed slot; no playlist write.")
+          import json, urllib.request, collections
+          req=urllib.request.Request("https://wa3.live/api/program-fresh?ch=Random",headers={"User-Agent":"Mozilla/5.0","Referer":"https://wa3.live/"})
+          with urllib.request.urlopen(req,timeout=12) as r: d=json.load(r)
+          print("updated",d["updated"],"week",d["week"],"tz",d["tz"])
+          music={m["src"]:m for m in d["library"]["music"]}
+          for x in d["weekShows"]:
+              if x.get("name")!="Yellow Submarine":continue
+              print("SHOW",x)
+              def sec(t):
+                  h,m=map(int,t.split(":"));return h*3600+m*60
+              day=x["day"];lo=day*86400+sec(x["t"]);hi=day*86400+sec(x["end"])
+              rows=[music[s] for t,s in zip(d["starts"],d["order"]) if lo<=t<hi and s in music]
+              print("TRACKS",len(rows),"FOLDERS",collections.Counter(m["src"].split("/")[1] for m in rows))
+              print("ARTISTS",collections.Counter(m.get("artist") for m in rows).most_common(10))
+              print("SONGS",[(m.get("artist"),m.get("title")) for m in rows])
           PY
