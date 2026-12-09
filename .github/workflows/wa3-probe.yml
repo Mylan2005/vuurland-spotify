@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install requests
-      - name: Read public Astral Plane tracks without Spotify
+      - name: Read time-bounded public Astral Plane tracks without Spotify
         run: |
           python3 - <<'PY'
           import v302_kexp_astral_plane as k

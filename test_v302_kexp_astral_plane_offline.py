@@ -11,9 +11,9 @@ def play(i,a,t,kind="trackplay",sid=68478,when="2026-12-03T03:05:00Z"):
     return {"id":i,"show":sid,"artist":a,"song":t,"airdate":when,"play_type":kind}
 def fake(path,params):
     if path=="shows/":
-        assert params["program"]==38
+        assert params["start_time_after"]=="2026-12-03T02:50:00Z"
         return {"results":[show,dict(show,id=22,program=99,program_name="Other")]}
-    assert params["show"]==68478
+    assert params["airdate_after"]=="2026-12-03T03:00:00Z"
     return {"results":[play(1,"Radiohead","Myxomatosis"),play(2,None,None,"airbreak"),play(3,"Portishead","Sour Times",when="2026-12-03T04:05:00Z"),play(4,"Future","Song",when="2026-12-10T00:00:00Z")]}
 rows=k.read_episode(now,fake)
 p=k.Plays(rows)

@@ -4,6 +4,7 @@ import os
 import time
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 import requests
 from v282_caprice_post_metal import Plays, new_arrivals as cursor_arrivals
 
@@ -26,31 +27,42 @@ def fetch_json(path,params):
     return r.json()
 
 def read_episode(now, fetch=fetch_json):
-    # No other programme, even if an upstream filter stops working.
-    shows=fetch("shows/",{"program":PROGRAM,"limit":5,
-        "start_time_after":(now-timedelta(days=14)).isoformat()})
+    # KEXP's verified time-range filters, with exact programme identity.
+    # Wednesdays 19:00 Seattle time; timezone-aware across DST.
+    local=now.astimezone(ZoneInfo("America/Los_Angeles"))
+    date=local.date()-timedelta(days=(local.weekday()-2)%7)
+    scheduled=datetime.combine(date,datetime.min.time(),tzinfo=local.tzinfo)+timedelta(hours=19)
+    if scheduled>local:
+        scheduled-=timedelta(days=7)
+    def utc(dt):
+        return dt.astimezone(timezone.utc).isoformat().replace("+00:00","Z")
     eligible=[]
-    for row in shows["results"]:
-        if row.get("program")!=PROGRAM or row.get("program_name")!="Astral Plane":
-            continue
-        start=stamp(row["start_time"])
-        if now-timedelta(days=14)<=start<=now and type(row.get("id")) is int:
-            eligible.append((start,row["id"]))
+    for slot in (scheduled,scheduled-timedelta(days=7)):
+        shows=fetch("shows/",{"limit":25,
+            "start_time_after":utc(slot-timedelta(minutes=10)),
+            "start_time_before":utc(slot+timedelta(minutes=10))})
+        for row in shows["results"]:
+            if row.get("program")!=PROGRAM or row.get("program_name")!="Astral Plane":
+                continue
+            start=stamp(row["start_time"])
+            if slot-timedelta(minutes=10)<=start<=min(now,slot+timedelta(minutes=10)) and type(row.get("id")) is int:
+                eligible.append((start,row["id"],slot))
+        if eligible:
+            break
     if not eligible:
         return []
-    start,sid=max(eligible)
-    params={"show":sid,"limit":100,
-            "airdate_after":start.isoformat(),
-            "airdate_before":min(now,start+timedelta(hours=4)).isoformat()}
+    start,sid,slot=max(eligible)
+    params={"limit":100,"airdate_after":utc(slot),
+            "airdate_before":utc(min(now,slot+timedelta(hours=3)))}
     # A three-hour show normally has fewer than 100 records; support pagination
     # without following arbitrary server-provided URLs.
     records=[]
     for offset in range(0,400,100):
         page=fetch("plays/",dict(params,offset=offset))
         rows=page["results"]
-        if not isinstance(rows,list) or any(row.get("show")!=sid for row in rows):
+        if not isinstance(rows,list):
             return []
-        records.extend(rows)
+        records.extend(row for row in rows if row.get("show")==sid)
         if len(rows)<100:
             break
     else:
@@ -67,7 +79,7 @@ def read_episode(now, fetch=fetch_json):
         if not a or not t or len(a)>150 or len(t)>300 or a.casefold()=="unknown artist":
             continue
         at=stamp(row["airdate"])
-        if not start<=at<=min(now,start+timedelta(hours=4)):
+        if not max(start,slot)<=at<=min(now,slot+timedelta(hours=3)):
             continue
         ns=round(at.timestamp()*1e9)
         key=(ns,a,t)
