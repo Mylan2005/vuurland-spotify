@@ -35,6 +35,7 @@ ACTIVE_SOURCES = {
  'rtbf_jam': 'RTBF JAM',
  'radio_robotic': 'Radio Robotic',
  'eight_radio': '8Radio',
+ 'wa3_psyrock': 'Wa3 Psyrock',
 }
 # Duyster is a separate archive workflow, not a live RadioBox feed.
 ARCHIVE_SOURCES = {

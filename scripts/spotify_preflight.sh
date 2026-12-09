@@ -122,3 +122,5 @@ python3 test_v298_full_inventory_offline.py
 python3 test_v299_radio_robotic_offline.py
 
 python3 test_v300_eight_radio_offline.py
+
+python3 test_v301_wa3_psyrock_offline.py

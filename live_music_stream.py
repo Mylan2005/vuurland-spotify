@@ -38,6 +38,7 @@ BRONNEN = {
     'rtbf_jam': 'RTBF JAM',
     'radio_robotic': 'Radio Robotic',
     'eight_radio': '8Radio',
+    'wa3_psyrock': 'Wa3 Psyrock',
 }
 SELECTIE = re.compile(r'(?:gezamenlijke FIFO:|bronrotatie:).*?\(bron:\s*([a-z0-9_]+)\)')
 ZOEKBEURT = re.compile(r'v224 Spotify-zoekbeurt:\s*([a-z0-9_]+)')
