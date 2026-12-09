@@ -4644,15 +4644,6 @@
     "_v116_fifo_seq": 17791
   },
   {
-    "artist": "Red House Painters",
-    "title": "All Mixed Up",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 8107,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794693780,
-    "_v270_retry": true
-  },
-  {
     "artist": "DAY WAVE",
     "title": "Stuck",
     "source": "dark_edge",
@@ -149815,5 +149806,166 @@
     "title": "2-inch Cut",
     "source": "soma_n5md",
     "_v116_fifo_seq": 49463
+  },
+  {
+    "artist": "Good Neighbours",
+    "title": "Ripple",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 49464
+  },
+  {
+    "artist": "Made Out Of Babies",
+    "title": "Gunt",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 49465
+  },
+  {
+    "artist": "Bleech 9_3",
+    "title": "Figure 8",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 49466
+  },
+  {
+    "artist": "Cashmere Cat",
+    "title": "Mirror Maru",
+    "source": "radio_phenix",
+    "_v116_fifo_seq": 49467
+  },
+  {
+    "artist": "Erykah Badu",
+    "title": "On And On",
+    "source": "flux_lounge",
+    "_v116_fifo_seq": 49468
+  },
+  {
+    "artist": "Elliott Brood",
+    "title": "Dig A Little Hole",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 49469
+  },
+  {
+    "artist": "Russian Red",
+    "title": "Girls Just Want To Have Fun",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 49470
+  },
+  {
+    "artist": "Funckarma",
+    "title": "Strand & Tres- The way it was (Funckarma Inst.mx)",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 49471
+  },
+  {
+    "artist": "Laryssa Kim",
+    "title": "Earth To Uranus",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 49472
+  },
+  {
+    "artist": "Red House Painters",
+    "title": "All Mixed Up",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 8107,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796801207,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1NLjJPL4U2WFw1gcuNIcSf",
+          "title": "Roscoe - Beyond The Wizards Sleeve Re-Animation",
+          "artists": [
+            "Midlake",
+            "Beyond The Wizards Sleeve"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6pj2yQlRvxYKLMxMTJaUUT",
+          "title": "Roscoe - Beyond the Wizard's Sleeve Remix",
+          "artists": [
+            "Midlake",
+            "Beyond The Wizards Sleeve"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0cH3djFMH91lKRrEQeenQ7",
+          "title": "It Would Have Been Good",
+          "artists": [
+            "Marit Bergman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3EX5C1Wxncsr1pdNODSq3x",
+          "title": "It Would Have Been Good",
+          "artists": [
+            "Marit Bergman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "27BEATf1JFhKDmwJdpGVSk",
+          "title": "Boilermaker",
+          "artists": [
+            "Royal Blood"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2lk4I5CCi5i7ttfTZwOC9R",
+          "title": "Cricket Songs",
+          "artists": [
+            "Phantom Handshakes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Ci6L6EeLqR6VHV1DBJy2S",
+          "title": "Boilermaker",
+          "artists": [
+            "Royal Blood"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2LN46qBK9zV6ZE25WvXhOI",
+          "title": "Dog House",
+          "artists": [
+            "WASTE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0ECgwmbxVP0XhANfzBgoCp",
+          "title": "I Can't Live In a Living Room",
+          "artists": [
+            "Red Zebra"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Z69GPef2LrSC8wrDSGAoI",
+          "title": "Villains",
+          "artists": [
+            "blackwave."
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Red House Painters All Mixed Up"
+      ],
+      "request_kind": "search",
+      "replay_query": "Red House Painters All Mixed Up",
+      "hints": [],
+      "queries": [
+        "Red House Painters All Mixed Up"
+      ],
+      "at": 1796779607,
+      "reason": "neither_identity_found"
+    }
   }
 ]
