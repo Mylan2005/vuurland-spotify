@@ -40,6 +40,11 @@ GLOBAL_LEGACY_BLOCKED_ARTISTS = frozenset({
     "whiplash", "razor", "onslaught", "violator",
     # Explicit user exclusions: punk, hardcore and abrasive alternative.
     "black flag", "circle jerks", "suicidal tendencies", "bad brains",
+    # Owner explicitly rejects punk; preserve post-punk and hybrid indie.
+    "ramones", "the ramones", "dead boys", "the dead boys", "the damned",
+    "buzzcocks", "the buzzcocks", "sex pistols", "the sex pistols",
+    "the clash", "the exploited", "stiff little fingers", "the adicts",
+    "the casualties", "sham 69", "uk subs", "the vibrators", "cock sparrer",
     "turnstile", "ministry", "amyl and the sniffers",
     "sprints", "starcrawler", "a place to bury strangers",
     # Clearly established hardcore punk, extreme metal and metalcore acts.

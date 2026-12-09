@@ -118,3 +118,5 @@ python3 test_v296_owner_volume4_offline.py
 python3 test_v297_miss_recovery_offline.py
 
 python3 test_v298_full_inventory_offline.py
+
+python3 test_v299_radio_robotic_offline.py

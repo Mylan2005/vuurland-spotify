@@ -33,6 +33,7 @@ ACTIVE_SOURCES = {
  'caprice_indie_folk': 'Radio Caprice - Indie Folk',
  'soma_n5md': 'SomaFM n5MD',
  'rtbf_jam': 'RTBF JAM',
+ 'radio_robotic': 'Radio Robotic',
 }
 # Duyster is a separate archive workflow, not a live RadioBox feed.
 ARCHIVE_SOURCES = {
