@@ -21197,12 +21197,6 @@
     "_v116_fifo_seq": 26390
   },
   {
-    "artist": "Moguai And Tocadisco",
-    "title": "Freaks",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 26391
-  },
-  {
     "artist": "Franck Valat",
     "title": "One Day in Town - Original Mix",
     "source": "dj_neihtul",
@@ -151080,5 +151074,166 @@
     "title": "The Gift",
     "source": "soma_n5md",
     "_v116_fifo_seq": 49711
+  },
+  {
+    "artist": "FEIST",
+    "title": "Limit to your love",
+    "source": "vuurland",
+    "_v116_fifo_seq": 49712
+  },
+  {
+    "artist": "Bardo",
+    "title": "Love Song For No One",
+    "source": "radio_phenix",
+    "_v116_fifo_seq": 49714
+  },
+  {
+    "artist": "Esther Maria",
+    "title": "Hearts Break In Two",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 49715
+  },
+  {
+    "artist": "JGrrey",
+    "title": "Believe",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 49716
+  },
+  {
+    "artist": "Moguai And Tocadisco",
+    "title": "Freaks",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 26391,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5BGV4CbHYSCEDrWFQUUL8F",
+          "title": "Freaks",
+          "artists": [
+            "MOGUAI"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5gUoyjuoD3wE0XWcVwPi3O",
+          "title": "Freaks - Radio Freaks",
+          "artists": [
+            "MOGUAI"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4zYBi8XlgdLtto6FdnW8nT",
+          "title": "Freaks",
+          "artists": [
+            "MOGUAI"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0qiFTiFc4cuQbTcbLenEqs",
+          "title": "Freaks",
+          "artists": [
+            "MOGUAI"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4LQcFmAwjH51XLpCSnqNrq",
+          "title": "Freaks - Discoplex & Moguai Remix",
+          "artists": [
+            "MOGUAI",
+            "Discoplex"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4LbFBV48cttIiZIQ0cI8Wa",
+          "title": "Freaks - Extended Version",
+          "artists": [
+            "MOGUAI"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0Im7kWZ0v2rFZyn7zy55FP",
+          "title": "Dawn of the Freak",
+          "artists": [
+            "The Haunted Youth"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7t6PiXtldHUyVEguxaDT2y",
+          "title": "Monday Mornings",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "\"Moguai\" Freaks"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"Moguai\" Freaks",
+      "hints": [
+        {
+          "title": "Freaks",
+          "artists": [
+            "MOGUAI"
+          ],
+          "id": "5BGV4CbHYSCEDrWFQUUL8F",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Freaks",
+          "artists": [
+            "MOGUAI"
+          ],
+          "id": "4zYBi8XlgdLtto6FdnW8nT",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Freaks",
+          "artists": [
+            "MOGUAI"
+          ],
+          "id": "0qiFTiFc4cuQbTcbLenEqs",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Moguai\" Freaks"
+      ],
+      "at": 1796788880,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796792480
   }
 ]
