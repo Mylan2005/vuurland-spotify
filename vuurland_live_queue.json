@@ -21230,12 +21230,6 @@
     "_v116_fifo_seq": 26364
   },
   {
-    "artist": "Solomun Vs. Ost & Kjex",
-    "title": "Federgewicht (Hamburg Version)",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 26365
-  },
-  {
     "artist": "Airiel",
     "title": "Shirley Temple Tidal Wave",
     "source": "ignoreradio_shoegaze",
@@ -149228,5 +149222,129 @@
     "title": "No One Owns The Sunrise",
     "source": "rtbf_jam",
     "_v116_fifo_seq": 49380
+  },
+  {
+    "artist": "Crumb",
+    "title": "Trophy",
+    "source": "radio_phenix",
+    "_v116_fifo_seq": 49381
+  },
+  {
+    "artist": "Carolina Story",
+    "title": "Dandelion",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 49382
+  },
+  {
+    "artist": "This Winter Room",
+    "title": "Foreign and Freezing",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 49383
+  },
+  {
+    "artist": "OKADA",
+    "title": "How It Should Be",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 49384
+  },
+  {
+    "artist": "Hydrogen Sea",
+    "title": "Candy",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 49385
+  },
+  {
+    "artist": "Solomun Vs. Ost & Kjex",
+    "title": "Federgewicht (Hamburg Version)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 26365,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3Yj3IX4xWldcjJxPsr0u8P",
+          "title": "Federgewicht - Hamburg Version",
+          "artists": [
+            "Solomun",
+            "Ost & Kjex"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4OrO0ZgdCkxWiUiWhQIfIT",
+          "title": "Friends",
+          "artists": [
+            "Solomun"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6MkFsK6PzkIILygS6HXe4V",
+          "title": "After Rain Comes Sun",
+          "artists": [
+            "Solomun"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6V6CIs9UvOdOjpx0VofSXf",
+          "title": "Somebody's Story",
+          "artists": [
+            "Solomun"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0kDPnf83hSIRf9bhmXxxNe",
+          "title": "The Way Back",
+          "artists": [
+            "Solomun"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1JR3cLdPWwOuLOKeOEdigw",
+          "title": "Can't Stop",
+          "artists": [
+            "Solomun"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ApkANBh71Odp6uxQ4lQHu",
+          "title": "Star Wash (Kane vs Viper Mix)",
+          "artists": [
+            "Dave Kane"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "\"Solomun Vs. Ost\" Federgewicht (Hamburg Version)"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"Solomun Vs. Ost\" Federgewicht (Hamburg Version)",
+      "hints": [
+        {
+          "title": "Federgewicht - Hamburg Version",
+          "artists": [
+            "Solomun",
+            "Ost & Kjex"
+          ],
+          "id": "3Yj3IX4xWldcjJxPsr0u8P",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Solomun Vs. Ost\" Federgewicht (Hamburg Version)"
+      ],
+      "at": 1796776686,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796780286
   }
 ]
