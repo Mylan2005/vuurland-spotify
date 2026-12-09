@@ -8,9 +8,9 @@ assignment = next(node for node in tree.body if isinstance(node, ast.Assign)
                   and any(isinstance(t, ast.Name) and t.id == "RADIO_SOURCE_ORDER"
                           for t in node.targets))
 sources = ast.literal_eval(assignment.value)
-assert len(sources) == 32
+assert len(sources) == 34
 assert sources[8:10] == ("dkfm_shoegaze", "dkfm_classic")
-assert sources[10:] == ("egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane")
+assert sources[10:] == ("egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm")
 assert "duyster" not in sources
 assert "radio_x_main" not in sources
 
@@ -32,7 +32,7 @@ assert 'FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)' in src
 assert "SPOTIFY_SEARCH_HTTP_LIMIT = 1" in src
 assert "max_additions_per_round = 1" in sync
 assert 'if item.get("source") == "dark_edge" and not dark_edge_track_allowed(artist, title):' in sync
-print("✅ 32 bronnen, DKFM-feeds en egoFM actief; veilige nulmeting, Duyster en Spotify-limieten behouden.")
+print("✅ 34 bronnen, DKFM-feeds en egoFM actief; veilige nulmeting, Duyster en Spotify-limieten behouden.")
 
 # DIIV Radio: official last_songs API, safe parsing and failure isolation.
 import requests
@@ -58,7 +58,7 @@ print("DIIV Radio: official history and safe polling OK")
 assert len(set(sources)) == len(sources)
 from v285_lautfm_audit import ACTIVE, TRIAL
 assert set(sources).isdisjoint({"laut_fm_" + slug.replace("-", "_") for slug in ACTIVE})
-assert [sid for sid in sources if sid.startswith("laut_fm_")] == ["laut_fm_post_rock"]
+assert [sid for sid in sources if sid.startswith("laut_fm_")] == ["laut_fm_post_rock", "laut_fm_prog_fm"]
 assert sync.FIFO_SOURCE_ORDER == sources + ("duyster",)
 assert all(sid not in sync.FIFO_SOURCE_ORDER for sid in {"laut_fm_diiv", "laut_fm_bon_iver_radio", "laut_fm_the_cure_radio"})
 # No disabled laut.fm entries in the live collection catalog.
@@ -71,7 +71,7 @@ with patch.object(sync.requests, "get", return_value=response) as get:
     assert get.call_args.args[0] == "https://api.laut.fm/station/beach-house-radio/last_songs"
 with patch.object(sync.requests, "get", side_effect=requests.Timeout):
     assert sync.get_laut_fm_station_tracks("beach-house-radio", "Beach House") == []
-print("v286: only Post Rock active; historical fetchers remain offline-testable")
+print("v303: Post Rock and Prog FM active; historical fetchers remain offline-testable")
 
 # v287: exact Indie mount, DST-safe Friday exclusion, no old metal replay.
 from datetime import datetime
