@@ -15926,12 +15926,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Beach Fossils",
-    "title": "In Vertigo (feat. Kazu Makino)",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 24760
-  },
-  {
     "artist": "SUENOS",
     "title": "Mesmer Eyes",
     "source": "ignoreradio_shoegaze",
@@ -154683,5 +154677,75 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796812820
+  },
+  {
+    "artist": "Mumford And Sons",
+    "title": "Guiding Light",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 50201
+  },
+  {
+    "artist": "Innocence Mission",
+    "title": "I Haven't Seen This Day Before",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 50202
+  },
+  {
+    "artist": "The Low Anthem",
+    "title": "Give My Body Back",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 50203
+  },
+  {
+    "artist": "Lights Out Asia",
+    "title": "They Disappear Into The Palms",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 50204
+  },
+  {
+    "artist": "Beach Fossils",
+    "title": "In Vertigo (feat. Kazu Makino)",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 24760,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2lgTJem8nbBgkNKTRAi4PT",
+          "title": "In Vertigo",
+          "artists": [
+            "Beach Fossils",
+            "KAZU"
+          ],
+          "reason": "mandatory_guest_missing"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Beach Fossils\" track:\"In Vertigo\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Beach Fossils\" track:\"In Vertigo\"",
+      "hints": [
+        {
+          "title": "In Vertigo",
+          "artists": [
+            "Beach Fossils",
+            "KAZU"
+          ],
+          "id": "2lgTJem8nbBgkNKTRAi4PT",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Beach Fossils\" track:\"In Vertigo\""
+      ],
+      "at": 1796809410,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796813010
   }
 ]
