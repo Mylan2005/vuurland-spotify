@@ -16,7 +16,7 @@ jobs:
           python3 - <<'PY'
           import urllib.request,json,re
           def get(path):
-              with urllib.request.urlopen("https://wa3.live/"+path,timeout=12) as r:
+              with urllib.request.urlopen(urllib.request.Request("https://wa3.live/"+path,headers={"User-Agent":"Mozilla/5.0","Referer":"https://wa3.live/"}),timeout=12) as r:
                   return r.read(10000000).decode()
           def describe(x,depth=0):
               if isinstance(x,dict):
@@ -42,7 +42,7 @@ jobs:
                               if isinstance(v,(dict,list)):walk(v,p+"/"+str(i))
                   walk(d)
               except Exception as e:print(type(e).__name__,e)
-          js=get("app.js")
+          js=get("app.js?v=d93cbfa79d")
           for pat in [r'function currentShow\(',r'function showsList\(',r'function livePos\(',r'function buildSeq',r'function odKeyOf',r'OD_INDEX\s*=',r'function stationSecondsOfDay',r'function loadChannel',r'NOW_SONG\s*=',r'function ftype\(',r'k7/cd',r'function songMeta']:
               for m in list(re.finditer(pat,js))[:2]:print("JS",js[m.start():m.start()+1800])
           PY
