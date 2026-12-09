@@ -29,6 +29,7 @@ import v269_candidate_pipeline as v269
 import v270_retry_isolation as v270
 import v271_general_metadata as v271
 import v272_general_recovery as v272
+import v293_matcher_recovery as v293
 import v273_evidence_learning as v273
 import v274_playlist_source as v274
 import v275_post_rock_nation as v275
@@ -2964,6 +2965,10 @@ def find_spotify_track(
     if v276_non_music(None, artist, title):
         return None
 
+    artist, title = v293.verified_metadata(artist, title)
+    title = v293.bonus_title(title) or title
+    _v238_radio_duo = _v238_re.fullmatch(r"\s*(.{2,}?)\s+x\s+(.{2,}?)\s*", str(artist or ""))
+
     # Canonicalize repeated/comma/bracket version metadata without changing
     # the original radio key or the persisted queue entry.
     v261_core, v261_requested = v261_version_parts(title)
@@ -4077,6 +4082,10 @@ def find_spotify_track(
         _v278_hint = v278_final_search_hint(artist, title, matcher_state, search_variant, protected=protected_query)
         if _v278_hint:
             query = _v278_hint
+        _v293_hint = v293.query(artist, title, matcher_state, search_variant, protected_query)
+        if _v293_hint and (not _v278_hint or v293.number_variant(title)):
+            query = _v293_hint
+            matcher_state["strategy"] = "v293_complete_credit_search"
         v272.remember_query(matcher_state, query)
     # v279: try the requested new credit without an extra Spotify request.
     # Known historical songs also get a label-verified original album query.
@@ -5376,7 +5385,8 @@ def find_spotify_track(
         v271_complete_credit = v271.complete_credit(artist, [a.get("name", "") for a in spotify_artist_objects]) or v272_unseparated
         v265_collaboration = v267_semicolon_match or v265.exact_collaboration(artist, spotify_artists) or v271_complete_credit
         v_cross_credit = v265.explicit_cross_credit(artist, [a.get("name", "") for a in spotify_artist_objects], title, item.get("name", ""))
-        v265_collaboration = v265_collaboration or v_cross_credit or _v238_complete_duo
+        _v293_full = v293.full_credit(artist, [a.get("name", "") for a in spotify_artist_objects], title, item.get("name", ""))
+        v265_collaboration = v265_collaboration or v_cross_credit or _v238_complete_duo or _v293_full
         primary_artist_score = SequenceMatcher(
             None,
             primary_wanted_artist,
@@ -5868,6 +5878,9 @@ def find_spotify_track(
             matched_feature_count = explicit_feature_count
         if v_cross_credit and not title_feature_artist and not with_credit:
             explicit_feature_count = len(v265.credit_parts(artist)) - 1
+            matched_feature_count = explicit_feature_count
+        if _v293_full and not title_feature_artist and not with_credit:
+            explicit_feature_count = len(spotify_artist_objects) - 1
             matched_feature_count = explicit_feature_count
         if _v238_complete_duo and not title_feature_artist and not with_credit:
             explicit_feature_count = max(1, explicit_feature_count)
@@ -6472,6 +6485,10 @@ def find_spotify_track(
         if (primary_artist_exact and not missing_feature_count and not guest_only_catalog_match
                 and not solo_collab_fallback and wanted_version is None and spotify_version in (None, "remaster")
                 and v272.long_title_reordered(wanted_title_base_for_match, spotify_title_base)):
+            structural_title_match = True
+        if (primary_artist_exact and not missing_feature_count and not guest_only_catalog_match
+                and not solo_collab_fallback and wanted_version is None and spotify_version in (None, "remaster")
+                and v293.number_equal(wanted_title_base_for_match, spotify_title_base)):
             structural_title_match = True
         if v267_semicolon_match and spotify_compact != wanted_compact and spotify_base_compact != wanted_base_compact:
             v268.reject(matcher_state, item, "semicolon_title_mismatch")
