@@ -21,6 +21,14 @@ class AuditTests(unittest.TestCase):
         r={"attempts":0,"status":"pending","archived":True}
         v.finish(r,"spotify:track:example",{"selected":{"name":"One"}})
         self.assertTrue(v.verified_retry({v.AUDIT:{"rows":{"a":r}}},"a"))
+    def test_lookup(self):
+        calls=[]
+        state={}
+        def fake(a,t,**kwargs):
+            calls.append((a,t,kwargs))
+            return "spotify:track:example"
+        self.assertEqual(v.lookup({"artist":"A","title":"T","attempts":1},state,fake),"spotify:track:example")
+        self.assertEqual(calls,[("A","T",{"search_variant":1,"matcher_state":state})])
     def test_album_query(self):
         self.assertIn("In The Reins",v.album_query({},"Calexico/Iron & Wine","Sixteen, Maybe Less",{},1))
         item={"name":"Track","artists":[{"name":"Other"}],"album":{"name":"Album"}}

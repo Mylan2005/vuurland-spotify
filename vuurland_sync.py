@@ -9819,11 +9819,7 @@ def sync():
         _audit_key, _audit_row = _audit_next
         _audit_state = dict(_audit_row.get("state", {}))
         try:
-            _audit_uri = find_spotify_track(
-                _audit_row["artist"], _audit_row["title"],
-                search_variant=int(_audit_row.get("attempts", 0)),
-                matcher_state=_audit_state,
-            )
+            _audit_uri = v295.lookup(_audit_row, _audit_state, find_spotify_track)
         except (RuntimeError, NameError) as _audit_error:
             # A transport/rate/scope error is NOT evidence that a song is absent.
             print(f"⚠️ v295 cataloguscontrole uitgesteld: {_audit_error}")

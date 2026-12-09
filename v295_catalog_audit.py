@@ -106,3 +106,8 @@ def album_query(cache,artist,title,state,attempt):
         options.append(f'artist:{q(credits[0])} track:{q(item["name"])} album:{q(album)}')
     seen=set(state.get("queries",[]))
     return next((x for x in options if x not in seen),None)
+
+def lookup(row, state, matcher):
+    """Use exactly one production matcher invocation within the reserved slot."""
+    return matcher(row["artist"],row["title"],
+                   search_variant=int(row.get("attempts",0)),matcher_state=state)
