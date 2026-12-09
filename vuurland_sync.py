@@ -32,6 +32,7 @@ import v272_general_recovery as v272
 import v293_matcher_recovery as v293
 import v295_catalog_audit as v295
 import v296_owner_volume4 as v296
+import v297_miss_recovery as v297
 import v273_evidence_learning as v273
 import v274_playlist_source as v274
 import v275_post_rock_nation as v275
@@ -2968,6 +2969,7 @@ def find_spotify_track(
         return None
 
     artist, title = v293.verified_metadata(artist, title)
+    artist, title = v297.metadata(artist, title)
     title = v293.bonus_title(title) or title
     _v238_radio_duo = _v238_re.fullmatch(r"\s*(.{2,}?)\s+x\s+(.{2,}?)\s*", str(artist or ""))
 
@@ -4096,6 +4098,9 @@ def find_spotify_track(
         if _v295_album_query:
             query = _v295_album_query
             matcher_state["strategy"] = "v295_observed_album_retrieval"
+        _v297_index_query = v297.query(artist, title, matcher_state, search_variant)
+        if _v297_index_query and not protected_query:
+            query = _v297_index_query
         v272.remember_query(matcher_state, query)
     # v279: try the requested new credit without an extra Spotify request.
     # Known historical songs also get a label-verified original album query.
@@ -5275,6 +5280,10 @@ def find_spotify_track(
 
         # v277: neutral catalog bonus annotation, exact primary and exact
         # complete source title only. Keep the actual catalog item immutable.
+        # Delimiters only: keep actual requested performance/edition label.
+        _v297_title = v297.version_typography(item.get("name", ""))
+        if _v297_title != item.get("name", ""):
+            item = dict(item, name=_v297_title)
         v277_raw_name = item.get("name", "")
         v277_bonus = None
         if not title_feature_artist and requested_version(title) is None:

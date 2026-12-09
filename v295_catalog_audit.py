@@ -13,9 +13,8 @@ def evidence_key(a,t):
     return identity(a)+"|"+identity(t)
 
 def register(cache, queue, make_key):
-    if AUDIT in cache:
-        return cache[AUDIT]
-    rows = {}
+    ledger = cache.setdefault(AUDIT, {"rows":{}, "slots":0})
+    rows = ledger["rows"]
     def add(item, archived=False):
         if not isinstance(item,dict):
             return
@@ -33,8 +32,7 @@ def register(cache, queue, make_key):
     for item in queue:
         if isinstance(item,dict) and (item.get("_v34_search_variant") or item.get("_v270_retry")):
             add(item)
-    cache[AUDIT]={"rows":rows,"slots":0}
-    return cache[AUDIT]
+    return ledger
 
 def choose(ledger):
     rows=ledger.get("rows",{})
