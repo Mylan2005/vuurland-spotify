@@ -100,7 +100,9 @@ def query(artist, title, state, attempt, protected=False):
     return next((v for v in options if v not in seen), None)
 
 def retry_relevant(artist,title):
-    return bool(credit_groups(artist) or number_form(title) or bonus_title(title)
-                or verified_metadata(artist,title) != (artist,title)
-                or (len(str(artist).split()) >= 3 and len(str(title).split()) >= 3
-                    and len(key(title)) >= 12 and not _VERSION.search(title)))
+    # Only strong metadata evidence warrants waking old parked entries.
+    # An ordinary band ampersand or long title is not such evidence.
+    explicit = re.search(r"/|\s+(?:vs\.?|versus|x|×)\s+", str(artist), re.I)
+    return bool((explicit and credit_groups(artist)) or number_form(title)
+                or bonus_title(title)
+                or verified_metadata(artist,title) != (artist,title))
