@@ -134983,12 +134983,6 @@
     "_v116_fifo_seq": 47527
   },
   {
-    "artist": "Jaakko Eino Kalevi Suad Khalifa",
-    "title": "Deeper Shadows",
-    "source": "flux_lounge",
-    "_v116_fifo_seq": 47530
-  },
-  {
     "artist": "Kenoma",
     "title": "33rd Parallel",
     "source": "laut_fm_post_rock",
@@ -153740,5 +153734,155 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796806492
+  },
+  {
+    "artist": "Apocalipsis",
+    "title": "Jihad",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 50056
+  },
+  {
+    "artist": "Little Grandad",
+    "title": "Babe, We've Run Out Of Time",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 50057
+  },
+  {
+    "artist": "Mac Demarco",
+    "title": "Simply Paradise ft. Ryan Paris",
+    "source": "radio_phenix",
+    "_v116_fifo_seq": 50058
+  },
+  {
+    "artist": "Alamo Race Track",
+    "title": "Young Spruce and Wires",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 50059
+  },
+  {
+    "artist": "Jaakko Eino Kalevi Suad Khalifa",
+    "title": "Deeper Shadows",
+    "source": "flux_lounge",
+    "_v116_fifo_seq": 47530,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2XVFgMWpMsdS3cOU7ovMzH",
+          "title": "Deeper Shadows",
+          "artists": [
+            "Jaakko Eino Kalevi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1TJwCT9i7H7en2uWQFQ5Dt",
+          "title": "Deeper Shadows",
+          "artists": [
+            "Jaakko Eino Kalevi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0iCcaGZ2jR8BpKapsiYYxY",
+          "title": "Jacky N.",
+          "artists": [
+            "Warhaus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6JVUDd1x5IuDrfEtbLGmMZ",
+          "title": "Hear Me Talking",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6rIXU5NueveGcKFvNncFVJ",
+          "title": "Take Me Back",
+          "artists": [
+            "Arno"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1XNUmD035Ft6LLXDuXCcJh",
+          "title": "Utopia",
+          "artists": [
+            "Ciska Ciska"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6cCEmYRUrjcBi7PcnH7vRP",
+          "title": "Brotherhood",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Deeper Shadows Jaakko Eino"
+      ],
+      "request_kind": "search",
+      "replay_query": "Deeper Shadows Jaakko Eino",
+      "hints": [
+        {
+          "title": "Deeper Shadows",
+          "artists": [
+            "Jaakko Eino Kalevi"
+          ],
+          "id": "2XVFgMWpMsdS3cOU7ovMzH",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Deeper Shadows",
+          "artists": [
+            "Jaakko Eino Kalevi"
+          ],
+          "id": "1TJwCT9i7H7en2uWQFQ5Dt",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Deeper Shadows Jaakko Eino"
+      ],
+      "at": 1796803084,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796806684
   }
 ]
