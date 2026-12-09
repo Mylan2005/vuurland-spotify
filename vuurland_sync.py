@@ -207,7 +207,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane")  # 32 live bronnen; geen artiestenradio of jazz-only bronnen.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm")  # 34 live bronnen; geen artiestenradio of jazz-only bronnen.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -1621,6 +1621,18 @@ def get_eight_radio_tracks():
         "https://onlineradiobox.com/ie/8radio/playlist/?lang=en", "8Radio"
     ) if a.strip().casefold() not in ("8radio.com", "8radio", "8 radio", "station id", "jingle")
        and not v276_non_music("eight_radio", a, t)]
+
+
+def get_morow_fm_tracks():
+    """Morow RadioBox history, with station-only metadata excluded."""
+    return [(a, t) for a, t in get_radiobox_tracks(
+        "https://onlineradiobox.com/fr/morow/playlist/?lang=en", "Morow FM"
+    ) if not v276_non_music("morow_fm", a, t)]
+
+
+def get_laut_fm_prog_fm_tracks():
+    return [(a, t) for a, t in get_laut_fm_station_tracks("prog_fm", "laut.fm Prog FM")
+            if not v276_non_music("laut_fm_prog_fm", a, t)]
 
 
 def get_radio_robotic_tracks():
@@ -8456,6 +8468,8 @@ def sync():
         "eight_radio": ("8Radio", get_eight_radio_tracks, "__last_radio_key_eight_radio"),
         "wa3_psyrock": ("Wa3 Psyrock", v301.fetch_tracks, "__last_radio_key_wa3_psyrock"),
         "kexp_astral_plane": ("KEXP Astral Plane", v302.fetch_tracks, "__last_radio_key_kexp_astral_plane"),
+        "morow_fm": ("Morow FM", get_morow_fm_tracks, "__last_radio_key_morow_fm"),
+        "laut_fm_prog_fm": ("laut.fm Prog FM", get_laut_fm_prog_fm_tracks, "__last_radio_key_laut_fm_prog_fm"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
     radio_sources = v277_fetch_sources(source_catalog, RADIO_SOURCE_ORDER)

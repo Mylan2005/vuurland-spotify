@@ -40,6 +40,8 @@ BRONNEN = {
     'eight_radio': '8Radio',
     'wa3_psyrock': 'Wa3 Psyrock',
     'kexp_astral_plane': 'KEXP Astral Plane',
+    'morow_fm': 'Morow FM',
+    'laut_fm_prog_fm': 'laut.fm Prog FM',
 }
 SELECTIE = re.compile(r'(?:gezamenlijke FIFO:|bronrotatie:).*?\(bron:\s*([a-z0-9_]+)\)')
 ZOEKBEURT = re.compile(r'v224 Spotify-zoekbeurt:\s*([a-z0-9_]+)')

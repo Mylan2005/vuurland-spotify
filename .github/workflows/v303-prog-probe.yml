@@ -1,0 +1,27 @@
+name: Morow and Prog FM public metadata probe
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/v303-prog-probe.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests beautifulsoup4
+      - name: Check both public sources without Spotify
+        run: |
+          python3 - <<'PY'
+          import vuurland_sync as s
+          failed = []
+          for name, getter in [("Morow FM",s.get_morow_fm_tracks),("laut.fm Prog FM",s.get_laut_fm_prog_fm_tracks)]:
+              rows = getter()
+              print(name, "music tracks:",len(rows))
+              for a,t in rows[:20]: print(a,"—",t)
+              if not rows: failed.append(name)
+          assert not failed, failed
+          PY

@@ -37,6 +37,8 @@ ACTIVE_SOURCES = {
  'eight_radio': '8Radio',
  'wa3_psyrock': 'Wa3 Psyrock',
  'kexp_astral_plane': 'KEXP Astral Plane',
+ 'morow_fm': 'Morow FM',
+ 'laut_fm_prog_fm': 'laut.fm Prog FM',
 }
 # Duyster is a separate archive workflow, not a live RadioBox feed.
 ARCHIVE_SOURCES = {

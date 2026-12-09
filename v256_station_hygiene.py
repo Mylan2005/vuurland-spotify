@@ -21,6 +21,25 @@ def non_music_fragment(source, artist, title):
         return True
     if re.fullmatch(station_labels, a) and re.fullmatch(r"(?:station[ -]*)?(?:jingles?|idents?|ids?|promos?|sweepers?)[ _-]*\d*[ _-]*", t):
         return True
+    # v303: Morow's actual RadioBox station liners and promo credits.
+    # No music genre, artist or recording-type bans are introduced here.
+    if source == "morow_fm":
+        if "jingle" in a or re.search(r"\\bjingles?\\b", t):
+            return True
+        if re.match(r"^liner(?:\\b|[-_])", a) or re.match(r"^liner(?:\\b|[-_])", t):
+            return True
+        if a in {"porcu", "pos", "mysteryhuis", "n m resonance", "nmresonance",
+                 "upg long", "donate", "power 2", "pete trewavas", "sb2"}:
+            if a == t or a in {"sb2", "mysteryhuis", "upg long", "donate", "power 2"}:
+                return True
+        if re.search(r"\\bmor+ow\\b", a) and (a == t or re.search(
+                r"\\b(?:radio|sing|edit|anthem|power play|shotgun|fresh music|short cut|listen|music|jingle)\\b", a + " " + t)):
+            return True
+        if a == t and ("morow" in a or "prog radio" in a):
+            return True
+        if (a, t) in {("listen to", "morow"), ("john wetton morow", "john wetton morow")}:
+            return True
+
     # Exact station credits and identifiers observed in the new RadioBox feeds.
     # Restrict to source-specific identities; never blacklist music containing
     # ordinary words such as radio, signal, lounge or alternative.
