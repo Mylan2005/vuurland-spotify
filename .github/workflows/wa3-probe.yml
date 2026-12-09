@@ -19,14 +19,15 @@ jobs:
               req=urllib.request.Request("https://wa3.live/"+path,headers={"User-Agent":"Mozilla/5.0","Referer":"https://wa3.live/"})
               with urllib.request.urlopen(req,timeout=12) as r:
                   return r.read(20000000).decode()
-          js=get("app.js?v=d93cbfa79d")
-          for pat in [r"function edgeBase",r"function odPackUrl",r"function programUrl",r"manifestUrl",r"PROG_STARTS = [a-z]",r"function .*Manifest",r"fetchT\(.{0,80}manifest",r"function showSec",r"SHOW_DAY_START ="]:
-              for m in list(re.finditer(pat,js))[:1]:print("JS",js[m.start():m.start()+2200])
-          for path in ["api/program-fresh?ch=Random","api/sched?ch=Random"]:
-              try:
-                  d=json.loads(get(path));print("DATA",path,type(d).__name__)
-                  if isinstance(d,dict):
-                      for k,v in d.items():
-                          print("KEY",k,len(v) if isinstance(v,(list,dict)) else "",str(v)[:1200])
-              except Exception as e:print(path,type(e).__name__,str(e)[:120])
+          import datetime
+          d=json.loads(get("api/program-fresh?ch=Random"))
+          print("updated",datetime.datetime.fromtimestamp(d["updated"],datetime.timezone.utc))
+          print("schedule",[(x["day"],x["name"],x["t"],x.get("end"),x.get("playlists")) for x in d["weekShows"] if x.get("name")=="Psyrock"])
+          lib=d["library"]
+          print("library keys",list(lib),"music count",len(lib["music"]))
+          songs={x["src"]:x for x in lib["music"]}
+          for day in range(7):
+              rows=[(t,s,songs.get(s)) for t,s in zip(d["starts"],d["order"]) if day*86400+10800<=t<day*86400+21600 and s in songs]
+              print("DAY",day,"count",len(rows),"folders",sorted(set(s.split("/")[1] for t,s,m in rows)))
+              print("sample",[(t,s,m.get("artist"),m.get("title"),m.get("duration")) for t,s,m in rows[:3]])
           PY
