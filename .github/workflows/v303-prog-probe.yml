@@ -14,6 +14,8 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install requests beautifulsoup4
       - name: Check both public sources without Spotify
+        env:
+          SPOTIFY_CLIENT_ID: offline-probe-not-a-real-client
         run: |
           python3 - <<'PY'
           import vuurland_sync as s
