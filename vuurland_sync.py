@@ -32,6 +32,7 @@ import v272_general_recovery as v272
 import v293_matcher_recovery as v293
 import v295_catalog_audit as v295
 import v296_owner_volume4 as v296
+import v298_full_inventory as v298
 import v297_miss_recovery as v297
 import v273_evidence_learning as v273
 import v274_playlist_source as v274
@@ -9148,7 +9149,7 @@ def sync():
         v274.register_volume(cache)
         # Owner confirmed Vol 3 full and supplied the existing Vol 4 URL.
         # Index manual additions before any writes to the new playlist.
-        if not v296.prepare(cache, spotify_request, make_playlist_keys, save_cache):
+        if not v298.prepare(cache, spotify_request, make_playlist_keys, save_cache):
             return
         (
             playlist_id,
