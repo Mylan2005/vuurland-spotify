@@ -4082,10 +4082,14 @@ def find_spotify_track(
         _v278_hint = v278_final_search_hint(artist, title, matcher_state, search_variant, protected=protected_query)
         if _v278_hint:
             query = _v278_hint
+        _v294_mix_hint = v293.original_mix_query(artist, title, matcher_state, search_variant)
         _v293_hint = v293.query(artist, title, matcher_state, search_variant, protected_query)
         if _v293_hint and (not _v278_hint or v293.number_variant(title)):
             query = _v293_hint
             matcher_state["strategy"] = "v293_complete_credit_search"
+        if _v294_mix_hint:
+            query = _v294_mix_hint
+            matcher_state["strategy"] = "v294_original_mix_retrieval"
         v272.remember_query(matcher_state, query)
     # v279: try the requested new credit without an extra Spotify request.
     # Known historical songs also get a label-verified original album query.

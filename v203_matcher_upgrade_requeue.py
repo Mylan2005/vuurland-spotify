@@ -11,7 +11,7 @@ from v265_credit_search import retry_relevant as v265_retry_relevant
 from v268_matcher_observability import observed_retry_relevant
 from v263_matcher_core import identity
 from v271_general_metadata import short_feature
-from v293_matcher_recovery import retry_relevant as v293_retry_relevant
+from v293_matcher_recovery import retry_relevant as v293_retry_relevant, original_mix_core
 
 
 from v194_matcher_metadata import canonical_artist, canonical_title
@@ -81,6 +81,7 @@ MATCHER_RETRY_RULES = (
     "lorelei_salone_confirmed_alias",
     "stake_confirmed_artist_rename",
     "v293_complete_credit_title_recovery",
+    "v294_original_mix_retrieval",
 )
 _RULE_HISTORY = "__v203_matcher_upgrade_retried_rules"
 _LAST_RELEASE = "__v203_matcher_upgrade_last_release"
@@ -206,6 +207,8 @@ def applicable_rules(artist, title):
         hits.append("v265_credit_title_search")
     if v293_retry_relevant(artist, title):
         hits.append("v293_complete_credit_title_recovery")
+    if original_mix_core(title):
+        hits.append("v294_original_mix_retrieval")
     return tuple(rule for rule in MATCHER_RETRY_RULES if rule in hits)
 
 

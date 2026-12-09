@@ -106,3 +106,24 @@ def retry_relevant(artist,title):
     return bool((explicit and credit_groups(artist)) or number_form(title)
                 or bonus_title(title)
                 or verified_metadata(artist,title) != (artist,title))
+
+
+def original_mix_core(title):
+    m = re.fullmatch(r"(.+?)\s*(?:\(\s*original mix\s*\)|\[\s*original mix\s*\]|\s*[-–—,]\s*original mix)", str(title).strip(), re.I)
+    return m[1].strip() if m and len(key(m[1])) >= 4 and not _VERSION.search(m[1]) else None
+
+def original_mix_query(artist,title,state,attempt):
+    """Retrieval only. Keep the requested edition intact for validation."""
+    core = original_mix_core(title)
+    if attempt < 1 or not core:
+        return None
+    a = str(artist).replace('"',' ').strip()
+    t = core.replace('"',' ').strip()
+    seen = {" ".join(str(x).casefold().split()) for x in state.get("queries", [])}
+    options = [f'artist:"{a}" track:"{t}"',
+               f'{a} {t}', f'track:"{t}" {a}', f'"{t}" "{a}"']
+    # Beatport and Apple Music establish the original Colores release.
+    # This is a retrieval hint, not a confirmed Spotify locator.
+    if attempt >= 2 and a.casefold() == "style of eye" and t.casefold() == "colores":
+        options.insert(0, f'artist:"{a}" album:"{t}" track:"{t}"')
+    return next((x for x in options if " ".join(x.casefold().split()) not in seen), None)

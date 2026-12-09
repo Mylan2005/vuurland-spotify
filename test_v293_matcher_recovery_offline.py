@@ -30,6 +30,14 @@ class Recovery(unittest.TestCase):
         self.assertFalse(v.retry_relevant("AC/DC","Thunderstruck"))
         self.assertFalse(v.retry_relevant("Tired Pony Tribute","All Things At Once"))
         self.assertFalse(v.retry_relevant("GoldLink & Hare Squead","Herside Story"))
+    def test_original_mix(self):
+        a,t = "Style of Eye","Colores (Original Mix)"
+        q = v.original_mix_query(a,t,{},1)
+        self.assertEqual(q,'artist:"Style of Eye" track:"Colores"')
+        self.assertIn('album:"Colores"',v.original_mix_query(a,t,{"queries":[q]},2))
+        self.assertEqual(v.original_mix_query("Other Artist","Another Song - Original Mix",{"queries":['artist:"Other Artist" track:"Another Song"']},2),"Other Artist Another Song")
+        self.assertIsNone(v.original_mix_query(a,"Colores (Live) (Original Mix)",{},1))
+        self.assertIsNone(v.original_mix_query(a,"Colores (Named Remix)",{},2))
     def test_verified(self):
         self.assertEqual(v.verified_metadata("SALVIA","Pytnha (Rutina)"),("SALVIA","Рутина (Rutina)"))
         self.assertEqual(v.verified_metadata("Msaki x Tubatsi","Madonna"),("Msaki x Tubatsi Mpho Moloi","Madonna"))
