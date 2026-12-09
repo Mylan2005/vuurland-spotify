@@ -28,6 +28,8 @@ class Recovery(unittest.TestCase):
         self.assertTrue(v.retry_relevant("Calexico/Iron & Wine","Sixteen, Maybe Less"))
         self.assertTrue(v.retry_relevant("Katzenjammer","Ouch (Bonus Track)"))
         self.assertFalse(v.retry_relevant("AC/DC","Thunderstruck"))
+        self.assertFalse(v.retry_relevant("Tired Pony Tribute","All Things At Once"))
+        self.assertFalse(v.retry_relevant("GoldLink & Hare Squead","Herside Story"))
     def test_verified(self):
         self.assertEqual(v.verified_metadata("SALVIA","Pytnha (Rutina)"),("SALVIA","Рутина (Rutina)"))
         self.assertEqual(v.verified_metadata("Msaki x Tubatsi","Madonna"),("Msaki x Tubatsi Mpho Moloi","Madonna"))
