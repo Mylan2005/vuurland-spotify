@@ -9125,12 +9125,6 @@
     "_v116_fifo_seq": 21451
   },
   {
-    "artist": "The Bridge",
-    "title": "Love Dance (Industrial Mix)",
-    "source": "indie_select",
-    "_v116_fifo_seq": 21461
-  },
-  {
     "artist": "PINK FLOYD",
     "title": "High Hopes",
     "source": "dark_edge",
@@ -174623,12 +174617,6 @@
     "_v116_fifo_seq": 53665
   },
   {
-    "artist": "The Wombats",
-    "title": "Let's Dance To Joy Division",
-    "source": "indie_select",
-    "_v116_fifo_seq": 53666
-  },
-  {
     "artist": "Parquet Courts",
     "title": "Borrowed Time",
     "source": "pinguin_indie",
@@ -178971,5 +178959,160 @@
       "at": 1796943190,
       "reason": "neither_identity_found"
     }
+  },
+  {
+    "artist": "Silk",
+    "title": "August",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 54203
+  },
+  {
+    "artist": "Radiohead",
+    "title": "Weird Fishes - Arpeggi",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 54204
+  },
+  {
+    "artist": "Vandaveer",
+    "title": "Holding Patterns",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 54205
+  },
+  {
+    "artist": "Gravenhurst",
+    "title": "Still Water",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 54206
+  },
+  {
+    "artist": "Tangent",
+    "title": "Equilibrium I",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 54207
+  },
+  {
+    "artist": "Bic Runga",
+    "title": "I Dreamed A Dream",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 54208
+  },
+  {
+    "artist": "Gazpacho",
+    "title": "8-Ball",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 54209
+  },
+  {
+    "artist": "Emerson Lake & Palmer",
+    "title": "Lucky Man",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 54210
+  },
+  {
+    "artist": "The Bridge",
+    "title": "Love Dance (Industrial Mix)",
+    "source": "indie_select",
+    "_v116_fifo_seq": 21461,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4V2Il4k2Ffa4m1hOPg5WEy",
+          "title": "One For All! All For One!",
+          "artists": [
+            "Luna Solara"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7tbv5wpat3bnOTQegYHaew",
+          "title": "The Banjo Song",
+          "artists": [
+            "Mark Kozelek"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2f36CxgmDkQuUExrPQ7QVG",
+          "title": "Someday Somehow",
+          "artists": [
+            "Stephen McCafferty"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6tL9ORJ3shb3fLOXXRniTL",
+          "title": "Someday Somehow",
+          "artists": [
+            "Stephen McCafferty"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2dp8KmUY2BLOZXVypTkH0c",
+          "title": "For an Old Kentucky Anarchist",
+          "artists": [
+            "The Orphans"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Eob4vmlBF2GBk6soMRfOc",
+          "title": "Producelast - Radio Edit",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6UqgBwNMKmhjDuN0OcVJA0",
+          "title": "Foux (feat. Ab-Soul)",
+          "artists": [
+            "ScHoolboy Q",
+            "Ab-Soul"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1FJOSimO5hdf1TigRDwCPU",
+          "title": "Brightness - Junk Project Extended Mix",
+          "artists": [
+            "Aquaplex",
+            "Junk Project"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "Love Dance (Industrial Mix) Bridge"
+      ],
+      "request_kind": "search",
+      "replay_query": "Love Dance (Industrial Mix) Bridge",
+      "hints": [],
+      "queries": [
+        "Love Dance (Industrial Mix) Bridge"
+      ],
+      "at": 1796943399,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796946999
   }
 ]
