@@ -2998,6 +2998,7 @@ def find_spotify_track(
 
     artist, title = v293.verified_metadata(artist, title)
     artist, title = v297.metadata(artist, title)
+    artist, title = v297.radio_metadata(artist, title)
     title = v293.bonus_title(title) or title
     _v238_radio_duo = _v238_re.fullmatch(r"\s*(.{2,}?)\s+x\s+(.{2,}?)\s*", str(artist or ""))
 
@@ -4129,6 +4130,10 @@ def find_spotify_track(
         _v297_index_query = v297.query(artist, title, matcher_state, search_variant)
         if _v297_index_query and not protected_query:
             query = _v297_index_query
+        _v304_radio_query = v297.radio_query(artist, title, matcher_state, search_variant, protected_query)
+        if _v304_radio_query and not _v295_album_query and not _v294_mix_hint:
+            query = _v304_radio_query
+            matcher_state["strategy"] = "v304_radio_metadata_retrieval"
         v272.remember_query(matcher_state, query)
     # v279: try the requested new credit without an extra Spotify request.
     # Known historical songs also get a label-verified original album query.
