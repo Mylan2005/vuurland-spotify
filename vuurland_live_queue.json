@@ -157068,12 +157068,6 @@
     "_v116_fifo_seq": 50899
   },
   {
-    "artist": "Cloudkicker",
-    "title": "He would be riding on the subway or writing formulas on the blackboard or having a meal or (as now) sitting and talking to someone across a table, and it would envelop him like a soundless tsunami.",
-    "source": "laut_fm_prog_fm",
-    "_v116_fifo_seq": 50901
-  },
-  {
     "artist": "The Internet",
     "title": "Hold On",
     "source": "flux_lounge",
@@ -172982,5 +172976,140 @@
     "title": "Lightbulb Sun",
     "source": "laut_fm_prog_fm",
     "_v116_fifo_seq": 53361
+  },
+  {
+    "artist": "The Day",
+    "title": "Empty",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 53362
+  },
+  {
+    "artist": "Bill O'Connor",
+    "title": "Summoned",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 53363
+  },
+  {
+    "artist": "Julia Stone",
+    "title": "Where Does The Love Go?",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 53364
+  },
+  {
+    "artist": "diamat",
+    "title": "I Can Love You Only If You Don't Love Me [Miracle Boy Remix]",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 53365
+  },
+  {
+    "artist": "moonvine",
+    "title": "I Like What I See",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 53366
+  },
+  {
+    "artist": "Cloudkicker",
+    "title": "He would be riding on the subway or writing formulas on the blackboard or having a meal or (as now) sitting and talking to someone across a table, and it would envelop him like a soundless tsunami.",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 50901,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5BCCOdNoPVW8J6NjWevOr4",
+          "title": "The Face Of The Planet",
+          "artists": [
+            "The Subs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2XBIauoQUfeMlsmhulGxLw",
+          "title": "Cloud 9",
+          "artists": [
+            "Sylvie Kreusch"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1pB3Ev17XfALe8GEDvv4nq",
+          "title": "Suds & Soda",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ZSNhavgktBnpw28SPEy9b",
+          "title": "you did not sign up for this",
+          "artists": [
+            "Judith"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2WCbUIIPHbX6t9M0UH0p4S",
+          "title": "Lies",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Me8qiJo2j9CZDMM2UxAJm",
+          "title": "The Architect",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "74kAlb3OrVl15ZKgfWdxhy",
+          "title": "Pinnacles",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1SP9lWrpgcMbTJqEcYMao5",
+          "title": "My Heroics, Part One - Radio Edit",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "782SkuhVYh9GokaghQ1TEo",
+          "title": "Nando",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "He would be riding on the subway or writing formulas on the blackboard or having a meal or (as now) sitting and talking to someone across a table, and it would envelop him like a soundless tsunami. Cloudkicker"
+      ],
+      "request_kind": "search",
+      "replay_query": "He would be riding on the subway or writing formulas on the blackboard or having a meal or (as now) sitting and talking to someone across a table, and it would envelop him like a soundless tsunami. Cloudkicker",
+      "hints": [],
+      "queries": [
+        "He would be riding on the subway or writing formulas on the blackboard or having a meal or (as now) sitting and talking to someone across a table, and it would envelop him like a soundless tsunami. Cloudkicker"
+      ],
+      "at": 1796911475,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796915075
   }
 ]
