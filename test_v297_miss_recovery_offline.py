@@ -96,5 +96,45 @@ class EncodingRecovery(unittest.TestCase):
         self.assertIn("v297.connector_spelling_equal(wanted_title_base_for_match, spotify_title_base)",s)
         self.assertIn("SPOTIFY_SEARCH_HTTP_LIMIT = 1",s)
 
+class ReleaseRecovery(unittest.TestCase):
+    def test_metadata(self):
+        self.assertEqual(v.release_metadata("The Cure","1015 Saturday Night"),("The Cure","10:15 Saturday Night"))
+        self.assertEqual(v.release_metadata("Another Band","1015 Saturday Night"),("Another Band","1015 Saturday Night"))
+        self.assertEqual(v.release_metadata("Daft Punk & The Voidz","Infinity Repeating (2013 Demo)"),("Daft Punk feat. Julian Casablancas & The Voidz","Infinity Repeating (2013 Demo)"))
+        self.assertEqual(v.release_metadata("Example","Nowhere [radio edit]"),("Example","Nowhere (radio edit)"))
+        self.assertEqual(v.release_metadata("Example","Nowhere [live]"),("Example","Nowhere [live]"))
+    def test_clock_search_only(self):
+        self.assertEqual(v.clock_query_title("0930 In The Morning"),"09:30 In The Morning")
+        self.assertIsNone(v.clock_query_title("1979 In The Morning"))
+        self.assertIsNone(v.clock_query_title("0930 In The Morning (Live)"))
+        self.assertIn('track:"09:30 In The Morning"',v.release_query("Example","0930 In The Morning",{},1))
+        self.assertIsNone(v.release_query("Example","0930 In The Morning",{},1,True))
+    def test_explicit_truncation(self):
+        prefix="VI The silver light fell across the quiet valley as the distant winds whisp"
+        full=prefix+"ered softly"
+        self.assertTrue(v.slash_truncated_equal(prefix+"/...",full))
+        self.assertFalse(v.slash_truncated_equal(prefix,full))
+        self.assertFalse(v.slash_truncated_equal(prefix+"/...",full+" (Live)"))
+        self.assertFalse(v.slash_truncated_equal(prefix+"/...",full.replace("silver","gold")))
+        self.assertFalse(v.slash_truncated_equal("Valley whisp/...",full))
+        self.assertIn('artist:"Example"',v.release_query("Example",prefix+"/...",{},1))
+    def test_release_queries(self):
+        q=v.release_query("Example","Nowhere [radio edit]",{},1,True)
+        self.assertIn('"radio edit"',q)
+        self.assertNotEqual(q,v.release_query("Example","Nowhere [radio edit]",{"queries":[q]},2,True))
+        self.assertIn('album:"Tehranto EP"',v.release_query("Strict Border","Zebra Crossing (Original Mix)",{},1,True))
+        self.assertIsNone(v.release_query("Example","Nowhere [radio edit]",{},0))
+        self.assertIsNone(v.release_query("Example","Nowhere (Live)",{},1,True))
+    def test_scoped_requeue(self):
+        from v203_matcher_upgrade_requeue import applicable_rules
+        self.assertIn("v310_release_retrieval",applicable_rules("The Cure","1015 Saturday Night"))
+        self.assertIn("v310_release_retrieval",applicable_rules("Example","Nowhere [radio edit]"))
+        self.assertNotIn("v310_release_retrieval",applicable_rules("Example","Ordinary Song"))
+        from pathlib import Path
+        s=Path("vuurland_sync.py").read_text()
+        self.assertIn("v297.release_metadata(artist, title)",s)
+        self.assertIn("v297.release_query(artist, title, matcher_state, search_variant, protected_query)",s)
+        self.assertIn("SPOTIFY_SEARCH_HTTP_LIMIT = 1",s)
+
 if __name__=="__main__":
     unittest.main()
