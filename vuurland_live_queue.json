@@ -7022,15 +7022,6 @@
     "_v116_fifo_seq": 19677
   },
   {
-    "artist": "Clan Of Xymox",
-    "title": "Muscoviet Musquito",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 8314,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794756583,
-    "_v270_retry": true
-  },
-  {
     "artist": "MEAN LADY",
     "title": "Bop Bop",
     "source": "dark_edge",
@@ -170799,12 +170790,6 @@
     "_v116_fifo_seq": 53072
   },
   {
-    "artist": "Beach House",
-    "title": "April Suzanne (Cover Version)",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 53073
-  },
-  {
     "artist": "Keiji Haino + SUMAC",
     "title": "When Logic Rises Morality Falls Logic And Morality In Japanese Are But One Character Different",
     "source": "caprice_post_metal",
@@ -175341,5 +175326,86 @@
     "title": "Exit Sun I",
     "source": "laut_fm_prog_fm",
     "_v116_fifo_seq": 53703
+  },
+  {
+    "artist": "Great Lake Swimmers",
+    "title": "Zero In The City",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 53704
+  },
+  {
+    "artist": "Pascal Pinon",
+    "title": "Arstidir",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 53705
+  },
+  {
+    "artist": "Jadu Heart",
+    "title": "Thats Life",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 53706
+  },
+  {
+    "artist": "Big Big Train",
+    "title": "Wassail",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 53707
+  },
+  {
+    "artist": "Clan Of Xymox",
+    "title": "Muscoviet Musquito",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 8314,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796945276,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1cYY4JdIS0Mmx7ea9rjt38",
+          "title": "Kittysuck",
+          "artists": [
+            "Tigerhorse"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3TuITweXB29YB1Uo9O4KEZ",
+          "title": "Through the Barricades",
+          "artists": [
+            "Oscar van der Veer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3RxXXJtPL8c6sDS42kxoO3",
+          "title": "Gothic Yard Sale",
+          "artists": [
+            "Kibble"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1nHCOuevhccf1NyaSwdqHz",
+          "title": "Mystery Land",
+          "artists": [
+            "Mystic Fever"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Clan Of Xymox Muscoviet Musquito"
+      ],
+      "request_kind": "search",
+      "replay_query": "Clan Of Xymox Muscoviet Musquito",
+      "hints": [],
+      "queries": [
+        "Clan Of Xymox Muscoviet Musquito"
+      ],
+      "at": 1796923676,
+      "reason": "neither_identity_found"
+    }
   }
 ]
