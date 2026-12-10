@@ -116408,12 +116408,6 @@
     "_v116_fifo_seq": 45817
   },
   {
-    "artist": "Kokomo",
-    "title": "Pills and Pillows / Kill the Captain",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 45819
-  },
-  {
     "artist": "dayflower",
     "title": "Sonic",
     "source": "dkfm_shoegaze",
@@ -175865,5 +175859,146 @@
     "title": "This Is What They Meant",
     "source": "eight_radio",
     "_v116_fifo_seq": 53779
+  },
+  {
+    "artist": "No Sun",
+    "title": "Drown in You",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 53780
+  },
+  {
+    "artist": "Bask",
+    "title": "American Hollow",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 53781
+  },
+  {
+    "artist": "Fontaines D.C.",
+    "title": "A Hero's Death",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 53782
+  },
+  {
+    "artist": "The Decemberists",
+    "title": "This Is Why We Fight",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 53783
+  },
+  {
+    "artist": "The Flower Kings",
+    "title": "The Gods of Rome, Pt.2",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 53784
+  },
+  {
+    "artist": "The Fall Of Troy",
+    "title": "The Dark Trail",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 53785
+  },
+  {
+    "artist": "Kokomo",
+    "title": "Pills and Pillows / Kill the Captain",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 45819,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1IHUWQmvViloAeo67lPW25",
+          "title": "Hill",
+          "artists": [
+            "Parekh & Singh"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "40riOy7x9W7GXjyGp4pjAv",
+          "title": "Hotel California - 2013 Remaster",
+          "artists": [
+            "Eagles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "54yHqgnTTmKVIu9DoGMoR8",
+          "title": "Allez Allez",
+          "artists": [
+            "Allez Allez"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0OHZwPWgJBh8H1t77f8FBr",
+          "title": "Einstein Brain",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ucqe7gb1ZB5Vd2rYKPKLI",
+          "title": "You Were Perfect & I'm Sorry",
+          "artists": [
+            "Mickey Darling"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0BpKPyXhWsTaWkgXeOd1Sn",
+          "title": "Thank You for the Venom",
+          "artists": [
+            "My Chemical Romance"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "14NAiZa1orjBYL4fi0M1p2",
+          "title": "Hotel California - 2013 Remaster",
+          "artists": [
+            "Eagles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "58A412HX7ASVi1miNp9uME",
+          "title": "Light Switch",
+          "artists": [
+            "Schur"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Pills and Pillows Kill the Captain Kokomo"
+      ],
+      "request_kind": "search",
+      "replay_query": "Pills and Pillows Kill the Captain Kokomo",
+      "hints": [],
+      "queries": [
+        "Pills and Pillows Kill the Captain Kokomo"
+      ],
+      "at": 1796926590,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796930190
   }
 ]
