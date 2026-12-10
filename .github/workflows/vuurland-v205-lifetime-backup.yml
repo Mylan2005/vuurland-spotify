@@ -20,6 +20,9 @@ concurrency:
 
 jobs:
   koude-backup:
+    # Full archives include Spotify-derived state. Do not make additional
+    # long-lived copies by default or on a public repository.
+    if: ${{ github.event.repository.private == true && vars.VUURLAND_ALLOW_STATE_BACKUP == 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -59,7 +62,7 @@ jobs:
           name: vuurland-lifetime-backup
           path: backup-output/*.tar.gz
           if-no-files-found: error
-          retention-days: 90
+          retention-days: 1
 
       - name: Meld wanneer onafhankelijke opslag niet is verbonden
         if: ${{ vars.VUURLAND_BACKUP_S3_BUCKET == '' || vars.VUURLAND_BACKUP_AWS_ROLE_ARN == '' || vars.VUURLAND_BACKUP_AWS_REGION == '' }}
