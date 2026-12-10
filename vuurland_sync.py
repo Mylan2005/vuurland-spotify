@@ -3007,6 +3007,7 @@ def find_spotify_track(
     artist, title = v297.metadata(artist, title)
     artist, title = v297.radio_metadata(artist, title)
     artist, title = v297.encoding_metadata(artist, title)
+    artist, title = v297.release_metadata(artist, title)
     title = v293.bonus_title(title) or title
     _v238_radio_duo = _v238_re.fullmatch(r"\s*(.{2,}?)\s+x\s+(.{2,}?)\s*", str(artist or ""))
 
@@ -4146,6 +4147,10 @@ def find_spotify_track(
         if _v306_encoding_query and not _v295_album_query and not _v294_mix_hint and not _v304_radio_query:
             query = _v306_encoding_query
             matcher_state["strategy"] = "v306_encoding_retrieval"
+        _v310_release_query = v297.release_query(artist, title, matcher_state, search_variant, protected_query)
+        if _v310_release_query and not _v295_album_query:
+            query = _v310_release_query
+            matcher_state["strategy"] = "v310_release_retrieval"
         v272.remember_query(matcher_state, query)
     # v279: try the requested new credit without an extra Spotify request.
     # Known historical songs also get a label-verified original album query.
@@ -6322,7 +6327,10 @@ def find_spotify_track(
 
         truncated_title_match = (
             primary_artist_exact
-            and explicit_ellipsis_match(wanted_title_for_match, item.get("name", ""))
+            and not missing_feature_count and not guest_only_catalog_match
+            and not solo_collab_fallback and wanted_version == spotify_version
+            and (explicit_ellipsis_match(wanted_title_for_match, item.get("name", ""))
+                 or (wanted_version is None and v297.slash_truncated_equal(wanted_title_for_match, item.get("name", ""))))
         )
 
         # v194: een ECHT onafgewerkte radiofrase mag het laatste

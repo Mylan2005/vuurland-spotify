@@ -194,3 +194,93 @@ def encoding_query(artist,title,state,attempt,protected=False):
 
 def encoding_retry_relevant(artist,title):
     return encoding_metadata(artist,title)!=(artist,title) or bool(encoding_query(artist,title,{},1))
+
+
+# V310: exact independent release metadata; generic, bounded retrieval.
+# Sources: thecure.com/clip/1015-saturday-night/; daftpunk.com/ram10/
+# Qobuz Tehranto EP; MusicBrainz Intermix; Indiestyle Magnolia.
+_RELEASE_HINTS={
+    ("strict border","zebra crossing (original mix)"):"Tehranto EP",
+    ("intermix","voices"):"Intermix",
+    ("mantis","miasma"):"Magnolia",
+    ("daft punk feat. julian casablancas & the voidz","infinity repeating (2013 demo)"):"Random Access Memories",
+}
+_CLOCK=re.compile(r"^([01]\d|2[0-3])([0-5]\d)\s+(.+)$")
+_EDITION_SUFFIX=re.compile(r"^(.*?)\s*(?:\(([^()]*)\)|\[([^\[\]]*)\]|\s+[-–—]\s+(.+))$")
+_TRUNCATED=re.compile(r"(?:/\s*)?(?:\.{3}|…)\s*[)\]]*\s*$")
+
+def release_metadata(artist,title):
+    a,t=str(artist).strip(),str(title).strip()
+    if (a.casefold(),t.casefold())==("the cure","1015 saturday night"):
+        t="10:15 Saturday Night"
+    if (a.casefold(),t.casefold())==("daft punk & the voidz","infinity repeating (2013 demo)"):
+        a="Daft Punk feat. Julian Casablancas & The Voidz"
+    # Explicit bracket labels are typography, never remove an edition.
+    m=_EDITION_SUFFIX.fullmatch(t)
+    if m and m[3] and re.fullmatch(r"(?:radio edit|single edit|original mix|extended mix|(?:19|20)\d{2} demo)",m[3].strip(),re.I):
+        t=m[1].strip()+" ("+m[3].strip()+")"
+    return a,t
+
+def clock_query_title(title):
+    m=_CLOCK.fullmatch(str(title).strip())
+    if not m or len(m[3].split())<2 or _EDITION.search(m[3]):
+        return None
+    return m[1]+":"+m[2]+" "+m[3]
+
+def _truncated_prefix(title):
+    t=str(title).strip()
+    m=_TRUNCATED.search(t)
+    if not m:
+        return None
+    prefix=t[:m.start()].strip()
+    words=re.findall(r"[^\W_]+",prefix,re.UNICODE)
+    if len(words)<8 or len(identity(prefix))<40 or _EDITION.search(prefix):
+        return None
+    return prefix
+
+def slash_truncated_equal(left,right):
+    # Explicit slash-ellipsis can interrupt the last word. Do not equate
+    # a short prefix, an unmarked title, or a differently labelled recording.
+    t=str(left).strip()
+    if not re.search(r"/\s*(?:\.{3}|…)\s*$",t):
+        return False
+    prefix=_truncated_prefix(t)
+    if not prefix or _EDITION.search(str(right)):
+        return False
+    a=re.findall(r"[^\W_]+",prefix.casefold(),re.UNICODE)
+    b=re.findall(r"[^\W_]+",str(right).casefold(),re.UNICODE)
+    return bool(len(b)>len(a) and len(a[-1])>=4 and a[:-1]==b[:len(a)-1] and b[len(a)-1].startswith(a[-1]))
+
+def release_query(artist,title,state,attempt,protected=False):
+    if attempt<1:
+        return None
+    a,t=release_metadata(artist,title)
+    def q(v): return '"'+str(v).replace('"',' ').strip()+'"'
+    options=[]
+    album=_RELEASE_HINTS.get((a.casefold(),t.casefold()))
+    if album:
+        options.append(f'artist:{q(a.split(" feat. ")[0])} album:{q(album)} track:{q(t)}')
+    # Search only for alternative time notation; unknown 4-digit numbers
+    # are not rewritten or accepted as a clock without other evidence.
+    clock=clock_query_title(t)
+    if clock and not protected:
+        options.append(f'artist:{q(a)} track:{q(clock)}')
+        options.append(f'{q(a)} {q(clock)}')
+    prefix=_truncated_prefix(t)
+    if prefix and not protected:
+        short=" ".join(re.findall(r"[^\W_]+",prefix,re.UNICODE)[:8])
+        options.extend([f'artist:{q(a)} {q(short)}',f'{q(a)} {short}'])
+    m=_EDITION_SUFFIX.fullmatch(t)
+    if m:
+        label=next((x for x in m.groups()[1:] if x is not None),"").strip()
+        core=m[1].strip()
+        if re.fullmatch(r"(?:radio edit|single edit|original mix|extended mix|(?:19|20)\d{2} demo)",label,re.I) and len(identity(core))>=4 and not _EDITION.search(core):
+            main=a.split(" feat. ")[0]
+            options.extend([f'artist:{q(main)} track:{q(core)} {q(label)}',
+                            f'{q(main)} {q(core)} {label}',
+                            f'artist:{q(main)} track:{q(core)}'])
+    seen={" ".join(str(x).casefold().split()) for x in state.get("queries",[])}
+    return next((x for x in options if " ".join(x.casefold().split()) not in seen),None)
+
+def release_retry_relevant(artist,title):
+    return release_metadata(artist,title)!=(artist,title) or bool(release_query(artist,title,{},1))
