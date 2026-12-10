@@ -132677,12 +132677,6 @@
     "_v116_fifo_seq": 47339
   },
   {
-    "artist": "El Altar Del Holocausto",
-    "title": "VI ·they Took Off His Clothes And Put A Scarlet Mantle On Him. Then They Braided A Crown Of Thorns And Placed It On His Head. Kneeling Before Him, They Mock/...",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 47345
-  },
-  {
     "artist": "Antennas to Heaven",
     "title": "Play Off",
     "source": "laut_fm_post_rock",
@@ -176993,5 +176987,148 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796936466
+  },
+  {
+    "artist": "Purple Heart Parade",
+    "title": "Painting Pictures",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 53955
+  },
+  {
+    "artist": "Desperate Journalist",
+    "title": "Hollow",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 53956
+  },
+  {
+    "artist": "Blood Orange",
+    "title": "Best to You",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 53957
+  },
+  {
+    "artist": "Plasticine Cowboy",
+    "title": "Long I Fell",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 53958
+  },
+  {
+    "artist": "El Altar Del Holocausto",
+    "title": "VI ·they Took Off His Clothes And Put A Scarlet Mantle On Him. Then They Braided A Crown Of Thorns And Placed It On His Head. Kneeling Before Him, They Mock/...",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 47345,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "65yt2QX7GgOMODRlpsnbYm",
+          "title": "VI · They Took Off His Clothes and Put a Scarlet Mantle on Him. Then They Braided a Crown of Thorns and Placed It on His Head. Kneeling Before Him, They Mocked, Saying \"Hail, King ",
+          "artists": [
+            "El Altar Del Holocausto"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "1PrqyyWZ3w0QAdqDAIQGNG",
+          "title": "deathwish",
+          "artists": [
+            "The Haunted Youth",
+            "Max Fry"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4tupi3syMO0U4kcElaaiaY",
+          "title": "From Healer to Dealer",
+          "artists": [
+            "Charlotte Adigéry",
+            "Bolis Pupul",
+            "Charlotte Adigéry & Bolis Pupul"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6lJrZhRoztF4pcOWI33ZH9",
+          "title": "And Then I Woke Up",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5iHrGBHGpHgrsXnTgxI6gI",
+          "title": "Heads Or Tails",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6M90eKi3Y5qNs2UenJ8XbF",
+          "title": "Tower Of Joking",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1qFDtIHXmQvOqXPtiVurYX",
+          "title": "LY",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5QEFfscjPKQsLbjdohLcLZ",
+          "title": "Wrecking Bed Posts",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Fz3AekBtlMFDjRKWNDmrZ",
+          "title": "I'm Not Him",
+          "artists": [
+            "Warhaus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2zxRuIE7kDBjASdzNvwRWw",
+          "title": "Bathroom Door",
+          "artists": [
+            "Pyo"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "VI ·they Took Off His Clothes And Put A Scarlet Mantle On Him. Then They Braided A Crown Of Thorns And Placed It On His Head. Kneeling Before Him, They Mock ... El Altar"
+      ],
+      "request_kind": "search",
+      "replay_query": "VI ·they Took Off His Clothes And Put A Scarlet Mantle On Him. Then They Braided A Crown Of Thorns And Placed It On His Head. Kneeling Before Him, They Mock ... El Altar",
+      "hints": [
+        {
+          "title": "VI · They Took Off His Clothes and Put a Scarlet Mantle on Him. Then They Braided a Crown of Thorns and Placed It on His Head. Kneeling Before Him, They Mocked, Saying \"Hail, King of the Jews!\". There Is No Good Tree That Can Bear Bad Fruit, Nor Bad Tree.",
+          "artists": [
+            "El Altar Del Holocausto"
+          ],
+          "id": "65yt2QX7GgOMODRlpsnbYm",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "VI ·they Took Off His Clothes And Put A Scarlet Mantle On Him. Then They Braided A Crown Of Thorns And Placed It On His Head. Kneeling Before Him, They Mock ... El Altar"
+      ],
+      "at": 1796933075,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796936675
   }
 ]
