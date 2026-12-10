@@ -58,5 +58,43 @@ class RadioRecovery(unittest.TestCase):
         self.assertIn("artist, title = v297.radio_metadata(artist, title)",s)
         self.assertIn("v297.radio_query(artist, title, matcher_state, search_variant, protected_query)",s)
 
+class EncodingRecovery(unittest.TestCase):
+    def test_lossless(self):
+        for name in ("Björk","Sigur Rós","Zoë"):
+            damaged=name.encode("utf-8").decode("latin1")
+            self.assertEqual(v.repair_mojibake(damaged),name)
+        self.assertEqual(v.repair_mojibake("Âme"),"Âme")
+        self.assertEqual(v.repair_mojibake("Question?"),"Question?")
+        self.assertEqual(v.encoding_metadata("CHVRCH?S","Example title"),("CHVRCHES","Example title"))
+        self.assertEqual(v.encoding_metadata("CHVRCHΞS","Example title"),("CHVRCHES","Example title"))
+        self.assertEqual(v.encoding_metadata("Myst?ry Band","Example title"),("Myst?ry Band","Example title"))
+        self.assertEqual(v.encoding_metadata("CHVRCH?S feat. Example","Example title"),("CHVRCH?S feat. Example","Example title"))
+    def test_connector(self):
+        self.assertTrue(v.connector_spelling_equal("Lives & Dies","Lives and Dies"))
+        self.assertTrue(v.connector_spelling_equal("Dreams & distant memories","Dreams and distant memories"))
+        self.assertFalse(v.connector_spelling_equal("Lives & Dies","Lives Dies"))
+        self.assertFalse(v.connector_spelling_equal("Lives & Dies","Dies and Lives"))
+        self.assertFalse(v.connector_spelling_equal("Lives & Dies","Lives and Dies (Live)"))
+        self.assertFalse(v.connector_spelling_equal("Lives & Dies","Lives and Dies Remix"))
+        self.assertFalse(v.connector_spelling_equal("Lives & Dies","Lives & Dies"))
+    def test_search_only(self):
+        self.assertIn('track:"Lives and Dies"',v.encoding_query("Example Artist","Lives & Dies",{},1))
+        self.assertIn('track:"Example Title"',v.encoding_query("Myst?ry Band","Example Title",{},1))
+        self.assertIsNone(v.encoding_query("Example Artist","Lives & Dies",{},0))
+        self.assertIsNone(v.encoding_query("Example Artist","Lives & Dies",{},1,True))
+        self.assertIsNone(v.encoding_query("Example Artist","Lives & Dies (Live)",{},1))
+        self.assertIsNone(v.encoding_query("Example Artist","Ordinary Song",{},1))
+    def test_requeue_and_wiring(self):
+        from v203_matcher_upgrade_requeue import applicable_rules
+        self.assertIn("v306_encoding_retrieval",applicable_rules("CHVRCH?S","Example Title"))
+        self.assertIn("v306_encoding_retrieval",applicable_rules("Example Artist","Lives & Dies"))
+        self.assertNotIn("v306_encoding_retrieval",applicable_rules("Example Artist","Ordinary Song"))
+        from pathlib import Path
+        s=Path("vuurland_sync.py").read_text()
+        self.assertIn("artist, title = v297.encoding_metadata(artist, title)",s)
+        self.assertIn("v297.encoding_query(artist, title, matcher_state, search_variant, protected_query)",s)
+        self.assertIn("v297.connector_spelling_equal(wanted_title_base_for_match, spotify_title_base)",s)
+        self.assertIn("SPOTIFY_SEARCH_HTTP_LIMIT = 1",s)
+
 if __name__=="__main__":
     unittest.main()

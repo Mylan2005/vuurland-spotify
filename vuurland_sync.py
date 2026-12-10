@@ -3006,6 +3006,7 @@ def find_spotify_track(
     artist, title = v293.verified_metadata(artist, title)
     artist, title = v297.metadata(artist, title)
     artist, title = v297.radio_metadata(artist, title)
+    artist, title = v297.encoding_metadata(artist, title)
     title = v293.bonus_title(title) or title
     _v238_radio_duo = _v238_re.fullmatch(r"\s*(.{2,}?)\s+x\s+(.{2,}?)\s*", str(artist or ""))
 
@@ -4141,6 +4142,10 @@ def find_spotify_track(
         if _v304_radio_query and not _v295_album_query and not _v294_mix_hint:
             query = _v304_radio_query
             matcher_state["strategy"] = "v304_radio_metadata_retrieval"
+        _v306_encoding_query = v297.encoding_query(artist, title, matcher_state, search_variant, protected_query)
+        if _v306_encoding_query and not _v295_album_query and not _v294_mix_hint and not _v304_radio_query:
+            query = _v306_encoding_query
+            matcher_state["strategy"] = "v306_encoding_retrieval"
         v272.remember_query(matcher_state, query)
     # v279: try the requested new credit without an extra Spotify request.
     # Known historical songs also get a label-verified original album query.
@@ -6548,6 +6553,10 @@ def find_spotify_track(
         if (primary_artist_exact and not missing_feature_count and not guest_only_catalog_match
                 and not solo_collab_fallback and wanted_version is None and spotify_version in (None, "remaster")
                 and v293.number_equal(wanted_title_base_for_match, spotify_title_base)):
+            structural_title_match = True
+        if (primary_artist_exact and not missing_feature_count and not guest_only_catalog_match
+                and not solo_collab_fallback and wanted_version is None and spotify_version is None
+                and v297.connector_spelling_equal(wanted_title_base_for_match, spotify_title_base)):
             structural_title_match = True
         if v267_semicolon_match and spotify_compact != wanted_compact and spotify_base_compact != wanted_base_compact:
             v268.reject(matcher_state, item, "semicolon_title_mismatch")
