@@ -71,6 +71,7 @@ jobs:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
           VUURLAND_DATA_DIR: ${{ github.workspace }}
+          VUURLAND_SPOTIFY_QUOTA_RELEASE: ${{ vars.VUURLAND_SPOTIFY_QUOTA_RELEASE }}
           GH_TOKEN: ${{ github.token }}
         run: |
           set -e

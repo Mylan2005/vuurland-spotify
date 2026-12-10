@@ -37,6 +37,7 @@ import v299_radio_robotic as v299
 import v301_wa3_psyrock as v301
 import v302_kexp_astral_plane as v302
 import v297_miss_recovery as v297
+import v305_spotify_quota as v305
 import v273_evidence_learning as v273
 import v274_playlist_source as v274
 import v275_post_rock_nation as v275
@@ -267,6 +268,7 @@ def save_cache(cache):
     # spotify_request() writes the 429 cooldown independently of the caller's
     # in-memory cache. Never overwrite a newer, still-active disk cooldown.
     persisted = load_cache()
+    v305.preserve(cache, persisted)
     now = time.time()
     for key in ("__spotify_api_blocked_until", "__spotify_search_blocked_until", "__spotify_server_error_until", "__v150_next_spotify_round_at"):
         disk_until = float(persisted.get(key, 0) or 0)
@@ -642,6 +644,8 @@ def spotify_request(
         # BEWAARDE SPOTIFY RATE-LIMIT
         # ---------------------------------
         cache = load_cache()
+        if v305.blocked(cache):
+            raise RuntimeError("Spotify 429: " + v305.notice(cache))
         blocked_until = cache.get(
             "__spotify_api_blocked_until",
             0
@@ -721,11 +725,14 @@ def spotify_request(
 
             # Development-quota is niet dezelfde 30-seconden-rate-limit.
             # Bij QUOTA_EXCEEDED niet elke twee minuten opnieuw proberen.
-            if "QUOTA_EXCEEDED" in str(getattr(response, "text", "") or "").upper():
+            quota_exhausted = v305.is_quota_error(response)
+            if quota_exhausted:
                 wait = max(wait, 3600)
-                print("⏸️ Spotify Development Mode-quota bereikt.")
 
             cache = load_cache()
+            if quota_exhausted:
+                v305.record(cache, wait)
+                print("⏸️ " + v305.notice(cache))
             previous = float(cache.get("__spotify_api_blocked_until", 0) or 0)
             blocked_until = max(previous, time.time() + wait + 1)
             cache["__spotify_api_blocked_until"] = blocked_until
@@ -8580,7 +8587,7 @@ def sync():
         preserved = {k: v for k, v in cache.items() if (
             k in ("__vuurland_volume_playlists", "__spotify_api_blocked_until",
                   "__spotify_search_blocked_until", "__spotify_server_error_until",
-                  "__v150_next_spotify_round_at")
+                  "__v150_next_spotify_round_at", v305.KEY)
         )}
         cache.clear()
         cache.update(preserved)
@@ -9072,6 +9079,11 @@ def sync():
     # v67: blijf RadioBox volgen tijdens de Spotify-cooldown. De ingestie
     # hierboven gebruikt geen Spotify API; verdere matcher-/playliststappen
     # zouden dat wel kunnen doen. Daarom hier bewust vroeg terugkeren.
+    if v305.blocked(cache):
+        atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+        save_cache(cache)
+        print("⏸️ " + v305.notice(cache))
+        return
     blocked_until = float(cache.get("__spotify_api_blocked_until", 0) or 0)
     server_until = float(cache.get("__spotify_server_error_until", 0) or 0)
     if max(blocked_until, server_until) > time.time():
@@ -10988,7 +11000,7 @@ if __name__ == "__main__":
             stored = load_cache()
             until = max(float(stored.get("__spotify_api_blocked_until", 0) or 0),
                         float(stored.get("__spotify_server_error_until", 0) or 0))
-            if until > time.time():
+            if until > time.time() or ("Spotify 429:" in str(error) and v305.blocked(stored)):
                 print("⏸️ v70: volgende 2-minutenronde wordt RADIO-ONLY.")
                 raise SystemExit(75)
         raise
