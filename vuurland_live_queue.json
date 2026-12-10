@@ -8285,15 +8285,6 @@
     "_v116_fifo_seq": 20802
   },
   {
-    "artist": "Intermix",
-    "title": "Voices",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 8440,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794796061,
-    "_v270_retry": true
-  },
-  {
     "artist": "BLASTOIDS",
     "title": "Big Idea",
     "source": "dark_edge",
@@ -177516,5 +177507,149 @@
     "title": "The Power And The Glory",
     "source": "morow_fm",
     "_v116_fifo_seq": 54036
+  },
+  {
+    "artist": "Austin Plaine",
+    "title": "The Other Side of Town",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 54037
+  },
+  {
+    "artist": "Alvvays",
+    "title": "Next of Kin",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 54038
+  },
+  {
+    "artist": "Steven Wilson",
+    "title": "Truenorth",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 54039
+  },
+  {
+    "artist": "No-Man",
+    "title": "Pink Moon",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 54040
+  },
+  {
+    "artist": "Intermix",
+    "title": "Voices",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 8440,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796958253,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0Jef9Fn8lxbTWAlJ1X6Ik0",
+          "title": "i hear voices",
+          "artists": [
+            "The Haunted Youth"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3LVqqU1ZZOimviYsuntJmY",
+          "title": "Voices Rise Up",
+          "artists": [
+            "Voices For Palestine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1dhrGOl9xTbArWlzAFJeJh",
+          "title": "Voices",
+          "artists": [
+            "Neon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4wvuLnIDg0Ov2VdpV9tvbE",
+          "title": "Voices",
+          "artists": [
+            "ANULIX"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3HMBLucTEvRDkWCfqQjgOi",
+          "title": "Voice",
+          "artists": [
+            "Vlinder Vos"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "13wGULWSLE2VjE1VXAOny8",
+          "title": "Back To Earth - Rave Mix",
+          "artists": [
+            "Yves Deruyter"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5t6VbP2FbewkfqyZ27wYkI",
+          "title": "Voices",
+          "artists": [
+            "Laura Tesoro"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3pd6izMwkGDYNS4pmBDRBK",
+          "title": "Voices In My Head x Love Parade",
+          "artists": [
+            "DRS"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Intermix Voices"
+      ],
+      "request_kind": "search",
+      "replay_query": "Intermix Voices",
+      "hints": [
+        {
+          "title": "Voices",
+          "artists": [
+            "Neon"
+          ],
+          "id": "1dhrGOl9xTbArWlzAFJeJh",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Voices",
+          "artists": [
+            "ANULIX"
+          ],
+          "id": "4wvuLnIDg0Ov2VdpV9tvbE",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Voices",
+          "artists": [
+            "Laura Tesoro"
+          ],
+          "id": "5t6VbP2FbewkfqyZ27wYkI",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Intermix Voices"
+      ],
+      "at": 1796936653,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
