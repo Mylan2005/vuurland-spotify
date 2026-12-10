@@ -48,3 +48,84 @@ def query(artist,title,state,attempt):
 
 def retry_relevant(artist,title):
     return metadata(artist,title)!=(artist,title) or bool(track_index(title))
+
+# V304: conservative radio metadata cleanup and retrieval for lengthy titles.
+# Only verified name corrections are acceptance aliases; never learn from a
+# single fuzzy candidate. The original source key remains in the queue.
+def _one_edit(a,b):
+    if min(len(a),len(b)) < 6 or abs(len(a)-len(b)) > 1:
+        return False
+    if len(a)==len(b):
+        diffs=[i for i,(x,y) in enumerate(zip(a,b)) if x!=y]
+        return len(diffs)==1 or (len(diffs)==2 and diffs[1]==diffs[0]+1
+            and a[diffs[0]]==b[diffs[1]] and a[diffs[1]]==b[diffs[0]])
+    if len(a)>len(b):
+        a,b=b,a
+    return any(b[:i]+b[i+1:]==a for i in range(len(b)))
+
+_EDITION = re.compile(r"\b(?:live|remix|mix|edit|demo|acoustic|version|session|instrumental|remaster\w*|feat|featuring|ft|karaoke|cover|tribute|medley|part|pt|take|reprise)\b",re.I)
+
+def duplicate_prefix(artist,title):
+    # A redundant artist field separated by a spaced dash. Exact name or
+    # one typographical edit on a sufficiently long name; no guest removal.
+    a,t=str(artist).strip(),str(title).strip()
+    if re.search(r"\b(?:feat|ft|featuring|with|vs)\b|[&,;/]",a,re.I):
+        return None
+    m=re.fullmatch(r"(.+?)\s+[-–—]\s+(.+)",t)
+    if not m or _EDITION.search(m[1]) or len(identity(m[2]))<5:
+        return None
+    x,y=identity(a),identity(m[1])
+    if len(x)>=5 and (x==y or _one_edit(x,y)):
+        return m[2].strip()
+    return None
+
+def radio_metadata(artist,title):
+    a,t=str(artist).strip(),str(title).strip()
+    # Official Willowbank track listing corroborates this exact correction.
+    if (a.casefold(),t.casefold())==("yumi zooma","december"):
+        a="Yumi Zouma"
+    return a,duplicate_prefix(a,t) or t
+
+def _long_phrase(title):
+    t=str(title).strip()
+    words=re.findall(r"[^\W_]+(?:['’][^\W_]+)?",t,re.UNICODE)
+    if len(words)<10 or len(t)<65 or _EDITION.search(t):
+        return None
+    # Short search phrase ONLY. The full title remains the acceptance target.
+    return " ".join(words[:8])
+
+def _comma_clauses(title):
+    t=str(title).strip()
+    if t.count(",")!=1 or _EDITION.search(t):
+        return None
+    left,right=(x.strip() for x in t.split(",",1))
+    if min(len(left.split()),len(right.split()))<3 or min(len(identity(left)),len(identity(right)))<9:
+        return None
+    # Two substantial clauses; only retrieval, no title-equivalence override.
+    return left,right
+
+def radio_query(artist,title,state,attempt,protected=False):
+    if attempt<1 or protected:
+        return None
+    a,t=radio_metadata(artist,title)
+    if _EDITION.search(a+" "+t):
+        return None
+    def q(s): return '"'+str(s).replace('"',' ').strip()+'"'
+    options=[]
+    phrase=_long_phrase(t)
+    if phrase:
+        options.extend([f'artist:{q(a)} {q(phrase)}', f'{q(a)} {phrase}',
+                        f'artist:{q(a)} track:{q(phrase)}'])
+    clauses=_comma_clauses(t)
+    if clauses:
+        left,right=clauses
+        options.extend([f'artist:{q(a)} {q(left)} {q(right)}',
+                        f'artist:{q(a)} track:{q(left+" & "+right)}',
+                        f'artist:{q(a)} {q(left)}'])
+    if duplicate_prefix(artist,title):
+        options.append(f'artist:{q(a)} track:{q(t)}')
+    seen={" ".join(str(x).casefold().split()) for x in state.get("queries",[])}
+    return next((x for x in options if " ".join(x.casefold().split()) not in seen),None)
+
+def radio_retry_relevant(artist,title):
+    return radio_metadata(artist,title)!=(artist,title) or bool(_long_phrase(title) or _comma_clauses(title))

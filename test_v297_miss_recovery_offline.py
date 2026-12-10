@@ -23,5 +23,40 @@ class Recovery(unittest.TestCase):
         self.assertIsNone(v.track_index("1975. A Song"))
         self.assertIsNone(v.track_index("7. A Song"))
 
+class RadioRecovery(unittest.TestCase):
+    def test_duplicates(self):
+        self.assertEqual(v.radio_metadata("Faithless","faithles - We Come 1"),("Faithless","We Come 1"))
+        self.assertEqual(v.radio_metadata("The National","The National - Bloodbuzz Ohio"),("The National","Bloodbuzz Ohio"))
+        self.assertEqual(v.radio_metadata("Slowdive","Slowdve - Alison (Live)"),("Slowdive","Alison (Live)"))
+        self.assertEqual(v.radio_metadata("Faithless","Other Artist - We Come 1"),("Faithless","Other Artist - We Come 1"))
+        self.assertEqual(v.radio_metadata("Faithless feat. Dido","Faithless - Song Title"),("Faithless feat. Dido","Faithless - Song Title"))
+        self.assertEqual(v.radio_metadata("ABC","AB - Real Title"),("ABC","AB - Real Title"))
+        self.assertEqual(v.radio_metadata("Yumi Zooma","December"),("Yumi Zouma","December"))
+        self.assertEqual(v.radio_metadata("Yumi Zooma","Other"),("Yumi Zooma","Other"))
+    def test_search_only(self):
+        a="Cloudkicker"
+        t="He would be riding on the subway or writing formulas on the blackboard or having a meal or (as now) sitting and talking to someone across a table, and it would envelop him like a soundless tsunami."
+        self.assertEqual(v.radio_metadata(a,t),(a,t))
+        first=v.radio_query(a,t,{},1)
+        self.assertIn('artist:"Cloudkicker"',first)
+        self.assertIn('He would be riding on the subway or',first)
+        self.assertNotEqual(first,v.radio_query(a,t,{"queries":[first]},2))
+        self.assertIsNone(v.radio_query(a,t,{},0))
+        self.assertIsNone(v.radio_query(a,t,{},1,True))
+        self.assertIsNone(v.radio_query(a,t+" (Live)",{},1))
+        b="All the King's Corpses, All the King's Dead"
+        self.assertEqual(v.radio_metadata("In the Wake of Giants",b),("In the Wake of Giants",b))
+        self.assertIn("All the King's Corpses",v.radio_query("In the Wake of Giants",b,{},1))
+        self.assertIsNone(v.radio_query("Artist","Short, Title",{},1))
+    def test_scoped_requeue(self):
+        from v203_matcher_upgrade_requeue import applicable_rules
+        self.assertIn("v304_radio_metadata_retrieval",applicable_rules("Faithless","faithles - We Come 1"))
+        self.assertIn("v304_radio_metadata_retrieval",applicable_rules("Yumi Zooma","December"))
+        self.assertNotIn("v304_radio_metadata_retrieval",applicable_rules("Radiohead","Creep"))
+        from pathlib import Path
+        s=Path("vuurland_sync.py").read_text()
+        self.assertIn("artist, title = v297.radio_metadata(artist, title)",s)
+        self.assertIn("v297.radio_query(artist, title, matcher_state, search_variant, protected_query)",s)
+
 if __name__=="__main__":
     unittest.main()
