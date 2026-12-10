@@ -129,3 +129,68 @@ def radio_query(artist,title,state,attempt,protected=False):
 
 def radio_retry_relevant(artist,title):
     return radio_metadata(artist,title)!=(artist,title) or bool(_long_phrase(title) or _comma_clauses(title))
+
+# V306: recover encoding damage without interpreting arbitrary '?' as a wildcard.
+def repair_mojibake(value):
+    raw=str(value)
+    if not any(marker in raw for marker in ("Ã","Â","â€","ðŸ")):
+        return raw
+    for codec in ("cp1252","latin1"):
+        try:
+            fixed=raw.encode(codec).decode("utf-8")
+            if fixed.encode("utf-8").decode(codec)==raw and "\ufffd" not in fixed:
+                return fixed
+        except (UnicodeError,LookupError):
+            continue
+    return raw
+
+def encoding_metadata(artist,title):
+    a,t=repair_mojibake(artist),repair_mojibake(title)
+    # Documented artist-wide spelling: official artist channel and MusicBrainz.
+    # Do not replace question marks in other artist names or titles.
+    if a.casefold() in {"chvrch?s","chvrch\ufffds","chvrchξs"}:
+        a="CHVRCHES"
+    return a,t
+
+def _connector_words(title):
+    t=str(title).strip()
+    if _EDITION.search(t):
+        return None
+    if not re.search(r"\s(?:&|and)\s",t,re.I):
+        return None
+    t=re.sub(r"\s+&\s+"," and ",t)
+    words=re.findall(r"[^\W_]+(?:['’][^\W_]+)?",t.casefold(),re.UNICODE)
+    if len(words)<3 or words.count("and")!=1 or words[0]=="and" or words[-1]=="and":
+        return None
+    # Keep all words, order, and other punctuation; only normalize one connector.
+    return " ".join(t.replace("’","'").casefold().split())
+
+def connector_spelling_equal(left,right):
+    a,b=_connector_words(left),_connector_words(right)
+    return bool(a and a==b and str(left).casefold()!=str(right).casefold())
+
+def encoding_query(artist,title,state,attempt,protected=False):
+    if attempt<1 or protected:
+        return None
+    a,t=encoding_metadata(artist,title)
+    if _EDITION.search(a+" "+t):
+        return None
+    def q(s): return '"'+str(s).replace('"',' ').strip()+'"'
+    options=[]
+    if _connector_words(t):
+        alternate=re.sub(r"\s+&\s+"," and ",t) if " & " in t else re.sub(r"\s+and\s+"," & ",t,flags=re.I)
+        options.append(f'artist:{q(a)} track:{q(alternate)}')
+        options.append(f'{q(a)} {q(alternate)}')
+    # Damaged unknown names: use intact fragments for retrieval, never acceptance.
+    if re.search(r"(?<=\w)[?\ufffd](?=\w)",a) and len(identity(a))>=6 and len(identity(t))>=5:
+        fragments=re.split(r"[?\ufffd]+",a)
+        if all(f and f.strip() for f in fragments):
+            fragment=max(fragments,key=len).strip()
+            if len(fragment)>=4:
+                options.append(f'track:{q(t)} {fragment}')
+                options.append(f'{q(t)} {fragment}')
+    seen={" ".join(str(x).casefold().split()) for x in state.get("queries",[])}
+    return next((x for x in options if " ".join(x.casefold().split()) not in seen),None)
+
+def encoding_retry_relevant(artist,title):
+    return encoding_metadata(artist,title)!=(artist,title) or bool(encoding_query(artist,title,{},1))

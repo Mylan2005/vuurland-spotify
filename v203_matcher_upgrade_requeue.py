@@ -12,7 +12,7 @@ from v268_matcher_observability import observed_retry_relevant
 from v263_matcher_core import identity
 from v271_general_metadata import short_feature
 from v295_catalog_audit import verified_retry as v295_verified_retry
-from v297_miss_recovery import retry_relevant as v297_retry_relevant, radio_retry_relevant as v304_retry_relevant
+from v297_miss_recovery import retry_relevant as v297_retry_relevant, radio_retry_relevant as v304_retry_relevant, encoding_retry_relevant as v306_retry_relevant
 from v293_matcher_recovery import retry_relevant as v293_retry_relevant, original_mix_core
 
 
@@ -87,6 +87,7 @@ MATCHER_RETRY_RULES = (
     "v295_live_audit_confirmed",
     "v297_verified_metadata_recovery",
     "v304_radio_metadata_retrieval",
+    "v306_encoding_retrieval",
 )
 _RULE_HISTORY = "__v203_matcher_upgrade_retried_rules"
 _LAST_RELEASE = "__v203_matcher_upgrade_last_release"
@@ -218,6 +219,8 @@ def applicable_rules(artist, title):
         hits.append("v297_verified_metadata_recovery")
     if v304_retry_relevant(artist,title):
         hits.append("v304_radio_metadata_retrieval")
+    if v306_retry_relevant(artist,title):
+        hits.append("v306_encoding_retrieval")
     return tuple(rule for rule in MATCHER_RETRY_RULES if rule in hits)
 
 
