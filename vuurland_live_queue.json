@@ -166310,123 +166310,6 @@
     "_v116_fifo_seq": 52240
   },
   {
-    "artist": "Alexander Knappe",
-    "title": "Wunderbare Jahre",
-    "source": "dreampop_radio",
-    "_v116_fifo_seq": 51729,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "4p02BmPgBtIA1zcxOEjidr",
-          "title": "Wunderbare Jahre",
-          "artists": [
-            "Knappe"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6laAxo84oM9OTFMwfuCjnr",
-          "title": "Cancer",
-          "artists": [
-            "Kapitan Korsakov"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3XV7VOoNQBYsmhkQouImEO",
-          "title": "Cancer",
-          "artists": [
-            "Kapitan Korsakov"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7150dFGEQgCl0pMJEgzG76",
-          "title": "Het Dorp",
-          "artists": [
-            "Amenra"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0W3LwoVkRZEcyBxzZ2cs90",
-          "title": "April & June",
-          "artists": [
-            "The Sands",
-            "Guy Van Nueten"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2yNPKFyY7FtQDuInpBn8jK",
-          "title": "Lament On General Smedley D. Butler",
-          "artists": [
-            "Stef Kamil Carlens"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3KJ9X26d8RBmOizp52ZfL3",
-          "title": "Luchtbegrafenis",
-          "artists": [
-            "Aufhebung"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4xkAlQGlKDHpEcRcmtWfc4",
-          "title": "How Does It Feel?",
-          "artists": [
-            "Lézard"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0tBCXy5gMtKgAmcbb1LtFf",
-          "title": "Lieve Jacoba",
-          "artists": [
-            "Kris de Bruyne"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6nSXuyfhrWkgR56biiL1sj",
-          "title": "Tomorrow",
-          "artists": [
-            "KOWARI"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "v272_queries": [
-        "Alexander Knappe Wunderbare Jahre"
-      ],
-      "request_kind": "search",
-      "replay_query": "Alexander Knappe Wunderbare Jahre",
-      "hints": [
-        {
-          "title": "Wunderbare Jahre",
-          "artists": [
-            "Knappe"
-          ],
-          "id": "4p02BmPgBtIA1zcxOEjidr",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Alexander Knappe Wunderbare Jahre"
-      ],
-      "at": 1796874338,
-      "reason": "title_found_credit_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796877938
-  },
-  {
     "artist": "Astronoid",
     "title": "Orchid",
     "source": "caprice_post_metal",
@@ -167933,12 +167816,6 @@
     "_v116_fifo_seq": 52487
   },
   {
-    "artist": "Jose Gonzales",
-    "title": "Heartbeats",
-    "source": "dreampop_radio",
-    "_v116_fifo_seq": 52488
-  },
-  {
     "artist": "CMAT",
     "title": "EURO-COUNTRY",
     "source": "radio_britannia",
@@ -168360,5 +168237,93 @@
     "title": "Disappear",
     "source": "morow_fm",
     "_v116_fifo_seq": 52539
+  },
+  {
+    "artist": "Iron & Wine",
+    "title": "Grace Notes",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 52540
+  },
+  {
+    "artist": "Minor Majority",
+    "title": "(In That) Premature Way",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 52541
+  },
+  {
+    "artist": "Near The Parenthesis",
+    "title": "Wander II",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 52542
+  },
+  {
+    "artist": "Keysuna",
+    "title": "Masks (Feat. Sakiliba)",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 52543
+  },
+  {
+    "artist": "Not For Radio",
+    "title": "Ache",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 52544
+  },
+  {
+    "artist": "Marc & the Mambas",
+    "title": "Caroline says",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 52545
+  },
+  {
+    "artist": "UK",
+    "title": "Rendez-vous",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 52546
+  },
+  {
+    "artist": "Alexander Knappe",
+    "title": "Wunderbare Jahre",
+    "source": "dreampop_radio",
+    "_v116_fifo_seq": 51729,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4p02BmPgBtIA1zcxOEjidr",
+          "title": "Wunderbare Jahre",
+          "artists": [
+            "Knappe"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "Alexander Knappe Wunderbare Jahre",
+        "artist:\"Alexander Knappe\" Wunderbare Jahre"
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Alexander Knappe\" Wunderbare Jahre",
+      "hints": [
+        {
+          "title": "Wunderbare Jahre",
+          "artists": [
+            "Knappe"
+          ],
+          "id": "4p02BmPgBtIA1zcxOEjidr",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Alexander Knappe Wunderbare Jahre",
+        "artist:\"Alexander Knappe\" Wunderbare Jahre"
+      ],
+      "at": 1796883514,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1796905114
   }
 ]
