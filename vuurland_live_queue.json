@@ -156096,12 +156096,6 @@
     "_v116_fifo_seq": 50613
   },
   {
-    "artist": "Dean & Britta, Sonic Boom",
-    "title": "Christmas Can't Be Far Away",
-    "source": "kexp_astral_plane",
-    "_v116_fifo_seq": 50619
-  },
-  {
     "artist": "Rotary Connection",
     "title": "Last Call for Peace",
     "source": "kexp_astral_plane",
@@ -168003,5 +167997,158 @@
     "title": "Grey Lanes",
     "source": "kexp_astral_plane",
     "_v116_fifo_seq": 52495
+  },
+  {
+    "artist": "A Storm of Light",
+    "title": "Dim",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 52496
+  },
+  {
+    "artist": "Geographer",
+    "title": "13 Lost In A Love Song",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 52497
+  },
+  {
+    "artist": "The Builders And The Butchers",
+    "title": "The World is a Top",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 52498
+  },
+  {
+    "artist": "diamat",
+    "title": "Zralocik",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 52499
+  },
+  {
+    "artist": "Jethro Tull",
+    "title": "By Kind Permission Of [Live]",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 52500
+  },
+  {
+    "artist": "Dean & Britta, Sonic Boom",
+    "title": "Christmas Can't Be Far Away",
+    "source": "kexp_astral_plane",
+    "_v116_fifo_seq": 50619,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4Ze03sayKc5Ad3zfdsP3kv",
+          "title": "Christmas Can't Be Far Away",
+          "artists": [
+            "Dean & Britta",
+            "Sonic Boom",
+            "Dean Wareham",
+            "Britta Phillips"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5O32glMrMZrLaQJf49JE5V",
+          "title": "Second To Numb",
+          "artists": [
+            "Kings of Convenience"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1qIgyDoc2rwtq8w49jeWL8",
+          "title": "Oh Love",
+          "artists": [
+            "Green Day"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3WISqO5EtteMYlfpmJhqHg",
+          "title": "DNA",
+          "artists": [
+            "Empire Of The Sun"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7d0VYHsLGjonizpQboVOL2",
+          "title": "Leave A Light On",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6HSGMOYAFEARFbVdBAbh8i",
+          "title": "Het Kan Niet Zijn",
+          "artists": [
+            "Will Tura"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6ByXFf6kCrkM5oOfFyOKMU",
+          "title": "I Can't Keep My Hands Of You",
+          "artists": [
+            "The Dinky Toys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1B9HXM3nYKGOrkpWTAOS8n",
+          "title": "Can't Hear You Now",
+          "artists": [
+            "Mike Shinoda"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3dP0pLbg9OfVwssDjp9aT0",
+          "title": "Satisfied",
+          "artists": [
+            "Renée Elise Goldsberry",
+            "Original Broadway Cast of Hamilton"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "\"Sonic Boom\" Christmas Can't Be Far Away"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"Sonic Boom\" Christmas Can't Be Far Away",
+      "hints": [
+        {
+          "title": "Christmas Can't Be Far Away",
+          "artists": [
+            "Dean & Britta",
+            "Sonic Boom",
+            "Dean Wareham",
+            "Britta Phillips"
+          ],
+          "id": "4Ze03sayKc5Ad3zfdsP3kv",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Sonic Boom\" Christmas Can't Be Far Away"
+      ],
+      "at": 1796881859,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796885459
   }
 ]
