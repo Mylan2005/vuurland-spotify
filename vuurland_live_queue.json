@@ -154212,12 +154212,6 @@
     "_v116_fifo_seq": 50556
   },
   {
-    "artist": "Pink Floyd",
-    "title": "Careful With That Axe Eugene (Live) [2011 - Remaster]",
-    "source": "wa3_psyrock",
-    "_v116_fifo_seq": 50575
-  },
-  {
     "artist": "Black Mountain",
     "title": "Mothers of the Sun",
     "source": "wa3_psyrock",
@@ -184335,5 +184329,157 @@
     "title": "Alone Together",
     "source": "soma_n5md",
     "_v116_fifo_seq": 54961
+  },
+  {
+    "artist": "Toy Horses",
+    "title": "And It Was You",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 54962
+  },
+  {
+    "artist": "We Lost The Sea",
+    "title": "Challenger Part 2 - A Swan Song",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 54963
+  },
+  {
+    "artist": "David Berkeley",
+    "title": "Back To Blue",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 54964
+  },
+  {
+    "artist": "Squarepusher presents Shobaleader One",
+    "title": "Endless Night",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 54965
+  },
+  {
+    "artist": "Level & Tyson",
+    "title": "No Fun My Head",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 54966
+  },
+  {
+    "artist": "Pink Floyd",
+    "title": "Dogs",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 54967
+  },
+  {
+    "artist": "Pink Floyd",
+    "title": "Careful With That Axe Eugene (Live) [2011 - Remaster]",
+    "source": "wa3_psyrock",
+    "_v116_fifo_seq": 50575,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2TCC2gWA7IDxCyPs43zYpg",
+          "title": "Murderotic Woman (Careful with That Axe, Eugene) - BBC Radio Session, 25 June 1968",
+          "artists": [
+            "Pink Floyd"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "4TZo49HN2MkbWmHMTf4NcH",
+          "title": "Octavarium",
+          "artists": [
+            "Dream Theater"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4soYlU8WomPSHIr7RQiAun",
+          "title": "Octavarium (with the Octavarium Orchestra) - Live at Radio City Music Hall, New York City, NY, 4/1/2006",
+          "artists": [
+            "Dream Theater"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6zlRzq0ZOoT4MnJ6lldZds",
+          "title": "Octavarium - 2009 Remaster",
+          "artists": [
+            "Dream Theater"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2d0Px37mR8UV8xtB4wgBap",
+          "title": "Orange",
+          "artists": [
+            "Metal Molly"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ehpBUGTWHY2rdssEwjpPP",
+          "title": "Help",
+          "artists": [
+            "Channel Zero"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "25ub14sX6pJEG9zElcJ3qv",
+          "title": "On 33 or 45 From 69",
+          "artists": [
+            "Old at Heart"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4J1CbcGJycI9h4Gac2oK7p",
+          "title": "33 or 45 from 69",
+          "artists": [
+            "Old at Heart"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "Pink Floyd Careful With That Axe Eugene (Live) [2011 Remaster]"
+      ],
+      "request_kind": "search",
+      "replay_query": "Pink Floyd Careful With That Axe Eugene (Live) [2011 Remaster]",
+      "hints": [
+        {
+          "title": "Murderotic Woman (Careful with That Axe, Eugene) - BBC Radio Session, 25 June 1968",
+          "artists": [
+            "Pink Floyd"
+          ],
+          "id": "2TCC2gWA7IDxCyPs43zYpg",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Pink Floyd Careful With That Axe Eugene (Live) [2011 Remaster]"
+      ],
+      "at": 1796969899,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796973499
   }
 ]
