@@ -9146,12 +9146,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "The Sound",
-    "title": "Party of my mind",
-    "source": "indie_select",
-    "_v116_fifo_seq": 21476
-  },
-  {
     "artist": "Sam Taylor-Wood",
     "title": "I'm In Love With A German Film Star (Stuck In The 80s Remix)",
     "source": "indie_select",
@@ -180345,5 +180339,136 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1796953080
+  },
+  {
+    "artist": "Sam Beam & Jesca Hoop",
+    "title": "Chalk It Up to Chi",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 54367
+  },
+  {
+    "artist": "The Sound",
+    "title": "Party of my mind",
+    "source": "indie_select",
+    "_v116_fifo_seq": 21476,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5Rn1DPzSzUktbhuNDDJocS",
+          "title": "Party On My Mind",
+          "artists": [
+            "Pritam",
+            "KK",
+            "Shefali Alvares",
+            "Yo Yo Honey Singh",
+            "Prashant Ingole"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1nTs3fDmZM9ReZZgsrUkbT",
+          "title": "Again",
+          "artists": [
+            "Girl Tones"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "21EuwZ7A0SxwVKNHXNF7ed",
+          "title": "Peace of Mind (feat. 9th Wonder)",
+          "artists": [
+            "Dinner Party",
+            "Terrace Martin",
+            "Robert Glasper",
+            "Kamasi Washington",
+            "9th Wonder"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5z7mYFfhw6N6f23VwrokJD",
+          "title": "The Way You Move (feat. Sleepy Brown)",
+          "artists": [
+            "Outkast",
+            "Sleepy Brown"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4NFD9ea0uH0MtoC30yNYE1",
+          "title": "West Coast Love",
+          "artists": [
+            "Emotional Oranges"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5lMJjCfXT6K7KlinPAFzNY",
+          "title": "Hot Hot Hot",
+          "artists": [
+            "Big Bird",
+            "Elmo",
+            "Prairie Dawn",
+            "Rosita",
+            "Zoe",
+            "Count Von Count"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5MODnNsi1mROx6acxelZF9",
+          "title": "Hot Hot Hot",
+          "artists": [
+            "Big Bird",
+            "Elmo",
+            "Prairie Dawn",
+            "Rosita",
+            "Zoe",
+            "Sesame Street",
+            "Count Von Count"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4pUYQEZoD2w9n96c5Jmu6l",
+          "title": "Introvert in the Club",
+          "artists": [
+            "Melita"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Party of my mind Sound"
+      ],
+      "request_kind": "search",
+      "replay_query": "Party of my mind Sound",
+      "hints": [],
+      "queries": [
+        "Party of my mind Sound"
+      ],
+      "at": 1796949686,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796953286
   }
 ]
