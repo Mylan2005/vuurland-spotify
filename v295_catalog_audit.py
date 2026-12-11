@@ -6,7 +6,7 @@ import re
 from v263_matcher_core import identity
 
 AUDIT = "__v295_catalog_audit"
-EVERY = 10
+EVERY = 30
 MAX_ATTEMPTS = 3
 
 def evidence_key(a,t):

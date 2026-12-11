@@ -52,3 +52,16 @@ assert 'fair_source_candidates(' in sync
 assert 'processed_item_ids.add(id(live_queue[0]))' in sync
 assert 'atomic_save_json(live_queue_file, live_queue' in sync
 print("✅ v227: 15 radiostations + Duyster in vaste beurt, één bron per slot, FIFO behouden.")
+
+from v227_strict_source_turns import may_advance, HOUSEKEEPING_PER_SOURCE
+assert may_advance(0,0,False)
+assert not may_advance(1,0,False)
+assert not may_advance(0,1,False)
+assert not may_advance(0,0,True)
+assert HOUSEKEEPING_PER_SOURCE == 8
+assert next_source_turn(queue,sources,sources[0],lambda row: True,exhausted=sources[:3])[0]==sources[3]
+assert next_source_turn(queue,sources,sources[0],lambda row: True,exhausted=sources)==(None,0)
+assert 'exhausted=exhausted_sources' in sync
+assert 'add_attempted = True' in sync
+assert 'if not may_advance(searches_used, SPOTIFY_SEARCH_HTTP_USED, add_attempted):' in sync
+print("V311: safe administrative rollover OK")

@@ -6,9 +6,10 @@ geen Spotify Search. De volgende verse beurt begint na de vorige bron.
 """
 
 
-def next_source_turn(queue, source_order, last_source, ready):
+def next_source_turn(queue, source_order, last_source, ready, exhausted=()):
     """Return (source, number of eligible items), or (None, 0)."""
     sources = tuple(source_order)
+    exhausted = set(exhausted)
     if not sources:
         return None, 0
     counts = {source: 0 for source in sources}
@@ -24,6 +25,13 @@ def next_source_turn(queue, source_order, last_source, ready):
              if last_source in sources else 0)
     for offset in range(len(sources)):
         source = sources[(start + offset) % len(sources)]
-        if counts[source]:
+        if source not in exhausted and counts[source]:
             return source, counts[source]
     return None, 0
+
+
+HOUSEKEEPING_PER_SOURCE = 8
+
+def may_advance(searches_used, http_used, add_attempted):
+    """Never use another station after a Search or POST opportunity."""
+    return not (searches_used or http_used or add_attempted)
