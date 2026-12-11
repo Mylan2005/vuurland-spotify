@@ -9230,12 +9230,6 @@
     "_v116_fifo_seq": 21538
   },
   {
-    "artist": "The Chameleons",
-    "title": "Chameleons \"Tears\"",
-    "source": "indie_select",
-    "_v116_fifo_seq": 21547
-  },
-  {
     "artist": "Parakeet",
     "title": "Bananafish",
     "source": "dkfm_shoegaze",
@@ -183087,5 +183081,171 @@
     "title": "Buddy Holly",
     "source": "laut_fm_prog_fm",
     "_v116_fifo_seq": 54770
+  },
+  {
+    "artist": "I Am Oak",
+    "title": "Don't I Know Enough",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 54771
+  },
+  {
+    "artist": "Matt Sweeney & Bonnie 'Prince' Billy",
+    "title": "Make Worry for Me",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 54772
+  },
+  {
+    "artist": "Mount Rose",
+    "title": "Psychic",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 54773
+  },
+  {
+    "artist": "The Chameleons",
+    "title": "Chameleons \"Tears\"",
+    "source": "indie_select",
+    "_v116_fifo_seq": 21547,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0gOZSSiMAlyNxjzUBJkLjf",
+          "title": "Tears",
+          "artists": [
+            "The Chameleons"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "2U45VjIVQV80uAPGI8Fvqu",
+          "title": "Tears",
+          "artists": [
+            "The Chameleons"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "6zfx6wudwvwsaeNkJRqhxE",
+          "title": "Tears",
+          "artists": [
+            "The Chameleons"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "6k63ZhIRTUvRhPX4SlTaRW",
+          "title": "Tears",
+          "artists": [
+            "The Chameleons"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "1sbO5hRM2iUWOy4buIMoLO",
+          "title": "Chameleons",
+          "artists": [
+            "The South Hill Experiment",
+            "Baird",
+            "Goldwash"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7yOILh5UDXuXXNWVtBZqZU",
+          "title": "Pentagrams",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ms2DUpOr2Ve2r464V1tqW",
+          "title": "Music for Chameleons - Edit",
+          "artists": [
+            "Gary Numan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ehpBUGTWHY2rdssEwjpPP",
+          "title": "Help",
+          "artists": [
+            "Channel Zero"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5LtRj9ZYMqlbYCc95HUCNB",
+          "title": "Black Fuel",
+          "artists": [
+            "Channel Zero"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Chameleons \"Tears Chameleons"
+      ],
+      "request_kind": "search",
+      "replay_query": "Chameleons \"Tears Chameleons",
+      "hints": [
+        {
+          "title": "Tears",
+          "artists": [
+            "The Chameleons"
+          ],
+          "id": "0gOZSSiMAlyNxjzUBJkLjf",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Tears",
+          "artists": [
+            "The Chameleons"
+          ],
+          "id": "2U45VjIVQV80uAPGI8Fvqu",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Tears",
+          "artists": [
+            "The Chameleons"
+          ],
+          "id": "6zfx6wudwvwsaeNkJRqhxE",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Tears",
+          "artists": [
+            "The Chameleons"
+          ],
+          "id": "6k63ZhIRTUvRhPX4SlTaRW",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Chameleons \"Tears Chameleons"
+      ],
+      "at": 1796964170,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796967770
   }
 ]
