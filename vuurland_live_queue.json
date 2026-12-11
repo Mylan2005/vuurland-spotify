@@ -133942,12 +133942,6 @@
     "_v116_fifo_seq": 47652
   },
   {
-    "artist": "quinzequinze",
-    "title": "Bolero (Edit)",
-    "source": "radio_phenix",
-    "_v116_fifo_seq": 47653
-  },
-  {
     "artist": "Rex Orange County",
     "title": "Take A Drive",
     "source": "flux_lounge",
@@ -180920,5 +180914,140 @@
     "title": "Paperhouse",
     "source": "laut_fm_prog_fm",
     "_v116_fifo_seq": 54457
+  },
+  {
+    "artist": "Allison Ponthier",
+    "title": "Autopilot",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 54458
+  },
+  {
+    "artist": "Loess",
+    "title": "Crowhurst",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 54459
+  },
+  {
+    "artist": "quinzequinze",
+    "title": "Bolero (Edit)",
+    "source": "radio_phenix",
+    "_v116_fifo_seq": 47653,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1OyDCK7CwwAAcZdi7YPk4W",
+          "title": "Bolero Di Quimet",
+          "artists": [
+            "Rony Verbiest"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0ZbeFaT5xPQt5NlGGtjpPY",
+          "title": "Boléro",
+          "artists": [
+            "Maurice Ravel",
+            "Marko Letonja",
+            "Orchestre Philharmonique De Strasbourg"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ktrZDx7qt5grQYqxf9frB",
+          "title": "Boléro",
+          "artists": [
+            "Maurice Ravel",
+            "Marko Letonja",
+            "Orchestre Philharmonique De Strasbourg"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6L7kuQAG30knyZLkw1SxAf",
+          "title": "Boléro",
+          "artists": [
+            "Maurice Ravel",
+            "Marko Letonja",
+            "Orchestre Philharmonique De Strasbourg"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6MNzbcxOrrR9YH4xbFIlpt",
+          "title": "Boléro",
+          "artists": [
+            "Maurice Ravel",
+            "Marko Letonja",
+            "Orchestre Philharmonique De Strasbourg"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0UPLh6sRYf0223iIiyYum6",
+          "title": "Boléro",
+          "artists": [
+            "Maurice Ravel",
+            "Marko Letonja",
+            "Orchestre Philharmonique De Strasbourg"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5jMiepCVXM0GFPpQUALIEm",
+          "title": "Boléro",
+          "artists": [
+            "Maurice Ravel",
+            "Marko Letonja",
+            "Orchestre Philharmonique De Strasbourg"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3SqWcySyAEL7AvaRkxte3G",
+          "title": "Boléro",
+          "artists": [
+            "Maurice Ravel",
+            "Marko Letonja",
+            "Orchestre Philharmonique De Strasbourg"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3xWsXqTxbc9P2ebmxAR5ew",
+          "title": "Boléro",
+          "artists": [
+            "Maurice Ravel",
+            "Marko Letonja",
+            "Orchestre Philharmonique De Strasbourg"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5pa2YGHqPamwStGbz0VKvZ",
+          "title": "Boléro",
+          "artists": [
+            "Maurice Ravel",
+            "Marko Letonja",
+            "Orchestre Philharmonique De Strasbourg"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "Bolero (Edit) quinzequinze"
+      ],
+      "request_kind": "search",
+      "replay_query": "Bolero (Edit) quinzequinze",
+      "hints": [],
+      "queries": [
+        "Bolero (Edit) quinzequinze"
+      ],
+      "at": 1796953310,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796956910
   }
 ]
