@@ -7,11 +7,11 @@ class AuditTests(unittest.TestCase):
         queue=[{"artist":"A","title":"One","_v270_retry":True},{"artist":"B","title":"Two","_v34_search_variant":1},{"artist":"C","title":"Fresh"}]
         ledger=v.register(cache,queue,lambda a,t:a+"|"+t)
         self.assertEqual(len(ledger["rows"]),2)
-        for _ in range(9): self.assertIsNone(v.choose(ledger))
+        for _ in range(v.EVERY - 1): self.assertIsNone(v.choose(ledger))
         k,row=v.choose(ledger)
         self.assertEqual(k,"A|One")
         v.finish(row,None,{"reason":"no_results"})
-        for _ in range(9): self.assertIsNone(v.choose(ledger))
+        for _ in range(v.EVERY - 1): self.assertIsNone(v.choose(ledger))
         self.assertEqual(v.choose(ledger)[0],"B|Two")
         self.assertEqual(len(queue),3)
     def test_finish(self):

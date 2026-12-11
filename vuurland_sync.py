@@ -70,7 +70,7 @@ from v236_spotify_403_diagnostics import safe_403_detail
 from v239_structural_title_rescue import structural_recording_equivalent as v239_title_equivalent
 from v239_structural_title_rescue import explicit_dual_feature_names as v240_dual_feature
 from v241_final_plural_rescue import safe_final_plural_equivalent as v241_plural_equivalent
-from v227_strict_source_turns import next_source_turn
+from v227_strict_source_turns import next_source_turn, may_advance, HOUSEKEEPING_PER_SOURCE
 from v194_report_requeue import release_report_retries as v194_release_reports
 from v195_radio_replay import release_parked_replay as v195_release_parked_replay
 from v203_matcher_upgrade_requeue import release_for_matcher_upgrades as v203_release_matcher_upgrade
@@ -8501,7 +8501,9 @@ def sync():
         "laut_fm_prog_fm": ("laut.fm Prog FM", get_laut_fm_prog_fm_tracks, "__last_radio_key_laut_fm_prog_fm"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
+    _v311_start = time.monotonic()
     radio_sources = v277_fetch_sources(source_catalog, RADIO_SOURCE_ORDER)
+    _v311_radio_seconds = time.monotonic() - _v311_start
 
     print()
 
@@ -9896,7 +9898,7 @@ def sync():
                   cache.get("__v221_last_selected_source")),
     )
     # v295: owner requested a complete read-only catalog audit of old misses.
-    # It consumes one of the existing Spotify slots every ten rounds; no
+    # It consumes one of the existing Spotify slots every thirty rounds; no
     # source cursor advancement, playlist writes or queue reorder here.
     _audit = v295.register(cache, live_queue, _v47_key)
     _audit_next = v295.choose(_audit)
@@ -9933,6 +9935,9 @@ def sync():
     print(f"🎟️ v227 bronbeurt: {turn_source} ({ready_count} zoekklare nummers); "
           f"vorige bron: {last_turn_source or 'geen'}.")
 
+    exhausted_sources = set()
+    add_attempted = False
+    source_housekeeping = 0
     for _queue_slot in range(max_queue_items_per_round):
         if not live_queue or additions_this_round >= max_additions_per_round:
             break
@@ -9949,6 +9954,8 @@ def sync():
             live_queue, source_order, round_last_selected_source,
         )
         for index, candidate in candidates:
+            if source_housekeeping >= HOUSEKEEPING_PER_SOURCE and may_advance(searches_used, SPOTIFY_SEARCH_HTTP_USED, add_attempted):
+                break
             if str(candidate.get("source") or "vuurland").strip() != turn_source:
                 continue
             if id(candidate) in processed_item_ids:
@@ -9968,11 +9975,25 @@ def sync():
             break
 
         if selected_index is None:
-            if waiting_for_retry:
-                print(f"⏳ v227 {turn_source}: alternatieve zoekpogingen in cooldown.")
-            else:
-                print(f"📭 v227 {turn_source}: geen extra zoekklaar nummer in deze beurt.")
-            break
+            if not may_advance(searches_used, SPOTIFY_SEARCH_HTTP_USED, add_attempted):
+                break
+            exhausted_sources.add(turn_source)
+            next_turn, next_count = next_source_turn(
+                live_queue, source_order, turn_source,
+                lambda candidate: id(candidate) not in processed_item_ids and now >= _v41_cooldown_until(candidate),
+                exhausted=exhausted_sources,
+            )
+            if next_turn is None:
+                break
+            print(f"⏩ v311: {turn_source} zonder Spotify-kans; door naar {next_turn}.")
+            turn_source, ready_count = next_turn, next_count
+            source_housekeeping = 0
+            cache["__v227_last_source_turn"] = turn_source
+            save_cache(cache)
+            print(f"🎟️ v227 bronbeurt: {turn_source} ({ready_count} zoekklare nummers).")
+            continue
+
+        source_housekeeping += 1
 
         # Lokale rotatie voor opruimwerk; de persistente Spotify-kanscursor
         # verandert uitsluitend bij een echte Search of een toevoeging.
@@ -10825,6 +10846,7 @@ def sync():
         cache["__v224_last_spotify_opportunity_source"] = selected_source
         save_cache(cache)
         print(f"🎯 v224 Spotify-toevoegbeurt: {selected_source}")
+        add_attempted = True
         try:
             was_added = add_tracks(
                 playlist_id,
@@ -10978,6 +11000,12 @@ def sync():
             f"🔎 Spotify Search gebruikt: "
             f"{searches_used}/{MAX_SEARCHES_PER_RUN}"
         )
+
+
+    if additions_this_round == 0:
+        print(f"⏱️ v311: geen toevoeging in dit slot; zoekbeurten {searches_used}, "
+              f"overgeslagen bronnen {len(exhausted_sources)}, radio {_v311_radio_seconds:.1f}s, "
+              f"totale verwerking {time.monotonic()-_v311_start:.1f}s.")
 
 
 # =========================
