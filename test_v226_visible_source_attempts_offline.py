@@ -46,3 +46,9 @@ with tempfile.TemporaryDirectory() as folder:
     assert len([line for line in output if line.startswith("⚠️ ")]) == 6
     assert len([line for line in output if line.startswith("✅ ")]) == 2
 print("✅ v230: alleen toevoegingen en missers zichtbaar; zoekbeurten technisch bewaard.")
+
+with tempfile.TemporaryDirectory() as folder:
+    output=[]
+    log=Path(folder)/"timing.log"
+    stream(io.StringIO("⏱️ v311: geen toevoeging in dit slot\n⏩ v311: bron A naar B\n"),log,emit=lambda line,**kwargs:output.append(line))
+    assert output == ["⏱️ v311: geen toevoeging in dit slot"]

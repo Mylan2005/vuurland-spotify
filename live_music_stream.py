@@ -98,7 +98,7 @@ def stream(instream, logfile, emit=print):
                 emit(music, flush=True)
                 source = None
                 search_source = None
-            elif line.startswith(('🛑', '❌')):
+            elif line.startswith(('🛑', '❌', '⏱️ v311:')):
                 # Belangrijke foutmeldingen toch live zichtbaar maken.
                 emit(line, flush=True)
 
