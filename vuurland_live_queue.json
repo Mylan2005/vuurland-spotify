@@ -153750,12 +153750,6 @@
     "_v116_fifo_seq": 50556
   },
   {
-    "artist": "Pink Floyd",
-    "title": "Pow R. Toc. H - 2011 Remaster",
-    "source": "wa3_psyrock",
-    "_v116_fifo_seq": 50579
-  },
-  {
     "artist": "Causa Sui",
     "title": "Rosso Di Sera Bel Tempo Si Spera",
     "source": "wa3_psyrock",
@@ -189381,5 +189375,187 @@
     "title": "Galadriel",
     "source": "morow_fm",
     "_v116_fifo_seq": 55764
+  },
+  {
+    "artist": "Pixies",
+    "title": "You’re So Impatient",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 55765
+  },
+  {
+    "artist": "American Authors",
+    "title": "Bring It On Home",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 55766
+  },
+  {
+    "artist": "GB",
+    "title": "The Next Day",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 55767
+  },
+  {
+    "artist": "Caveman",
+    "title": "In The City",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 55768
+  },
+  {
+    "artist": "Thin Lizzy",
+    "title": "Jailbreak",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 55769
+  },
+  {
+    "artist": "Ayreon",
+    "title": "Age Of Shadows",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 55770
+  },
+  {
+    "artist": "Pink Floyd",
+    "title": "Pow R. Toc. H - 2011 Remaster",
+    "source": "wa3_psyrock",
+    "_v116_fifo_seq": 50579,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "29KysxRO16R5HXno3argcG",
+          "title": "Welcome to the Machine - Live from the Memorial Coliseum, Portland, OR - May 12, 1977",
+          "artists": [
+            "Pink Floyd"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "69q1PKEjtoPzSiHDzNJpTS",
+          "title": "Have a Cigar - Live from the Memorial Coliseum, Portland, OR - May 12, 1977",
+          "artists": [
+            "Pink Floyd"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3ykzcTMua5MmTsHTUFB9w6",
+          "title": "Wish You Were Here - Live from the Memorial Coliseum, Portland, OR - May 12, 1977",
+          "artists": [
+            "Pink Floyd"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2xog23klkL7JueXEEqfS4t",
+          "title": "Money - Live from the Memorial Coliseum, Portland, OR - May 12, 1977",
+          "artists": [
+            "Pink Floyd"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "54X7VeCF3qgapvH8IcV15o",
+          "title": "De Ebbenhout blues",
+          "artists": [
+            "Wigbert"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Pink Floyd Pow R. Toc. H 2011 Remaster"
+      ],
+      "request_kind": "search",
+      "replay_query": "Pink Floyd Pow R. Toc. H 2011 Remaster",
+      "hints": [
+        {
+          "title": "Welcome to the Machine - Live from the Memorial Coliseum, Portland, OR - May 12, 1977",
+          "artists": [
+            "Pink Floyd"
+          ],
+          "id": "29KysxRO16R5HXno3argcG",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Have a Cigar - Live from the Memorial Coliseum, Portland, OR - May 12, 1977",
+          "artists": [
+            "Pink Floyd"
+          ],
+          "id": "69q1PKEjtoPzSiHDzNJpTS",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Wish You Were Here - Live from the Memorial Coliseum, Portland, OR - May 12, 1977",
+          "artists": [
+            "Pink Floyd"
+          ],
+          "id": "3ykzcTMua5MmTsHTUFB9w6",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Money - Live from the Memorial Coliseum, Portland, OR - May 12, 1977",
+          "artists": [
+            "Pink Floyd"
+          ],
+          "id": "2xog23klkL7JueXEEqfS4t",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Pink Floyd Pow R. Toc. H 2011 Remaster"
+      ],
+      "at": 1796999264,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797002864
   }
 ]
