@@ -142548,12 +142548,6 @@
     "_v116_fifo_seq": 48862
   },
   {
-    "artist": "Ocoeur",
-    "title": "Nouveau depart",
-    "source": "soma_n5md",
-    "_v116_fifo_seq": 48863
-  },
-  {
     "artist": "Blur",
     "title": "Good Song",
     "source": "radio_britannia",
@@ -181268,5 +181262,181 @@
     "title": "Thirty Years",
     "source": "laut_fm_prog_fm",
     "_v116_fifo_seq": 54481
+  },
+  {
+    "artist": "Charcoal Skies",
+    "title": "Abigail",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 54482
+  },
+  {
+    "artist": "Isis",
+    "title": "Street Cleaner",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 54483
+  },
+  {
+    "artist": "John Prine",
+    "title": "Sour Grapes",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 54484
+  },
+  {
+    "artist": "Anais Mitchell",
+    "title": "If It's True (Feat. Justin Vernon)",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 54485
+  },
+  {
+    "artist": "Of Monsters And Men",
+    "title": "Sinking Man (2011 Iceland Release Version)",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 54486
+  },
+  {
+    "artist": "Ocoeur",
+    "title": "Nouveau depart",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 48863,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3oC13n0M2DM9qbS8YfOGiR",
+          "title": "L'éveil",
+          "artists": [
+            "Ocoeur"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "2AtkiTkNJSsg2UqeD8yfCj",
+          "title": "Traversée",
+          "artists": [
+            "Ocoeur"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "6oFAyJmhYNr6WK04xMkyPr",
+          "title": "Transformation",
+          "artists": [
+            "Ocoeur"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "1nVXhoO493AbkHvdbdYjQY",
+          "title": "Je te promets",
+          "artists": [
+            "Zaho"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Dn5BgAw5vgo6R5z9U6nEl",
+          "title": "Nouveau Départ",
+          "artists": [
+            "Mes Croquis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6ZE1RQaB4gqubhlqohWcr0",
+          "title": "Comme j'ai mal",
+          "artists": [
+            "Mylène Farmer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0T7Gb43nKtxX7OoY3QAXY3",
+          "title": "Bonjour Soleil",
+          "artists": [
+            "Maison Parisienne"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "339misIviujFlPSkWvmxjC",
+          "title": "Crowd",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2YEfidhKcIs3OEC1o6rSNu",
+          "title": "Songeries",
+          "artists": [
+            "Jean Gilalice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Cdba6kN4BRVlKpT1Qo2rV",
+          "title": "Zéro",
+          "artists": [
+            "Ales BB"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Nouveau depart Ocoeur"
+      ],
+      "request_kind": "search",
+      "replay_query": "Nouveau depart Ocoeur",
+      "hints": [
+        {
+          "title": "L'éveil",
+          "artists": [
+            "Ocoeur"
+          ],
+          "id": "3oC13n0M2DM9qbS8YfOGiR",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Traversée",
+          "artists": [
+            "Ocoeur"
+          ],
+          "id": "2AtkiTkNJSsg2UqeD8yfCj",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Transformation",
+          "artists": [
+            "Ocoeur"
+          ],
+          "id": "6oFAyJmhYNr6WK04xMkyPr",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Nouveau Départ",
+          "artists": [
+            "Mes Croquis"
+          ],
+          "id": "6Dn5BgAw5vgo6R5z9U6nEl",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Nouveau depart Ocoeur"
+      ],
+      "at": 1796954243,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796957843
   }
 ]
