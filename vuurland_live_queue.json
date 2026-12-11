@@ -142122,12 +142122,6 @@
     "_v116_fifo_seq": 48768
   },
   {
-    "artist": "Didirri",
-    "title": "02 Bird Sounds",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 48769
-  },
-  {
     "artist": "Long Distance Calling",
     "title": "Horizon",
     "source": "laut_fm_post_rock",
@@ -181079,5 +181073,170 @@
     "title": "Time",
     "source": "laut_fm_prog_fm",
     "_v116_fifo_seq": 54465
+  },
+  {
+    "artist": "Tokyo Shoegazer",
+    "title": "New Dawn",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 54466
+  },
+  {
+    "artist": "Hush Pup",
+    "title": "K Romance",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 54467
+  },
+  {
+    "artist": "The Vandals",
+    "title": "Oi To The World!",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 54468
+  },
+  {
+    "artist": "Obscure Sphinx",
+    "title": "Feverish",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 54469
+  },
+  {
+    "artist": "Hurray For The Riff Raff",
+    "title": "Just A Heart",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 54470
+  },
+  {
+    "artist": "Rocky Votolato",
+    "title": "Ghost Writer",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 54471
+  },
+  {
+    "artist": "Arovane",
+    "title": "Vraiil",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 54472
+  },
+  {
+    "artist": "Sasha Keable",
+    "title": "Options",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 54473
+  },
+  {
+    "artist": "The Response",
+    "title": "You Never Run",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 54474
+  },
+  {
+    "artist": "Sheherazaad",
+    "title": "Qatil",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 54475
+  },
+  {
+    "artist": "Didirri",
+    "title": "02 Bird Sounds",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 48769,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5ylGzabwHzx6gpOhbntzPB",
+          "title": "Wild Birds Singing in Untouched Natural Habitats, Pt.1",
+          "artists": [
+            "Bird Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4EqUIEGBFK87dYnYknHsoi",
+          "title": "Birds 1",
+          "artists": [
+            "Doug Carroll"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5XC0e5O32qEFsAsEOeeg9x",
+          "title": "Safari Bird Calls",
+          "artists": [
+            "NatuREM"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7bYZLycurOWi4nyO5bfOAy",
+          "title": "Hidden Birds of the Jungle",
+          "artists": [
+            "Nature's Essence"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5JTIydAbaixj7wuulxKbKd",
+          "title": "Spring Birds Calling",
+          "artists": [
+            "Birds On Television"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6km1la6k9PTcX0s0oiX5Xh",
+          "title": "Birdsong in the Forest",
+          "artists": [
+            "Natural Perspectives"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "52xxBuyMUSghtmf7Cv5pVh",
+          "title": "Birds Warning the arrival of thunder",
+          "artists": [
+            "Sound of the Wilderness"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6n9U9lAslKwRQvEYxEPaKr",
+          "title": "Birds by a Brook",
+          "artists": [
+            "Sounds of the Jungle"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6nAKU5rd02vJ17nHTju4qh",
+          "title": "Bird Calls Echoing Across the Lake",
+          "artists": [
+            "Natural Perspectives"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "73Xx58WsUqLSuxTQ9SYYvq",
+          "title": "Seasons Will Pass (I. Fall, II. Winter, III. Spring, IV. Summer)",
+          "artists": [
+            "Jax Cunningham"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "02 Bird Sounds Didirri"
+      ],
+      "request_kind": "search",
+      "replay_query": "02 Bird Sounds Didirri",
+      "hints": [],
+      "queries": [
+        "02 Bird Sounds Didirri"
+      ],
+      "at": 1796953781,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796957381
   }
 ]
