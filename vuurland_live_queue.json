@@ -154482,12 +154482,6 @@
     "_v116_fifo_seq": 50690
   },
   {
-    "artist": "King Gizzard & The Lizard Wizard",
-    "title": "Rattlesnake",
-    "source": "radio_robotic",
-    "_v116_fifo_seq": 50691
-  },
-  {
     "artist": "Her New Knife",
     "title": "douglasland.v1",
     "source": "dkfm_shoegaze",
@@ -186350,5 +186344,133 @@
     "title": "Sansara",
     "source": "laut_fm_prog_fm",
     "_v116_fifo_seq": 55310
+  },
+  {
+    "artist": "Taken By Trees",
+    "title": "Greyest Love Of All",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 55312
+  },
+  {
+    "artist": "Cut Off Your Hands",
+    "title": "Oh Girl",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 55313
+  },
+  {
+    "artist": "King Gizzard & The Lizard Wizard",
+    "title": "Rattlesnake",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 50691,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "288tsOMLVLpgkEJfAa5Rhh",
+          "title": "Rattlesnake",
+          "artists": [
+            "Mustard Mayo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0QA1dDs6A2xLr7nxWFpeJN",
+          "title": "I Guess Time Just Makes Fools of Us All",
+          "artists": [
+            "Father John Misty"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2YsqNAX4b50ijTxodYh9w1",
+          "title": "Bye Bye Bayou",
+          "artists": [
+            "LCD Soundsystem"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4woxvipG8dcXu7wBMN3FN1",
+          "title": "Snakeskin",
+          "artists": [
+            "King Hiss"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3i8TRXOR9zN91ZSBtcsxlj",
+          "title": "I Guess Time Just Makes Fools of Us All",
+          "artists": [
+            "Father John Misty"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7CYhrinN7xvPd64ZX0EDT0",
+          "title": "Bye Bye Bayou",
+          "artists": [
+            "LCD Soundsystem"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4OoYWV1RwzTkBjGYhqZswn",
+          "title": "Bompa punk",
+          "artists": [
+            "Belgian Asociality"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6M5pelRvkWxRcJbyAnSXhb",
+          "title": "Devil's Food",
+          "artists": [
+            "Alice Cooper"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "\"King Gizzard\" Rattlesnake"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"King Gizzard\" Rattlesnake",
+      "hints": [
+        {
+          "title": "Rattlesnake",
+          "artists": [
+            "Mustard Mayo"
+          ],
+          "id": "288tsOMLVLpgkEJfAa5Rhh",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"King Gizzard\" Rattlesnake"
+      ],
+      "at": 1796983653,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1796987253
   }
 ]
