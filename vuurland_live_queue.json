@@ -15536,12 +15536,6 @@
     "_v116_fifo_seq": 24893
   },
   {
-    "artist": "Fleeting Joys",
-    "title": "Closer to My World Without Pain",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 24897
-  },
-  {
     "artist": "The Laurels",
     "title": "Sound System",
     "source": "dkfm_shoegaze",
@@ -55579,12 +55573,6 @@
     "title": "Turn The Car Around",
     "source": "radio_britannia",
     "_v116_fifo_seq": 33413
-  },
-  {
-    "artist": "God Is An Astronaut",
-    "title": "All Is Violent All Is Bright",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 33414
   },
   {
     "artist": "GENERATIONALS",
@@ -110903,12 +110891,6 @@
     "title": "Someone To Stay",
     "source": "dark_edge",
     "_v116_fifo_seq": 45144
-  },
-  {
-    "artist": "Sleep Dealer",
-    "title": "The Way Home",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 45145
   },
   {
     "artist": "CYMBALS EAT GUITARS",
@@ -191966,5 +191948,149 @@
     "title": "Welcome to the Jungle",
     "source": "eight_radio",
     "_v116_fifo_seq": 56208
+  },
+  {
+    "artist": "Idlewild",
+    "title": "These Wooden Ideas",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 56209
+  },
+  {
+    "artist": "Allochiria",
+    "title": "Today Will Die Tomorrow",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 56210
+  },
+  {
+    "artist": "Sharon Van Etten",
+    "title": "Where Is My Love",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 56211
+  },
+  {
+    "artist": "Near The Parenthesis",
+    "title": "Not Here Not Tonight",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 56212
+  },
+  {
+    "artist": "Jamie xx",
+    "title": "Kill Dem",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 56213
+  },
+  {
+    "artist": "D-Project",
+    "title": "Shimmering Lights",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 56214
+  },
+  {
+    "artist": "Fleeting Joys",
+    "title": "Closer to My World Without Pain",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 24897,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0ddpr6ygmWz09JZfQW66SP",
+          "title": "Atoms At Me",
+          "artists": [
+            "Liela Moss"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "549I3Xp3N5kz4LfAVYiILU",
+          "title": "Only You",
+          "artists": [
+            "Jack Savoretti"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5CPXR6lDTvngxtmMZxnWmC",
+          "title": "Pull Me Under",
+          "artists": [
+            "Dream Theater"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2PCUNw0ogJUDoj5VPPFY7x",
+          "title": "Fleeting",
+          "artists": [
+            "Vivian Weerd"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7CyPwkp0oE8Ro9Dd5CUDjW",
+          "title": "One Of The Girls (with JENNIE, Lily Rose Depp)",
+          "artists": [
+            "The Weeknd",
+            "JENNIE",
+            "Lily-Rose Depp"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3K3eEr9FSL9ustmDMT0SFi",
+          "title": "Smile (feat. Gloria Carter)",
+          "artists": [
+            "JAŸ-Z",
+            "Gloria Carter"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "45AHeLdbVmzYsMwQdDxCXY",
+          "title": "Floating Away",
+          "artists": [
+            "Soothing Oasis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2siW4xTOawkiKYWypSkiLd",
+          "title": "The Hymn Remained",
+          "artists": [
+            "C G Walden"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0DeLS6aFbwXGTJw8xa8mim",
+          "title": "Ela",
+          "artists": [
+            "JAP5100"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "62N8rZpCRjarhVBXqCcnBh",
+          "title": "Orbital Decay",
+          "artists": [
+            "Rettifilo Flo"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Fleeting Joys Closer to My World Without Pain"
+      ],
+      "request_kind": "search",
+      "replay_query": "Fleeting Joys Closer to My World Without Pain",
+      "hints": [],
+      "queries": [
+        "Fleeting Joys Closer to My World Without Pain"
+      ],
+      "at": 1797016456,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797020056
   }
 ]
