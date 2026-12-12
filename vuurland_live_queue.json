@@ -141292,12 +141292,6 @@
     "_v116_fifo_seq": 49022
   },
   {
-    "artist": "Lights Out Asia",
-    "title": "Promontory/Cemetary",
-    "source": "soma_n5md",
-    "_v116_fifo_seq": 49024
-  },
-  {
     "artist": "Joe Simon",
     "title": "The Chokin' Kind",
     "source": "radio_phenix",
@@ -206947,5 +206941,153 @@
     "title": "All I Want",
     "source": "soma_fluid",
     "_v116_fifo_seq": 58423
+  },
+  {
+    "artist": "Slow Club",
+    "title": "Christmas (Baby Please Come Home)",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 58424
+  },
+  {
+    "artist": "Mongo Santamaria",
+    "title": "Watermelon Man",
+    "source": "radio_phenix",
+    "_v116_fifo_seq": 58425
+  },
+  {
+    "artist": "Rokkurro",
+    "title": "Red Sun",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 58426
+  },
+  {
+    "artist": "Tangent",
+    "title": "Errors of Conclusion",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 58427
+  },
+  {
+    "artist": "Savages",
+    "title": "Evil",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 58428
+  },
+  {
+    "artist": "Dave Saved",
+    "title": "Time Of No Future",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 58429
+  },
+  {
+    "artist": "Mu Vonz",
+    "title": "Clouds Of Vapor",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 58430
+  },
+  {
+    "artist": "Lights Out Asia",
+    "title": "Promontory/Cemetary",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 49024,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2226IKgSbnGNwkRGxXsbp0",
+          "title": "Lucette Stranded on the Island",
+          "artists": [
+            "Julia Holter"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "66UiUwmOHsiVj3l16hUfeo",
+          "title": "Angel Grove",
+          "artists": [
+            "Jason Nolan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0kzdaPsuwQ834eZKMATogS",
+          "title": "Lucette Stranded on the Island - Live at RAK",
+          "artists": [
+            "Julia Holter"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3SBkwzMjvaBoWW5ndDB4JR",
+          "title": "Freezing Moon - Live",
+          "artists": [
+            "Mayhem"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6nSXuyfhrWkgR56biiL1sj",
+          "title": "Tomorrow",
+          "artists": [
+            "KOWARI"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5d6RI3hMy55tkdpioMQRS5",
+          "title": "Out of Sight",
+          "artists": [
+            "Loud Forest"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0CXHaqNe9f287nRxVE5tQU",
+          "title": "Caribbean Connection (feat. Wyclef Jean)",
+          "artists": [
+            "Big Pun",
+            "Wyclef Jean"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5QoCwYZPqruGNKWFZCzwJM",
+          "title": "High",
+          "artists": [
+            "Casey Donahew"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ddXvyAxL0x3FTG8PRPB2v",
+          "title": "Lanterns on the Edge",
+          "artists": [
+            "Blear Wilow"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5xaod9YU37tdp37iej7MLe",
+          "title": "Rock the Dead",
+          "artists": [
+            "Twiztid"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Promontory Cemetary Lights Out"
+      ],
+      "request_kind": "search",
+      "replay_query": "Promontory Cemetary Lights Out",
+      "hints": [],
+      "queries": [
+        "Promontory Cemetary Lights Out"
+      ],
+      "at": 1797104686,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797108286
   }
 ]
