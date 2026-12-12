@@ -186194,12 +186194,6 @@
     "_v116_fifo_seq": 55540
   },
   {
-    "artist": "The Smiths",
-    "title": "White Christmas (Live Rare Recording)",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 55541
-  },
-  {
     "artist": "Brenton Wood",
     "title": "Oogum Boogum Song",
     "source": "radio_phenix",
@@ -199386,5 +199380,148 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797062650
+  },
+  {
+    "artist": "Crib45",
+    "title": "Gathering The Storms",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 57244
+  },
+  {
+    "artist": "The Smiths",
+    "title": "Ask",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 57245
+  },
+  {
+    "artist": "Fall Therapy",
+    "title": "Far Enough",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 57246
+  },
+  {
+    "artist": "PJ Harvey",
+    "title": "Send His Love to Me",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 57247
+  },
+  {
+    "artist": "Feist",
+    "title": "One two three four",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 57248
+  },
+  {
+    "artist": "Can",
+    "title": "Vitamin C",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 57249
+  },
+  {
+    "artist": "The Smiths",
+    "title": "White Christmas (Live Rare Recording)",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 55541,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2IcujkB93BlksKQ4L5OIqC",
+          "title": "The Backseat",
+          "artists": [
+            "Zornik"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3k3MI0oueRWQNmt4VFRm4k",
+          "title": "Lena - Remastered",
+          "artists": [
+            "2 Belgen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "56DqIsrDZzhULt30k4Y4JY",
+          "title": "Summer Long",
+          "artists": [
+            "MASTERPIECE",
+            "DRIEL",
+            "Xaje"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "202RUoPIUYZLyg6VtosWci",
+          "title": "Last Call",
+          "artists": [
+            "Logic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "01WS28U0MMjWPgWYfwn5kv",
+          "title": "Gone",
+          "artists": [
+            "Yelawolf"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5Mrh4GgkjCOSsuA447NXhw",
+          "title": "hit list",
+          "artists": [
+            "Guy Ferz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6uzKOq9KCYcjXDKTCsfvQb",
+          "title": "hit list",
+          "artists": [
+            "Guy Ferz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5JsoZMBMpYenldZ65uGGJZ",
+          "title": "Goldilocks",
+          "artists": [
+            "LoRenz"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "White Christmas (Live Rare Recording) Smiths"
+      ],
+      "request_kind": "search",
+      "replay_query": "White Christmas (Live Rare Recording) Smiths",
+      "hints": [],
+      "queries": [
+        "White Christmas (Live Rare Recording) Smiths"
+      ],
+      "at": 1797059242,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797062842
   }
 ]
