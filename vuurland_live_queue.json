@@ -9170,12 +9170,6 @@
     "_v116_fifo_seq": 21702
   },
   {
-    "artist": "Big Country",
-    "title": "1000 Yard Stare",
-    "source": "indie_select",
-    "_v116_fifo_seq": 21706
-  },
-  {
     "artist": "OVER SANDS",
     "title": "Isthmus",
     "source": "dark_edge",
@@ -194969,12 +194963,6 @@
     "_v116_fifo_seq": 56727
   },
   {
-    "artist": "White Lies",
-    "title": "Big TV",
-    "source": "indie_select",
-    "_v116_fifo_seq": 56728
-  },
-  {
     "artist": "Rorcal",
     "title": "Pista44",
     "source": "caprice_post_metal",
@@ -200281,5 +200269,167 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797067845
+  },
+  {
+    "artist": "Josephine Foster",
+    "title": "Second Sight",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 57369
+  },
+  {
+    "artist": "Asonat",
+    "title": "This Is The End",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 57370
+  },
+  {
+    "artist": "Sorry",
+    "title": "Waxwing",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 57371
+  },
+  {
+    "artist": "Pink Floyd",
+    "title": "Shine On You Crazy Diamond (Parts I-IX)",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 57372
+  },
+  {
+    "artist": "Big Country",
+    "title": "1000 Yard Stare",
+    "source": "indie_select",
+    "_v116_fifo_seq": 21706,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6NQeDya49i5Evzxk7kxe9m",
+          "title": "1000 Yard Stare",
+          "artists": [
+            "Doubledrive"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4axS1kF9X9rRcQRPeUQywV",
+          "title": "1000 Yard Stare",
+          "artists": [
+            "Guzzo of Oz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Lgs9k0HD2IjTN6AqtPrpY",
+          "title": "Big Fat Moon",
+          "artists": [
+            "J.Bernardt"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5k6PcllfjVBjsFIy388H1p",
+          "title": "1000 yard stare",
+          "artists": [
+            "Furaffinity"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0LN2cb0l77td20WR7RQhK5",
+          "title": "Baby, Don't Cry",
+          "artists": [
+            "Rosemary is famous"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1M4DLMsOQOrBxY8Qiq6kzE",
+          "title": "Scars",
+          "artists": [
+            "Stan Van Samang"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4LE5n16vVQPfOY6PtrAl5g",
+          "title": "Sidewalk Strangers",
+          "artists": [
+            "Areaman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "56DqIsrDZzhULt30k4Y4JY",
+          "title": "Summer Long",
+          "artists": [
+            "MASTERPIECE",
+            "DRIEL",
+            "Xaje"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Big Country 1000 Yard Stare"
+      ],
+      "request_kind": "search",
+      "replay_query": "Big Country 1000 Yard Stare",
+      "hints": [
+        {
+          "title": "1000 Yard Stare",
+          "artists": [
+            "Doubledrive"
+          ],
+          "id": "6NQeDya49i5Evzxk7kxe9m",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "1000 Yard Stare",
+          "artists": [
+            "Guzzo of Oz"
+          ],
+          "id": "4axS1kF9X9rRcQRPeUQywV",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "1000 yard stare",
+          "artists": [
+            "Furaffinity"
+          ],
+          "id": "5k6PcllfjVBjsFIy388H1p",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Big Country 1000 Yard Stare"
+      ],
+      "at": 1797064437,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797068037
   }
 ]
