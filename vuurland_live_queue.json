@@ -188761,12 +188761,6 @@
     "_v116_fifo_seq": 56046
   },
   {
-    "artist": "The Knife",
-    "title": "Christmas Reindeer",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 56047
-  },
-  {
     "artist": "CIEL",
     "title": "Same Old Times With U",
     "source": "dkfm_shoegaze",
@@ -204827,5 +204821,164 @@
     "title": "Drenched (feat. Bermuda Bonnie)",
     "source": "soma_fluid",
     "_v116_fifo_seq": 58076
+  },
+  {
+    "artist": "Jakob",
+    "title": "Saint",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 58077
+  },
+  {
+    "artist": "The Swell Season",
+    "title": "Love That Conquers",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 58078
+  },
+  {
+    "artist": "Beastie Boys",
+    "title": "Intergalatic",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 58079
+  },
+  {
+    "artist": "Emancipator",
+    "title": "Daffodil Pickles",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 58080
+  },
+  {
+    "artist": "Volor Flex",
+    "title": "Stolen Child",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 58081
+  },
+  {
+    "artist": "The Knife",
+    "title": "Christmas Reindeer",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 56047,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7diYKiQDicGdNl2NCn6G2f",
+          "title": "Reindeer",
+          "artists": [
+            "The Knife"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "7lWqiURDli4O7ubtqhMARY",
+          "title": "Reindeer",
+          "artists": [
+            "The Knife"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "41onDks2UPbyjer5fMeUWf",
+          "title": "Christmas In Hollis",
+          "artists": [
+            "Run–D.M.C."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0bYg9bo50gSsH3LtXe2SQn",
+          "title": "All I Want for Christmas Is You",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "31UbZrVDphVeDqgXSiehgo",
+          "title": "Christmas Eve",
+          "artists": [
+            "Ozark Henry"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0W3LwoVkRZEcyBxzZ2cs90",
+          "title": "April & June",
+          "artists": [
+            "The Sands",
+            "Guy Van Nueten"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5xlS0QkVrSH7ssEbBgBzbM",
+          "title": "Little Saint Nick - 1991 Remix",
+          "artists": [
+            "The Beach Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "16BlW1fup2UzB83iJvjnhb",
+          "title": "Christus Funk",
+          "artists": [
+            "Kristo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6i3NunmMCcqnYVWCna0k44",
+          "title": "in your darkest nightmares, you'll see me",
+          "artists": [
+            "Savage Ga$p",
+            "KAMAARA",
+            "Grim Salvo"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Christmas Reindeer Knife"
+      ],
+      "request_kind": "search",
+      "replay_query": "Christmas Reindeer Knife",
+      "hints": [
+        {
+          "title": "Reindeer",
+          "artists": [
+            "The Knife"
+          ],
+          "id": "7diYKiQDicGdNl2NCn6G2f",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Reindeer",
+          "artists": [
+            "The Knife"
+          ],
+          "id": "7lWqiURDli4O7ubtqhMARY",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Christmas Reindeer Knife"
+      ],
+      "at": 1797091189,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797094789
   }
 ]
