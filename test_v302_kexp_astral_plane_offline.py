@@ -30,3 +30,29 @@ assert k.read_episode(now,lambda path,params:{"results":[dict(show,program=99)]}
 assert "kexp_astral_plane" in s.RADIO_SOURCE_ORDER
 assert ACTIVE_SOURCES["kexp_astral_plane"]==BRONNEN["kexp_astral_plane"]=="KEXP Astral Plane"
 print("KEXP Astral Plane: programme 38, actual trackplays only, persistent cursor OK")
+
+# V312: exact Mechanical Breakdown programme, timezone, episode and cursor.
+now2=datetime(2026,12,12,12,tzinfo=timezone.utc)
+def mechanical_fake(path,params):
+    if path=="shows/":
+        assert params["start_time_after"]=="2026-12-12T08:50:00Z"
+        return {"results":[{"id":123,"program":999,"program_name":"Mechanical Breakdown","start_time":"2026-12-12T09:00:00Z"},
+                           {"id":124,"program":998,"program_name":"Street Sounds","start_time":"2026-12-12T09:00:00Z"}]}
+    assert params["airdate_before"]=="2026-12-12T11:00:00Z"
+    return {"results":[play(10,"Synthetic Artist","First Track",sid=123,when="2026-12-12T09:10:00Z"),
+                       play(11,"Other Artist","Not This Show",sid=124,when="2026-12-12T09:11:00Z"),
+                       play(12,"Host","Talk",kind="airbreak",sid=123,when="2026-12-12T09:12:00Z"),
+                       play(13,"Synthetic Artist","Too Late",sid=123,when="2026-12-12T11:01:00Z")]}
+mechanical=k.Plays(k.read_mechanical(now2,mechanical_fake))
+assert mechanical==[("Synthetic Artist","First Track")]
+current2=[(a+"|||"+t,a,t) for a,t in mechanical]
+cache2={}
+assert k.mechanical_arrivals(mechanical,current2,cache2)==[]
+assert k.MECHANICAL_STATE in cache2 and k.STATE not in cache2
+ns=mechanical.rows[0][0]+60*10**9
+later=k.Plays([(ns,"Synthetic Artist","Second Track")]+mechanical.rows)
+later_current=[(a+"|||"+t,a,t) for a,t in later]
+assert k.mechanical_arrivals(later,later_current,cache2)==later_current[:1]
+assert k.mechanical_arrivals(later,later_current,cache2)==[]
+assert "kexp_mechanical_breakdown" in s.RADIO_SOURCE_ORDER
+assert ACTIVE_SOURCES["kexp_mechanical_breakdown"]==BRONNEN["kexp_mechanical_breakdown"]=="KEXP Mechanical Breakdown"

@@ -208,7 +208,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm")  # 34 live bronnen; geen artiestenradio of jazz-only bronnen.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown")  # 36 live bronnen; geen artiestenradio of jazz-only bronnen.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -1589,6 +1589,10 @@ def get_rtbf_jam_tracks():
     from v291_rtbf_jam import fetch_tracks
     return [(a, t) for a, t in fetch_tracks()
             if not v276_non_music("rtbf_jam", a, t)]
+
+
+def get_soma_fluid_tracks():
+    return get_somafm_tracks("fluid", "SomaFM Fluid")
 
 
 def get_soma_n5md_tracks():
@@ -7684,6 +7688,8 @@ def v96_collect_live_plays(radio_sources, cache, seen, live_queue,
             arrivals = v301.new_arrivals(source["tracks"], current, cache)
         elif sid == "kexp_astral_plane":
             arrivals = v302.new_arrivals(source["tracks"], current, cache)
+        elif sid == "kexp_mechanical_breakdown":
+            arrivals = v302.mechanical_arrivals(source["tracks"], current, cache)
         elif sid == "pinguin_indie":
             arrivals = v287.new_arrivals(current, old, snapshot_times.get(sid), source.get("polled_at", time.time()))
         elif not isinstance(old, list):
@@ -8499,6 +8505,8 @@ def sync():
         "kexp_astral_plane": ("KEXP Astral Plane", v302.fetch_tracks, "__last_radio_key_kexp_astral_plane"),
         "morow_fm": ("Morow FM", get_morow_fm_tracks, "__last_radio_key_morow_fm"),
         "laut_fm_prog_fm": ("laut.fm Prog FM", get_laut_fm_prog_fm_tracks, "__last_radio_key_laut_fm_prog_fm"),
+        "soma_fluid": ("SomaFM Fluid", get_soma_fluid_tracks, "__last_radio_key_soma_fluid"),
+        "kexp_mechanical_breakdown": ("KEXP Mechanical Breakdown", v302.fetch_mechanical_tracks, "__last_radio_key_kexp_mechanical_breakdown"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
     _v311_start = time.monotonic()
