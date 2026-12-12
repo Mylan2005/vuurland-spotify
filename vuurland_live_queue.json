@@ -196139,14 +196139,6 @@
     "_v34_retry_at": 1797045312
   },
   {
-    "artist": "The Chieftains",
-    "title": "Chieftains Largo",
-    "source": "mellow_mix",
-    "_v34_search_variant": 0,
-    "_v270_retry": true,
-    "_v116_fifo_seq": 56817
-  },
-  {
     "artist": "Crawlers",
     "title": "That Time Of Year Always",
     "source": "radio_britannia",
@@ -196277,5 +196269,167 @@
     "title": "Paradigm shift",
     "source": "morow_fm",
     "_v116_fifo_seq": 56839
+  },
+  {
+    "artist": "Anapparatus",
+    "title": "Within Nightmares",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 56840
+  },
+  {
+    "artist": "The Stone Roses",
+    "title": "I Am The Resurrection",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 56841
+  },
+  {
+    "artist": "Nana Grizol",
+    "title": "Nightlights II",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 56842
+  },
+  {
+    "artist": "Sharon Van Etten",
+    "title": "Hands",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 56843
+  },
+  {
+    "artist": "Portland",
+    "title": "cale",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 56844
+  },
+  {
+    "artist": "ILUITEQ + Lorenzo Montana",
+    "title": "Kata Metron",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 56845
+  },
+  {
+    "artist": "PinkPantheress",
+    "title": "Tonight",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 56846
+  },
+  {
+    "artist": "Lunatic Soul",
+    "title": "Confession",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 56847
+  },
+  {
+    "artist": "A Liquid Landscape",
+    "title": "Few And Far Between Part 1",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 56848
+  },
+  {
+    "artist": "The Chieftains",
+    "title": "Chieftains Largo",
+    "source": "mellow_mix",
+    "_v34_search_variant": 1,
+    "_v270_retry": true,
+    "_v116_fifo_seq": 56817,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6yhOvOM4vkehpSQJNS3T2a",
+          "title": "The Huron Carol",
+          "artists": [
+            "Traditional",
+            "Toronto Children's Chorus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Iv3N75LmFPDRsfqa0tLBe",
+          "title": "Huron Carol",
+          "artists": [
+            "CathyA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6JrPeVBzgLubaqPid5O4X6",
+          "title": "'twas in the Moon of Wintertime (Huron Carol)",
+          "artists": [
+            "Barbara Luhn"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ddQjnVr5f0LM9vPFeoE0o",
+          "title": "Drunken Viking",
+          "artists": [
+            "Eldruna"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6RfD9Z5YAXdgKh3X3Nb6nH",
+          "title": "Huron Indian Carol (Arr. Y. Kondonassis & J. Konje)",
+          "artists": [
+            "Traditional",
+            "Yolanda Kondonassis",
+            "Jurij Konje"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "08twlX0G9SbnMUUcZQ9XOX",
+          "title": "And Now It Shows",
+          "artists": [
+            "Eosine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7t6PiXtldHUyVEguxaDT2y",
+          "title": "Monday Mornings",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Chieftains Largo Chieftains"
+      ],
+      "request_kind": "search",
+      "replay_query": "Chieftains Largo Chieftains",
+      "hints": [],
+      "queries": [
+        "Chieftains Largo Chieftains"
+      ],
+      "at": 1797042777,
+      "reason": "neither_identity_found"
+    },
+    "_v34_retry_at": 1797046377
   }
 ]
