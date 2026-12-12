@@ -140934,12 +140934,6 @@
     "_v116_fifo_seq": 48896
   },
   {
-    "artist": "Lightning Bug",
-    "title": "September Song Part Ii",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 48897
-  },
-  {
     "artist": "Kokomo",
     "title": "Arcade Romania",
     "source": "laut_fm_post_rock",
@@ -201594,5 +201588,129 @@
     "title": "Dreaming",
     "source": "kexp_mechanical_breakdown",
     "_v116_fifo_seq": 57577
+  },
+  {
+    "artist": "PEACH PIT",
+    "title": "Give Up Baby Go",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 57578
+  },
+  {
+    "artist": "worriedaboutsatan",
+    "title": "A Lost History",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 57579
+  },
+  {
+    "artist": "Nick Cave & The Bad Seeds",
+    "title": "Jesus Alone",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 57580
+  },
+  {
+    "artist": "Lightning Bug",
+    "title": "September Song Part Ii",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 48897,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4i2czs8S4T85itNVLsj73q",
+          "title": "September",
+          "artists": [
+            "Blue Blot"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3AblXPVtQlTdXMU2Lo5rf8",
+          "title": "september lightning",
+          "artists": [
+            "Humble the Great",
+            "Amie Blu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "79DO6dBi8936P6EShLB209",
+          "title": "Lightning Bolt",
+          "artists": [
+            "Jake Bugg"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6BtvyHYabaP6cfzktPaPsz",
+          "title": "Sensational",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5v4ZcPhXPTJ3CepNj47VUy",
+          "title": "Lightning Crashes",
+          "artists": [
+            "Miss Montreal"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "63wCiMnPFVCaxpqEy9YEmK",
+          "title": "Lightning Bug",
+          "artists": [
+            "Garden City Allstars"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "04gg5mzlOBSseJ2KK9Tx2a",
+          "title": "Light",
+          "artists": [
+            "Ozark Henry"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0qH5BMI9cEDeAvnneAMbA5",
+          "title": "Concerning Time Travel - Part Two",
+          "artists": [
+            "Speedy Justice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4nA3Tgn7qYYyCp7I4b1DSu",
+          "title": "Hustlin' Ain't the Same",
+          "artists": [
+            "Philly Swain"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2TC4yytKtH7XlVp1sbycQ1",
+          "title": "Concerning Time Travel - Part Two",
+          "artists": [
+            "Speedy Justice"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Lightning Bug September Song Part Ii"
+      ],
+      "request_kind": "search",
+      "replay_query": "Lightning Bug September Song Part Ii",
+      "hints": [],
+      "queries": [
+        "Lightning Bug September Song Part Ii"
+      ],
+      "at": 1797072577,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797076177
   }
 ]
