@@ -185665,12 +185665,6 @@
     "_v116_fifo_seq": 55435
   },
   {
-    "artist": "Cranes",
-    "title": "Happy Christmas (War is Over)",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 55436
-  },
-  {
     "artist": "Amy Blaschke",
     "title": "Just Roses",
     "source": "soma_folkfwd",
@@ -197319,5 +197313,171 @@
       "reason": "no_results"
     },
     "_v34_retry_at": 1797070079
+  },
+  {
+    "artist": "mute swan",
+    "title": "Malaise",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 56981
+  },
+  {
+    "artist": "Basalt",
+    "title": "Circumspice",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 56982
+  },
+  {
+    "artist": "No Doubt",
+    "title": "Ex-girlfriend",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 56983
+  },
+  {
+    "artist": "Maria Taylor",
+    "title": "My Favorite... Love",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 56984
+  },
+  {
+    "artist": "Dalot",
+    "title": "s2s",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 56985
+  },
+  {
+    "artist": "Kiki Gyan",
+    "title": "Disco Dancer",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 56986
+  },
+  {
+    "artist": "The Lost Brothers",
+    "title": "After The Rain",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 56987
+  },
+  {
+    "artist": "Nihiling",
+    "title": "Precious Hosts",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 56988
+  },
+  {
+    "artist": "Cranes",
+    "title": "Happy Christmas (War is Over)",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 55436,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3VTNVsTTu05dmTsVFrmGpK",
+          "title": "Fairytale of New York (feat. Kirsty MacColl)",
+          "artists": [
+            "The Pogues",
+            "Kirsty MacColl"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2FRnf9qhLbvw8fu4IBXx78",
+          "title": "Last Christmas",
+          "artists": [
+            "Wham!"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "73OZT1XgLleDwperqGjWH4",
+          "title": "Last Christmas - Pudding Mix",
+          "artists": [
+            "Wham!"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4soJpnUFA0SPs7XTi6QIVp",
+          "title": "Fairytale of New York (feat. Kirsty MacColl) - Edit",
+          "artists": [
+            "The Pogues",
+            "Kirsty MacColl"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1jjaoomHcD6U0KAZ84oGYo",
+          "title": "Last Christmas - Pudding Mix",
+          "artists": [
+            "Wham!"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Ibcf9AFv8L74H4cW5qcpV",
+          "title": "Kerstmis Kerstmis",
+          "artists": [
+            "Samson & Gert",
+            "Kerstliedjes",
+            "Studio 100",
+            "Liedjestuin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0qm8UriZo0T9zcCH2Fwawt",
+          "title": "Hallo Sinterklaas",
+          "artists": [
+            "Olga Octopus",
+            "Sinterklaasliedjes",
+            "Vlaamse kinderliedjes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6vgQlT0838tUV0H1xr9M9V",
+          "title": "Oh kom er eens kijken",
+          "artists": [
+            "Olga Octopus",
+            "Sinterklaasliedjes",
+            "Vlaamse kinderliedjes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0UZ7CZOcu6JvCV6WDsG2Y7",
+          "title": "Hoor Wie Klopt Daar Kinderen",
+          "artists": [
+            "Olga Octopus",
+            "Sinterklaasliedjes",
+            "Vlaamse kinderliedjes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1gniyVviDqJ5q69qyNbc82",
+          "title": "Sinterklaasje bonne bonne bonne",
+          "artists": [
+            "Olga Octopus",
+            "Sinterklaasliedjes",
+            "Vlaamse kinderliedjes"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Happy Christmas Cranes"
+      ],
+      "request_kind": "search",
+      "replay_query": "Happy Christmas Cranes",
+      "hints": [],
+      "queries": [
+        "Happy Christmas Cranes"
+      ],
+      "at": 1797048685,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797052285
   }
 ]
