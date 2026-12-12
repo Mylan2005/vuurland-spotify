@@ -42,6 +42,8 @@ BRONNEN = {
     'kexp_astral_plane': 'KEXP Astral Plane',
     'morow_fm': 'Morow FM',
     'laut_fm_prog_fm': 'laut.fm Prog FM',
+    'soma_fluid': 'SomaFM Fluid',
+    'kexp_mechanical_breakdown': 'KEXP Mechanical Breakdown',
 }
 SELECTIE = re.compile(r'(?:gezamenlijke FIFO:|bronrotatie:).*?\(bron:\s*([a-z0-9_]+)\)')
 ZOEKBEURT = re.compile(r'v224 Spotify-zoekbeurt:\s*([a-z0-9_]+)')

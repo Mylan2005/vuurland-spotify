@@ -26,12 +26,12 @@ def fetch_json(path,params):
     r.raise_for_status()
     return r.json()
 
-def read_episode(now, fetch=fetch_json):
+def read_episode(now, fetch=fetch_json, *, program=PROGRAM, program_name="Astral Plane", weekday=2, hour=19, duration=3):
     # KEXP's verified time-range filters, with exact programme identity.
     # Wednesdays 19:00 Seattle time; timezone-aware across DST.
     local=now.astimezone(ZoneInfo("America/Los_Angeles"))
-    date=local.date()-timedelta(days=(local.weekday()-2)%7)
-    scheduled=datetime.combine(date,datetime.min.time(),tzinfo=local.tzinfo)+timedelta(hours=19)
+    date=local.date()-timedelta(days=(local.weekday()-weekday)%7)
+    scheduled=datetime.combine(date,datetime.min.time(),tzinfo=local.tzinfo)+timedelta(hours=hour)
     if scheduled>local:
         scheduled-=timedelta(days=7)
     def utc(dt):
@@ -42,7 +42,10 @@ def read_episode(now, fetch=fetch_json):
             "start_time_after":utc(slot-timedelta(minutes=10)),
             "start_time_before":utc(slot+timedelta(minutes=10))})
         for row in shows["results"]:
-            if row.get("program")!=PROGRAM or row.get("program_name")!="Astral Plane":
+            if (type(row.get("program")) is not int or row.get("program_name")!=program_name
+                    or (program is not None and row.get("program")!=program)):
+                continue
+            if type(row.get("id")) is not int:
                 continue
             start=stamp(row["start_time"])
             if slot-timedelta(minutes=10)<=start<=min(now,slot+timedelta(minutes=10)) and type(row.get("id")) is int:
@@ -53,7 +56,7 @@ def read_episode(now, fetch=fetch_json):
         return []
     start,sid,slot=max(eligible)
     params={"limit":100,"airdate_after":utc(slot),
-            "airdate_before":utc(min(now,slot+timedelta(hours=3)))}
+            "airdate_before":utc(min(now,slot+timedelta(hours=duration)))}
     # A three-hour show normally has fewer than 100 records; support pagination
     # without following arbitrary server-provided URLs.
     records=[]
@@ -79,7 +82,7 @@ def read_episode(now, fetch=fetch_json):
         if not a or not t or len(a)>150 or len(t)>300 or a.casefold()=="unknown artist":
             continue
         at=stamp(row["airdate"])
-        if not max(start,slot)<=at<=min(now,slot+timedelta(hours=3)):
+        if not max(start,slot)<=at<=min(now,slot+timedelta(hours=duration)):
             continue
         ns=round(at.timestamp()*1e9)
         key=(ns,a,t)
@@ -88,22 +91,48 @@ def read_episode(now, fetch=fetch_json):
             result.append(key)
     return result
 
-def fetch_tracks():
+def _fetch_cached(reader, filename, name):
     tmp=os.environ.get("RUNNER_TEMP")
-    path=Path(tmp)/"vuurland_kexp_astral_plane.json" if tmp else None
+    path=Path(tmp)/filename if tmp else None
     try:
         if path and path.is_file() and 0<=time.time()-path.stat().st_mtime<TTL:
             rows=json.loads(path.read_text(encoding="utf-8"))
         else:
-            rows=read_episode(datetime.now(timezone.utc))
+            rows=reader(datetime.now(timezone.utc))
             if path and rows:
                 p=path.with_suffix(".tmp")
                 p.write_text(json.dumps(rows,ensure_ascii=False),encoding="utf-8")
                 p.replace(path)
         return Plays([tuple(x) for x in rows])
     except (requests.RequestException,OSError,ValueError,TypeError,KeyError,AttributeError,OverflowError) as exc:
-        print(f"{NAME}: metadata unavailable ({type(exc).__name__})")
+        print(f"{name}: metadata unavailable ({type(exc).__name__})")
         return Plays()
 
 def new_arrivals(tracks,current,cache):
     return cursor_arrivals(tracks,current,cache,state=STATE)
+
+def fetch_tracks():
+    return _fetch_cached(read_episode, "vuurland_kexp_astral_plane.json", NAME)
+
+MECHANICAL_STATE="__v312_kexp_mechanical_breakdown_cursor_ns"
+
+def read_mechanical(now, fetch=fetch_json):
+    # Official KEXP schedule: late Friday / early Saturday, 01:00–03:00
+    # Pacific. Resolve the numeric program from an exact named show record
+    # rather than guessing an unverified program ID.
+    return read_episode(now, fetch, program=None, program_name="Mechanical Breakdown",
+                        weekday=5, hour=1, duration=2)
+
+def fetch_mechanical_tracks():
+    return _fetch_cached(read_mechanical, "vuurland_kexp_mechanical_breakdown.json",
+                         "KEXP Mechanical Breakdown")
+
+def mechanical_arrivals(tracks,current,cache):
+    # First successful poll establishes a live baseline, not a backfill.
+    rows=getattr(tracks,"rows",[])
+    if not rows or len(rows)!=len(current):
+        return []
+    if MECHANICAL_STATE not in cache:
+        cache[MECHANICAL_STATE]=max(row[0] for row in rows)
+        return []
+    return cursor_arrivals(tracks,current,cache,state=MECHANICAL_STATE)
