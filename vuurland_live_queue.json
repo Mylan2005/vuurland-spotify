@@ -140514,12 +140514,6 @@
     "_v116_fifo_seq": 48936
   },
   {
-    "artist": "Avalanche City",
-    "title": "Ends in the Ocean, Oh Life",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 48937
-  },
-  {
     "artist": "Bleachers",
     "title": "Merry Christmas, Please Don't Call",
     "source": "indie_x_fm",
@@ -209442,5 +209436,140 @@
     "title": "Lost (Sun Glitters remix)",
     "source": "soma_fluid",
     "_v116_fifo_seq": 58819
+  },
+  {
+    "artist": "The Vryll Society",
+    "title": "La Jetee",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 58820
+  },
+  {
+    "artist": "Kodaline",
+    "title": "Teenage Kicks",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 58821
+  },
+  {
+    "artist": "Lotte Kestner",
+    "title": "String",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 58822
+  },
+  {
+    "artist": "Joyner Lucas",
+    "title": "I'm Not Racist",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 58823
+  },
+  {
+    "artist": "JOLLY",
+    "title": "Lazarus (Space Masala)",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 58824
+  },
+  {
+    "artist": "Avalanche City",
+    "title": "Ends in the Ocean, Oh Life",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 48937,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3wC2hvEnPlfHZn5sEIebah",
+          "title": "Avalanche",
+          "artists": [
+            "Woes & Wonder"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2xq5Jqw4nf6rrVXFGbbHNq",
+          "title": "Tamer Animals",
+          "artists": [
+            "Other Lives"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2FL4b35Fvy1LRSEaqrvgte",
+          "title": "Avalanche",
+          "artists": [
+            "Hybrid Minds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3F2JT3C1snSK0sC8o5V4y2",
+          "title": "Avalanche",
+          "artists": [
+            "Danva Bert"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "57rAvblBMBmdPBugRF1T77",
+          "title": "The Skin of My Yellow Country Teeth",
+          "artists": [
+            "Clap Your Hands Say Yeah"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "71yL2Aie5MhXkxPZhJB9ef",
+          "title": "Avalanches",
+          "artists": [
+            "Elis Floreen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2L5IV1QFrY4S3A6oyO8vOq",
+          "title": "Square Wave",
+          "artists": [
+            "The Voidz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0bYmYFbEAADKAlHdJqZ1gL",
+          "title": "Glass Onion - 2018 Mix",
+          "artists": [
+            "The Beatles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5UFa1vR4zgtc2QamDTbawq",
+          "title": "Cake By The Ocean",
+          "artists": [
+            "DNCE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22ToA3jhBGjF3LaCn75PmR",
+          "title": "Cake By The Ocean",
+          "artists": [
+            "DNCE"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Avalanche City Ends in the Ocean, Oh Life"
+      ],
+      "request_kind": "search",
+      "replay_query": "Avalanche City Ends in the Ocean, Oh Life",
+      "hints": [],
+      "queries": [
+        "Avalanche City Ends in the Ocean, Oh Life"
+      ],
+      "at": 1797120832,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797124432
   }
 ]
