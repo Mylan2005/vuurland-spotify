@@ -140280,12 +140280,6 @@
     "_v116_fifo_seq": 48961
   },
   {
-    "artist": "River City Extension",
-    "title": "Our New Intelligence",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 48966
-  },
-  {
     "artist": "Glasswalls",
     "title": "Glassworks: Opening",
     "source": "laut_fm_post_rock",
@@ -214835,5 +214829,143 @@
     "title": "Nomad",
     "source": "soma_fluid",
     "_v116_fifo_seq": 59644
+  },
+  {
+    "artist": "Paulina Cassidy",
+    "title": "Frosty the Snowman",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 59645
+  },
+  {
+    "artist": "Ryan Driver",
+    "title": "No One Can Say Too Well",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 59646
+  },
+  {
+    "artist": "FINNEAS",
+    "title": "For Cryin' Out Loud!",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 59647
+  },
+  {
+    "artist": "Future Islands",
+    "title": "The Chase",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 59648
+  },
+  {
+    "artist": "Sweatson Klank",
+    "title": "It's All In Your Head",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 59649
+  },
+  {
+    "artist": "River City Extension",
+    "title": "Our New Intelligence",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 48966,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3Doqy0z1zY2hHOpFlI4tdt",
+          "title": "Brand New City",
+          "artists": [
+            "Snocaps",
+            "Waxahatchee",
+            "Allison Crutchfield"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4cXVSNUh0LCNLhezN5Oc8J",
+          "title": "Good At Losing",
+          "artists": [
+            "Charley Crockett"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6huLeEsX1ERNf8z2au12Uu",
+          "title": "Northern Rd",
+          "artists": [
+            "Intergalactic Lovers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2EZc13S7YRi6bTS3SKteRN",
+          "title": "Proud Mary",
+          "artists": [
+            "Creedence Clearwater Revival"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3wz2dLhHFuhgXBDZ4cDqy4",
+          "title": "Sun in Her Eyes",
+          "artists": [
+            "Tom Helsen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "036utRCOIER9LcEFD4yMpa",
+          "title": "Where The Road Goes",
+          "artists": [
+            "Old 97's"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0OHZwPWgJBh8H1t77f8FBr",
+          "title": "Einstein Brain",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0edHCw3W9w9WdwEjFSyqlD",
+          "title": "Hero",
+          "artists": [
+            "AFROJACK",
+            "David Guetta"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7BjYlIzhcxkSlghgwMRZUv",
+          "title": "Proud Mary",
+          "artists": [
+            "Creedence Clearwater Revival"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Our New Intelligence River City"
+      ],
+      "request_kind": "search",
+      "replay_query": "Our New Intelligence River City",
+      "hints": [],
+      "queries": [
+        "Our New Intelligence River City"
+      ],
+      "at": 1797153820,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797157420
   }
 ]
