@@ -771,12 +771,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Curve",
-    "title": "I Speak Your Every Word",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 16157
-  },
-  {
     "artist": "Pacific",
     "title": "Shrift! (12\")",
     "source": "indie_select",
@@ -222992,5 +222986,134 @@
     "title": "Big Log (2006 Remastered LP V",
     "source": "eight_radio",
     "_v116_fifo_seq": 60945
+  },
+  {
+    "artist": "Illuminatus",
+    "title": "Division",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 60946
+  },
+  {
+    "artist": "Annette Wasilik",
+    "title": "Solid Ground",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 60947
+  },
+  {
+    "artist": "To Destroy A City",
+    "title": "March",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 60948
+  },
+  {
+    "artist": "Emmy The Great",
+    "title": "Swimming Pool",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 60949
+  },
+  {
+    "artist": "Curve",
+    "title": "I Speak Your Every Word",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 16157,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "25z4mNaY7RelBCNptZ054r",
+          "title": "Falling in Love",
+          "artists": [
+            "Matt Jones"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6foy95uSphLGMNn9hfk9CF",
+          "title": "Falling in Love (raised&spedup)",
+          "artists": [
+            "Matt Jones"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "18HC0yqij00KyWuOj3h7j4",
+          "title": "Speak",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0KTNZte4LPPKq9t5lRwHB9",
+          "title": "Envoi",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3XElBefyAvO73MkjKQCZ4q",
+          "title": "If I Tremble",
+          "artists": [
+            "Front Porch Step"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0wxR6vA8Je5JHiTsZSmG01",
+          "title": "#1 Zero",
+          "artists": [
+            "Audioslave"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5qiWWfv7EVGe2gQQYuB9Ev",
+          "title": "Talkin' with My Hands",
+          "artists": [
+            "Six Sanchez"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3WyBezI1p4SDv0gtjKlf6Y",
+          "title": "Little bird",
+          "artists": [
+            "Ella Bleu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4iIrJ94pkIEnGZWv1MhIRC",
+          "title": "love language",
+          "artists": [
+            "Ariana Grande"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "I Speak Your Every Word Curve"
+      ],
+      "request_kind": "search",
+      "replay_query": "I Speak Your Every Word Curve",
+      "hints": [],
+      "queries": [
+        "I Speak Your Every Word Curve"
+      ],
+      "at": 1797203876,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797207476
   }
 ]
