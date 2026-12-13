@@ -131485,12 +131485,6 @@
     "_v116_fifo_seq": 47535
   },
   {
-    "artist": "Blizzard at Sea",
-    "title": "Closed Universe",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 47536
-  },
-  {
     "artist": "Oliver Koletzki & Fran",
     "title": "Arrow & Bow (Marek Hemmann Remix)",
     "source": "dj_neihtul",
@@ -213392,5 +213386,135 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797147791
+  },
+  {
+    "artist": "Alexi Murdoch",
+    "title": "At Your Door",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 59433
+  },
+  {
+    "artist": "Nihiling",
+    "title": "3dogs",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 59434
+  },
+  {
+    "artist": "Keys N Krates",
+    "title": "Inicio",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 59435
+  },
+  {
+    "artist": "Open Mike Eagle",
+    "title": "I'm a Joestar (Instrumental)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 59436
+  },
+  {
+    "artist": "Blizzard at Sea",
+    "title": "Closed Universe",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 47536,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2TKmuTNwOwKEQURymRd6qz",
+          "title": "Lost & Blown Away",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1RXEb6UTxJ05RffnAWfUOE",
+          "title": "Player's Ball",
+          "artists": [
+            "Outkast"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1Om0VpfWsTcQcfIDVawMSf",
+          "title": "Dream Universe",
+          "artists": [
+            "CM"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "67ntXF6R8LjhwQmQGp17EO",
+          "title": "Player's Ball - Radio Version",
+          "artists": [
+            "Outkast"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7LZDnTeLZK2OXnLsr8t8Tx",
+          "title": "Player's Ball",
+          "artists": [
+            "Outkast"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2k4OgCBD10B1cMKjEBjUFH",
+          "title": "Player's Ball",
+          "artists": [
+            "Outkast"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "54lDR8IsmOUggY6lwVV6qo",
+          "title": "Open Your Eyes",
+          "artists": [
+            "At The Villa People"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6I6xLCbphfMq8xK2xXGcDf",
+          "title": "Player's Ball - Christmas Mix",
+          "artists": [
+            "Outkast"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6CdgkSWJyGUCJMgfwFAG05",
+          "title": "Blow Up the Speakers - Vocal Radio Edit",
+          "artists": [
+            "The Moon",
+            "DJ Ghost"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0DwSDivYx1TTl5m3GsyKzK",
+          "title": "cosmic wink",
+          "artists": [
+            "Juliet Ivy"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Closed Universe Blizzard at"
+      ],
+      "request_kind": "search",
+      "replay_query": "Closed Universe Blizzard at",
+      "hints": [],
+      "queries": [
+        "Closed Universe Blizzard at"
+      ],
+      "at": 1797144480,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797148080
   }
 ]
