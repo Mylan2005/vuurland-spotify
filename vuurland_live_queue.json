@@ -771,12 +771,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Malory",
-    "title": "Worry About Something/The World Goes Ever On",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 16145
-  },
-  {
     "artist": "My Bloody Valentine",
     "title": "Loomer",
     "source": "dkfm_classic",
@@ -220027,5 +220021,159 @@
     "title": "Thousand Year Forest (One For Yosi)",
     "source": "soma_fluid",
     "_v116_fifo_seq": 60538
+  },
+  {
+    "artist": "Mouth of the Architect",
+    "title": "Sharpen Your Axes",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 60539
+  },
+  {
+    "artist": "Tommy Lefroy",
+    "title": "Dog Eat Dog",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 60540
+  },
+  {
+    "artist": "Mutual Benefit",
+    "title": "Many Returns",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 60541
+  },
+  {
+    "artist": "(ghost)",
+    "title": "Abyss",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 60542
+  },
+  {
+    "artist": "The Ruby Suns",
+    "title": "Kingfisher Call Me",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 60543
+  },
+  {
+    "artist": "The Notwist",
+    "title": "The Turning",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 60544
+  },
+  {
+    "artist": "Lifesigns",
+    "title": "Impossible",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 60545
+  },
+  {
+    "artist": "Cfcf",
+    "title": "Raining Patterns",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 60546
+  },
+  {
+    "artist": "Malory",
+    "title": "Worry About Something/The World Goes Ever On",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 16145,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "47Cai2b102xzvC7ZbfNBOp",
+          "title": "The World Is Gonna End Tonight",
+          "artists": [
+            "School Is Cool"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0qKq7wUsBE044Z9WPzBlCQ",
+          "title": "Hey There Delilah",
+          "artists": [
+            "Plain White T's"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5MZFXKHRKB59gb7KZPAaBi",
+          "title": "What I See",
+          "artists": [
+            "Lacuna Coil"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2laM2eDntsRJ0FpfLk73HA",
+          "title": "Hey There Delilah",
+          "artists": [
+            "Plain White T's"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3fxDsydRGa4iClfIHyy3bQ",
+          "title": "Hey There Delilah",
+          "artists": [
+            "Plain White T's"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ggX4H4L8xGc9Hn0WB4VLU",
+          "title": "The Other Side",
+          "artists": [
+            "Keaper"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3NEhkL1kUnuvfb3EhO9IT2",
+          "title": "Nothin’ on You (feat. Bruno Mars)",
+          "artists": [
+            "B.o.B",
+            "Bruno Mars"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4UVKw3OVDVeqL84v5nqgIr",
+          "title": "Hey There Delilah",
+          "artists": [
+            "Plain White T's"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Worry About Something The World Goes Ever On Malory"
+      ],
+      "request_kind": "search",
+      "replay_query": "Worry About Something The World Goes Ever On Malory",
+      "hints": [],
+      "queries": [
+        "Worry About Something The World Goes Ever On Malory"
+      ],
+      "at": 1797189376,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797192976
   }
 ]
