@@ -1,6 +1,8 @@
 """v260 offline regression: named-remix search rescue, no unsafe approvals."""
 from pathlib import Path
 import unittest
+import ast
+import symtable
 from v260_named_remix_search import original_search_hint as hint
 from v243_remix_fallback import safe_remix_original_fallback as allowed
 
@@ -39,6 +41,18 @@ class RemixRescueTests(unittest.TestCase):
         self.assertFalse(allowed(**{**args, "candidate_version":"live"}, search_variant=1))
         self.assertFalse(allowed(**{**args, "candidate_base":"Another song"}, search_variant=1))
         self.assertFalse(allowed(**{**args, "primary_artist_exact":False}, search_variant=1))
+
+    def test_locator_fallback_cannot_leave_search_hint_unbound(self):
+        # A previously attempted locator may be cleared after the initial
+        # query block; its later remix rescue must still resolve the helper.
+        source=Path("vuurland_sync.py").read_text(encoding="utf-8")
+        table=symtable.symtable(source, "vuurland_sync.py", "exec")
+        matcher=next(child for child in table.get_children() if child.get_name()=="find_spotify_track")
+        symbol=matcher.lookup("original_search_hint")
+        self.assertTrue(symbol.is_global())
+        self.assertFalse(symbol.is_local())
+        tree=ast.parse(source)
+        self.assertTrue(any(isinstance(node, ast.ImportFrom) and node.module=="v260_named_remix_search" and any(alias.name=="original_search_hint" for alias in node.names) for node in tree.body))
 
     def test_source_wiring_without_more_searches(self):
         source=Path("vuurland_sync.py").read_text(encoding="utf-8")
