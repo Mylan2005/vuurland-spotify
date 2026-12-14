@@ -107245,103 +107245,6 @@
     "_v116_fifo_seq": 44811
   },
   {
-    "artist": "Dim Dead Boy",
-    "title": "Dab Tsog (Single Version)",
-    "source": "post_rock_nation",
-    "_v116_fifo_seq": 44094,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "4ZNLCYJzz8fct8HXZOw1SI",
-          "title": "Chemical",
-          "artists": [
-            "Dead Man Ray"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "42SgAwo91IGC6LbKjrm77g",
-          "title": "Give or Take a Few",
-          "artists": [
-            "Marble Sounds"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4LD0fwLuQ1zufkp8IPQUFb",
-          "title": "Dead People",
-          "artists": [
-            "Da Boy Tommy"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "69XbXl9UYqVNVQf0J7UmQu",
-          "title": "More",
-          "artists": [
-            "Ão"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7zznphrRfCUOlBw9Fm4FB3",
-          "title": "The Test Of Time",
-          "artists": [
-            "The Dinky Toys"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4XA6JHSGPzY6dKoXwh2HED",
-          "title": "Da Besta Nie",
-          "artists": [
-            "Het Zesde Metaal"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
-          "title": "Zillion Heaven",
-          "artists": [
-            "Virtual Zone"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1xepujOZiOhVw43ZPdQqv8",
-          "title": "Dream Warriors",
-          "artists": [
-            "Molly, for Now"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0d0j8FEiG8iut3cLSWkh6P",
-          "title": "Dream Warriors",
-          "artists": [
-            "Molly, for Now"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "specialized",
-      "v272_queries": [
-        "Dab Tsog (Single Version) Dim Dead"
-      ],
-      "request_kind": "search",
-      "replay_query": "Dab Tsog (Single Version) Dim Dead",
-      "hints": [],
-      "queries": [
-        "Dab Tsog (Single Version) Dim Dead"
-      ],
-      "at": 1796285194,
-      "reason": "neither_identity_found"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796288794
-  },
-  {
     "artist": "Swirlies",
     "title": "Two Girls Kissing",
     "source": "ignoreradio_shoegaze",
@@ -228608,5 +228511,85 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797241350
+  },
+  {
+    "artist": "Chromatics",
+    "title": "Cherry",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 61811
+  },
+  {
+    "artist": "Dawnwalker",
+    "title": "Egypt",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 61812
+  },
+  {
+    "artist": "Johan",
+    "title": "Walking Away",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 61813
+  },
+  {
+    "artist": "Laura Marling",
+    "title": "Failure",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 61814
+  },
+  {
+    "artist": "The Magnetic Fields",
+    "title": "Infatuation (With Your Gyration)",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 61815
+  },
+  {
+    "artist": "Near The Parenthesis",
+    "title": "Conductor",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 61816
+  },
+  {
+    "artist": "Princess Chelsea",
+    "title": "Frack",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 61817
+  },
+  {
+    "artist": "The Mighty Wah",
+    "title": "Story of the Blues (pt1)",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 61818
+  },
+  {
+    "artist": "Su Na",
+    "title": "Depart (feat. Christine Hoberg)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 61819
+  },
+  {
+    "artist": "Dim Dead Boy",
+    "title": "Dab Tsog (Single Version)",
+    "source": "post_rock_nation",
+    "_v116_fifo_seq": 44094,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "specialized",
+      "v272_queries": [
+        "Dab Tsog (Single Version) Dim Dead",
+        "artist:\"Dim Dead Boy\" track:\"Dab Tsog (Single Version)\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Dim Dead Boy\" track:\"Dab Tsog (Single Version)\"",
+      "hints": [],
+      "queries": [
+        "Dab Tsog (Single Version) Dim Dead",
+        "artist:\"Dim Dead Boy\" track:\"Dab Tsog (Single Version)\""
+      ],
+      "at": 1797237948,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797259548
   }
 ]
