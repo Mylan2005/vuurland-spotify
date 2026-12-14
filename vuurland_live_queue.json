@@ -140039,12 +140039,6 @@
     "_v116_fifo_seq": 49209
   },
   {
-    "artist": "De La Soul",
-    "title": "Itzsoweezee (Hot) [Feat. Yankee B.] [De La Soul Remix]",
-    "source": "rtbf_jam",
-    "_v116_fifo_seq": 49211
-  },
-  {
     "artist": "Head-Less",
     "title": "Triebjagd (Analogue Brain Remix)",
     "source": "dj_neihtul",
@@ -232312,5 +232306,208 @@
     "title": "Reprise",
     "source": "soma_fluid",
     "_v116_fifo_seq": 62422
+  },
+  {
+    "artist": "Athlete",
+    "title": "Wires",
+    "source": "indie_select",
+    "_v116_fifo_seq": 62423
+  },
+  {
+    "artist": "Laura",
+    "title": "Radio Swan Is Down (Part 1)",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 62424
+  },
+  {
+    "artist": "Minsk",
+    "title": "Narcotics And Dissecting Knives",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 62425
+  },
+  {
+    "artist": "Great Lake Swimmers",
+    "title": "She Comes to Me in Dreams",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 62426
+  },
+  {
+    "artist": "ML",
+    "title": "engrailed",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 62427
+  },
+  {
+    "artist": "Quench",
+    "title": "Reap",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 62428
+  },
+  {
+    "artist": "Happy the Man",
+    "title": "Service With A Smile",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 62429
+  },
+  {
+    "artist": "Shigeto",
+    "title": "Gently",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 62430
+  },
+  {
+    "artist": "Bucky",
+    "title": "Ciggies Out the Window",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 62431
+  },
+  {
+    "artist": "De La Soul",
+    "title": "Itzsoweezee (Hot) [Feat. Yankee B.] [De La Soul Remix]",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 49211,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1T1zPK59zzntjsMvTX00cr",
+          "title": "Itzsoweezee (HOT) - De La Soul Remix",
+          "artists": [
+            "De La Soul",
+            "Yankee B."
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "4jg52E3IlZ4IaFg8xizgDK",
+          "title": "Itzsoweezee (HOT)",
+          "artists": [
+            "De La Soul"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "3pzkQM7JNSUTWSvVIrQ9rL",
+          "title": "Itzsoweezee (HOT) - 2026 Remaster",
+          "artists": [
+            "De La Soul"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "6Epbp3MOBM6UnFHyJokEAI",
+          "title": "All Good?",
+          "artists": [
+            "De La Soul",
+            "Chaka Khan"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "37mmrmIWwMY002Uw5aHm7F",
+          "title": "Oooh - Single Mix",
+          "artists": [
+            "De La Soul",
+            "Redman"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "4xkAlQGlKDHpEcRcmtWfc4",
+          "title": "How Does It Feel?",
+          "artists": [
+            "Lézard"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Z69GPef2LrSC8wrDSGAoI",
+          "title": "Villains",
+          "artists": [
+            "blackwave."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1MK5pRGoWNlexPyzvFscRq",
+          "title": "How Does It Feel ?",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "Itzsoweezee (Hot) [Feat. Yankee B.] [De La Soul Remix] De La"
+      ],
+      "request_kind": "search",
+      "replay_query": "Itzsoweezee (Hot) [Feat. Yankee B.] [De La Soul Remix] De La",
+      "hints": [
+        {
+          "title": "Itzsoweezee (HOT) - De La Soul Remix",
+          "artists": [
+            "De La Soul",
+            "Yankee B."
+          ],
+          "id": "1T1zPK59zzntjsMvTX00cr",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Itzsoweezee (HOT)",
+          "artists": [
+            "De La Soul"
+          ],
+          "id": "4jg52E3IlZ4IaFg8xizgDK",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Itzsoweezee (HOT) - 2026 Remaster",
+          "artists": [
+            "De La Soul"
+          ],
+          "id": "3pzkQM7JNSUTWSvVIrQ9rL",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "All Good?",
+          "artists": [
+            "De La Soul",
+            "Chaka Khan"
+          ],
+          "id": "6Epbp3MOBM6UnFHyJokEAI",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Oooh - Single Mix",
+          "artists": [
+            "De La Soul",
+            "Redman"
+          ],
+          "id": "37mmrmIWwMY002Uw5aHm7F",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Itzsoweezee (Hot) [Feat. Yankee B.] [De La Soul Remix] De La"
+      ],
+      "at": 1797263118,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797266718
   }
 ]
