@@ -139985,12 +139985,6 @@
     "_v116_fifo_seq": 49236
   },
   {
-    "artist": "Niemi",
-    "title": "Spiraalit / Spirals",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 49240
-  },
-  {
     "artist": "Jason van Wyk",
     "title": "Inner (Horizon)",
     "source": "soma_n5md",
@@ -234490,5 +234484,233 @@
     "title": "Bask",
     "source": "soma_fluid",
     "_v116_fifo_seq": 62841
+  },
+  {
+    "artist": "Secrets of the third planet/S3P",
+    "title": "Дай мне любовь",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 62842
+  },
+  {
+    "artist": "Cardinals",
+    "title": "The Burning of Cork",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 62843
+  },
+  {
+    "artist": "Low Roar",
+    "title": "I'm Leaving",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 62844
+  },
+  {
+    "artist": "dreissk",
+    "title": "the rising tide (radio edit)",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 62845
+  },
+  {
+    "artist": "diamat",
+    "title": "Misunderstood Pt. 1",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 62846
+  },
+  {
+    "artist": "Straitjacket Fits",
+    "title": "Done",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 62847
+  },
+  {
+    "artist": "Les Savy Fav",
+    "title": "What Would Wolves Do?",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 62848
+  },
+  {
+    "artist": "Storm Corrosion",
+    "title": "Ljudet Innan",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 62849
+  },
+  {
+    "artist": "Ash Walker & Zeb Samuels",
+    "title": "Lost Cranium (Alphabets remix)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 62850
+  },
+  {
+    "artist": "X&G",
+    "title": "Veil Pt. 1 (feat AudioTreats)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 62851
+  },
+  {
+    "artist": "Niemi",
+    "title": "Spiraalit / Spirals",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 49240,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2d9QCBUpyv5UeAYHwehNIp",
+          "title": "Spiraalit",
+          "artists": [
+            "NIEMI"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "6GkyNP0ak8WW4UiVNUllmX",
+          "title": "Silta",
+          "artists": [
+            "NIEMI"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "7wksLF5m92EHwbiCMUTYUJ",
+          "title": "Rauhaa voimaa valoa",
+          "artists": [
+            "NIEMI"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "68HdXmbSRB2JfIsF7GtEbj",
+          "title": "Ulappa",
+          "artists": [
+            "NIEMI"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "58tPLc6bY3dVho71KCOeTZ",
+          "title": "Intro",
+          "artists": [
+            "NIEMI"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "6AHNIRqzKgG29pNtj2SE3A",
+          "title": "Tuutu",
+          "artists": [
+            "NIEMI"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "5PldTvq0Oqx2L8J0ROhlcD",
+          "title": "SPIRAL",
+          "artists": [
+            "Orson Claeys",
+            "Helena Casella"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ntgBmbCmFYu3hGpUscH7i",
+          "title": "Spiegel",
+          "artists": [
+            "Tourist LeMC",
+            "Raymond Van Het Groenewoud"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0OHZwPWgJBh8H1t77f8FBr",
+          "title": "Einstein Brain",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1DTbMjon9Yx81oGViLOtXT",
+          "title": "Spirals",
+          "artists": [
+            "Comet 1993"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Spiraalit Spirals Niemi"
+      ],
+      "request_kind": "search",
+      "replay_query": "Spiraalit Spirals Niemi",
+      "hints": [
+        {
+          "title": "Spiraalit",
+          "artists": [
+            "NIEMI"
+          ],
+          "id": "2d9QCBUpyv5UeAYHwehNIp",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Silta",
+          "artists": [
+            "NIEMI"
+          ],
+          "id": "6GkyNP0ak8WW4UiVNUllmX",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Rauhaa voimaa valoa",
+          "artists": [
+            "NIEMI"
+          ],
+          "id": "7wksLF5m92EHwbiCMUTYUJ",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Ulappa",
+          "artists": [
+            "NIEMI"
+          ],
+          "id": "68HdXmbSRB2JfIsF7GtEbj",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Intro",
+          "artists": [
+            "NIEMI"
+          ],
+          "id": "58tPLc6bY3dVho71KCOeTZ",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Tuutu",
+          "artists": [
+            "NIEMI"
+          ],
+          "id": "6AHNIRqzKgG29pNtj2SE3A",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Spiraalit Spirals Niemi"
+      ],
+      "at": 1797280108,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797283708
   }
 ]
