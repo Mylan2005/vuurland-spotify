@@ -116186,12 +116186,6 @@
     "_v116_fifo_seq": 46170
   },
   {
-    "artist": "Strangers Die Every Day",
-    "title": "Aperture For Departure",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 46172
-  },
-  {
     "artist": "HAYLEY WILLIAMS",
     "title": "Simmer",
     "source": "dark_edge",
@@ -230669,5 +230663,159 @@
     "_v270_retry": true,
     "_v34_search_variant": 2,
     "_v34_retry_at": 1797273934
+  },
+  {
+    "artist": "LAULIA",
+    "title": "Burning Out",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 62170
+  },
+  {
+    "artist": "Dom Zly",
+    "title": "Zmierzch",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 62171
+  },
+  {
+    "artist": "Dinner auf Uranos",
+    "title": "Zwischen dem Salz und Montpellier",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 62172
+  },
+  {
+    "artist": "Mehro",
+    "title": "Hideous",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 62173
+  },
+  {
+    "artist": "Daniel Rossen",
+    "title": "Golden Mile",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 62174
+  },
+  {
+    "artist": "Riverside",
+    "title": "Second Life Syndrome",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 62175
+  },
+  {
+    "artist": "cameragrammar",
+    "title": "fade",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 62176
+  },
+  {
+    "artist": "Kooma",
+    "title": "Portal",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 62177
+  },
+  {
+    "artist": "Strangers Die Every Day",
+    "title": "Aperture For Departure",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 46172,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3y3f5uaZ4xvHZ2QCGZ5BR0",
+          "title": "Don't You Die",
+          "artists": [
+            "Bean Magazine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2DpwlT7ENkQ6sFccNKffeb",
+          "title": "Strangers on 45",
+          "artists": [
+            "De Strangers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0mjB0AWAsneHqT1H2cOisO",
+          "title": "Tear You Up",
+          "artists": [
+            "Iskander Moon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7ojQB63aoM7jk5JsF4CRkj",
+          "title": "sTraNgeRs",
+          "artists": [
+            "Bring Me The Horizon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5fpq1wF8xa5tSSlcKHdmGQ",
+          "title": "sTraNgeRs",
+          "artists": [
+            "Bring Me The Horizon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1VNJr2qqhLZmOZZ3NIgnHy",
+          "title": "Antwarpe (Si Tu T'appelles Meláncolie)",
+          "artists": [
+            "De Strangers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4tNm4wadeZpOc9WRFQBv9u",
+          "title": "De Zieke-Kas",
+          "artists": [
+            "De Strangers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6VYAzAQGFsfEAwdorQaZuU",
+          "title": "Die 4 Me",
+          "artists": [
+            "Halsey"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2xOxPjmkNNyoQ0MFZF2BG0",
+          "title": "Taken By The Storm",
+          "artists": [
+            "New Delica"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "74xSpKUykGvwUHCJVbZvvK",
+          "title": "Divide",
+          "artists": [
+            "Benefits",
+            "Shakk"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Aperture For Departure Strangers Die"
+      ],
+      "request_kind": "search",
+      "replay_query": "Aperture For Departure Strangers Die",
+      "hints": [],
+      "queries": [
+        "Aperture For Departure Strangers Die"
+      ],
+      "at": 1797252584,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797256184
   }
 ]
