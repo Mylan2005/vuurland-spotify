@@ -229192,31 +229192,6 @@
     "_v116_fifo_seq": 62103
   },
   {
-    "artist": "Ethel Cain",
-    "title": "Punish It",
-    "source": "duyster",
-    "_v274_pid": 838,
-    "_v116_fifo_seq": 60901,
-    "_v264_matcher": {
-      "rejections": [],
-      "strategy": "initial",
-      "v272_queries": [
-        "artist:\"Ethel Cain\" track:\"Punish It\""
-      ],
-      "request_kind": "search",
-      "replay_query": "artist:\"Ethel Cain\" track:\"Punish It\"",
-      "hints": [],
-      "queries": [
-        "artist:\"Ethel Cain\" track:\"Punish It\""
-      ],
-      "at": 1797249528,
-      "reason": "no_results"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797250128
-  },
-  {
     "artist": "GHOST ESTATES",
     "title": "October",
     "source": "dkfm_shoegaze",
@@ -235072,5 +235047,178 @@
     "title": "Bound Ball",
     "source": "soma_fluid",
     "_v116_fifo_seq": 62922
+  },
+  {
+    "artist": "Pol",
+    "title": "Sex Machines",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 62923
+  },
+  {
+    "artist": "Nightweaver",
+    "title": "A Timely Death",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 62924
+  },
+  {
+    "artist": "dag for dag",
+    "title": "i am the assassin",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 62925
+  },
+  {
+    "artist": "The Neal Morse Band",
+    "title": "The Great Adventure",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 62926
+  },
+  {
+    "artist": "Bass Communion",
+    "title": "Drugged 2",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 62927
+  },
+  {
+    "artist": "Alex Lustig",
+    "title": "Thoughts",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 62928
+  },
+  {
+    "artist": "Tabi Bonney",
+    "title": "Nuthin But A Hero (INSTRUMENTAL)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 62929
+  },
+  {
+    "artist": "Ethel Cain",
+    "title": "Punish It",
+    "source": "duyster",
+    "_v274_pid": 838,
+    "_v116_fifo_seq": 60901,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6JnZ9hXxtXTtjwB3aAptTf",
+          "title": "Punish",
+          "artists": [
+            "Ethel Cain"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "4ZYuINHuDHnrpLj0FNE4so",
+          "title": "Morning Elvis - Live At Denver Ball Arena",
+          "artists": [
+            "Florence + The Machine",
+            "Ethel Cain"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "3RsfEGhEPOaoKyzq65V8p3",
+          "title": "Stitches",
+          "artists": [
+            "HAAi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6BtvyHYabaP6cfzktPaPsz",
+          "title": "Sensational",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4eJXYA2jHWkENW0gmYuxHt",
+          "title": "Stitches",
+          "artists": [
+            "HAAi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2dDhbIPboT3hIuIsgn43RF",
+          "title": "Stitches",
+          "artists": [
+            "HAAi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "74kAlb3OrVl15ZKgfWdxhy",
+          "title": "Pinnacles",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7t6PiXtldHUyVEguxaDT2y",
+          "title": "Monday Mornings",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7JtFhtw4xSwtCJe3QpjF4u",
+          "title": "Queens",
+          "artists": [
+            "Bellamy Greene"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "artist:\"Ethel Cain\" track:\"Punish It\"",
+        "Ethel Cain Punish It"
+      ],
+      "request_kind": "search",
+      "replay_query": "Ethel Cain Punish It",
+      "hints": [
+        {
+          "title": "Punish",
+          "artists": [
+            "Ethel Cain"
+          ],
+          "id": "6JnZ9hXxtXTtjwB3aAptTf",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Morning Elvis - Live At Denver Ball Arena",
+          "artists": [
+            "Florence + The Machine",
+            "Ethel Cain"
+          ],
+          "id": "4ZYuINHuDHnrpLj0FNE4so",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Ethel Cain\" track:\"Punish It\"",
+        "Ethel Cain Punish It"
+      ],
+      "at": 1797282732,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797283332
   }
 ]
