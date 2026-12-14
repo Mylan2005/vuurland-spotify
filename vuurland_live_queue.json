@@ -218693,12 +218693,6 @@
     "_v116_fifo_seq": 60484
   },
   {
-    "artist": "Sophie B. Hawkins",
-    "title": "As I Lay Me Down To Sleep",
-    "source": "dreampop_radio",
-    "_v116_fifo_seq": 60485
-  },
-  {
     "artist": "Ufomammut & Lento",
     "title": "Infect Two",
     "source": "caprice_post_metal",
@@ -223304,12 +223298,6 @@
     "_v116_fifo_seq": 61071
   },
   {
-    "artist": "Fink (UK)",
-    "title": "Looking Too Closely",
-    "source": "dreampop_radio",
-    "_v116_fifo_seq": 61072
-  },
-  {
     "artist": "Jennie Lowe",
     "title": "Ghost Tracks",
     "source": "caprice_indie_folk",
@@ -224197,12 +224185,6 @@
     "title": "Flinton",
     "source": "soma_fluid",
     "_v116_fifo_seq": 61203
-  },
-  {
-    "artist": "Jose Gonzales",
-    "title": "Heartbeats",
-    "source": "dreampop_radio",
-    "_v116_fifo_seq": 61204
   },
   {
     "artist": "Erin Tobey",
@@ -225102,12 +225084,6 @@
     "_v116_fifo_seq": 61308
   },
   {
-    "artist": "Athlete",
-    "title": "Wires",
-    "source": "radio_x_chilled",
-    "_v116_fifo_seq": 61309
-  },
-  {
     "artist": "Astronoid",
     "title": "Incandescent",
     "source": "caprice_post_metal",
@@ -226002,12 +225978,6 @@
     "_v116_fifo_seq": 61426
   },
   {
-    "artist": "Grizzly Bear",
-    "title": "Two Weeks (Fred Falke Extended Mix)",
-    "source": "dreampop_radio",
-    "_v116_fifo_seq": 61427
-  },
-  {
     "artist": "Dog Race",
     "title": "40 Winks to Wyoming",
     "source": "radio_britannia",
@@ -226287,5 +226257,154 @@
     "title": "If you go away",
     "source": "eight_radio",
     "_v116_fifo_seq": 61454
+  },
+  {
+    "artist": "Cult of Luna",
+    "title": "Deliverance",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 61455
+  },
+  {
+    "artist": "Bob Marley",
+    "title": "Could You Be Loved",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 61456
+  },
+  {
+    "artist": "Gone Gone Beyond, Sean Rodman",
+    "title": "Everything (feat. Sean Rodman)",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 61457
+  },
+  {
+    "artist": "The Staves",
+    "title": "Blood Bled",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 61458
+  },
+  {
+    "artist": "Levitin x Revenant",
+    "title": "Sun Dancers",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 61459
+  },
+  {
+    "artist": "Sophie B. Hawkins",
+    "title": "As I Lay Me Down To Sleep",
+    "source": "dreampop_radio",
+    "_v116_fifo_seq": 60485,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3b5s9eMQ9QqDS6tOz2Pmxm",
+          "title": "As I Lay Me Down Deux",
+          "artists": [
+            "Sophie B. Hawkins"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "0vxuqPnkJa4OyqappFlg7E",
+          "title": "As I Lay Me Down to Sleep (In the Style of Sophie B. Hawkins) [Karaoke Version]",
+          "artists": [
+            "Ameritz Karaoke Hits"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6J9FgTr3z44Bw6ABeVL415",
+          "title": "Pharsyde (feat. Joe Fox)",
+          "artists": [
+            "A$AP Rocky",
+            "Joe Fox"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1J5ZXurCRQdFHWfOiFt12x",
+          "title": "Sir Psycho Sexy",
+          "artists": [
+            "Red Hot Chili Peppers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2T5q7qhJVN4m2hMSIAsOlC",
+          "title": "Enter Sandman - Remastered 2021",
+          "artists": [
+            "Metallica"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7ySbfLwdCwl1EM0zNCJZ38",
+          "title": "One Sweet Day",
+          "artists": [
+            "Mariah Carey",
+            "Boyz II Men"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0j35X8cTq543QDYLOyqB8W",
+          "title": "Only One",
+          "artists": [
+            "Kanye West",
+            "Paul McCartney"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2gvM084Yzk1shNhv7bl7sM",
+          "title": "Here I Am",
+          "artists": [
+            "Sophia Ammann"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2XqiX8baSbKSMCeYVwy5Mp",
+          "title": "Waiting Like a Dog",
+          "artists": [
+            "Jasper Erkens"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "37YdDj5zYGei4DMP1frrMN",
+          "title": "Two Tides of Ice",
+          "artists": [
+            "The Van Jets"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Sophie Hawkins As I Lay Me Down To Sleep"
+      ],
+      "request_kind": "search",
+      "replay_query": "Sophie Hawkins As I Lay Me Down To Sleep",
+      "hints": [
+        {
+          "title": "As I Lay Me Down Deux",
+          "artists": [
+            "Sophie B. Hawkins"
+          ],
+          "id": "3b5s9eMQ9QqDS6tOz2Pmxm",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Sophie Hawkins As I Lay Me Down To Sleep"
+      ],
+      "at": 1797224218,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797227818
   }
 ]
