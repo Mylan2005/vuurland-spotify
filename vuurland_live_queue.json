@@ -131047,12 +131047,6 @@
     "_v116_fifo_seq": 47591
   },
   {
-    "artist": "Archivist",
-    "title": "Escape Velocity",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 47594
-  },
-  {
     "artist": "Hatchie",
     "title": "The Key",
     "source": "dkfm_shoegaze",
@@ -224273,5 +224267,162 @@
     "title": "How You Feel",
     "source": "soma_fluid",
     "_v116_fifo_seq": 61167
+  },
+  {
+    "artist": "FDK",
+    "title": "Time Is Truth",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 61168
+  },
+  {
+    "artist": "KT Tunstall",
+    "title": "Alchemy",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 61169
+  },
+  {
+    "artist": "Keef Baker",
+    "title": "Armed Snobbery",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 61170
+  },
+  {
+    "artist": "Nancy Sinatra",
+    "title": "Sand",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 61171
+  },
+  {
+    "artist": "Peace To Mateo",
+    "title": "Twelve",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 61172
+  },
+  {
+    "artist": "Archivist",
+    "title": "Escape Velocity",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 47594,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3MiqJnubo70VjmPc9dlEDt",
+          "title": "Escape Velocity",
+          "artists": [
+            "Albrecht La'Brooy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4i3877NjqgIZlzyMcxh8TZ",
+          "title": "Escape Velocity",
+          "artists": [
+            "65daysofstatic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7EauDvx8dVgukJgCpsMTIR",
+          "title": "Escape",
+          "artists": [
+            "DVS1"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5Xbp0ppzzymyx2pbju9Jc5",
+          "title": "Flyin Hi",
+          "artists": [
+            "Faithless"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7IvT3YW70BCOcrxpyb8CHb",
+          "title": "The Gate",
+          "artists": [
+            "Enigma"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3AGuldDhMizVhsjDNOpQYt",
+          "title": "Ascending",
+          "artists": [
+            "HENGE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "48wobUxXBEQe9LV5oiRxuh",
+          "title": "Ascending - Fusion Version",
+          "artists": [
+            "HENGE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3xbSexiVMsTaqlWW2tyt8s",
+          "title": "Mira",
+          "artists": [
+            "Aden Foyer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1PnQdEqweAfwBA0KKwoJHm",
+          "title": "Science Fiction/Fantasy",
+          "artists": [
+            "Open Mike Eagle",
+            "Kenny Segal"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2rt1t1yjoNFRLlMSQAnRef",
+          "title": "CORONA",
+          "artists": [
+            "NOMARKMORE"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Escape Velocity Archivist"
+      ],
+      "request_kind": "search",
+      "replay_query": "Escape Velocity Archivist",
+      "hints": [
+        {
+          "title": "Escape Velocity",
+          "artists": [
+            "Albrecht La'Brooy"
+          ],
+          "id": "3MiqJnubo70VjmPc9dlEDt",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Escape Velocity",
+          "artists": [
+            "65daysofstatic"
+          ],
+          "id": "4i3877NjqgIZlzyMcxh8TZ",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Escape Velocity Archivist"
+      ],
+      "at": 1797212848,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797216448
   }
 ]
