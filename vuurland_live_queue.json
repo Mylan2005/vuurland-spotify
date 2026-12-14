@@ -198478,12 +198478,6 @@
     "_v116_fifo_seq": 57599
   },
   {
-    "artist": "XXYYXX",
-    "title": "Living Together",
-    "source": "soma_fluid",
-    "_v116_fifo_seq": 57600
-  },
-  {
     "artist": "Vivian Girls",
     "title": "Sick",
     "source": "indie_x_fm",
@@ -227141,5 +227135,169 @@
     "title": "Cookies",
     "source": "soma_fluid",
     "_v116_fifo_seq": 61587
+  },
+  {
+    "artist": "Cold War Kids & Phantogram",
+    "title": "Hang Me Up To Dry (Phantogram Version)",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 61588
+  },
+  {
+    "artist": "Noise Raid",
+    "title": "Homunkulus",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 61589
+  },
+  {
+    "artist": "R.E.M.",
+    "title": "Shiny Happy People",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 61590
+  },
+  {
+    "artist": "Chamberlin",
+    "title": "Fools",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 61591
+  },
+  {
+    "artist": "Borokov Borokov",
+    "title": "Day One (Feat. Emma Hessels)",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 61592
+  },
+  {
+    "artist": "Marillion",
+    "title": "This Is The 21st Century",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 61593
+  },
+  {
+    "artist": "Arjen Anthony Lucassen's",
+    "title": "Prescient",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 61594
+  },
+  {
+    "artist": "Kyson",
+    "title": "Missing Things",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 61595
+  },
+  {
+    "artist": "XXYYXX",
+    "title": "Living Together",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 57600,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1yE96O9yyzsFWzH9Q0XuFu",
+          "title": "Love Came Here",
+          "artists": [
+            "Lhasa De Sela"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2moGyV6FXEWHr0DinWsFMP",
+          "title": "Ubuntu (Fortress Europe Will Fall)",
+          "artists": [
+            "Oy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5iGxi0OHsCzvvpM8VD227K",
+          "title": "Never Alone, Always Together",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "32VgSkEaV3BKjU2osOg0O4",
+          "title": "Living together",
+          "artists": [
+            "Giuseppe Marano"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2rnUY7Vj6LcAU4yzUVKHzo",
+          "title": "Contact the Fact",
+          "artists": [
+            "The Sound"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2lPewqHSQyC7daPDIafGbg",
+          "title": "Attenti Al Lupo - live",
+          "artists": [
+            "Lucio Dalla"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5J9sCTakcfbaO3Ez4ykjQJ",
+          "title": "The Breakup Song",
+          "artists": [
+            "The Greg Kihn Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2VCgXl6dU4VEDrDjoKWTlp",
+          "title": "On and On",
+          "artists": [
+            "X-Session"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3QH4Poewa8qmtyhAv26QNd",
+          "title": "Attenti al lupo",
+          "artists": [
+            "Fiorella Mannoia"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5zk2z10l0fe173NswNTS1S",
+          "title": "Mooi, 't Leven Is Mooi",
+          "artists": [
+            "Will Tura"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Living Together XXYYXX"
+      ],
+      "request_kind": "search",
+      "replay_query": "Living Together XXYYXX",
+      "hints": [
+        {
+          "title": "Living together",
+          "artists": [
+            "Giuseppe Marano"
+          ],
+          "id": "32VgSkEaV3BKjU2osOg0O4",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Living Together XXYYXX"
+      ],
+      "at": 1797229315,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797232915
   }
 ]
