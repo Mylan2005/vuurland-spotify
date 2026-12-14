@@ -211198,30 +211198,6 @@
     "_v116_fifo_seq": 59342
   },
   {
-    "artist": "angel tech",
-    "title": "chene",
-    "source": "kexp_mechanical_breakdown",
-    "_v116_fifo_seq": 57538,
-    "_v264_matcher": {
-      "rejections": [],
-      "strategy": "initial",
-      "v272_queries": [
-        "artist:\"angel tech\" track:\"chene\""
-      ],
-      "request_kind": "search",
-      "replay_query": "artist:\"angel tech\" track:\"chene\"",
-      "hints": [],
-      "queries": [
-        "artist:\"angel tech\" track:\"chene\""
-      ],
-      "at": 1797140675,
-      "reason": "no_results"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797144275
-  },
-  {
     "artist": "THE GOLDEN DREGS, VOGUES, ISSIE ARMSTRONG",
     "title": "Nancy and Lee (Vogued)",
     "source": "dark_edge",
@@ -225071,5 +225047,147 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797220022
+  },
+  {
+    "artist": "Minsk",
+    "title": "Bloodletting And Forgetting",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 61266
+  },
+  {
+    "artist": "Paolo Nutini",
+    "title": "Pencil Full Of Lead",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 61267
+  },
+  {
+    "artist": "Hilary Woods",
+    "title": "Inhaler",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 61268
+  },
+  {
+    "artist": "Kyson",
+    "title": "Latvia",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 61269
+  },
+  {
+    "artist": "mvnners",
+    "title": "what was troubling you",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 61270
+  },
+  {
+    "artist": "angel tech",
+    "title": "chene",
+    "source": "kexp_mechanical_breakdown",
+    "_v116_fifo_seq": 57538,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6e1jqEcN60QoUhHewV2oaP",
+          "title": "Angelhead",
+          "artists": [
+            "Gabriel Rios"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3nfFTSynLbEY48ZugoybAW",
+          "title": "Angel",
+          "artists": [
+            "The Nasty Boyz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6SJFxAaAsU2imZDNyznVZc",
+          "title": "Angel (Hommage to Phil)",
+          "artists": [
+            "Channel Zero"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "62LgYx2uTnrpHzudCQX4xW",
+          "title": "Angel Face",
+          "artists": [
+            "Oscar and the Wolf"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1X4x5dsB2OhY4CctleooV2",
+          "title": "Jungle",
+          "artists": [
+            "Andre Nickatina",
+            "Equipto"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4vXAX9P6mJXJB7cEU4U6Eh",
+          "title": "Angel & Demon",
+          "artists": [
+            "Dual Damage",
+            "The Dark Horror"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4hsncV3bzuB83dBJcnSCBl",
+          "title": "Straight Out the Gate",
+          "artists": [
+            "Tech N9ne",
+            "Krizz Kaliko",
+            "Serj Tankian"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7Gjevi0cdRTahJQGIPj6GE",
+          "title": "Intervención",
+          "artists": [
+            "GRECAS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2vo8ZUBhVC66HcJbiDRZ6j",
+          "title": "Another 4 Minutes Of Hell",
+          "artists": [
+            "Rio Da Yung Og"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "05qiSWpC4dtdUZs81jqA2u",
+          "title": "Cold Turkey",
+          "artists": [
+            "$uicideboy$",
+            "Pouya"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "artist:\"angel tech\" track:\"chene\"",
+        "angel tech chene"
+      ],
+      "request_kind": "search",
+      "replay_query": "angel tech chene",
+      "hints": [],
+      "queries": [
+        "artist:\"angel tech\" track:\"chene\"",
+        "angel tech chene"
+      ],
+      "at": 1797216659,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797238259
   }
 ]
