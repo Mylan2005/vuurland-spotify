@@ -140278,12 +140278,6 @@
     "_v116_fifo_seq": 49114
   },
   {
-    "artist": "Dryft",
-    "title": "Bysemtiv",
-    "source": "soma_n5md",
-    "_v116_fifo_seq": 49117
-  },
-  {
     "artist": "Follows",
     "title": "New Endings",
     "source": "dkfm_shoegaze",
@@ -225846,5 +225840,61 @@
     "title": "Uncle Jack",
     "source": "morow_fm",
     "_v116_fifo_seq": 61391
+  },
+  {
+    "artist": "Callisto",
+    "title": "Latterday Saints",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 61392
+  },
+  {
+    "artist": "dem atlaS",
+    "title": "Bad Days Are Over (feat. Atmosphere) (Instrumental)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 61393
+  },
+  {
+    "artist": "Dryft",
+    "title": "Bysemtiv",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 49117,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0x0HKG8FLA0qsc89HwvlkA",
+          "title": "Bysemptiv",
+          "artists": [
+            "Dryft"
+          ],
+          "reason": "short_title_threshold"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Dryft\" track:\"Bysemtiv\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Dryft\" track:\"Bysemtiv\"",
+      "hints": [
+        {
+          "title": "Bysemptiv",
+          "artists": [
+            "Dryft"
+          ],
+          "id": "0x0HKG8FLA0qsc89HwvlkA",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Dryft\" track:\"Bysemtiv\""
+      ],
+      "at": 1797221450,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797225050
   }
 ]
