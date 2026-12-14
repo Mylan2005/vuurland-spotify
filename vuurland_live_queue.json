@@ -1359,12 +1359,6 @@
     "_v116_fifo_seq": 16949
   },
   {
-    "artist": "highspire",
-    "title": "brontosaurus",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 16955
-  },
-  {
     "artist": "My Bloody Valentine",
     "title": "Thorn",
     "source": "dkfm_classic",
@@ -235256,5 +235250,126 @@
     "title": "Becoming Human",
     "source": "morow_fm",
     "_v116_fifo_seq": 62939
+  },
+  {
+    "artist": "The Mascot Theory",
+    "title": "Awakened",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 62940
+  },
+  {
+    "artist": "The Dead Weather",
+    "title": "I Cut Like A Buffalo",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 62941
+  },
+  {
+    "artist": "Genesis",
+    "title": "Pigeons",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 62942
+  },
+  {
+    "artist": "Odd Shapes",
+    "title": "Warm Tune",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 62943
+  },
+  {
+    "artist": "highspire",
+    "title": "brontosaurus",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 16955,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4DTX0Ttm13CvFsyvE5RREG",
+          "title": "Brontosaurus Song",
+          "artists": [
+            "Quinten Brighton"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3FBAuGmbgq2ixk5xLIUDNk",
+          "title": "94A9",
+          "artists": [
+            "High Hi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1pNCZYulPD66q26WaXE7rr",
+          "title": "Return To Dust",
+          "artists": [
+            "High Hi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5npRoXKFTBMeEOlj9XBgtr",
+          "title": "Daggers",
+          "artists": [
+            "High Hi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2LG0Ow4YPJM14THNlz58GZ",
+          "title": "High Wire",
+          "artists": [
+            "Trixie Whitley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3SvD8Gj9U5wxQaz3dZhusW",
+          "title": "Running",
+          "artists": [
+            "High Hi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "64tuGTDoXwxo1WVLwY10wZ",
+          "title": "The Future",
+          "artists": [
+            "The Van Jets"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "29mtMupE3qrkjtnkWaqjdd",
+          "title": "High on a Wire",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1LvTkQHwP7gdxCQGVN5O5s",
+          "title": "High Life",
+          "artists": [
+            "Oscar and the Wolf"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Highspire brontosaurus"
+      ],
+      "request_kind": "search",
+      "replay_query": "Highspire brontosaurus",
+      "hints": [],
+      "queries": [
+        "Highspire brontosaurus"
+      ],
+      "at": 1797283553,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797287153
   }
 ]
