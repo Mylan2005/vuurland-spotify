@@ -140141,12 +140141,6 @@
     "_v116_fifo_seq": 49232
   },
   {
-    "artist": "Fran",
-    "title": "So Long",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 49233
-  },
-  {
     "artist": "Loess",
     "title": "Bentalls",
     "source": "soma_n5md",
@@ -232060,5 +232054,209 @@
     "title": "Different Hours SCREWED",
     "source": "soma_fluid",
     "_v116_fifo_seq": 62402
+  },
+  {
+    "artist": "Misty Coast",
+    "title": "Loophole",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 62403
+  },
+  {
+    "artist": "Patrick Wolf",
+    "title": "Jupiter",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 62404
+  },
+  {
+    "artist": "Ctrlaltdelete",
+    "title": "Patter, Chance And Menace",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 62405
+  },
+  {
+    "artist": "Frayle",
+    "title": "Perfect Wound",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 62406
+  },
+  {
+    "artist": "Smoke Fairies",
+    "title": "Left To Roll",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 62407
+  },
+  {
+    "artist": "So Laid Back Country China",
+    "title": "Blood",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 62408
+  },
+  {
+    "artist": "Leproux",
+    "title": "Castaway Angels",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 62409
+  },
+  {
+    "artist": "King Crimson",
+    "title": "The Court of the Crimson King",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 62410
+  },
+  {
+    "artist": "Garden City Movement",
+    "title": "Recollections",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 62411
+  },
+  {
+    "artist": "Fran",
+    "title": "So Long",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 49233,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1hOoOCanyoBh1F753C1CdQ",
+          "title": "So Long (feat. Frank Turner)",
+          "artists": [
+            "Donots",
+            "Frank Turner"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0pfPhjNxGtvZPmdq4YRIGK",
+          "title": "So Long",
+          "artists": [
+            "Allan Taylor",
+            "Chris Jones",
+            "Frank Fiedler",
+            "Dirko Juchem",
+            "Eberhard Weber",
+            "Andy Irvine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7phh5BFfa1SuLvE6RQDy1D",
+          "title": "So Long To Yesterday",
+          "artists": [
+            "Hollow Front"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2r8Ahe3hRgR0JNoUm7OI5D",
+          "title": "So Long (feat. Frank Turner) - acoustic",
+          "artists": [
+            "Donots",
+            "Frank Turner"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Xn7fCS8Cd7xOZOObBDDa1",
+          "title": "So Long",
+          "artists": [
+            "Aretha Franklin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1SqaSwTIDTPx2fgx5SILgC",
+          "title": "So Long (feat. Frank Turner)",
+          "artists": [
+            "Donots",
+            "Frank Turner"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0Wkj40IUy2xDkl74o8rDUv",
+          "title": "So Long, Radio Voice",
+          "artists": [
+            "Jean-Guihen Queyras",
+            "Pierre-François Blanchard"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5JLaHduDZKkg9nvSbO1ank",
+          "title": "So Long",
+          "artists": [
+            "Luke Franklin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "52tm3krINz6813j1ZUhLDO",
+          "title": "It's Been So Long",
+          "artists": [
+            "Cody Francis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4J0uFiRfMxTTdGOXo6P1Kd",
+          "title": "It's Been So Long - Instrumental Version",
+          "artists": [
+            "Cody Francis"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Fran\" track:\"So Long\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Fran\" track:\"So Long\"",
+      "hints": [
+        {
+          "title": "So Long",
+          "artists": [
+            "Allan Taylor",
+            "Chris Jones",
+            "Frank Fiedler",
+            "Dirko Juchem",
+            "Eberhard Weber",
+            "Andy Irvine"
+          ],
+          "id": "0pfPhjNxGtvZPmdq4YRIGK",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "So Long",
+          "artists": [
+            "Aretha Franklin"
+          ],
+          "id": "3Xn7fCS8Cd7xOZOObBDDa1",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "So Long",
+          "artists": [
+            "Luke Franklin"
+          ],
+          "id": "5JLaHduDZKkg9nvSbO1ank",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Fran\" track:\"So Long\""
+      ],
+      "at": 1797262231,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797265831
   }
 ]
