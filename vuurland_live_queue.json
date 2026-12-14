@@ -226899,117 +226899,6 @@
     "_v116_fifo_seq": 61755
   },
   {
-    "artist": "Bruit ≤",
-    "title": "The Machine Is Burning (Live at Gésu Church, 2021)",
-    "source": "duyster",
-    "_v274_pid": 838,
-    "_v116_fifo_seq": 60899,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "3wDKP0WgT24CSeYS79Ye90",
-          "title": "Des Goblin",
-          "artists": [
-            "Gurriers"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "45kmJLxEfb2mnKyIzQh9t9",
-          "title": "(I See) The Lies in Your Eyes",
-          "artists": [
-            "The Machines"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2ovdJAZYo8MCqYYrYquX3j",
-          "title": "Silver Lining",
-          "artists": [
-            "David Gray"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3a6PN6BRB8PP3ms48s7kU1",
-          "title": "Empire Ants (feat. Little Dragon)",
-          "artists": [
-            "Gorillaz",
-            "Little Dragon"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1xUGUTWQNqQzYOX1mkAlFw",
-          "title": "Why I Love You",
-          "artists": [
-            "JAŸ-Z",
-            "Kanye West",
-            "Mr Hudson"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3RARPnm0BSOAS9D36ozXNc",
-          "title": "Ashes of American Flags - 2022 Remaster",
-          "artists": [
-            "Wilco"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2x9sSaWVwkJV8EhLoifpd2",
-          "title": "I Am Free",
-          "artists": [
-            "The Mackenzie",
-            "Jessy"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5K3Q1gue9nWLLwh6bYQFoB",
-          "title": "Kyrie",
-          "artists": [
-            "Mr. Mister"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6CdgkSWJyGUCJMgfwFAG05",
-          "title": "Blow Up the Speakers - Vocal Radio Edit",
-          "artists": [
-            "The Moon",
-            "DJ Ghost"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "22czgsXJkPnGzkJMXQyMFX",
-          "title": "Remember?",
-          "artists": [
-            "ise"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "specialized",
-      "v272_queries": [
-        "The Machine Is Burning Bruit"
-      ],
-      "request_kind": "search",
-      "replay_query": "The Machine Is Burning Bruit",
-      "hints": [],
-      "queries": [
-        "The Machine Is Burning Bruit"
-      ],
-      "at": 1797235582,
-      "reason": "neither_identity_found"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797236183
-  },
-  {
     "artist": "Stories From The Lost",
     "title": "For Clouds",
     "source": "caprice_post_metal",
@@ -232833,5 +232722,56 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797268807
+  },
+  {
+    "artist": "Beware of Safety",
+    "title": "The Difference Between Wind & Rain",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 62489
+  },
+  {
+    "artist": "Emily Jane White",
+    "title": "Battle Call",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 62490
+  },
+  {
+    "artist": "Mackenzie Shivers",
+    "title": "Afraid",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 62491
+  },
+  {
+    "artist": "Savages",
+    "title": "Shut Up",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 62492
+  },
+  {
+    "artist": "Bruit ≤",
+    "title": "The Machine Is Burning (Live at Gésu Church, 2021)",
+    "source": "duyster",
+    "_v274_pid": 838,
+    "_v116_fifo_seq": 60899,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "specialized",
+      "v272_queries": [
+        "The Machine Is Burning Bruit",
+        "artist:\"Bruit ≤\" track:\"The Machine Is Burning\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Bruit ≤\" track:\"The Machine Is Burning\"",
+      "hints": [],
+      "queries": [
+        "The Machine Is Burning Bruit",
+        "artist:\"Bruit ≤\" track:\"The Machine Is Burning\""
+      ],
+      "at": 1797265506,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797266106
   }
 ]
