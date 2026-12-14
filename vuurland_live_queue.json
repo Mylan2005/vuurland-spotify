@@ -116348,12 +116348,6 @@
     "_v116_fifo_seq": 46208
   },
   {
-    "artist": "Godspeed You! Black Emperor",
-    "title": "Motherfucker = Redeemer [Face C]",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 46209
-  },
-  {
     "artist": "Ecstasy Of Saint Theresa",
     "title": "Who's",
     "source": "dkfm_shoegaze",
@@ -234140,5 +234134,151 @@
     "title": "Beautiful Bad Day",
     "source": "soma_fluid",
     "_v116_fifo_seq": 62794
+  },
+  {
+    "artist": "Deary",
+    "title": "Only Need (Demo)",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 62795
+  },
+  {
+    "artist": "BLCKWVS",
+    "title": "0133 6C",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 62796
+  },
+  {
+    "artist": "Laura Marling",
+    "title": "Don't Pass Me By",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 62797
+  },
+  {
+    "artist": "Portland",
+    "title": "piller",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 62798
+  },
+  {
+    "artist": "Apocalyptica",
+    "title": "Harmageddon (live)",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 62799
+  },
+  {
+    "artist": "Macroblank",
+    "title": "[lost cause]",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 62800
+  },
+  {
+    "artist": "Godspeed You! Black Emperor",
+    "title": "Motherfucker = Redeemer [Face C]",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 46209,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "38c5APholDVezWvn8akGPv",
+          "title": "Motherland",
+          "artists": [
+            "ILA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2B95vGdG4kkGNYDK4eZzc2",
+          "title": "Godspeed - Unplugged",
+          "artists": [
+            "SX"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Zl1wunKulBAythbBKmW4S",
+          "title": "Threat",
+          "artists": [
+            "JAŸ-Z"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "78I94ndfSZcjFBMfmS8U3M",
+          "title": "(Motherfuckers) Go!",
+          "artists": [
+            "Ronny Retro",
+            "Pat B"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "48YCxFA6VaPwpFd7sFuwnM",
+          "title": "100",
+          "artists": [
+            "The Game",
+            "Drake"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5MnXRG5LzgSzdpIkg5nagT",
+          "title": "Nigga What, Nigga Who (Originator 99)",
+          "artists": [
+            "JAŸ-Z",
+            "Big Jaz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3wJyBmUfMRHeXkIwLBxToy",
+          "title": "100",
+          "artists": [
+            "The Game",
+            "Drake"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "26RiiHb1dcwbMRITBuUQGw",
+          "title": "Mr. Bill Collector",
+          "artists": [
+            "Bone Thugs-N-Harmony"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "70MJkbp0HYWKYfcizNrubO",
+          "title": "Bloody 98 (Feat. Ghostemane)",
+          "artists": [
+            "$uicideboy$",
+            "Ghostemane"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Motherfucker = Redeemer [Face C] Godspeed You!"
+      ],
+      "request_kind": "search",
+      "replay_query": "Motherfucker = Redeemer [Face C] Godspeed You!",
+      "hints": [],
+      "queries": [
+        "Motherfucker = Redeemer [Face C] Godspeed You!"
+      ],
+      "at": 1797278295,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797281895
   }
 ]
