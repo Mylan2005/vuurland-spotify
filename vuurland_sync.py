@@ -1134,6 +1134,11 @@ def get_active_volume_playlist(cache):
           or cached_count < 0):
         cached_count = _get_playlist_total(playlist_id)
 
+    # A cached full frontier may have lost a track just before rollover.
+    # Confirm capacity once before opening or selecting a new volume.
+    if cached_count >= VOLUME_LIMIT and volume_number == frontier and cached_playlist_id == playlist_id:
+        cached_count = _get_playlist_total(playlist_id)
+
     while cached_count >= VOLUME_LIMIT:
         next_volume = volume_number + 1
         next_key = str(next_volume)
