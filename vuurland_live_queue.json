@@ -129940,12 +129940,6 @@
     "_v116_fifo_seq": 47785
   },
   {
-    "artist": "Made Out Of Babies",
-    "title": "Pirate",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 47786
-  },
-  {
     "artist": "Kenoma",
     "title": "The Nature Of Empire",
     "source": "laut_fm_post_rock",
@@ -171591,12 +171585,6 @@
     "_v116_fifo_seq": 54467
   },
   {
-    "artist": "The Vandals",
-    "title": "Oi To The World!",
-    "source": "indie_x_fm",
-    "_v116_fifo_seq": 54468
-  },
-  {
     "artist": "Obscure Sphinx",
     "title": "Feverish",
     "source": "caprice_post_metal",
@@ -176061,12 +176049,6 @@
     "title": "Change of Heart",
     "source": "morow_fm",
     "_v116_fifo_seq": 55088
-  },
-  {
-    "artist": "The Vandals",
-    "title": "I Don't Believe In Santa Claus",
-    "source": "indie_x_fm",
-    "_v116_fifo_seq": 55089
   },
   {
     "artist": "Mutual Benefit",
@@ -220410,12 +220392,6 @@
     "_v116_fifo_seq": 61272
   },
   {
-    "artist": "De La Soul",
-    "title": "The Magic Number",
-    "source": "radio_robotic",
-    "_v116_fifo_seq": 61273
-  },
-  {
     "artist": "Marc & the Mambas",
     "title": "Big Louise",
     "source": "eight_radio",
@@ -228825,155 +228801,6 @@
     "title": "Ciggies Out the Window",
     "source": "soma_fluid",
     "_v116_fifo_seq": 62431
-  },
-  {
-    "artist": "De La Soul",
-    "title": "Itzsoweezee (Hot) [Feat. Yankee B.] [De La Soul Remix]",
-    "source": "rtbf_jam",
-    "_v116_fifo_seq": 49211,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "1T1zPK59zzntjsMvTX00cr",
-          "title": "Itzsoweezee (HOT) - De La Soul Remix",
-          "artists": [
-            "De La Soul",
-            "Yankee B."
-          ],
-          "reason": "title_identity_threshold"
-        },
-        {
-          "id": "4jg52E3IlZ4IaFg8xizgDK",
-          "title": "Itzsoweezee (HOT)",
-          "artists": [
-            "De La Soul"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "3pzkQM7JNSUTWSvVIrQ9rL",
-          "title": "Itzsoweezee (HOT) - 2026 Remaster",
-          "artists": [
-            "De La Soul"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "6Epbp3MOBM6UnFHyJokEAI",
-          "title": "All Good?",
-          "artists": [
-            "De La Soul",
-            "Chaka Khan"
-          ],
-          "reason": "title_identity_threshold"
-        },
-        {
-          "id": "37mmrmIWwMY002Uw5aHm7F",
-          "title": "Oooh - Single Mix",
-          "artists": [
-            "De La Soul",
-            "Redman"
-          ],
-          "reason": "performance_modifiers"
-        },
-        {
-          "id": "4xkAlQGlKDHpEcRcmtWfc4",
-          "title": "How Does It Feel?",
-          "artists": [
-            "Lézard"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4Z69GPef2LrSC8wrDSGAoI",
-          "title": "Villains",
-          "artists": [
-            "blackwave."
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1MK5pRGoWNlexPyzvFscRq",
-          "title": "How Does It Feel ?",
-          "artists": [
-            "Selah Sue",
-            "The Gallands",
-            "Stéphane Galland",
-            "Elvin Galland"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "specialized",
-      "v272_queries": [
-        "Itzsoweezee (Hot) [Feat. Yankee B.] [De La Soul Remix] De La"
-      ],
-      "request_kind": "search",
-      "replay_query": "Itzsoweezee (Hot) [Feat. Yankee B.] [De La Soul Remix] De La",
-      "hints": [
-        {
-          "title": "Itzsoweezee (HOT) - De La Soul Remix",
-          "artists": [
-            "De La Soul",
-            "Yankee B."
-          ],
-          "id": "1T1zPK59zzntjsMvTX00cr",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "Itzsoweezee (HOT)",
-          "artists": [
-            "De La Soul"
-          ],
-          "id": "4jg52E3IlZ4IaFg8xizgDK",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "Itzsoweezee (HOT) - 2026 Remaster",
-          "artists": [
-            "De La Soul"
-          ],
-          "id": "3pzkQM7JNSUTWSvVIrQ9rL",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "All Good?",
-          "artists": [
-            "De La Soul",
-            "Chaka Khan"
-          ],
-          "id": "6Epbp3MOBM6UnFHyJokEAI",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "Oooh - Single Mix",
-          "artists": [
-            "De La Soul",
-            "Redman"
-          ],
-          "id": "37mmrmIWwMY002Uw5aHm7F",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Itzsoweezee (Hot) [Feat. Yankee B.] [De La Soul Remix] De La"
-      ],
-      "at": 1797263118,
-      "reason": "artist_found_title_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797266718
   },
   {
     "artist": "Astralia",
@@ -248570,5 +248397,35 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797373866
+  },
+  {
+    "artist": "Alan Parsons Project",
+    "title": "Eye In The Sky",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 65109
+  },
+  {
+    "artist": "Obscure Sphinx",
+    "title": "At The Mouth Of The Sounding Sea",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 65110
+  },
+  {
+    "artist": "Nina Kinert",
+    "title": "Play The World",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 65111
+  },
+  {
+    "artist": "alt‐J",
+    "title": "The Actor",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 65112
+  },
+  {
+    "artist": "UNKWON",
+    "title": "+1",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 65113
   }
 ]
