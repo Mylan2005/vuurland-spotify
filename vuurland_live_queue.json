@@ -139485,12 +139485,6 @@
     "_v116_fifo_seq": 49273
   },
   {
-    "artist": "Tom Brosseau",
-    "title": "Roll On With Me",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 49274
-  },
-  {
     "artist": "A Beacon School",
     "title": "Alone",
     "source": "indie_x_fm",
@@ -238818,5 +238812,155 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797312260
+  },
+  {
+    "artist": "Newmoon",
+    "title": "Raptured",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 63572
+  },
+  {
+    "artist": "Latitudes",
+    "title": "Imitation Ruin",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 63573
+  },
+  {
+    "artist": "Patrick Wolf",
+    "title": "Slow Motion",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 63574
+  },
+  {
+    "artist": "Benni",
+    "title": "Queen Of Cove",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 63575
+  },
+  {
+    "artist": "Natalie Merchant",
+    "title": "Carnival",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 63576
+  },
+  {
+    "artist": "Mona De Bo",
+    "title": "Priekspedejais",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 63577
+  },
+  {
+    "artist": "Brimstone",
+    "title": "Malapropos",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 63578
+  },
+  {
+    "artist": "Tom Brosseau",
+    "title": "Roll On With Me",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 49274,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3wz2dLhHFuhgXBDZ4cDqy4",
+          "title": "Sun in Her Eyes",
+          "artists": [
+            "Tom Helsen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7722WsrGPUvUMcfBR87nhc",
+          "title": "Me And My Girlfriend",
+          "artists": [
+            "Makaveli"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ETvqF6fCwAcGjI7OEZlRh",
+          "title": "Brotherhood",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "556pCkvK1LoD8KUQQ2Pwof",
+          "title": "Adios, Auf Weidersehen, Au Revoir !",
+          "artists": [
+            "Bravado Cartel",
+            "Redstar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2HM5J4WkBzvAc0cUQU12S3",
+          "title": "Heartbreaker (feat. JAŸ-Z)",
+          "artists": [
+            "Mariah Carey",
+            "JAŸ-Z"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2LMkzt6WN6zwwMpYAvxu3T",
+          "title": "Heartbreaker (feat. JAŸ-Z)",
+          "artists": [
+            "Mariah Carey",
+            "JAŸ-Z"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ECrnacGukfUnRDwIfTubB",
+          "title": "Set It Off",
+          "artists": [
+            "Boosie Badazz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5KjPhEU3HvnxPjrDqEXNZu",
+          "title": "I Ain't Mad at Cha",
+          "artists": [
+            "2Pac"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "54X7VeCF3qgapvH8IcV15o",
+          "title": "De Ebbenhout blues",
+          "artists": [
+            "Wigbert"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Tom Brosseau Roll On With Me"
+      ],
+      "request_kind": "search",
+      "replay_query": "Tom Brosseau Roll On With Me",
+      "hints": [],
+      "queries": [
+        "Tom Brosseau Roll On With Me"
+      ],
+      "at": 1797308875,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797312475
   }
 ]
