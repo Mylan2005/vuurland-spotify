@@ -825,12 +825,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Lush",
-    "title": "Lovelife Suga Bullit Mix",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 16387
-  },
-  {
     "artist": "the Chameleons",
     "title": "Inside Out",
     "source": "dkfm_classic",
@@ -245264,5 +245258,130 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797352145
+  },
+  {
+    "artist": "Tokyo Shoegazer",
+    "title": "New Dawn",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 64561
+  },
+  {
+    "artist": "Corrodal",
+    "title": "Oppressed By Noise",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 64562
+  },
+  {
+    "artist": "Porcupine Tree",
+    "title": "Kneel And Disconnect",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 64563
+  },
+  {
+    "artist": "Buzzard",
+    "title": "Harvestors of Cust",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 64564
+  },
+  {
+    "artist": "John Savage",
+    "title": "Bliss",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 64565
+  },
+  {
+    "artist": "Lush",
+    "title": "Lovelife Suga Bullit Mix",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 16387,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6Gipb4O4sQwili78RsWr5y",
+          "title": "Lovelife",
+          "artists": [
+            "DUNJA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3OgI1DUfkV8QowivL3pPlj",
+          "title": "The Real Sugar",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6U0LFxNdqo8F2oXgGDgR2E",
+          "title": "Movin'",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "49dFlcnwGSH9K3YgK12Wqx",
+          "title": "Suitcase Child",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1MK5pRGoWNlexPyzvFscRq",
+          "title": "How Does It Feel ?",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4uKIH4g3YpRBQH70VtXSJl",
+          "title": "Lux",
+          "artists": [
+            "Bazart"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZQjemjjSjZMJ4Q76vvkKn",
+          "title": "Lift U Up",
+          "artists": [
+            "2 Fabiola"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "Lovelife Suga Bullit Mix Lush"
+      ],
+      "request_kind": "search",
+      "replay_query": "Lovelife Suga Bullit Mix Lush",
+      "hints": [],
+      "queries": [
+        "Lovelife Suga Bullit Mix Lush"
+      ],
+      "at": 1797348763,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797352363
   }
 ]
