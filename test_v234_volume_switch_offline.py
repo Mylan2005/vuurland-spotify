@@ -80,3 +80,101 @@ add = src.index("        was_added = add_tracks(\n", guard)
 assert src.index("active_playlist_count = _get_playlist_total(playlist_id)", guard) < add
 assert src.index("= get_active_volume_playlist(cache)", guard) < add
 print("✅ v234: 9.999→10.000→Vol 2; restart, bestaande Vol 2 en exacte guard veilig.")
+
+
+# v314: owner removes tracks from completed volumes. The highest registered
+# volume must remain registered and all future additions use the same FIFO.
+import time
+from unittest.mock import patch
+
+ids = {str(n): f"synthetic-volume-{n}" for n in range(1,5)}
+totals = {ids["1"]: 9999, ids["2"]: 9997, ids["3"]: 10000, ids["4"]: 2100}
+reads = []
+def counted(pid):
+    reads.append(pid)
+    return totals[pid]
+scope["PLAYLIST_ID"] = ids["1"]
+scope["_get_playlist_total"] = counted
+scope["_find_named_playlist"] = lambda _: None
+scope["_create_volume_playlist"] = lambda _: (_ for _ in ()).throw(AssertionError("unexpected create"))
+cache = {"__vuurland_volume_playlists": dict(ids),
+         "__vuurland_active_volume":4,
+         "__vuurland_active_playlist_id":ids["4"],
+         "__vuurland_active_playlist_count":2100,
+         "__playlist_keys":["historical-deleted"],
+         "__playlist_uris":["historical-uri"],
+         "__playlist_isrcs":["historical-code"],
+         "__v227_last_source_turn":"synthetic-source"}
+with patch("time.time",return_value=100000):
+    assert choose(cache)==(ids["1"],1,9999)
+    assert reads==[ids["1"],ids["2"],ids["3"]]
+    # Simulate the existing local count increment after a successful POST.
+    totals[ids["1"]]=10000
+    cache["__vuurland_active_playlist_count"]=10000
+    assert choose(cache)==(ids["2"],2,9997)
+    for count in (9998,9999):
+        totals[ids["2"]]=count
+        cache["__vuurland_active_playlist_count"]=count
+        assert choose(cache)==(ids["2"],2,count)
+    totals[ids["2"]]=10000
+    cache["__vuurland_active_playlist_count"]=10000
+    assert choose(cache)==(ids["4"],4,2100)
+    assert reads==[ids["1"],ids["2"],ids["3"],ids["4"]]
+    assert choose(cache)==(ids["4"],4,2100)
+    assert len(reads)==4
+    # Another deletion is discovered by the next hourly check, not by a
+    # full rescan or extra Search. Restart with the same persisted state.
+    totals[ids["3"]]=9999
+with patch("time.time",return_value=103601):
+    assert choose(dict(cache))==(ids["3"],3,9999)
+assert cache["__vuurland_volume_playlists"]==ids
+assert cache["__playlist_keys"]==["historical-deleted"]
+assert cache["__playlist_uris"]==["historical-uri"]
+assert cache["__playlist_isrcs"]==["historical-code"]
+assert cache["__v227_last_source_turn"]=="synthetic-source"
+
+# Missing/ambiguous volume registrations cannot fall back to Vol 1.
+for mapping in ({"1":ids["1"],"4":ids["4"]},
+                {"1":ids["1"],"2":ids["1"]}):
+    try:
+        choose({"__vuurland_volume_playlists":mapping})
+    except RuntimeError:
+        pass
+    else:
+        raise AssertionError("invalid mapping allowed")
+# Malformed count responses are not treated as an empty playlist.
+total_fn = next(n for n in tree.body if isinstance(n,ast.FunctionDef)
+                and n.name=="_get_playlist_total")
+total_scope = {}
+exec(compile(ast.Module(body=[total_fn],type_ignores=[]),"<total>","exec"),total_scope)
+for response in ({}, {"total":None}, {"total":-1}, {"total":True}):
+    total_scope["spotify_request"] = lambda *a, **k: response
+    try:
+        total_scope["_get_playlist_total"]("synthetic")
+    except RuntimeError:
+        pass
+    else:
+        raise AssertionError("invalid count accepted")
+print("v314: oldest gap refill, hourly checks, restart, no dedupe/cursor changes.")
+
+
+# Cached full frontier with a new manual deletion: do not create another volume.
+scope["PLAYLIST_ID"] = "synthetic-single"
+scope["_get_playlist_total"] = lambda _: 9999
+with patch("time.time",return_value=200000):
+    assert choose({"__vuurland_volume_playlists":{"1":"synthetic-single"},
+                   "__vuurland_active_volume":1,
+                   "__vuurland_active_playlist_id":"synthetic-single",
+                   "__vuurland_active_playlist_count":10000})==("synthetic-single",1,9999)
+
+# A URI with an unresolved POST to a different volume cannot be appended.
+add_fn = next(n for n in tree.body if isinstance(n,ast.FunctionDef)
+              and n.name=="add_tracks")
+pending = {"__v247_uncertain_playlist_appends":{
+    "old|spotify:track:synthetic":{"playlist_id":"old","uri":"spotify:track:synthetic"}}}
+def unexpected_request(*args, **kwargs):
+    raise AssertionError("cross-volume uncertain URI must not reach Spotify")
+add_scope = {"is_blocked_german_spotify_uri":lambda _:False,
+             "load_cache":lambda:pending, "spotify_request":unexpected_request}
+exec(compile(ast.Module(body=[add_fn],type_ignores=[]),"<add>", "exec"),add_scope)
+assert add_scope["add_tracks"]("new",["spotify:track:synthetic"]) is None

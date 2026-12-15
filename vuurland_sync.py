@@ -953,10 +953,10 @@ def _get_playlist_total(playlist_id):
         f"/playlists/{playlist_id}/items",
         params={"limit": 1, "offset": 0},
     )
-    try:
-        return int(data.get("total", 0))
-    except (TypeError, ValueError):
-        return 0
+    total = data.get("total") if isinstance(data, dict) else None
+    if type(total) is not int or total < 0:
+        raise RuntimeError("Ongeldige Spotify-playlisttelling; geen toevoeging.")
+    return total
 
 
 def _find_named_playlist(playlist_name):
@@ -1068,26 +1068,75 @@ def v129_restore_volume_dedupe(cache, active_volume_number):
     return True
 
 def get_active_volume_playlist(cache):
+    """Refill older volumes before growing the latest; keep shared dedupe.
+
+    Only count reads through the normal quota-guarded wrapper. Historic
+    volumes are checked hourly (one count each, not a full inventory).
+    Local successful adds update the existing active count immediately.
+    """
+    import time
+
     volume_playlists = dict(cache.get("__vuurland_volume_playlists", {}))
     volume_playlists.setdefault("1", PLAYLIST_ID)
     if cache.get("__v274_vol3_complete"):
         volume_playlists.setdefault("3", "6jN0iXwqaI1xvJmuuQ3Ocj")
 
     try:
-        volume_number = int(cache.get("__vuurland_active_volume", 1))
+        previous = max(1, int(cache.get("__vuurland_active_volume", 1)))
+        frontier = max(previous, max(int(n) for n in volume_playlists))
     except (TypeError, ValueError):
-        volume_number = 1
-    volume_number = max(1, volume_number)
+        raise RuntimeError("v314: ongeldige volumeregistratie; geen toevoeging.")
+    if any(not volume_playlists.get(str(n)) for n in range(1, frontier + 1)):
+        raise RuntimeError("v314: volume-ID ontbreekt; geen toevoeging.")
+    if len(set(volume_playlists.values())) != len(volume_playlists):
+        raise RuntimeError("v314: dubbele volume-ID; geen toevoeging.")
 
-    playlist_id = volume_playlists.get(str(volume_number)) or PLAYLIST_ID
     cached_playlist_id = cache.get("__vuurland_active_playlist_id")
     cached_count = cache.get("__vuurland_active_playlist_count")
+    now = time.time()
+    # Persist only bounded counts and check times, not track data.
+    checks = cache.get("__v314_refill_counts")
+    if not isinstance(checks, dict):
+        checks = {}
+    older = {}
+    for number in range(1, frontier):
+        key = str(number)
+        pid = volume_playlists[key]
+        row = checks.get(key)
+        if not isinstance(row, dict):
+            row = {}
+        stamp = row.get("checked_at")
+        count = row.get("count")
+        valid = (row.get("playlist_id") == pid and type(count) is int
+                 and count >= 0 and type(stamp) in (int, float)
+                 and 0 <= now - stamp < 3600)
+        if not valid:
+            count = _get_playlist_total(pid)
+            row = {"playlist_id": pid, "count": count, "checked_at": now}
+            checks[key] = row
+        elif (cached_playlist_id == pid and type(cached_count) is int
+              and cached_count >= 0):
+            # A local append, exact capacity check, or previous 502 recovery
+            # may have changed the count since the hourly observation.
+            count = cached_count
+            row["count"] = count
+        older[number] = count
+    cache["__v314_refill_counts"] = checks
 
-    if (
-        cached_playlist_id != playlist_id
-        or not isinstance(cached_count, int)
-        or cached_count < 0
-    ):
+    # Lowest-numbered known gap first. The frontier remains the highest
+    # registered volume even while the active write destination is older.
+    target = next((n for n, count in older.items() if count < VOLUME_LIMIT), frontier)
+    volume_number = target
+    playlist_id = volume_playlists[str(target)]
+    if target in older:
+        cached_count = older[target]
+    elif (cached_playlist_id != playlist_id or type(cached_count) is not int
+          or cached_count < 0):
+        cached_count = _get_playlist_total(playlist_id)
+
+    # A cached full frontier may have lost a track just before rollover.
+    # Confirm capacity once before opening or selecting a new volume.
+    if cached_count >= VOLUME_LIMIT and volume_number == frontier and cached_playlist_id == playlist_id:
         cached_count = _get_playlist_total(playlist_id)
 
     while cached_count >= VOLUME_LIMIT:
@@ -1109,6 +1158,16 @@ def get_active_volume_playlist(cache):
         volume_number = next_volume
         playlist_id = next_playlist_id
         cached_count = next_count
+
+    if cached_playlist_id != playlist_id:
+        # The existing delta cursor and count timestamp are target-specific.
+        cache.pop("__v177_playlist_delta", None)
+        cache.pop("__v164_playlist_count_checked_at", None)
+        if volume_number in older:
+            # The older-volume observation already supplies a count.
+            cache["__v164_playlist_count_checked_at"] = checks[str(volume_number)]["checked_at"]
+        if volume_number < frontier:
+            print(f"v314: Volume {volume_number} aanvullen ({cached_count}/{VOLUME_LIMIT}).")
 
     cache["__vuurland_volume_playlists"] = volume_playlists
     cache["__vuurland_active_volume"] = volume_number
@@ -7053,6 +7112,16 @@ def add_tracks(
             )
         pending_key = str(playlist_id) + "|" + str(batch[0]) if len(batch) == 1 else ""
         pending = pending_map.get(pending_key)
+        # Refill routing can change the destination between attempts. Never
+        # POST an unresolved URI into a different volume: the original POST
+        # may already have succeeded. Retain the existing retry/cooldown path.
+        if len(batch) == 1 and any(
+            key != pending_key and isinstance(record, dict)
+            and record.get("uri") == batch[0]
+            for key, record in pending_map.items()
+        ):
+            print("v314: onzekere toevoeging in ander volume; geen dubbele POST.")
+            return None
         if pending is not None:
             total = _get_playlist_total(playlist_id)
             tail = spotify_request(
