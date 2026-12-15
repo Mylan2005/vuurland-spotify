@@ -178,5 +178,24 @@ class Dec15Recovery(unittest.TestCase):
             self.assertNotEqual(first,second)
         self.assertIsNone(v.release_query("Unknown","Unrelated",{},1))
 
+
+class Dec15LaterRecovery(unittest.TestCase):
+    def test_scoped_radio_credit_and_release(self):
+        self.assertEqual(v.release_metadata("OMD","Georgia"),("Orchestral Manoeuvres In the Dark","Georgia"))
+        self.assertEqual(v.release_metadata("OMD","Georgia (Live)"),("OMD","Georgia (Live)"))
+        self.assertEqual(v.release_metadata("OMD","Unrelated"),("OMD","Unrelated"))
+        from v203_matcher_upgrade_requeue import applicable_rules
+        for a,t,album in (
+            ("OMD","Georgia","Architecture & Morality"),
+            ("The Silence Of A Whisper","Close Your Eyes And Forget","The Past, The Future, The End"),
+        ):
+            self.assertTrue(v.dec15_retry_relevant(a,t))
+            self.assertIn("v312_dec15_release_recovery",applicable_rules(a,t))
+            self.assertIsNone(v.release_query(a,t,{},0))
+            q=v.release_query(a,t,{},1)
+            self.assertIn(album,q)
+            self.assertNotEqual(q,v.release_query(a,t,{"queries":[q]},2))
+        self.assertFalse(v.dec15_retry_relevant("OMD","Unrelated"))
+
 if __name__=="__main__":
     unittest.main()
