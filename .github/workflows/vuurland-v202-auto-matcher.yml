@@ -16,6 +16,8 @@ concurrency:
 
 jobs:
   matchertriage:
+    # Detailed candidate evidence must not be published from a public repository.
+    if: github.event.repository.private == true && vars.VUURLAND_ALLOW_PRIVATE_REPORTS == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -103,7 +105,7 @@ jobs:
         with:
           name: vuurland-automatische-matchertriage
           path: auto_matcher/output/
-          retention-days: 30
+          retention-days: 1
 
       - name: Werk één permanent GitHub-issue bij
         env:
