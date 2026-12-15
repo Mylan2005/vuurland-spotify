@@ -30,6 +30,7 @@ import v270_retry_isolation as v270
 import v271_general_metadata as v271
 import v272_general_recovery as v272
 import v293_matcher_recovery as v293
+import v315_radio_spelling as v315
 import v295_catalog_audit as v295
 import v296_owner_volume4 as v296
 import v298_full_inventory as v298
@@ -4214,6 +4215,15 @@ def find_spotify_track(
         if _v310_release_query and not _v295_album_query:
             query = _v310_release_query
             matcher_state["strategy"] = "v310_release_retrieval"
+        # Independent spelling evidence is only a fallback on an existing
+        # retry. Never override a specific release/album/edition search.
+        if not any((_v278_hint, _v294_mix_hint, _v293_hint, _v295_album_query,
+                    _v297_index_query, _v304_radio_query, _v306_encoding_query,
+                    _v310_release_query)):
+            _v315_hint = v315.query(artist, title, matcher_state, search_variant, protected_query)
+            if _v315_hint:
+                query = _v315_hint
+                matcher_state["strategy"] = "v315_independent_radio_spelling"
         v272.remember_query(matcher_state, query)
     # v279: try the requested new credit without an extra Spotify request.
     # Known historical songs also get a label-verified original album query.
@@ -8580,6 +8590,8 @@ def sync():
     }
     _v311_start = time.monotonic()
     radio_sources = v277_fetch_sources(source_catalog, RADIO_SOURCE_ORDER)
+    _v315_variants = v315.refresh(radio_sources)
+    print(f"v315: {_v315_variants} alternatieve bronspellingen beschikbaar (alleen zoekhints).")
     _v311_radio_seconds = time.monotonic() - _v311_start
 
     print()
