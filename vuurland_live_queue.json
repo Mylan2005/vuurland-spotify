@@ -139353,12 +139353,6 @@
     "_v116_fifo_seq": 49283
   },
   {
-    "artist": "Courtney Marie Andrews",
-    "title": "Mt. Saint Helens",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 49284
-  },
-  {
     "artist": "The Linda Lindas",
     "title": "Groovy Xmas",
     "source": "indie_x_fm",
@@ -240523,5 +240517,147 @@
     "title": "Jux",
     "source": "soma_fluid",
     "_v116_fifo_seq": 63846
+  },
+  {
+    "artist": "Slint",
+    "title": "Washer",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 63847
+  },
+  {
+    "artist": "Burst",
+    "title": "Sculpt the Lives",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 63848
+  },
+  {
+    "artist": "Get Well Soon",
+    "title": "Let Me Check My Mayan Calendar",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 63849
+  },
+  {
+    "artist": "Dear Reader",
+    "title": "Oh, The Sky!",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 63850
+  },
+  {
+    "artist": "Portland",
+    "title": "distal.efx",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 63851
+  },
+  {
+    "artist": "Sunken Foal",
+    "title": "Cutty's Advice",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 63852
+  },
+  {
+    "artist": "Courtney Marie Andrews",
+    "title": "Mt. Saint Helens",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 49284,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0W3LwoVkRZEcyBxzZ2cs90",
+          "title": "April & June",
+          "artists": [
+            "The Sands",
+            "Guy Van Nueten"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6vpe4v7NuxTtSguWWq3NV5",
+          "title": "Hyperion And Sunset",
+          "artists": [
+            "Grant Lee Buffalo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7oJZIBOw9mNJk770CztvHd",
+          "title": "Only The Broken",
+          "artists": [
+            "Alice Mae"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Mc3jLtz7VddclKW6waMoY",
+          "title": "Coltrane & XTC",
+          "artists": [
+            "Lézard"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PS3LcluBIaG6RloVrG364",
+          "title": "Coureuge Viva",
+          "artists": [
+            "Tourist LeMC"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mkmHuWWdyE3S0FvsROiAV",
+          "title": "me and my big mouth",
+          "artists": [
+            "Judith"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6DWVT5mjPF1zLJOkWkrOfp",
+          "title": "Harry Truman",
+          "artists": [
+            "Terry Campbell"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3DfgjX8WFUZkNNdT3wGIe3",
+          "title": "Have To",
+          "artists": [
+            "Don Giovanni NFW"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Mt. Saint Helens Courtney Marie"
+      ],
+      "request_kind": "search",
+      "replay_query": "Mt. Saint Helens Courtney Marie",
+      "hints": [],
+      "queries": [
+        "Mt. Saint Helens Courtney Marie"
+      ],
+      "at": 1797320583,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797324183
   }
 ]
