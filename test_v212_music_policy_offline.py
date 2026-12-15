@@ -71,3 +71,22 @@ assert "DUYSTER_ENQUEUE_INTERVAL_SECONDS = 120" in Path(__file__).with_name(
 assert "SPOTIFY_SEARCH_HTTP_LIMIT = 1" in source
 assert "max_additions_per_round = 1" in source
 print("✅ Andere bronnen: oude muziekuitsluitingen; Dark Edge alleen bronfilter; Duyster-tempo en Spotify-limieten intact.")
+
+# v313: same targeted taste policy applies to the Dark Edge exception path.
+from dark_edge_filter import dark_edge_reject_reason
+for artist in (
+    "De La Soul", "DE LA SOUL", "De La Soul feat. Guest",
+    "De La Soul (feat. Guest)", "The Vandals", "Vandals",
+    "Run-D.M.C.", "Run DMC", "RUN-DMC", "Public Enemy", "N.W.A.", "NWA",
+):
+    for reject in (global_music_reject_reason, dark_edge_reject_reason):
+        assert reject(artist, "Synthetic Test Title"), artist
+for artist in (
+    "Sampha", "Loyle Carner", "FKA twigs", "Blood Orange", "Mk.gee",
+    "Massive Attack", "Portishead", "Amenra", "The Chemical Brothers",
+    "Gorillaz feat. De La Soul", "Gorillaz (feat. De La Soul)",
+    "De La Soul Tribute", "Unknown Atmospheric Artist",
+):
+    for reject in (global_music_reject_reason, dark_edge_reject_reason):
+        assert reject(artist, "Synthetic Test Title") is None, artist
+print("v313: targeted primary-artist exclusions, open discovery and cross-genre collaborations preserved.")
