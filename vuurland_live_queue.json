@@ -1380,12 +1380,6 @@
     "_v116_fifo_seq": 17054
   },
   {
-    "artist": "After Daylight",
-    "title": "The Death Of Everthing",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17063
-  },
-  {
     "artist": "Porchetta",
     "title": "Fuzzy Honey Bee",
     "source": "dkfm_shoegaze",
@@ -245129,5 +245123,146 @@
     "title": "Finaly",
     "source": "soma_fluid",
     "_v116_fifo_seq": 64554
+  },
+  {
+    "artist": "Parquet Courts",
+    "title": "Stoned and Starving",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 64555
+  },
+  {
+    "artist": "The Walkabouts",
+    "title": "Grand Theft Auto",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 64556
+  },
+  {
+    "artist": "Damiak",
+    "title": "Tepid Coat",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 64557
+  },
+  {
+    "artist": "Clinic",
+    "title": "Fine Dining",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 64558
+  },
+  {
+    "artist": "The Members",
+    "title": "Radio",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 64559
+  },
+  {
+    "artist": "King Crimson",
+    "title": "Lady of the Dancing Water",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 64560
+  },
+  {
+    "artist": "After Daylight",
+    "title": "The Death Of Everthing",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17063,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "13JUY3xXIwn2EDoEAeA5GL",
+          "title": "One Hundred Years",
+          "artists": [
+            "The Cure"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "061FmEAYZyUEY0hONIJ3OZ",
+          "title": "Washing Machine",
+          "artists": [
+            "Bibi Club"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5S8QeiTS2ehiXtzNDV2yR8",
+          "title": "Broad Daylight",
+          "artists": [
+            "Gabriel Rios"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0GX4H5WP1u97oVCStRXYyi",
+          "title": "Death of Me",
+          "artists": [
+            "Brandon Jenner"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2X7Xvsg8Hp3qVieCP5gOBY",
+          "title": "Delay",
+          "artists": [
+            "Intergalactic Lovers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2OjRK9jwRPKJRJoWFL2YNc",
+          "title": "After You",
+          "artists": [
+            "Typh Barrow"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1cFKKdG6gmpptMBFxasJOE",
+          "title": "WY@",
+          "artists": [
+            "Brent Faiyaz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2unwuZCvhQFypgYtssKPUe",
+          "title": "Living Inside Living",
+          "artists": [
+            "John Revitte"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0jwaw6Mjn9uWWxiKvqFqiz",
+          "title": "Right Here, Right Now",
+          "artists": [
+            "First Man"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HmzDXV43JaqZHtLj1AS6y",
+          "title": "Snakes and Ladders",
+          "artists": [
+            "NOTHING TO DECLARE"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "After Daylight The Death Of Everthing"
+      ],
+      "request_kind": "search",
+      "replay_query": "After Daylight The Death Of Everthing",
+      "hints": [],
+      "queries": [
+        "After Daylight The Death Of Everthing"
+      ],
+      "at": 1797348545,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797352145
   }
 ]
