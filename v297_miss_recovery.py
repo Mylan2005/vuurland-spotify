@@ -199,6 +199,29 @@ def encoding_retry_relevant(artist,title):
 # V310: exact independent release metadata; generic, bounded retrieval.
 # Sources: thecure.com/clip/1015-saturday-night/; daftpunk.com/ram10/
 # Qobuz Tehranto EP; MusicBrainz Intermix; Indiestyle Magnolia.
+# Exact December 15 source observations. Independent release metadata:
+# bigcrownrecords.com/store/lavender-buds-b-w-nettle-leaves/
+# musicbrainz.org/release/207e1fac-f58d-46ce-a0bf-271036e30479
+# highspire.bandcamp.com/album/aquatic-take-a-drive-with-me-ep-deluxe
+# albumoftheyear.org/album/1306630-the-veldt-universe-boat.php
+_DEC15 = {
+    ("el michels affair & clairo","lavender buds"):("El Michels Affair","Lavender Buds"),
+    ("steve porcaro","steve hackett - the more we live - let go"):("Steve Porcaro & Steve Hackett","The More We Live - Let Go"),
+    ("steve porcaro - steve hackett","the more we live - let go"):("Steve Porcaro & Steve Hackett","The More We Live - Let Go"),
+    ("veldt","baby talk"):("The Veldt","Baby Talk"),
+}
+_DEC15_HINTS = {
+    ("el michels affair","lavender buds"):"Lavender Buds b/w Nettle Leaves",
+    ("steve porcaro & steve hackett","the more we live - let go"):"A Life in Yes: The Chris Squire Tribute",
+    ("highspire","disappears"):"Aquatic & Take A Drive With Me EP (Deluxe)",
+    ("the veldt","baby talk"):"Universe Boat",
+}
+_DEC15_MANU = ("manu shrine","sediment")
+
+def dec15_retry_relevant(artist,title):
+    k=(str(artist).strip().casefold(),str(title).strip().casefold())
+    return k in _DEC15 or k in _DEC15_HINTS or k == _DEC15_MANU
+
 _RELEASE_HINTS={
     # December 2026 releases, independently verified via label/artist listings.
     ("this is the kit","lamp post"):"Lamp Post",
@@ -216,6 +239,9 @@ _TRUNCATED=re.compile(r"(?:/\s*)?(?:\.{3}|…)\s*[)\]]*\s*$")
 
 def release_metadata(artist,title):
     a,t=str(artist).strip(),str(title).strip()
+    # Lavender Buds is released under El Michels Affair alone; the label
+    # confirms Clairo's vocal performance on this exact recording.
+    a,t=_DEC15.get((a.casefold(),t.casefold()),(a,t))
     # Duyster 838's "Punish It" is the likely misprint of the 2 Dec 2026
     # single "Punish II", not the original 2024 "Punish".
     if (a.casefold(),t.casefold())==("ethel cain","punish it"):
@@ -266,9 +292,26 @@ def release_query(artist,title,state,attempt,protected=False):
     a,t=release_metadata(artist,title)
     def q(v): return '"'+str(v).replace('"',' ').strip()+'"'
     options=[]
-    album=_RELEASE_HINTS.get((a.casefold(),t.casefold()))
+    key=(a.casefold(),t.casefold())
+    album=_DEC15_HINTS.get(key) or _RELEASE_HINTS.get(key)
     if album:
         options.append(f'artist:{q(a.split(" feat. ")[0])} album:{q(album)} track:{q(t)}')
+    # Album queries are retrieval hints, never a waiver of version gates.
+    if key in _DEC15_HINTS:
+        primary=a.split(" & ")[0]
+        if primary != a:
+            options.append(f'artist:{q(primary)} track:{q(t)}')
+        if key == ("highspire","disappears"):
+            # 2026 deluxe uses "disappears"; 2010 original uses "it disappears".
+            # Keep the requested title for acceptance; the alternate is retrieval only.
+            options.append(f'artist:{q(a)} track:{q(t)}')
+            options.append(f'artist:{q(a)} {q("it disappears")}')
+        else:
+            options.append(f'artist:{q(primary)} track:{q(t)}')
+            options.append(f'{q(primary)} {q(t)}')
+    if key == _DEC15_MANU:
+        # Public tracklist corroborates the exact artist/title, not a release ID.
+        options.extend([f'artist:{q(a)} track:{q(t)}',f'{q(a)} {q(t)}',f'track:{q(t)} {q(a)}'])
     # Retrieval only: retain both co-artists and the exact live version in
     # the normal acceptance target, even when the query uses shorter fields.
     if (a.casefold(),t.casefold())==("ólafur arnalds & nils frahm","time flies"):
