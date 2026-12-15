@@ -247961,15 +247961,6 @@
     "_v116_fifo_seq": 65096
   },
   {
-    "artist": "Bruit ≤",
-    "title": "The Machine Is Burning (Live at Gésu Church, 2021)",
-    "source": "duyster",
-    "_v274_pid": 838,
-    "_v34_search_variant": 0,
-    "_v270_retry": true,
-    "_v116_fifo_seq": 65097
-  },
-  {
     "artist": "Ethel Cain",
     "title": "Punish It",
     "source": "duyster",
@@ -248779,5 +248770,146 @@
     "title": "EXIT 9 (Instrumental)",
     "source": "soma_fluid",
     "_v116_fifo_seq": 65198
+  },
+  {
+    "artist": "Barefood",
+    "title": "Hitam",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 65199
+  },
+  {
+    "artist": "Hilary Woods",
+    "title": "Mud and Stones",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 65200
+  },
+  {
+    "artist": "Last Days",
+    "title": "You Are Stars",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 65201
+  },
+  {
+    "artist": "HousePlants",
+    "title": "Companero",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 65202
+  },
+  {
+    "artist": "Porcupine Tree",
+    "title": "Of The New Day",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 65203
+  },
+  {
+    "artist": "Bruit ≤",
+    "title": "The Machine Is Burning (Live at Gésu Church, 2021)",
+    "source": "duyster",
+    "_v274_pid": 838,
+    "_v34_search_variant": 1,
+    "_v270_retry": true,
+    "_v116_fifo_seq": 65097,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3wDKP0WgT24CSeYS79Ye90",
+          "title": "Des Goblin",
+          "artists": [
+            "Gurriers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "45kmJLxEfb2mnKyIzQh9t9",
+          "title": "(I See) The Lies in Your Eyes",
+          "artists": [
+            "The Machines"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ovdJAZYo8MCqYYrYquX3j",
+          "title": "Silver Lining",
+          "artists": [
+            "David Gray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3RARPnm0BSOAS9D36ozXNc",
+          "title": "Ashes of American Flags - 2022 Remaster",
+          "artists": [
+            "Wilco"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3a6PN6BRB8PP3ms48s7kU1",
+          "title": "Empire Ants (feat. Little Dragon)",
+          "artists": [
+            "Gorillaz",
+            "Little Dragon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1xUGUTWQNqQzYOX1mkAlFw",
+          "title": "Why I Love You",
+          "artists": [
+            "JAŸ-Z",
+            "Kanye West",
+            "Mr Hudson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2x9sSaWVwkJV8EhLoifpd2",
+          "title": "I Am Free",
+          "artists": [
+            "The Mackenzie",
+            "Jessy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5K3Q1gue9nWLLwh6bYQFoB",
+          "title": "Kyrie",
+          "artists": [
+            "Mr. Mister"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6CdgkSWJyGUCJMgfwFAG05",
+          "title": "Blow Up the Speakers - Vocal Radio Edit",
+          "artists": [
+            "The Moon",
+            "DJ Ghost"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "The Machine Is Burning Bruit"
+      ],
+      "request_kind": "search",
+      "replay_query": "The Machine Is Burning Bruit",
+      "hints": [],
+      "queries": [
+        "The Machine Is Burning Bruit"
+      ],
+      "at": 1797375011,
+      "reason": "neither_identity_found"
+    },
+    "_v34_retry_at": 1797375611
   }
 ]
