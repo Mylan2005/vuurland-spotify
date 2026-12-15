@@ -10681,6 +10681,19 @@ def sync():
                 v273.learn(cache, artist, title, selected_track, matcher_state.get("reason"))
                 item.pop("_v264_matcher", None)
                 print("📊 V264 matcher metrics:", json.dumps(v264.report(cache), ensure_ascii=False))
+                # v316: the accepted recording may use another release/title
+                # spelling. Reuse existing song keys, without another GET.
+                # This also protects historical manually removed recordings.
+                if (isinstance(selected_track, dict) and selected_track.get("uri") == uri
+                        and make_playlist_keys(selected_track) & playlist_keys):
+                    live_queue.pop(0)
+                    seen.add(cache_key)
+                    v83_clear_resolved_failures(cache, artist, title)
+                    save_seen(seen)
+                    save_cache(cache)
+                    atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
+                    print("v316: geaccepteerde opname heeft bestaande songkey; geen dubbele toevoeging.")
+                    continue
 
             if uri is not None:
 
