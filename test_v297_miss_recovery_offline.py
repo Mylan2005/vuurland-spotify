@@ -136,5 +136,47 @@ class ReleaseRecovery(unittest.TestCase):
         self.assertIn("v297.release_query(artist, title, matcher_state, search_variant, protected_query)",s)
         self.assertIn("SPOTIFY_SEARCH_HTTP_LIMIT = 1",s)
 
+
+class Dec15Recovery(unittest.TestCase):
+    def test_exact_metadata(self):
+        for a,t,expected in [
+            ("El Michels Affair & Clairo","Lavender Buds",("El Michels Affair","Lavender Buds")),
+            ("Steve Porcaro","Steve Hackett - The More We Live - Let Go",("Steve Porcaro & Steve Hackett","The More We Live - Let Go")),
+            ("Steve Porcaro - Steve Hackett","The More We Live - Let Go",("Steve Porcaro & Steve Hackett","The More We Live - Let Go")),
+            ("Veldt","Baby Talk",("The Veldt","Baby Talk")),
+            ("highspire","disappears",("highspire","disappears")),
+            ("Manu Shrine","Sediment",("Manu Shrine","Sediment")),
+        ]:
+            self.assertEqual(v.release_metadata(a,t),expected)
+            self.assertTrue(v.dec15_retry_relevant(a,t))
+            self.assertIn("v312_dec15_release_recovery", __import__("v203_matcher_upgrade_requeue").applicable_rules(a,t))
+        for a,t in [
+            ("El Michels Affair & Clairo","Other Song"),
+            ("El Michels Affair & Clairo","Lavender Buds (Live)"),
+            ("Veldt","Other Song"),
+            ("Steve Porcaro","Steve Hackett - Other Song"),
+            ("highspire","it disappears"),
+        ]:
+            self.assertEqual(v.release_metadata(a,t),(a,t))
+            self.assertFalse(v.dec15_retry_relevant(a,t))
+
+    def test_distinct_bounded_queries(self):
+        for a,t,album in [
+            ("El Michels Affair & Clairo","Lavender Buds","Lavender Buds b/w Nettle Leaves"),
+            ("Steve Porcaro","Steve Hackett - The More We Live - Let Go","A Life in Yes: The Chris Squire Tribute"),
+            ("highspire","disappears","Aquatic & Take A Drive With Me EP (Deluxe)"),
+            ("Veldt","Baby Talk","Universe Boat"),
+            ("Manu Shrine","Sediment",None),
+        ]:
+            self.assertIsNone(v.release_query(a,t,{},0))
+            first=v.release_query(a,t,{},1)
+            self.assertIsNotNone(first)
+            if album:
+                self.assertIn(album,first)
+            second=v.release_query(a,t,{"queries":[first]},2)
+            self.assertIsNotNone(second)
+            self.assertNotEqual(first,second)
+        self.assertIsNone(v.release_query("Unknown","Unrelated",{},1))
+
 if __name__=="__main__":
     unittest.main()
