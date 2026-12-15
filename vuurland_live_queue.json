@@ -204864,126 +204864,6 @@
     "_v116_fifo_seq": 59098
   },
   {
-    "artist": "Mr. Elevator & The Brain Hotel",
-    "title": "Nico",
-    "source": "kexp_astral_plane",
-    "_v116_fifo_seq": 52258,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "1iRRkwKCAVhXtGhizlt2JB",
-          "title": "Nico",
-          "artists": [
-            "Mr. Elevator"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4Jn9oI57q4Cktxux5lmXJy",
-          "title": "Mermaid Song",
-          "artists": [
-            "Mr. Elevator"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7An3B7lx7d68AaMeD6QiUK",
-          "title": "My Purple I",
-          "artists": [
-            "Mr. Elevator"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4IkWms4D203ERDXbHzYkNA",
-          "title": "Grape Jelly (Jam)",
-          "artists": [
-            "Mr. Elevator"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1PeNJZmECbgBuKUS1uIgUL",
-          "title": "& Her Psychedelic Subconcious",
-          "artists": [
-            "Mr. Elevator"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7EoHimXt4xsKlCbmlfe346",
-          "title": "Nico/Heavydirtysoul - Live in Mexico City",
-          "artists": [
-            "Twenty One Pilots"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7LWmzMpP9dChXca84mag5X",
-          "title": "Mr. Nice Guy",
-          "artists": [
-            "The Kooks"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3ky8FjG9xOT0ftwm8gpmOk",
-          "title": "Shaman Moss (Live at Canyon Park)",
-          "artists": [
-            "Tunnels"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "37bI1hBlUUEw6vPID7jL1T",
-          "title": "Evolution - The Revolution Anthem Dub",
-          "artists": [
-            "Mike Mayo"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3CYQ2bxyRAqt3ELgvCxXnk",
-          "title": "TELL ME WHY - feat. Mark Hoppus, Danny Elfman, Eric Nally, and Sorry My Love",
-          "artists": [
-            "Waterparks",
-            "Mark Hoppus",
-            "Danny Elfman",
-            "Sorry My Love",
-            "Eric Nally"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "v272_queries": [
-        "\"Mr. Elevator\" Nico"
-      ],
-      "request_kind": "search",
-      "replay_query": "\"Mr. Elevator\" Nico",
-      "hints": [
-        {
-          "title": "Nico",
-          "artists": [
-            "Mr. Elevator"
-          ],
-          "id": "1iRRkwKCAVhXtGhizlt2JB",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "\"Mr. Elevator\" Nico"
-      ],
-      "at": 1797131299,
-      "reason": "title_found_credit_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797134899
-  },
-  {
     "artist": "A Place Of Level Earth",
     "title": "Spiral",
     "source": "caprice_post_metal",
@@ -248745,5 +248625,87 @@
     "title": "Arthur's Birds",
     "source": "soma_fluid",
     "_v116_fifo_seq": 65177
+  },
+  {
+    "artist": "Sick Sad World",
+    "title": "Obsolete Obstacle",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 65178
+  },
+  {
+    "artist": "JoJo Worthington",
+    "title": "Cold War",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 65179
+  },
+  {
+    "artist": "Laura Marling",
+    "title": "I Was Just a Card",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 65180
+  },
+  {
+    "artist": "Near The Parenthesis",
+    "title": "Hundr3d",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 65181
+  },
+  {
+    "artist": "subtractiveLAD",
+    "title": "between us",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 65182
+  },
+  {
+    "artist": "Waveless",
+    "title": "Remnants (ALEOS Remix)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 65183
+  },
+  {
+    "artist": "Mr. Elevator & The Brain Hotel",
+    "title": "Nico",
+    "source": "kexp_astral_plane",
+    "_v116_fifo_seq": 52258,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1iRRkwKCAVhXtGhizlt2JB",
+          "title": "Nico",
+          "artists": [
+            "Mr. Elevator"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "v293_complete_credit_search",
+      "v272_queries": [
+        "\"Mr. Elevator\" Nico",
+        "artist:\"Mr. Elevator\" track:\"Nico\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Mr. Elevator\" track:\"Nico\"",
+      "hints": [
+        {
+          "title": "Nico",
+          "artists": [
+            "Mr. Elevator"
+          ],
+          "id": "1iRRkwKCAVhXtGhizlt2JB",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Mr. Elevator\" Nico",
+        "artist:\"Mr. Elevator\" track:\"Nico\""
+      ],
+      "at": 1797373905,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797395505
   }
 ]
