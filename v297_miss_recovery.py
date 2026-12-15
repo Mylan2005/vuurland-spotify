@@ -205,12 +205,17 @@ def encoding_retry_relevant(artist,title):
 # highspire.bandcamp.com/album/aquatic-take-a-drive-with-me-ep-deluxe
 # albumoftheyear.org/album/1306630-the-veldt-universe-boat.php
 _DEC15 = {
+    # Independent Apple Music / MusicBrainz release credit for Georgia.
+    ("omd","georgia"):("Orchestral Manoeuvres In the Dark","Georgia"),
     ("el michels affair & clairo","lavender buds"):("El Michels Affair","Lavender Buds"),
     ("steve porcaro","steve hackett - the more we live - let go"):("Steve Porcaro & Steve Hackett","The More We Live - Let Go"),
     ("steve porcaro - steve hackett","the more we live - let go"):("Steve Porcaro & Steve Hackett","The More We Live - Let Go"),
     ("veldt","baby talk"):("The Veldt","Baby Talk"),
 }
 _DEC15_HINTS = {
+    ("orchestral manoeuvres in the dark","georgia"):"Architecture & Morality",
+    # Artist Bandcamp: exact title on the 2011 original release.
+    ("the silence of a whisper","close your eyes and forget"):"The Past, The Future, The End",
     ("el michels affair","lavender buds"):"Lavender Buds b/w Nettle Leaves",
     ("steve porcaro & steve hackett","the more we live - let go"):"A Life in Yes: The Chris Squire Tribute",
     ("highspire","disappears"):"Aquatic & Take A Drive With Me EP (Deluxe)",
