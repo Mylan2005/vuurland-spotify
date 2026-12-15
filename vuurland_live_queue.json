@@ -196700,12 +196700,6 @@
     "_v116_fifo_seq": 57678
   },
   {
-    "artist": "[Cat] Corp.",
-    "title": "SATURDAY (12 inch mix)",
-    "source": "soma_fluid",
-    "_v116_fifo_seq": 57679
-  },
-  {
     "artist": "Tate",
     "title": "shut",
     "source": "soma_fluid",
@@ -240016,5 +240010,153 @@
     "title": "Ghost",
     "source": "soma_fluid",
     "_v116_fifo_seq": 63764
+  },
+  {
+    "artist": "LANDROID",
+    "title": "Yellow Sea",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 63765
+  },
+  {
+    "artist": "Dirge",
+    "title": "Remanentie",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 63766
+  },
+  {
+    "artist": "The Guggenheim Grotto",
+    "title": "Ozymandias",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 63767
+  },
+  {
+    "artist": "Doprah",
+    "title": "Machinery",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 63768
+  },
+  {
+    "artist": "Mount Kimbie",
+    "title": "Before I Move Off",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 63769
+  },
+  {
+    "artist": "[Cat] Corp.",
+    "title": "SATURDAY (12 inch mix)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 57679,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0coE5HiQUYfSWBpooZoARP",
+          "title": "SATURDAY - 12 inch mix",
+          "artists": [
+            "猫 シ Corp."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1QGVy7iVqFrb45SKBWt6e9",
+          "title": "Saturday Silence",
+          "artists": [
+            "Iskander Moon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "357tKbzihMzfAFSCrH4Cnb",
+          "title": "7\" Singles",
+          "artists": [
+            "Paul Heaton",
+            "Jacqui Abbott"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ApkANBh71Odp6uxQ4lQHu",
+          "title": "Star Wash (Kane vs Viper Mix)",
+          "artists": [
+            "Dave Kane"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ZBvXQcPrgBdAr2k8Ta2ih",
+          "title": "Satelliet Suzy",
+          "artists": [
+            "Noordkaap"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4jS9jWxQoFfIMcjKUUMJuF",
+          "title": "Zaterdag",
+          "artists": [
+            "K.I.A (Krapoel In Axe)"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7opeiHfqMiSrINtMrTXepz",
+          "title": "7\" Singles",
+          "artists": [
+            "Paul Heaton",
+            "Jacqui Abbott"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2M9r2VUYv4Sg3LZ4XVp3yM",
+          "title": "Open the Sky",
+          "artists": [
+            "The Stupendium"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7oWFPqgfwpBWimUBjOfn4s",
+          "title": "Open the Sky - A Cappella",
+          "artists": [
+            "The Stupendium"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "v272_queries": [
+        "[Cat] Corp. SATURDAY (12 inch mix)"
+      ],
+      "request_kind": "search",
+      "replay_query": "[Cat] Corp. SATURDAY (12 inch mix)",
+      "hints": [
+        {
+          "title": "SATURDAY - 12 inch mix",
+          "artists": [
+            "猫 シ Corp."
+          ],
+          "id": "0coE5HiQUYfSWBpooZoARP",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "[Cat] Corp. SATURDAY (12 inch mix)"
+      ],
+      "at": 1797317187,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797320787
   }
 ]
