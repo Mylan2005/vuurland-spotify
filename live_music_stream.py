@@ -50,6 +50,32 @@ ZOEKBEURT = re.compile(r'v224 Spotify-zoekbeurt:\s*([a-z0-9_]+)')
 GEEN_MATCH = 'Geen betrouwbare Spotify-match gevonden:'
 
 
+ADD_BEURT = re.compile(r'v224 Spotify-toevoegbeurt:\s*([a-z0-9_]+)')
+BRONBEURT = re.compile(r'v227 bronbeurt:\s*([a-z0-9_]+)')
+# Fixed diagnostic labels only, never raw candidate previews or error payloads.
+ROUND_REASONS = (
+    (("Spotify Search 5xx:",), "tijdelijke Spotify-zoekfout; zoekpoging uitgesteld", 5),
+    (("Spotify POST 5xx:", "502-controle uitgesteld:", "onzekere toevoeging in ander volume"), "toevoegstatus onzeker; geen dubbele POST", 5),
+    (("Matcher-programmeerfout:",), "matcher-programmeerfout; zoekpoging uitgesteld", 5),
+    (("Al aanwezig na eerdere HTTP 502:",), "eerdere toevoeging bevestigd; geen tweede toevoeging", 4),
+    (("Zelfde Spotify-opname staat al in", "Spotify-track staat al in de playlist:", "Al in Spotify:", "geaccepteerde opname heeft bestaande songkey"), "duplicaat of eerder verwerkt nummer", 3),
+    (("expliciet uitgesloten", "Muziekvoorkeur:", "Dark Edge-filter:", "Duitstalige zang geblokkeerd", "ongewenste taal geblokkeerd", "Stationjingle geblokkeerd", "Bronregel verwijderd:", "Bewust overgeslagen:", "Duitstalige Spotify-opname geblokkeerd", "Indie Select Duitstalig:", "Bevestigde Duitse zang overgeslagen"), "nummer door bestaande uitsluitingsfilter geweerd", 3),
+    (("Bewust overgeslagen (niet op Spotify)", "definitief overgeslagen (niet op Spotify)"), "opname eerder als niet beschikbaar geregistreerd", 3),
+    (("Geen betrouwbare Spotify-match gevonden:", "Geen match; zoekstrategie", "twee volledige zoekreeksen zonder match", "na vijf mislukte Spotify-zoekacties geparkeerd"), "geen betrouwbare match; volgende poging volgens bestaande regels", 4),
+    (("Alternatieve Spotify-zoekpoging wacht tot later", "Tijdelijk overgeslagen en achteraan"), "zoekpoging wacht op bestaand tijdslot", 2),
+)
+
+def round_reason(line):
+    # Only match trusted diagnostic prefixes, not titles that happen to
+    # contain these words. Strip the program's known icon and version prefix.
+    clean = re.sub(r'^[^\w]+', '', line)
+    clean = re.sub(r'^v\d+:\s*', '', clean)
+    for prefixes, reason, priority in ROUND_REASONS:
+        if clean.startswith(prefixes):
+            return reason, priority
+    return None
+
+
 def format_music(raw, source, clock=None):
     if not raw.startswith('✅ Toegevoegd: '):
         return None
@@ -64,16 +90,18 @@ def format_music(raw, source, clock=None):
 
 
 def stream(instream, logfile, emit=print):
-    source = None
-    search_source = None
+    source = search_source = turn_source = add_source = None
+    outcome = None
     show_error_detail = False
     with open(logfile, 'a', encoding='utf-8', buffering=1) as handle:
         for text in instream:
             handle.write(text)
             line = text.strip()
+            if line == "VUURLAND → SPOTIFY" or line.startswith("📊 v146: Spotify-slot gestart"):
+                source = search_source = turn_source = add_source = None
+                outcome = None
+                show_error_detail = False
             if show_error_detail:
-                # De sync print de echte uitzondering op de regel na deze kop.
-                # Toon uitsluitend die regel, zonder alle diagnose-uitvoer te tonen.
                 if line:
                     emit(f"❌ Oorzaak: {line}", flush=True)
                     show_error_detail = False
@@ -83,26 +111,50 @@ def stream(instream, logfile, emit=print):
             selected = SELECTIE.search(line)
             if selected:
                 source = selected.group(1)
-            # Houd zoekbeurten uitsluitend in het volledige technische log.
-            # Bewaar wel de bron voor een eventuele zichtbare ⚠️-melding.
+            turn = BRONBEURT.search(line)
+            if turn:
+                turn_source = turn.group(1)
             turn = ZOEKBEURT.search(line)
             if turn:
                 search_source = turn.group(1)
+                outcome = None
+            turn = ADD_BEURT.search(line)
+            if turn:
+                add_source = turn.group(1)
+                outcome = None
+            reason = round_reason(line)
+            if reason:
+                label, priority = reason
+                if outcome is None or priority >= outcome[1]:
+                    outcome = (label, priority, add_source or search_source or source or turn_source)
             if GEEN_MATCH in line:
-                failed_source = search_source or source
+                failed_source = search_source or source or turn_source
                 stamp = datetime.now(ZoneInfo('Europe/Brussels')).strftime('%H:%M')
                 label = BRONNEN.get(failed_source, failed_source or 'Bron onbekend')
                 song = line.split(GEEN_MATCH, 1)[1].strip()
                 emit(f'⚠️ {stamp} | {label} | Geen betrouwbare Spotify-match: {song}', flush=True)
-                search_source = None
-            music = format_music(line, source)
+            music = format_music(line, add_source or source or search_source or turn_source)
             if music:
                 emit(music, flush=True)
-                source = None
-                search_source = None
-            elif line.startswith(('🛑', '❌', '⏱️ v311:')):
-                # Belangrijke foutmeldingen toch live zichtbaar maken.
+                source = search_source = turn_source = add_source = None
+                outcome = None
+            elif line.startswith('⏱️ v311: geen toevoeging in dit slot'):
+                why, _, sid = outcome or ("geen specifieke oorzaak gemeld; technische diagnose nodig", 0, add_source or search_source or source or turn_source)
+                label = BRONNEN.get(sid, sid or 'Bron onbekend')
+                stamp = datetime.now(ZoneInfo('Europe/Brussels')).strftime('%H:%M')
+                emit(f"ℹ️ {stamp} | {label} | Geen toevoeging: {why}.", flush=True)
                 emit(line, flush=True)
+                source = search_source = turn_source = add_source = None
+                outcome = None
+            elif line.startswith(('🛑', '❌', '⏱️ v311:')):
+                emit(line, flush=True)
+            elif line.startswith('⏳ v227: geen van de') and 'zoekklare nummers' in line:
+                emit("ℹ️ Geen toevoeging: geen zoekklare nummers; wachtrij blijft bewaard.", flush=True)
+            elif line.startswith(('⏳ v150 SPOTIFY-BUDGET:', '🌱 v146 RADIO-ONLY:')):
+                # These are normal throttling events; no error is inferred.
+                emit("⏳ Radio actief; wacht op volgend toegestaan Spotify-slot.", flush=True)
+            elif line.startswith('⏸️ Spotify pauzeert:'):
+                emit("⏸️ Spotify tijdelijk gepauzeerd; zie eventuele foutmelding.", flush=True)
 
 
 def main():
