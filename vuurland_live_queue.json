@@ -139725,12 +139725,6 @@
     "_v116_fifo_seq": 49309
   },
   {
-    "artist": "Denzel Curry & Kenny Beats",
-    "title": "Difference (Feat. Yebba)",
-    "source": "rtbf_jam",
-    "_v116_fifo_seq": 49310
-  },
-  {
     "artist": "As Above",
     "title": "Upside Down",
     "source": "dkfm_shoegaze",
@@ -237936,5 +237930,189 @@
     "title": "Daydream",
     "source": "soma_fluid",
     "_v116_fifo_seq": 63432
+  },
+  {
+    "artist": "R.M. Hendrix",
+    "title": "In This Daydream",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 63433
+  },
+  {
+    "artist": "King Woman",
+    "title": "Morning Star",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 63434
+  },
+  {
+    "artist": "Blitzen Trapper",
+    "title": "Hot Tip/Tough Cue",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 63435
+  },
+  {
+    "artist": "Last Days",
+    "title": "Towards the Horizon",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 63436
+  },
+  {
+    "artist": "Ghost Bike",
+    "title": "Ridiculous",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 63437
+  },
+  {
+    "artist": "3RDegree",
+    "title": "The Future Doesn't Need You",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 63438
+  },
+  {
+    "artist": "Forest Swords",
+    "title": "The Weight Of Gold",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 63439
+  },
+  {
+    "artist": "Denzel Curry & Kenny Beats",
+    "title": "Difference (Feat. Yebba)",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 49310,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1qHqHoENhzVRJVNW3atibD",
+          "title": "DIFFERENCE [Feat. Yebba]",
+          "artists": [
+            "Denzel Curry",
+            "Kenny Beats",
+            "Yebba"
+          ],
+          "reason": "collaboration_title_mismatch"
+        },
+        {
+          "id": "2o0quqVps5WtMhiuzswkV1",
+          "title": "DIFFERENCE [Feat. Yebba]",
+          "artists": [
+            "Denzel Curry",
+            "Kenny Beats",
+            "Yebba"
+          ],
+          "reason": "collaboration_title_mismatch"
+        },
+        {
+          "id": "5PXpiAqtsLRlTUlAoeZeYP",
+          "title": "STILL IN THE PAINT (with LAZER DIM 700 & Bktherula)",
+          "artists": [
+            "Denzel Curry",
+            "LAZER DIM 700",
+            "BKTHERULA"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "6R0GRYk2vs2XuBVemYK5YZ",
+          "title": "Ultimate",
+          "artists": [
+            "Denzel Curry"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "16yFuOEn0CrjQR7SZotv8B",
+          "title": "STILL IN THE PAINT (with LAZER DIM 700 & Bktherula)",
+          "artists": [
+            "Denzel Curry",
+            "LAZER DIM 700",
+            "BKTHERULA"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "4xkAlQGlKDHpEcRcmtWfc4",
+          "title": "How Does It Feel?",
+          "artists": [
+            "Lézard"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0NMC6aezcf1GItgscoiQCO",
+          "title": "JPEGULTRA! (feat. Denzel Curry)",
+          "artists": [
+            "JPEGMAFIA",
+            "Denzel Curry"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0CMnG03bZ4su1QwKY1mFQD",
+          "title": "Guy - Funk",
+          "artists": [
+            "Zwangere Guy",
+            "Selah Sue",
+            "Darrell Cole"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3zhOt6MsttnyX78Nh0Zmoy",
+          "title": "Whatta Man",
+          "artists": [
+            "Salt-N-Pepa",
+            "En Vogue"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "\"Denzel Curry\" Difference"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"Denzel Curry\" Difference",
+      "hints": [
+        {
+          "title": "DIFFERENCE [Feat. Yebba]",
+          "artists": [
+            "Denzel Curry",
+            "Kenny Beats",
+            "Yebba"
+          ],
+          "id": "1qHqHoENhzVRJVNW3atibD",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "DIFFERENCE [Feat. Yebba]",
+          "artists": [
+            "Denzel Curry",
+            "Kenny Beats",
+            "Yebba"
+          ],
+          "id": "2o0quqVps5WtMhiuzswkV1",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Denzel Curry\" Difference"
+      ],
+      "at": 1797303491,
+      "reason": "identity_found_other_guard"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797307091
   }
 ]
