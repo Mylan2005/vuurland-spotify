@@ -305,33 +305,33 @@ jobs:
       # Taalcontrole wordt lokaal verzameld; bewaar de kandidaten apart
       # zonder onbekende taal als foutief of als toegestaan te bestempelen.
       - name: Bewaar kandidaten voor taalcontrole
-        if: always()
+        if: ${{ always() && github.event.repository.private == true && vars.VUURLAND_ALLOW_PRIVATE_REPORTS == 'true' }}
         uses: actions/upload-artifact@v4
         with:
           name: vuurland-taalcontrole-kandidaten
           path: vuurland_taalcontrole_nieuw.csv
           if-no-files-found: ignore
-          retention-days: 30
+          retention-days: 1
 
       - name: Technische syncdetails downloaden
-        if: always()
+        if: ${{ always() && github.event.repository.private == true && vars.VUURLAND_ALLOW_PRIVATE_REPORTS == 'true' }}
         uses: actions/upload-artifact@v4
         with:
           name: vuurland-technische-details
           path: vuurland_technische_live.log
           if-no-files-found: ignore
-          retention-days: 14
+          retention-days: 1
       - name: Maak matcher-rapport (offline)
-        if: always()
+        if: ${{ always() && github.event.repository.private == true && vars.VUURLAND_ALLOW_PRIVATE_REPORTS == 'true' }}
         run: python3 v64_matcher_report.py vuurland_matcher_sync.log
       - name: Downloadbaar matcher-rapport
-        if: always()
+        if: ${{ always() && github.event.repository.private == true && vars.VUURLAND_ALLOW_PRIVATE_REPORTS == 'true' }}
         uses: actions/upload-artifact@v4
         with:
           name: vuurland_matcher_rapport
           path: v64_matcher_rapport/
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 1
 
       - name: Brongezondheid en wachtrijoverzicht (alleen lezen)
         if: always()
@@ -345,23 +345,23 @@ jobs:
           name: vuurland-brongezondheid
           path: vuurland_brongezondheid.md
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 1
       - name: Bewaar back-up van laatste veilige status
-        if: always()
+        if: ${{ always() && github.event.repository.private == true && vars.VUURLAND_ALLOW_PRIVATE_REPORTS == 'true' }}
         uses: actions/upload-artifact@v4
         with:
           name: vuurland-v138-backup
           path: v138_state_backup/
           include-hidden-files: true
           if-no-files-found: ignore
-          retention-days: 30
+          retention-days: 1
       - name: Maak eenvoudig muziekoverzicht
-        if: always()
+        if: ${{ always() && github.event.repository.private == true && vars.VUURLAND_ALLOW_PRIVATE_REPORTS == 'true' }}
         run: |
           python3 maak_muziekoverzicht.py vuurland_matcher_sync.log
           cat vuurland_toegevoegde_nummers.md >> "$GITHUB_STEP_SUMMARY"
       - name: Downloadbaar muziekoverzicht
-        if: always()
+        if: ${{ always() && github.event.repository.private == true && vars.VUURLAND_ALLOW_PRIVATE_REPORTS == 'true' }}
         uses: actions/upload-artifact@v4
         with:
           name: vuurland-toegevoegde-nummers
@@ -369,12 +369,12 @@ jobs:
             vuurland_toegevoegde_nummers.md
             vuurland_toegevoegde_nummers.txt
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 1
       - name: Bewaar conflicterende state voor herstel
-        if: always()
+        if: ${{ always() && github.event.repository.private == true && vars.VUURLAND_ALLOW_PRIVATE_REPORTS == 'true' }}
         uses: actions/upload-artifact@v4
         with:
           name: vuurland-v73-state-herstel
           path: v73_state_recovery/
           if-no-files-found: ignore
-          retention-days: 7
+          retention-days: 1
