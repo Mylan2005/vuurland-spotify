@@ -825,12 +825,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Veldt",
-    "title": "Baby Talk",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 16404
-  },
-  {
     "artist": "The Suncharms",
     "title": "On Reflection (demo)",
     "source": "dkfm_classic",
@@ -248276,5 +248270,47 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797371983
+  },
+  {
+    "artist": "Blitzen Trapper",
+    "title": "Moving Minors Over Country Lines",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 65080
+  },
+  {
+    "artist": "Galleon",
+    "title": "The Assemblers",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 65081
+  },
+  {
+    "artist": "Kisnou",
+    "title": "Fiera",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 65082
+  },
+  {
+    "artist": "Veldt",
+    "title": "Baby Talk",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 16404,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Veldt\" track:\"Baby Talk\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Veldt\" track:\"Baby Talk\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Veldt\" track:\"Baby Talk\""
+      ],
+      "at": 1797368643,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797372243
   }
 ]
