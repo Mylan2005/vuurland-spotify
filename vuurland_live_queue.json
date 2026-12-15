@@ -131013,12 +131013,6 @@
     "_v116_fifo_seq": 47868
   },
   {
-    "artist": "Boy Scouts",
-    "title": "A Lot To Ask",
-    "source": "flux_lounge",
-    "_v116_fifo_seq": 47871
-  },
-  {
     "artist": "Maurice Aymard",
     "title": "Put Some For Jules - Gui Boratto Striped Mix",
     "source": "dj_neihtul",
@@ -231536,12 +231530,6 @@
     "_v116_fifo_seq": 62547
   },
   {
-    "artist": "Bon Iver",
-    "title": "There's A Rhythmn",
-    "source": "flux_lounge",
-    "_v116_fifo_seq": 62548
-  },
-  {
     "artist": "Allison Ponthier",
     "title": "Hell Is A Crowded Room",
     "source": "caprice_indie_folk",
@@ -233888,12 +233876,6 @@
     "title": "I ·because Evident Is God’s Wrath From Heaven Against All Impiety And Injustice Of Men, That They Stop The Truth With Injustice.",
     "source": "caprice_post_metal",
     "_v116_fifo_seq": 62901
-  },
-  {
-    "artist": "Mac DeMarco",
-    "title": "All Of Your Yesterdays",
-    "source": "flux_lounge",
-    "_v116_fifo_seq": 62902
   },
   {
     "artist": "Adam Green",
@@ -238694,5 +238676,147 @@
     "title": "Up and Away (feat. Atomic Fruit)",
     "source": "radio_robotic",
     "_v116_fifo_seq": 63567
+  },
+  {
+    "artist": "David Duchovny",
+    "title": "Another Year",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 63568
+  },
+  {
+    "artist": "Marumari",
+    "title": "Super Botany",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 63569
+  },
+  {
+    "artist": "Amplifier",
+    "title": "Solaris",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 63570
+  },
+  {
+    "artist": "Shlohmo",
+    "title": "Socks",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 63571
+  },
+  {
+    "artist": "Boy Scouts",
+    "title": "A Lot To Ask",
+    "source": "flux_lounge",
+    "_v116_fifo_seq": 47871,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1lqIkknUGp0TofqKUhxT4W",
+          "title": "It Takes a Lot to Know a Man",
+          "artists": [
+            "Damien Rice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7jyqMTK8lS2NixYeeagoaq",
+          "title": "A Lot to Ask",
+          "artists": [
+            "Taylor Vick"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6AshXllQhobwSXsdpgp41w",
+          "title": "Johnny P's Caddy",
+          "artists": [
+            "Benny The Butcher",
+            "J. Cole"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "03rhu2vIylSFLUagt7wi5D",
+          "title": "I Will Never Let You Down",
+          "artists": [
+            "Rita Ora"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "59ClUavkkfRhryajZBn2Lf",
+          "title": "Johnny P's Caddy",
+          "artists": [
+            "Benny The Butcher",
+            "J. Cole"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7crOLVTdtuCxsPVnrZJxSZ",
+          "title": "Stonewall Riots Forever",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2WCbUIIPHbX6t9M0UH0p4S",
+          "title": "Lies",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "67Fe2ubhO1I2VEWeVPLyFC",
+          "title": "Hard Times - Royalty In Exile",
+          "artists": [
+            "The Scabs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5BPdgdjznQ8ukm9m47vf4t",
+          "title": "NO MEMORY",
+          "artists": [
+            "The Kid k.k"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Boy Scouts A Lot To Ask"
+      ],
+      "request_kind": "search",
+      "replay_query": "Boy Scouts A Lot To Ask",
+      "hints": [
+        {
+          "title": "A Lot to Ask",
+          "artists": [
+            "Taylor Vick"
+          ],
+          "id": "7jyqMTK8lS2NixYeeagoaq",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Boy Scouts A Lot To Ask"
+      ],
+      "at": 1797308660,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797312260
   }
 ]
