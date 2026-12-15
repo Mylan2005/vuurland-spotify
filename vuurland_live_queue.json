@@ -15041,12 +15041,6 @@
     "_v116_fifo_seq": 25180
   },
   {
-    "artist": "The Smashing Pumpkins",
-    "title": "Go",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 25181
-  },
-  {
     "artist": "BELLE AND SEBASTIAN",
     "title": "I'm a Cuckoo",
     "source": "dark_edge",
@@ -238761,12 +238755,6 @@
     "_v116_fifo_seq": 63670
   },
   {
-    "artist": "The Smashing Pumpkins",
-    "title": "1979",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 63671
-  },
-  {
     "artist": "Rolling Stones",
     "title": "19th Nervous Breakdown",
     "source": "pinguin_indie",
@@ -242254,5 +242242,209 @@
     "title": "long time no see",
     "source": "soma_fluid",
     "_v116_fifo_seq": 64101
+  },
+  {
+    "artist": "Bill Ryder-Jones",
+    "title": "Wild Roses",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 64102
+  },
+  {
+    "artist": "Damiak",
+    "title": "iron g",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 64103
+  },
+  {
+    "artist": "Lewis OfMan",
+    "title": "Such A Good Day",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 64104
+  },
+  {
+    "artist": "The Smashing Pumpkins",
+    "title": "Go",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 25181,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4SqPwPrhzdpQiYRLzsimAo",
+          "title": "Goeth The Fall",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "4UjXK6hBEGo5oirGXoDxZd",
+          "title": "The Good In Goodbye",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "1hZ4w26lCGLtxCSRwqXpip",
+          "title": "Who Goes There",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "6BmkL9sza0bIKKO150spdU",
+          "title": "Farewell And Goodnight - Remastered 2012",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "2nOZWtHDoWA9ydRlfnD7Pt",
+          "title": "The Gold Mask",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "6jUjGdh2prOWyI0RlU5Z9B",
+          "title": "Who Goes There",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "1VZGj6BcHwbfLxxYlhk8kI",
+          "title": "Farewell And Goodnight - Remastered 2012",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3zsJOvqd8fkKMlH4keEtiV",
+          "title": "Farewell And Goodnight",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3Rs3ijpSHqedAKABEtrlCA",
+          "title": "God",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "0NUnoNXOa3MBOSeUEOfjbU",
+          "title": "Goodnight - Basic Vocal Rough",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "reason": "short_title_threshold"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"The Smashing Pumpkins\" track:\"Go\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"The Smashing Pumpkins\" track:\"Go\"",
+      "hints": [
+        {
+          "title": "Goeth The Fall",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "id": "4SqPwPrhzdpQiYRLzsimAo",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "The Good In Goodbye",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "id": "4UjXK6hBEGo5oirGXoDxZd",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Who Goes There",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "id": "1hZ4w26lCGLtxCSRwqXpip",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Farewell And Goodnight - Remastered 2012",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "id": "6BmkL9sza0bIKKO150spdU",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "The Gold Mask",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "id": "2nOZWtHDoWA9ydRlfnD7Pt",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Who Goes There",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "id": "6jUjGdh2prOWyI0RlU5Z9B",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Farewell And Goodnight - Remastered 2012",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "id": "1VZGj6BcHwbfLxxYlhk8kI",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Farewell And Goodnight",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "id": "3zsJOvqd8fkKMlH4keEtiV",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"The Smashing Pumpkins\" track:\"Go\""
+      ],
+      "at": 1797330885,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797334485
   }
 ]
