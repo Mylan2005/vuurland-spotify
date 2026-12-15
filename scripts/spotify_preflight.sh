@@ -129,3 +129,5 @@ python3 test_v302_kexp_astral_plane_offline.py
 python3 test_v303_prog_sources_offline.py
 
 python3 -m unittest -v test_v305_spotify_quota_offline.py
+
+python3 -m unittest -v test_private_volume_review_offline.py
