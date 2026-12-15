@@ -242720,52 +242720,6 @@
     "_v116_fifo_seq": 64339
   },
   {
-    "artist": "El Michels Affair & Clairo",
-    "title": "Lavender Buds",
-    "source": "kexp_astral_plane",
-    "_v116_fifo_seq": 50645,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "3755f0ihUO09qh3dg7AH5A",
-          "title": "Lavender Buds",
-          "artists": [
-            "El Michels Affair"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "v293_complete_credit_search",
-      "v272_queries": [
-        "\"El Michels Affair\" Lavender Buds",
-        "artist:\"El Michels Affair\" track:\"Lavender Buds\""
-      ],
-      "request_kind": "search",
-      "replay_query": "artist:\"El Michels Affair\" track:\"Lavender Buds\"",
-      "hints": [
-        {
-          "title": "Lavender Buds",
-          "artists": [
-            "El Michels Affair"
-          ],
-          "id": "3755f0ihUO09qh3dg7AH5A",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "\"El Michels Affair\" Lavender Buds",
-        "artist:\"El Michels Affair\" track:\"Lavender Buds\""
-      ],
-      "at": 1797340655,
-      "reason": "title_found_credit_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 2,
-    "_v34_retry_at": 1797362255
-  },
-  {
     "artist": "Bonobo",
     "title": "Days To Come (Feat. Bajka)",
     "source": "dj_neihtul",
@@ -247755,5 +247709,59 @@
     "title": "Golden Years",
     "source": "eight_radio",
     "_v116_fifo_seq": 65017
+  },
+  {
+    "artist": "Amenra",
+    "title": "Le Fils. Des Faux",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 65018
+  },
+  {
+    "artist": "Langhorne Slim",
+    "title": "Strawberry Mansion",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 65019
+  },
+  {
+    "artist": "Holly Henry",
+    "title": "Sink",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 65020
+  },
+  {
+    "artist": "Fall Therapy",
+    "title": "Abraded",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 65021
+  },
+  {
+    "artist": "David Bowie",
+    "title": "Sound And Vision",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 65022
+  },
+  {
+    "artist": "Pomplamoose",
+    "title": "The Middle",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 65023
+  },
+  {
+    "artist": "Cloudkicker",
+    "title": "Explore, be curious",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 65024
+  },
+  {
+    "artist": "Shlohmo",
+    "title": "Just Us",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 65025
+  },
+  {
+    "artist": "Navvi",
+    "title": "From The End And Start",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 65026
   }
 ]
