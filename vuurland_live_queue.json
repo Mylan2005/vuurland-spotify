@@ -191492,122 +191492,6 @@
     "_v116_fifo_seq": 57115
   },
   {
-    "artist": "El Michels Affair & Clairo",
-    "title": "Lavender Buds",
-    "source": "kexp_astral_plane",
-    "_v116_fifo_seq": 50645,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "3755f0ihUO09qh3dg7AH5A",
-          "title": "Lavender Buds",
-          "artists": [
-            "El Michels Affair"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1yk05jkWSIISFjktGvL4CQ",
-          "title": "Nettle Leaves",
-          "artists": [
-            "El Michels Affair"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
-          "title": "Four Times More",
-          "artists": [
-            "Elisa Waut"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5FzRD0vdPEC1kcdxXNKAHV",
-          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
-          "artists": [
-            "Portland"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "11Rog2AXemiY23BE8U5syG",
-          "title": "lavender salt",
-          "artists": [
-            "Emma Bale"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3XXeCqm0BFF3vo9YBkMB94",
-          "title": "Fly",
-          "artists": [
-            "Machiavel"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3JnLAodzKMi3zKdh0YsLP8",
-          "title": "Always on the Run",
-          "artists": [
-            "Admiral Freebee"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5T4w6l6sGHZD8P0FPgG71f",
-          "title": "Fleur De Buda",
-          "artists": [
-            "Della Bosiers"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5mbbTVHb8grXHGZPJr3raB",
-          "title": "Seven Horses In The Sky",
-          "artists": [
-            "The Pebbles"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6HSGMOYAFEARFbVdBAbh8i",
-          "title": "Het Kan Niet Zijn",
-          "artists": [
-            "Will Tura"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "v272_queries": [
-        "\"El Michels Affair\" Lavender Buds"
-      ],
-      "request_kind": "search",
-      "replay_query": "\"El Michels Affair\" Lavender Buds",
-      "hints": [
-        {
-          "title": "Lavender Buds",
-          "artists": [
-            "El Michels Affair"
-          ],
-          "id": "3755f0ihUO09qh3dg7AH5A",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "\"El Michels Affair\" Lavender Buds"
-      ],
-      "at": 1797053572,
-      "reason": "title_found_credit_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797057172
-  },
-  {
     "artist": "Darkfield",
     "title": "Halcyon",
     "source": "caprice_post_metal",
@@ -243650,5 +243534,99 @@
     "title": "Rock and Roll (Remaster)",
     "source": "eight_radio",
     "_v116_fifo_seq": 64331
+  },
+  {
+    "artist": "RubbeDub",
+    "title": "Sonar",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 64332
+  },
+  {
+    "artist": "Dana Gavanski",
+    "title": "Indigo Highway",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 64333
+  },
+  {
+    "artist": "MD",
+    "title": "10",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 64334
+  },
+  {
+    "artist": "Bien et Toi",
+    "title": "Rainbow Tables feat Biig Piig",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 64335
+  },
+  {
+    "artist": "IQ",
+    "title": "Ocean",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 64336
+  },
+  {
+    "artist": "The Mars Volta",
+    "title": "Cygnus....Vismund Cygnus",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 64337
+  },
+  {
+    "artist": "Rituals of Mine",
+    "title": "65th St",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 64338
+  },
+  {
+    "artist": "D33J",
+    "title": "Sleeping Out",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 64339
+  },
+  {
+    "artist": "El Michels Affair & Clairo",
+    "title": "Lavender Buds",
+    "source": "kexp_astral_plane",
+    "_v116_fifo_seq": 50645,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3755f0ihUO09qh3dg7AH5A",
+          "title": "Lavender Buds",
+          "artists": [
+            "El Michels Affair"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "v293_complete_credit_search",
+      "v272_queries": [
+        "\"El Michels Affair\" Lavender Buds",
+        "artist:\"El Michels Affair\" track:\"Lavender Buds\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"El Michels Affair\" track:\"Lavender Buds\"",
+      "hints": [
+        {
+          "title": "Lavender Buds",
+          "artists": [
+            "El Michels Affair"
+          ],
+          "id": "3755f0ihUO09qh3dg7AH5A",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"El Michels Affair\" Lavender Buds",
+        "artist:\"El Michels Affair\" track:\"Lavender Buds\""
+      ],
+      "at": 1797340655,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797362255
   }
 ]
