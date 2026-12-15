@@ -15059,12 +15059,6 @@
     "_v116_fifo_seq": 25142
   },
   {
-    "artist": "Hotline TNT",
-    "title": "Transition Lens",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 25143
-  },
-  {
     "artist": "IMELDA MAY",
     "title": "Call Me",
     "source": "dark_edge",
@@ -237460,5 +237454,110 @@
     "title": "Southern Grammar",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 63370
+  },
+  {
+    "artist": "Rialto",
+    "title": "Remembering To Forget",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 63371
+  },
+  {
+    "artist": "Metric",
+    "title": "Black Sheep",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 63372
+  },
+  {
+    "artist": "dalot",
+    "title": "missing pieces",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 63373
+  },
+  {
+    "artist": "Nicholas Cheung",
+    "title": "DAT JAZZ",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 63374
+  },
+  {
+    "artist": "Hotline TNT",
+    "title": "Transition Lens",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 25143,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Eob4vmlBF2GBk6soMRfOc",
+          "title": "Producelast - Radio Edit",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5GyTCEDF8nSywTlL56Ypoc",
+          "title": "White Line - Original Mix",
+          "artists": [
+            "Krid Snero"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6jV43ES7D2tE58YFBnS9Ed",
+          "title": "Into Temptation",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0E4rdzKGOOVrk0blU7iDHo",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Hotline TNT Transition Lens"
+      ],
+      "request_kind": "search",
+      "replay_query": "Hotline TNT Transition Lens",
+      "hints": [],
+      "queries": [
+        "Hotline TNT Transition Lens"
+      ],
+      "at": 1797301182,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797304782
   }
 ]
