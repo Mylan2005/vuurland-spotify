@@ -109,6 +109,21 @@ def assess(log, queue):
         else:
             status = 'Historisch/uitgeschakeld'
         out.append(f'| {name} | {status} | {seen[name]} | {ok[name]} | {searched[key]} | {misses[key]} | {added[key]} | {counts[key]} |')
+    # Search and addition are not one-to-one (cached matches exist). Report
+    # observed outcomes rather than calling every addition a successful Search.
+    out.extend(['', '## Samenvatting van deze runner', '',
+        f'- Zoekbeurten: **{sum(searched.values())}**',
+        f'- Gemelde mislukte matches: **{sum(misses.values())}**',
+        f'- Toevoegingen: **{sum(added.values())}**',
+        f'- Wachtende items: **{sum(counts.values())}** (indien wachtrij leesbaar)',
+        '', '| Bron | Gemelde missers / zoekbeurten | Signaal |',
+        '|---|---:|---|'])
+    for key,name in {**ACTIVE_SOURCES, **ARCHIVE_SOURCES}.items():
+        n,m = searched[key],misses[key]
+        rate = f'{m}/{n} ({100*m/n:.1f}%)' if n and m <= n else f'{m}/{n} (onvolledige meting)' if m else 'geen zoekmeting'
+        signal = ('onderzoek matcher' if n >= 5 and 2*m >= n else
+                  'kleine steekproef' if n < 5 else 'geen verhoogd signaal')
+        out.append(f'| {name} | {rate} | {signal} |')
     out.extend(['',warning,'',
       '⚠️ Spotify Search telt echte zoekbeurten, niet geslaagde nummers. Bij een volle wachtrij zonder zoekbeurten moet de bronselectie onderzocht worden. ',
       '⚠️ Een bron die wel gecontroleerd is maar geen nummers toevoegt, is niet per se defect. '
