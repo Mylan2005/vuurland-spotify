@@ -31,6 +31,7 @@ import v271_general_metadata as v271
 import v272_general_recovery as v272
 import v293_matcher_recovery as v293
 import v315_radio_spelling as v315
+import v316_radio_memory as v316
 import v295_catalog_audit as v295
 import v296_owner_volume4 as v296
 import v298_full_inventory as v298
@@ -4224,6 +4225,11 @@ def find_spotify_track(
             if _v315_hint:
                 query = _v315_hint
                 matcher_state["strategy"] = "v315_independent_radio_spelling"
+            elif search_variant >= 1:
+                _v316_hint = v316.query(artist, title, matcher_state, search_variant, protected_query)
+                if _v316_hint:
+                    query = _v316_hint
+                    matcher_state["strategy"] = "v316_distinct_full_identity"
         v272.remember_query(matcher_state, query)
     # v279: try the requested new credit without an extra Spotify request.
     # Known historical songs also get a label-verified original album query.
@@ -8665,7 +8671,8 @@ def sync():
 
     seen = load_seen()
     cache = load_cache()
-
+    _v316_variants = v316.update(cache, radio_sources)
+    print(f"v316: {_v316_variants} bronspellinggroepen, {len(cache[v316.KEY])} radio-observaties.")
     # One-time recovery of legacy laut.fm language-review deferrals.
     # Do not reset Spotify retry/candidate strategy cooldowns.
     if not cache.get("__laut_fm_shared_language_filter_v1"):
