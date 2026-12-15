@@ -19,6 +19,21 @@ DARK_EDGE_BLOCKED_ARTISTS = frozenset({
     "fat dog",
 })
 
+# v313: owner feedback 2026-12-15. Small, explicit taste exclusions across
+# every source, including the two anchor programmes. No inferred genre,
+# artist popularity, language or nationality; no blanket hip-hop ban.
+# De La Soul is directly rejected by the owner; the other exact identities
+# implement the requested stricter classic-rap/punk policy.
+# A guest credit on a different main artist is NOT sufficient to reject.
+TASTE_CORE_EXCLUDED_PRIMARY = frozenset({
+    "de la soul",
+    "the vandals", "vandals",
+    "run d m c", "run dmc", "rundmc",
+    "public enemy",
+    "n w a", "nwa",
+})
+
+
 # Gebruikerskeuzes uit de zes weekoverzichten (11-11-2026): 35 verboden tracks.
 # The Chemical Brothers - Hey Boy Hey Girl is uitdrukkelijk WEL toegestaan.
 # Bewaar artiest én titel; geen algemeen genreverbod of landfilter.
@@ -121,6 +136,14 @@ def dark_edge_reject_reason(artist, title):
     t = _key(title)
     if not a or not t:
         return "lege artiest/titel"
+    # Keep whole band identities intact, and interpret only explicit guest
+    # markers as a primary artist boundary. Never guess based on substrings.
+    primary = re.split(
+        r"\s*\(\s*(?:feat\.?|ft\.?|featuring|with)\s+|\s+(?:feat\.?|ft\.?|featuring|with)\s+",
+        a, maxsplit=1, flags=re.I,
+    )[0].strip()
+    if _song_key(primary) in TASTE_CORE_EXCLUDED_PRIMARY:
+        return "geblokkeerde dance-/EDM-, punk-/metalartiest of persoonlijke uitzondering"
     if _is_user_blocked_track(artist, title):
         return "gebruikerskeuze: expliciet uitgesloten opname"
 
