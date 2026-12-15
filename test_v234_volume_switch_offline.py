@@ -156,3 +156,25 @@ for response in ({}, {"total":None}, {"total":-1}, {"total":True}):
     else:
         raise AssertionError("invalid count accepted")
 print("v314: oldest gap refill, hourly checks, restart, no dedupe/cursor changes.")
+
+
+# Cached full frontier with a new manual deletion: do not create another volume.
+scope["PLAYLIST_ID"] = "synthetic-single"
+scope["_get_playlist_total"] = lambda _: 9999
+with patch("time.time",return_value=200000):
+    assert choose({"__vuurland_volume_playlists":{"1":"synthetic-single"},
+                   "__vuurland_active_volume":1,
+                   "__vuurland_active_playlist_id":"synthetic-single",
+                   "__vuurland_active_playlist_count":10000})==("synthetic-single",1,9999)
+
+# A URI with an unresolved POST to a different volume cannot be appended.
+add_fn = next(n for n in tree.body if isinstance(n,ast.FunctionDef)
+              and n.name=="add_tracks")
+pending = {"__v247_uncertain_playlist_appends":{
+    "old|spotify:track:synthetic":{"playlist_id":"old","uri":"spotify:track:synthetic"}}}
+def unexpected_request(*args, **kwargs):
+    raise AssertionError("cross-volume uncertain URI must not reach Spotify")
+add_scope = {"is_blocked_german_spotify_uri":lambda _:False,
+             "load_cache":lambda:pending, "spotify_request":unexpected_request}
+exec(compile(ast.Module(body=[add_fn],type_ignores=[]),"<add>", "exec"),add_scope)
+assert add_scope["add_tracks"]("new",["spotify:track:synthetic"]) is None
