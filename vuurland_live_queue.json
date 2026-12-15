@@ -130989,12 +130989,6 @@
     "_v116_fifo_seq": 47879
   },
   {
-    "artist": "Katerinha",
-    "title": "Trippin",
-    "source": "flux_lounge",
-    "_v116_fifo_seq": 47882
-  },
-  {
     "artist": "You Say Party! We Say Die!",
     "title": "Laura Palmer",
     "source": "indie_select",
@@ -239714,5 +239708,79 @@
     "title": "Burner",
     "source": "soma_fluid",
     "_v116_fifo_seq": 63709
+  },
+  {
+    "artist": "WIDOWSPEAK",
+    "title": "The One I Love",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 63710
+  },
+  {
+    "artist": "Alan Pownall",
+    "title": "Colourful Day",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 63711
+  },
+  {
+    "artist": "Minor Majority",
+    "title": "Think I'm Up for You & I",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 63712
+  },
+  {
+    "artist": "Squid",
+    "title": "The Blades",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 63713
+  },
+  {
+    "artist": "Liquid Tension Experiment, Mike Portnoy, John Petrucci, Tony Levin, Jordan Rudess",
+    "title": "Kindred Spirits",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 63714
+  },
+  {
+    "artist": "Katerinha",
+    "title": "Trippin",
+    "source": "flux_lounge",
+    "_v116_fifo_seq": 47882,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3QstSf9OaEPhF3e9o1BpXG",
+          "title": "Trippin",
+          "artists": [
+            "Temkina"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Katerinha\" track:\"Trippin\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Katerinha\" track:\"Trippin\"",
+      "hints": [
+        {
+          "title": "Trippin",
+          "artists": [
+            "Temkina"
+          ],
+          "id": "3QstSf9OaEPhF3e9o1BpXG",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Katerinha\" track:\"Trippin\""
+      ],
+      "at": 1797314650,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797318250
   }
 ]
