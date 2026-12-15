@@ -200,6 +200,11 @@ def encoding_retry_relevant(artist,title):
 # Sources: thecure.com/clip/1015-saturday-night/; daftpunk.com/ram10/
 # Qobuz Tehranto EP; MusicBrainz Intermix; Indiestyle Magnolia.
 _RELEASE_HINTS={
+    # December 2026 releases, independently verified via label/artist listings.
+    ("this is the kit","lamp post"):"Lamp Post",
+    ("ólafur arnalds & nils frahm","time flies"):"Time Flies",
+    ("ethel cain","punish ii"):"Punish II",
+    ("bruit ≤","the machine is burning (live at gésu church, 2021)"):"Live Session Collection",
     ("strict border","zebra crossing (original mix)"):"Tehranto EP",
     ("intermix","voices"):"Intermix",
     ("mantis","miasma"):"Magnolia",
@@ -211,6 +216,10 @@ _TRUNCATED=re.compile(r"(?:/\s*)?(?:\.{3}|…)\s*[)\]]*\s*$")
 
 def release_metadata(artist,title):
     a,t=str(artist).strip(),str(title).strip()
+    # Duyster 838's "Punish It" is the likely misprint of the 2 Dec 2026
+    # single "Punish II", not the original 2024 "Punish".
+    if (a.casefold(),t.casefold())==("ethel cain","punish it"):
+        t="Punish II"
     if (a.casefold(),t.casefold())==("the cure","1015 saturday night"):
         t="10:15 Saturday Night"
     if (a.casefold(),t.casefold())==("daft punk & the voidz","infinity repeating (2013 demo)"):
@@ -260,6 +269,15 @@ def release_query(artist,title,state,attempt,protected=False):
     album=_RELEASE_HINTS.get((a.casefold(),t.casefold()))
     if album:
         options.append(f'artist:{q(a.split(" feat. ")[0])} album:{q(album)} track:{q(t)}')
+    # Retrieval only: retain both co-artists and the exact live version in
+    # the normal acceptance target, even when the query uses shorter fields.
+    if (a.casefold(),t.casefold())==("ólafur arnalds & nils frahm","time flies"):
+        options.extend([f'artist:{q("Ólafur Arnalds")} track:{q(t)}',
+                        f'artist:{q("Nils Frahm")} track:{q(t)}'])
+    if (a.casefold(),t.casefold())==("bruit ≤","the machine is burning (live at gésu church, 2021)"):
+        options.extend([f'artist:{q("BRUIT")} track:{q("The Machine Is Burning")} {q("Live at Gésu Church")}',
+                        f'{q("BRUIT")} {q("The Machine Is Burning")} {q("Live at Gésu Church")}'])
+
     # Search only for alternative time notation; unknown 4-digit numbers
     # are not rewritten or accepted as a clock without other evidence.
     clock=clock_query_title(t)

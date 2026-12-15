@@ -85,6 +85,7 @@ def enqueue_recent(cache,queue,seen,*,data_dir,key_func,allowed,in_playlist):
     queued={key_func(x.get("artist",""),x.get("title","")) for x in queue}
     known=set(cache.get("__playlist_keys",[]))
     added = 0
+    newly_enqueued = set()
     for pid,songs in sorted(episodes.items(),key=lambda x:int(x[0])):
         if int(pid)<FIRST_PID: continue
         for artist,title in songs:
@@ -97,7 +98,48 @@ def enqueue_recent(cache,queue,seen,*,data_dir,key_func,allowed,in_playlist):
             item={"artist":artist,"title":title,"source":"duyster","_v274_pid":int(pid)}
             queue.append(item)
             queued.add(key)
+            newly_enqueued.add(key)
             added += 1
+    # Owner-requested one-time recheck of these exact source observations.
+    # Do not reset the episode cursor, reorder the FIFO, or bypass exclusions.
+    requested = {
+        ("Bruit ≤", "The Machine Is Burning (Live at Gésu Church, 2021)"),
+        ("Ethel Cain", "Punish It"),
+        ("Ólafur Arnalds & Nils Frahm", "Time Flies"),
+        ("This Is The Kit", "Lamp Post"),
+    }
+    retried = set(cache.get("__duyster_838_recheck_v1", []))
+    for artist, title in episodes.get("838", []):
+        if (artist, title) not in requested:
+            continue
+        key = key_func(artist, title)
+        if key in newly_enqueued:
+            retried.add(key)
+        if key in retried:
+            continue
+        if key in queued or key in known or key in seen or in_playlist(artist, title, known) or not allowed(artist, title):
+            continue
+        # Release only this exact source failure, never any positive match or
+        # account-wide quota/cooldown. The normal matcher must still validate.
+        for name in ("__v50_duyster_unmatched", "__v47_failed_tracks",
+                     "__v51_radio_unmatched", "__v51_radio_failed_searches",
+                     "__v51_radio_failed_cycles"):
+            mapping = cache.get(name)
+            if isinstance(mapping, dict):
+                record = mapping.get(key)
+                if isinstance(record, dict) and record.get("source") not in (None, "duyster"):
+                    continue
+                mapping.pop(key, None)
+        for name in tuple(cache):
+            if re.fullmatch(r"__not_found_v\d+__" + re.escape(key), name):
+                cache.pop(name, None)
+        queue.append({"artist": artist, "title": title, "source": "duyster",
+                      "_v274_pid": 838, "_v34_search_variant": 0, "_v270_retry": True})
+        queued.add(key)
+        retried.add(key)
+        added += 1
+    if retried:
+        cache["__duyster_838_recheck_v1"] = sorted(retried)
     return added
 
 
