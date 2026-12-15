@@ -142,7 +142,11 @@ def dark_edge_reject_reason(artist, title):
         r"\s*\(\s*(?:feat\.?|ft\.?|featuring|with)\s+|\s+(?:feat\.?|ft\.?|featuring|with)\s+",
         a, maxsplit=1, flags=re.I,
     )[0].strip()
-    if _song_key(primary) in TASTE_CORE_EXCLUDED_PRIMARY:
+    # Explicit paired primary credit is still the same excluded main act.
+    # Do not ban a wanted primary artist merely because of a guest.
+    primary_key = _song_key(primary)
+    paired_primary = re.split(r"\s+(?:&|x|×|vs\.?)\s+|\s*;\s*", primary, maxsplit=1, flags=re.I)[0]
+    if primary_key in TASTE_CORE_EXCLUDED_PRIMARY or _song_key(paired_primary) in TASTE_CORE_EXCLUDED_PRIMARY:
         return "geblokkeerde dance-/EDM-, punk-/metalartiest of persoonlijke uitzondering"
     if _is_user_blocked_track(artist, title):
         return "gebruikerskeuze: expliciet uitgesloten opname"
