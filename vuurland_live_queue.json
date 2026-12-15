@@ -158022,129 +158022,6 @@
     "_v116_fifo_seq": 52500
   },
   {
-    "artist": "Dean & Britta, Sonic Boom",
-    "title": "Christmas Can't Be Far Away",
-    "source": "kexp_astral_plane",
-    "_v116_fifo_seq": 50619,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "4Ze03sayKc5Ad3zfdsP3kv",
-          "title": "Christmas Can't Be Far Away",
-          "artists": [
-            "Dean & Britta",
-            "Sonic Boom",
-            "Dean Wareham",
-            "Britta Phillips"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5O32glMrMZrLaQJf49JE5V",
-          "title": "Second To Numb",
-          "artists": [
-            "Kings of Convenience"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1qIgyDoc2rwtq8w49jeWL8",
-          "title": "Oh Love",
-          "artists": [
-            "Green Day"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3WISqO5EtteMYlfpmJhqHg",
-          "title": "DNA",
-          "artists": [
-            "Empire Of The Sun"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7d0VYHsLGjonizpQboVOL2",
-          "title": "Leave A Light On",
-          "artists": [
-            "Marble Sounds"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6HSGMOYAFEARFbVdBAbh8i",
-          "title": "Het Kan Niet Zijn",
-          "artists": [
-            "Will Tura"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6ByXFf6kCrkM5oOfFyOKMU",
-          "title": "I Can't Keep My Hands Of You",
-          "artists": [
-            "The Dinky Toys"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1B9HXM3nYKGOrkpWTAOS8n",
-          "title": "Can't Hear You Now",
-          "artists": [
-            "Mike Shinoda"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "22czgsXJkPnGzkJMXQyMFX",
-          "title": "Remember?",
-          "artists": [
-            "ise"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3dP0pLbg9OfVwssDjp9aT0",
-          "title": "Satisfied",
-          "artists": [
-            "Renée Elise Goldsberry",
-            "Original Broadway Cast of Hamilton"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "v272_queries": [
-        "\"Sonic Boom\" Christmas Can't Be Far Away"
-      ],
-      "request_kind": "search",
-      "replay_query": "\"Sonic Boom\" Christmas Can't Be Far Away",
-      "hints": [
-        {
-          "title": "Christmas Can't Be Far Away",
-          "artists": [
-            "Dean & Britta",
-            "Sonic Boom",
-            "Dean Wareham",
-            "Britta Phillips"
-          ],
-          "id": "4Ze03sayKc5Ad3zfdsP3kv",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "\"Sonic Boom\" Christmas Can't Be Far Away"
-      ],
-      "at": 1796881859,
-      "reason": "title_found_credit_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1796885459
-  },
-  {
     "artist": "Next Week's Washing",
     "title": "Where Did I Go Wrong",
     "source": "dkfm_shoegaze",
@@ -241943,5 +241820,105 @@
     "title": "Beer Cans & Bubblegum",
     "source": "soma_fluid",
     "_v116_fifo_seq": 64040
+  },
+  {
+    "artist": "Tip Top Tellix",
+    "title": "Bilbao",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 64041
+  },
+  {
+    "artist": "My First Time",
+    "title": "Picture Of Health",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 64042
+  },
+  {
+    "artist": "Basalt Shrine",
+    "title": "In the Dirt's Embrace",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 64043
+  },
+  {
+    "artist": "Last Days",
+    "title": "Dying Minutes",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 64044
+  },
+  {
+    "artist": "THUS LOVE",
+    "title": "Birthday Song",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 64045
+  },
+  {
+    "artist": "IQ",
+    "title": "Frequency",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 64046
+  },
+  {
+    "artist": "Cosmic Cathedral",
+    "title": "Launch Out, Pt. One",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 64047
+  },
+  {
+    "artist": "Hundred Waters",
+    "title": "Inncocent (Illangelo's Confessional Remix)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 64048
+  },
+  {
+    "artist": "Dean & Britta, Sonic Boom",
+    "title": "Christmas Can't Be Far Away",
+    "source": "kexp_astral_plane",
+    "_v116_fifo_seq": 50619,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4Ze03sayKc5Ad3zfdsP3kv",
+          "title": "Christmas Can't Be Far Away",
+          "artists": [
+            "Dean & Britta",
+            "Sonic Boom",
+            "Dean Wareham",
+            "Britta Phillips"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "\"Sonic Boom\" Christmas Can't Be Far Away",
+        "artist:\"Dean & Britta, Sonic Boom\" track:\"Christmas Cant Be Far Away\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Dean & Britta, Sonic Boom\" track:\"Christmas Cant Be Far Away\"",
+      "hints": [
+        {
+          "title": "Christmas Can't Be Far Away",
+          "artists": [
+            "Dean & Britta",
+            "Sonic Boom",
+            "Dean Wareham",
+            "Britta Phillips"
+          ],
+          "id": "4Ze03sayKc5Ad3zfdsP3kv",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Sonic Boom\" Christmas Can't Be Far Away",
+        "artist:\"Dean & Britta, Sonic Boom\" track:\"Christmas Cant Be Far Away\""
+      ],
+      "at": 1797328285,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797349885
   }
 ]
