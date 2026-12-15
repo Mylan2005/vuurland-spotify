@@ -1362,12 +1362,6 @@
     "_v116_fifo_seq": 17054
   },
   {
-    "artist": "highspire",
-    "title": "disappears",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17087
-  },
-  {
     "artist": "FogPark",
     "title": "the end of broadcaster",
     "source": "dkfm_shoegaze",
@@ -248106,5 +248100,181 @@
     "title": "Pasteis De Belem",
     "source": "soma_fluid",
     "_v116_fifo_seq": 65069
+  },
+  {
+    "artist": "Jose Gonzalez",
+    "title": "Stay Alive",
+    "source": "radio_x_chilled",
+    "_v116_fifo_seq": 65070
+  },
+  {
+    "artist": "Seasurfer",
+    "title": "We Run",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 65071
+  },
+  {
+    "artist": "Toundra",
+    "title": "Cartavio",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 65072
+  },
+  {
+    "artist": "Jesu",
+    "title": "Homesick",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 65073
+  },
+  {
+    "artist": "Magic Giant",
+    "title": "Eyes Wide",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 65074
+  },
+  {
+    "artist": "The Magic Lantern",
+    "title": "Albatross",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 65075
+  },
+  {
+    "artist": "Loess",
+    "title": "Fleiter",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 65076
+  },
+  {
+    "artist": "Jenn Champion",
+    "title": "Surf Wax America",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 65077
+  },
+  {
+    "artist": "StriveAU",
+    "title": "i s t h e r e s o m e t h i n g w r o n g w i t h m e",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 65078
+  },
+  {
+    "artist": "Sorrow",
+    "title": "Elixir",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 65079
+  },
+  {
+    "artist": "highspire",
+    "title": "disappears",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17087,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "51lCeyeSVMX53eoYrVOQkD",
+          "title": "It Disappears",
+          "artists": [
+            "Highspire"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "2LG0Ow4YPJM14THNlz58GZ",
+          "title": "High Wire",
+          "artists": [
+            "Trixie Whitley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1pNCZYulPD66q26WaXE7rr",
+          "title": "Return To Dust",
+          "artists": [
+            "High Hi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5npRoXKFTBMeEOlj9XBgtr",
+          "title": "Daggers",
+          "artists": [
+            "High Hi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1xNPCddVIAB22aEz6zj4lP",
+          "title": "Alone",
+          "artists": [
+            "Whispering Sons"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "29mtMupE3qrkjtnkWaqjdd",
+          "title": "High on a Wire",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4SD5ttMTZP2HF3EP9bWe4W",
+          "title": "Synrise",
+          "artists": [
+            "GOOSE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4w8cqBtbP0yuT4S6Qf7NBJ",
+          "title": "Disappointed in the Sun",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5KER2YhYFgzVhTeZgMHOFq",
+          "title": "Yoshime",
+          "artists": [
+            "High Hi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3SvD8Gj9U5wxQaz3dZhusW",
+          "title": "Running",
+          "artists": [
+            "High Hi"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Highspire disappears"
+      ],
+      "request_kind": "search",
+      "replay_query": "Highspire disappears",
+      "hints": [
+        {
+          "title": "It Disappears",
+          "artists": [
+            "Highspire"
+          ],
+          "id": "51lCeyeSVMX53eoYrVOQkD",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Highspire disappears"
+      ],
+      "at": 1797368383,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797371983
   }
 ]
