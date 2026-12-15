@@ -32,7 +32,8 @@ def col(fieldnames, candidates):
 
 def review(path):
     rows = []
-    counts = Counter()
+    all_rows = []
+    counts = Counter({"total": 0, "policy_candidate": 0, "not_flagged": 0, "incomplete": 0})
     with outside_repo(path).open(encoding="utf-8-sig", newline="") as stream:
         sample = stream.read(8192)
         stream.seek(0)
@@ -45,20 +46,33 @@ def review(path):
         title_col = col(reader.fieldnames, TITLE_COLUMNS)
         if artist_col is None or title_col is None:
             raise ValueError("CSV needs artist and title columns.")
-        for row in reader:
+        for index, row in enumerate(reader, 1):
             counts["total"] += 1
             artist = (row.get(artist_col) or "").strip()
             title = (row.get(title_col) or "").strip()
             if not artist or not title:
                 counts["incomplete"] += 1
+                all_rows.append((index, artist, title, "onvolledig", "artiest of titel ontbreekt"))
                 continue
             reason = global_music_reject_reason(artist, title)
             if reason:
                 counts["policy_candidate"] += 1
                 rows.append((artist, title, reason))
+                all_rows.append((index, artist, title, "verwijderkandidaat", reason))
             else:
                 counts["not_flagged"] += 1
-    return counts, rows
+                all_rows.append((index, artist, title, "niet gemarkeerd", "geen bestaande uitsluiting; nog niet subjectief beoordeeld"))
+    return counts, rows, all_rows
+
+def safe(value):
+    value = str(value)
+    return "'" + value if value.lstrip().startswith(("=", "+", "-", "@")) or value.startswith(("\t", "\r", "\n")) else value
+
+def write_csv(path, headers, rows):
+    with path.open("x", encoding="utf-8-sig", newline="") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(headers)
+        writer.writerows(tuple(map(safe, row)) for row in rows)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -72,16 +86,12 @@ def main():
     results = [review(p) for p in paths]
     dest.mkdir(mode=0o700, parents=True, exist_ok=False)
     summary = {}
-    for i, (counts, rows) in enumerate(results, 1):
+    for i, (counts, rows, all_rows) in enumerate(results, 1):
         summary[str(i)] = dict(counts)
-        with (dest / f"vol{i}_review.csv").open("x", encoding="utf-8", newline="") as stream:
-            writer = csv.writer(stream)
-            writer.writerow(("artist", "title", "reason"))
-            for artist, title, reason in rows:
-                # Prevent spreadsheet formula interpretation of source text.
-                def safe(value):
-                    return "'" + value if value.startswith(("=", "+", "-", "@", "\t", "\r", "\n")) else value
-                writer.writerow(tuple(map(safe, (artist, title, reason))))
+        write_csv(dest / f"vol{i}_review.csv", ("artist", "title", "reason"), rows)
+        write_csv(dest / f"vol{i}_all.csv", ("positie", "artist", "title", "status", "reason"), all_rows)
+    summary["total"] = {key: sum(c[key] for c, _, _ in results)
+                        for key in ("total", "policy_candidate", "not_flagged", "incomplete")}
     (dest / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(json.dumps(summary, indent=2))
     print("Private local review only. No playlist changes. Non-flagged tracks still need subjective review.")
