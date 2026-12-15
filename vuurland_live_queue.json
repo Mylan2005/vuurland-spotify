@@ -140397,12 +140397,6 @@
     "_v116_fifo_seq": 49482
   },
   {
-    "artist": "Fistful of Mercy",
-    "title": "In Vain or True",
-    "source": "caprice_indie_folk",
-    "_v116_fifo_seq": 49483
-  },
-  {
     "artist": "Girls in Hawaii",
     "title": "Goddess",
     "source": "rtbf_jam",
@@ -241644,5 +241638,160 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797330208
+  },
+  {
+    "artist": "Stranger Kings",
+    "title": "The Quit",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 64003
+  },
+  {
+    "artist": "A Place Of Level Earth",
+    "title": "Compressions",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 64004
+  },
+  {
+    "artist": "CTM",
+    "title": "Rehearsal",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 64005
+  },
+  {
+    "artist": "Regina Spektor",
+    "title": "One More Time With Feeling",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 64006
+  },
+  {
+    "artist": "Near The Parenthesis",
+    "title": "Lyra (Amx by Arovane)",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 64007
+  },
+  {
+    "artist": "The Watch",
+    "title": "A.T.L.A.S.",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 64008
+  },
+  {
+    "artist": "Crystal Palace",
+    "title": "Leaving This Land",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 64009
+  },
+  {
+    "artist": "deeB",
+    "title": "E-Type",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 64010
+  },
+  {
+    "artist": "Fistful of Mercy",
+    "title": "In Vain or True",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 49483,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0wgOhYnqZKjOHr6bmdz0aN",
+          "title": "gloria (with sza)",
+          "artists": [
+            "Kendrick Lamar",
+            "SZA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4sRoiXZBLpiRIklm2wy0WZ",
+          "title": "Happier Than Ever",
+          "artists": [
+            "Kelly Clarkson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4x5wof4E5pAFSksJrRMGEd",
+          "title": "In Vain",
+          "artists": [
+            "MANTAH"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4lxsHzNc4ti2ckvhzZ1QFj",
+          "title": "Come Rain or Come Shine",
+          "artists": [
+            "Anna Gréta",
+            "Sigurður Flosason"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5Mz0Cq8ZsTdqo24TT0jx4C",
+          "title": "In Praise Of Sun",
+          "artists": [
+            "Hemelbestormer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "12gjg8tLuKNBN0Z2uywlWu",
+          "title": "Love & Destruction",
+          "artists": [
+            "Daphne Guinness"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3DFr1KjeTHnGA9keHoMkEq",
+          "title": "Fifteen Men on a Dead Man's Chest (Yo Ho Ho and a Bottle of Rum)",
+          "artists": [
+            "Carl Peterson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1U88lCPm6vUtaUi6uTsr8i",
+          "title": "Oblivion Walker",
+          "artists": [
+            "Hippotraktor"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5aluaunaU6gUacq4TEtqfx",
+          "title": "Dreamstate - Single Version",
+          "artists": [
+            "Evil Invaders"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1mpkXVZ11DlfKlszwJ3Bpn",
+          "title": "Hellfire",
+          "artists": [
+            "MILLHAVEN"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "In Vain or True Fistful of"
+      ],
+      "request_kind": "search",
+      "replay_query": "In Vain or True Fistful of",
+      "hints": [],
+      "queries": [
+        "In Vain or True Fistful of"
+      ],
+      "at": 1797326853,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797330453
   }
 ]
