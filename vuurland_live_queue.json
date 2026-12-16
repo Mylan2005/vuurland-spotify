@@ -194812,12 +194812,6 @@
     "_v116_fifo_seq": 57759
   },
   {
-    "artist": "Mabisyo",
-    "title": "The City Of Gold Exists",
-    "source": "soma_fluid",
-    "_v116_fifo_seq": 57761
-  },
-  {
     "artist": "London Grammar",
     "title": "Baby Its You",
     "source": "radio_britannia",
@@ -254665,5 +254659,130 @@
     "title": "Paris Is Burning",
     "source": "radio_robotic",
     "_v116_fifo_seq": 66150
+  },
+  {
+    "artist": "Kaurna Cronin",
+    "title": "Glass Road",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 66151
+  },
+  {
+    "artist": "Southern Empire",
+    "title": "Innocence & Fortune",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 66152
+  },
+  {
+    "artist": "Spock's Beard",
+    "title": "The Light - live",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 66153
+  },
+  {
+    "artist": "Mabisyo",
+    "title": "The City Of Gold Exists",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 57761,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4qiXBBH4DKeoo6FkUiovmD",
+          "title": "City Of Gold",
+          "artists": [
+            "Kid Francescoli",
+            "DEMIGOD"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "40YnJRxB2j2P77wbrPiLEv",
+          "title": "Peaceful Valley",
+          "artists": [
+            "Ryan Adams & The Cardinals"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0cakkyoTlmMjsyovaUPBPD",
+          "title": "City Of Gold",
+          "artists": [
+            "Kid Francescoli",
+            "DEMIGOD"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3b1Bl8sR5G7myDYxU0dJjG",
+          "title": "Peaceful Valley",
+          "artists": [
+            "Ryan Adams & The Cardinals"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "207EmwQcGTBd86S3aTPEI6",
+          "title": "Gold",
+          "artists": [
+            "SX"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2qHUpdBqTF1ULxiNqfr9gi",
+          "title": "A Trick of the Tail - 2007 Remaster",
+          "artists": [
+            "Genesis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1VPNQ1RZ3lXjpkpVUPQIAN",
+          "title": "Gold Junkies",
+          "artists": [
+            "Melanie De Biasio"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4lWvKdPxEfbVJ0kj5zg7wQ",
+          "title": "City of Gold",
+          "artists": [
+            "KB .M"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0KPoWQTvcwpaDUKcjSaYKF",
+          "title": "The Royal Scam - 2025 Remaster",
+          "artists": [
+            "Steely Dan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "The City Of Gold Exists Mabisyo"
+      ],
+      "request_kind": "search",
+      "replay_query": "The City Of Gold Exists Mabisyo",
+      "hints": [],
+      "queries": [
+        "The City Of Gold Exists Mabisyo"
+      ],
+      "at": 1797419437,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797423037
   }
 ]
