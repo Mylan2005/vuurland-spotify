@@ -10526,12 +10526,6 @@
     "_v116_fifo_seq": 23064
   },
   {
-    "artist": "Dum Dum Girls",
-    "title": "Are You OK?",
-    "source": "indie_select",
-    "_v116_fifo_seq": 23066
-  },
-  {
     "artist": "The Chills",
     "title": "Part Past Part Fiction",
     "source": "dkfm_shoegaze",
@@ -254409,12 +254403,6 @@
     "_v116_fifo_seq": 66167
   },
   {
-    "artist": "The Wombats",
-    "title": "Let's Dance To Joy Division",
-    "source": "indie_select",
-    "_v116_fifo_seq": 66168
-  },
-  {
     "artist": "El Michels Affair & Black Thought",
     "title": "Protocol",
     "source": "rtbf_jam",
@@ -256115,5 +256103,179 @@
     "title": "Soaring",
     "source": "soma_fluid",
     "_v116_fifo_seq": 66375
+  },
+  {
+    "artist": "LAURA MARLING",
+    "title": "A hard rains a-gonna fall",
+    "source": "vuurland",
+    "_v116_fifo_seq": 66376
+  },
+  {
+    "artist": "Memories Of A Dead Man",
+    "title": "Sin Eater",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 66377
+  },
+  {
+    "artist": "Doves",
+    "title": "Catch The Sun",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 66378
+  },
+  {
+    "artist": "Lotte Kestner",
+    "title": "Fainting Spells",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 66379
+  },
+  {
+    "artist": "La Femme",
+    "title": "Plaisir Xv",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 66380
+  },
+  {
+    "artist": "Cloudkicker",
+    "title": "You could laugh forever but never end up happy.",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 66381
+  },
+  {
+    "artist": "Child Actor",
+    "title": "Tanya (Forager)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 66382
+  },
+  {
+    "artist": "Sean Pineiro",
+    "title": "Victory & Sorrow",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 66383
+  },
+  {
+    "artist": "Dum Dum Girls",
+    "title": "Are You OK?",
+    "source": "indie_select",
+    "_v116_fifo_seq": 23066,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3TvYT4CzPvN3aVO9SmGDb9",
+          "title": "Are You Okay?",
+          "artists": [
+            "Dum Dum Girls"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "5fMwvrqujbQjUxcNPcYrUF",
+          "title": "Janie's Got A Gun",
+          "artists": [
+            "Aerosmith"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "10thqEvbx1ZhwmhXNcKo1l",
+          "title": "Are You Still Alive",
+          "artists": [
+            "The Bony King of Nowhere"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7cFwopK7QTOgaEwF9JgipA",
+          "title": "Second Nature",
+          "artists": [
+            "Clairo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0hrLSUp6bs9TXI7Cmrht1a",
+          "title": "Are You OK",
+          "artists": [
+            "Catacombs Catalog"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7EePImIKcg2ZEYPRvNYCkL",
+          "title": "Are You OK (Sped Up)",
+          "artists": [
+            "Catacombs Catalog"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4FCv48nw6gPPa5SkQ9gbga",
+          "title": "Lucky",
+          "artists": [
+            "Dermot Kennedy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0rR4EGGNXIN54O1TTM9FMJ",
+          "title": "hello kitty you are dead",
+          "artists": [
+            "i hate people V_x"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0IcSpPddKnOc4aWz2NmVWf",
+          "title": "are u done?",
+          "artists": [
+            "Judith"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Umb6gglUjvJJSe1k41SAl",
+          "title": "Victory",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Are You OK? Dum Dum"
+      ],
+      "request_kind": "search",
+      "replay_query": "Are You OK? Dum Dum",
+      "hints": [
+        {
+          "title": "Are You Okay?",
+          "artists": [
+            "Dum Dum Girls"
+          ],
+          "id": "3TvYT4CzPvN3aVO9SmGDb9",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Are You OK",
+          "artists": [
+            "Catacombs Catalog"
+          ],
+          "id": "0hrLSUp6bs9TXI7Cmrht1a",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Are You OK? Dum Dum"
+      ],
+      "at": 1797431054,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797434654
   }
 ]
