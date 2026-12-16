@@ -218459,115 +218459,6 @@
     "_v116_fifo_seq": 61060
   },
   {
-    "artist": "King Gizzard & The Lizard Wizard",
-    "title": "Mr.Beat",
-    "source": "kexp_astral_plane",
-    "_v116_fifo_seq": 52379,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "18p108iOu6Go9SYZIdPuwe",
-          "title": "21st Century Crooners",
-          "artists": [
-            "Ghinzu"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4ZNLCYJzz8fct8HXZOw1SI",
-          "title": "Chemical",
-          "artists": [
-            "Dead Man Ray"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2ow3kvWNcnOf3DrPppaCzL",
-          "title": "Come To The Supermarket (In Old Peking)",
-          "artists": [
-            "Barbra Streisand"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3hUSTeZvKBhIq52JC35j4Y",
-          "title": "Rags 'n' Run",
-          "artists": [
-            "Admiral Freebee"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5LblJAwoxUcGBY6LyL7Dr6",
-          "title": "Come to the Supermarket in Old Peking",
-          "artists": [
-            "Adèle Anderson"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "57cOaei8cEBsvPlvwlgaul",
-          "title": "Purple Moss",
-          "artists": [
-            "Malibu Ken",
-            "Aesop Rock",
-            "TOBACCO"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5mbbTVHb8grXHGZPJr3raB",
-          "title": "Seven Horses In The Sky",
-          "artists": [
-            "The Pebbles"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "33H7gNwYYqDVzTE7Wy2tg4",
-          "title": "Purple Moss",
-          "artists": [
-            "Malibu Ken",
-            "Aesop Rock",
-            "TOBACCO"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1dPntS2ZSenvSbjgeQaRVH",
-          "title": "No Sleep Till Cali",
-          "artists": [
-            "Bikini Trill"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2byKujuz1VpLbDgekIMsdE",
-          "title": "Fat Sweaty Betty",
-          "artists": [
-            "Insane Clown Posse"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "v272_queries": [
-        "\"King Gizzard\" Mr.Beat"
-      ],
-      "request_kind": "search",
-      "replay_query": "\"King Gizzard\" Mr.Beat",
-      "hints": [],
-      "queries": [
-        "\"King Gizzard\" Mr.Beat"
-      ],
-      "at": 1797208354,
-      "reason": "neither_identity_found"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797211954
-  },
-  {
     "artist": "Daryll Ann",
     "title": "Summerdaze",
     "source": "pinguin_indie",
@@ -249571,5 +249462,67 @@
     "title": "What a world",
     "source": "eight_radio",
     "_v116_fifo_seq": 65334
+  },
+  {
+    "artist": "Brian Campeau",
+    "title": "Underwater Swim",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 65335
+  },
+  {
+    "artist": "Bitcrush",
+    "title": "Dream Unto Fathoms",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 65336
+  },
+  {
+    "artist": "Kate Tempest",
+    "title": "Firesmoke",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 65337
+  },
+  {
+    "artist": "Presto Ballet",
+    "title": "Speed of time",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 65338
+  },
+  {
+    "artist": "Giraffage",
+    "title": "Close 2 Me",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 65339
+  },
+  {
+    "artist": "Bucky",
+    "title": "Violet Skies",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 65340
+  },
+  {
+    "artist": "King Gizzard & The Lizard Wizard",
+    "title": "Mr.Beat",
+    "source": "kexp_astral_plane",
+    "_v116_fifo_seq": 52379,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "v293_complete_credit_search",
+      "v272_queries": [
+        "\"King Gizzard\" Mr.Beat",
+        "artist:\"King Gizzard\" track:\"Mr.Beat\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"King Gizzard\" track:\"Mr.Beat\"",
+      "hints": [],
+      "queries": [
+        "\"King Gizzard\" Mr.Beat",
+        "artist:\"King Gizzard\" track:\"Mr.Beat\""
+      ],
+      "at": 1797381957,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797403557
   }
 ]
