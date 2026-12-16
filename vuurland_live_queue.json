@@ -152537,12 +152537,6 @@
     "_v116_fifo_seq": 51754
   },
   {
-    "artist": "And You Will Know Us By The Trail Of Dead",
-    "title": "Eight Day Hell",
-    "source": "laut_fm_prog_fm",
-    "_v116_fifo_seq": 51755
-  },
-  {
     "artist": "Sonnee",
     "title": "Here",
     "source": "radio_phenix",
@@ -248861,12 +248855,6 @@
     "_v116_fifo_seq": 65290
   },
   {
-    "artist": "sunnO))) & Boris",
-    "title": "The Sinking Belle (Blue Sheep)",
-    "source": "laut_fm_prog_fm",
-    "_v116_fifo_seq": 65291
-  },
-  {
     "artist": "Space Alpe",
     "title": "Unfocused",
     "source": "soma_fluid",
@@ -250678,5 +250666,143 @@
     "title": "Alkaloid",
     "source": "soma_fluid",
     "_v116_fifo_seq": 65520
+  },
+  {
+    "artist": "Raum Kingdom",
+    "title": "Pieris",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 65521
+  },
+  {
+    "artist": "Vic Chesnutt",
+    "title": "Replenished",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 65522
+  },
+  {
+    "artist": "port-royal",
+    "title": "exhausted muse/europe",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 65523
+  },
+  {
+    "artist": "The Wedding Present",
+    "title": "Kennedy",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 65524
+  },
+  {
+    "artist": "The Flower Kings",
+    "title": "Burning Both Edges",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 65525
+  },
+  {
+    "artist": "And You Will Know Us By The Trail Of Dead",
+    "title": "Eight Day Hell",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 51755,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0w2aOombxxdNrDG2VrGdSB",
+          "title": "Eight Days Of Hell",
+          "artists": [
+            "...And You Will Know Us by the Trail of Dead"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "0Im7kWZ0v2rFZyn7zy55FP",
+          "title": "Dawn of the Freak",
+          "artists": [
+            "The Haunted Youth"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "08twlX0G9SbnMUUcZQ9XOX",
+          "title": "And Now It Shows",
+          "artists": [
+            "Eosine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0RhNKTCPbRvNMIb1knPSaD",
+          "title": "Through Before We Started",
+          "artists": [
+            "Soulsister"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "09aWf4MgthWmyQKKbmDDui",
+          "title": "Morregen",
+          "artists": [
+            "Belgian Asociality"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6dQQjczbnAcSR61puLXlOf",
+          "title": "De gefrusteerde automobilist",
+          "artists": [
+            "Belgian Asociality"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "...And You Will Know Us by the Trail of Dead Eight Day Hell"
+      ],
+      "request_kind": "search",
+      "replay_query": "...And You Will Know Us by the Trail of Dead Eight Day Hell",
+      "hints": [
+        {
+          "title": "Eight Days Of Hell",
+          "artists": [
+            "...And You Will Know Us by the Trail of Dead"
+          ],
+          "id": "0w2aOombxxdNrDG2VrGdSB",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "...And You Will Know Us by the Trail of Dead Eight Day Hell"
+      ],
+      "at": 1797390380,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797393980
   }
 ]
