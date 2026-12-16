@@ -219498,30 +219498,6 @@
     "_v116_fifo_seq": 61245
   },
   {
-    "artist": "CAVS",
-    "title": "First Light",
-    "source": "kexp_astral_plane",
-    "_v116_fifo_seq": 52380,
-    "_v264_matcher": {
-      "rejections": [],
-      "strategy": "initial",
-      "v272_queries": [
-        "artist:\"CAVS\" track:\"First Light\""
-      ],
-      "request_kind": "search",
-      "replay_query": "artist:\"CAVS\" track:\"First Light\"",
-      "hints": [],
-      "queries": [
-        "artist:\"CAVS\" track:\"First Light\""
-      ],
-      "at": 1797215704,
-      "reason": "no_results"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797219304
-  },
-  {
     "artist": "All Sparks Burn Out",
     "title": "Twilight No Terror",
     "source": "dkfm_shoegaze",
@@ -250498,5 +250474,179 @@
     "title": "Eden",
     "source": "eight_radio",
     "_v116_fifo_seq": 65505
+  },
+  {
+    "artist": "The Wombats",
+    "title": "Let's Dance to Joy Division",
+    "source": "wbru",
+    "_v116_fifo_seq": 65506
+  },
+  {
+    "artist": "Kultika",
+    "title": "Water",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 65507
+  },
+  {
+    "artist": "Kariina Gretere",
+    "title": "Letters Across the Room",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 65508
+  },
+  {
+    "artist": "(ghost)",
+    "title": "Distance",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 65509
+  },
+  {
+    "artist": "Ecca Vandal",
+    "title": "MOLLY",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 65510
+  },
+  {
+    "artist": "The Korgis",
+    "title": "Everybodys gotta learn sometime",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 65511
+  },
+  {
+    "artist": "Spock's Beard",
+    "title": "Made Alive - Overture",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 65512
+  },
+  {
+    "artist": "Sirma",
+    "title": "Trigger (Blue Hawaii Remix)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 65513
+  },
+  {
+    "artist": "Bonnie 'Prince' Billy",
+    "title": "Bride of the Lion",
+    "source": "duyster",
+    "_v274_pid": 839,
+    "_v116_fifo_seq": 65514
+  },
+  {
+    "artist": "CAVS",
+    "title": "First Light",
+    "source": "kexp_astral_plane",
+    "_v116_fifo_seq": 52380,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0gzqZ9d1jIKo9psEIthwXe",
+          "title": "Beautiful Day",
+          "artists": [
+            "U2"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5r5cp9IpziiIsR6b93vcnQ",
+          "title": "Walking On A Dream",
+          "artists": [
+            "Empire Of The Sun"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6GrNKojZKE3DQdVCcb7raz",
+          "title": "First Light",
+          "artists": [
+            "Aural Depths"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4HlcgEL4LzAPTULjdotvqJ",
+          "title": "Cactus Rhythm - Mike Ferlin Mix",
+          "artists": [
+            "Plexus",
+            "Mike Ferlin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6pWyWrR9RTu3TbU3vUEfVn",
+          "title": "Walking On A Dream",
+          "artists": [
+            "Empire Of The Sun"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5riV5lZGD7sSdtCxhYTkxT",
+          "title": "Walking On A Dream",
+          "artists": [
+            "Empire Of The Sun"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "39VG7DftysitXfx3phgiYY",
+          "title": "Walking On A Dream",
+          "artists": [
+            "Empire Of The Sun"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mabClkyl2sTCu2Onk610U",
+          "title": "Walking On A Dream",
+          "artists": [
+            "Empire Of The Sun"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Eob4vmlBF2GBk6soMRfOc",
+          "title": "Producelast - Radio Edit",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "artist:\"CAVS\" track:\"First Light\"",
+        "CAVS First Light"
+      ],
+      "request_kind": "search",
+      "replay_query": "CAVS First Light",
+      "hints": [
+        {
+          "title": "First Light",
+          "artists": [
+            "Aural Depths"
+          ],
+          "id": "6GrNKojZKE3DQdVCcb7raz",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"CAVS\" track:\"First Light\"",
+        "CAVS First Light"
+      ],
+      "at": 1797389826,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797411426
   }
 ]
