@@ -1410,12 +1410,6 @@
     "_v116_fifo_seq": 17218
   },
   {
-    "artist": "Syupeo Jenjang",
-    "title": "For A Moment",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17224
-  },
-  {
     "artist": "Flying Saucer Attack",
     "title": "Come And Close My Eyes",
     "source": "dkfm_classic",
@@ -260052,5 +260046,150 @@
     "title": "Dead Pixel",
     "source": "soma_fluid",
     "_v116_fifo_seq": 66972
+  },
+  {
+    "artist": "Groove Armada",
+    "title": "If everybody looked the same",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 66973
+  },
+  {
+    "artist": "Nick J. D. Hodgson",
+    "title": "Tomorrow I Love You",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 66974
+  },
+  {
+    "artist": "Ryan Adams",
+    "title": "We Disappear",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 66975
+  },
+  {
+    "artist": "subtractiveLAD",
+    "title": "a cloudless distance",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 66976
+  },
+  {
+    "artist": "TV Girl",
+    "title": "I Wonder Who She's Kissing Now",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 66977
+  },
+  {
+    "artist": "A.C.T.",
+    "title": "The End",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 66978
+  },
+  {
+    "artist": "Syupeo Jenjang",
+    "title": "For A Moment",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17224,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0IVkP59yJ9GFF6B7IrvrxA",
+          "title": "Paper Bag",
+          "artists": [
+            "Fiona Apple"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6zeE5tKyr8Nu882DQhhSQI",
+          "title": "Dust in the Wind",
+          "artists": [
+            "Kansas"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5PspYmmQ8nKESNTcBY2LlX",
+          "title": "Click Clack Symphony. (feat. Hans Zimmer)",
+          "artists": [
+            "RAYE",
+            "Hans Zimmer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0OcCTvv3tpZBSZxP889Ijs",
+          "title": "Hush",
+          "artists": [
+            "Muse",
+            "Ellie Goulding"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0D57lQnn110jGaup4NguSI",
+          "title": "Sweet Disposition (a moment, a love)",
+          "artists": [
+            "Lost Frequencies",
+            "The Temper Trap"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0XOynYFi9hQfIXKnTct9A7",
+          "title": "Click Clack Symphony. (feat. Hans Zimmer)",
+          "artists": [
+            "RAYE",
+            "Hans Zimmer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0E4rdzKGOOVrk0blU7iDHo",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Syupeo Jenjang For A Moment"
+      ],
+      "request_kind": "search",
+      "replay_query": "Syupeo Jenjang For A Moment",
+      "hints": [],
+      "queries": [
+        "Syupeo Jenjang For A Moment"
+      ],
+      "at": 1797460881,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797464481
   }
 ]
