@@ -843,12 +843,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Auburn Lull",
-    "title": "Divaldlo pts. i, ii, iv",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 16499
-  },
-  {
     "artist": "You Me & Us",
     "title": "Freckles",
     "source": "dkfm_shoegaze",
@@ -255605,5 +255599,120 @@
     "title": "Segue",
     "source": "soma_fluid",
     "_v116_fifo_seq": 66268
+  },
+  {
+    "artist": "Kali Ma and the Garland of Arms",
+    "title": "Amiss",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 66269
+  },
+  {
+    "artist": "The Vortex",
+    "title": "Dirty Soul",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 66270
+  },
+  {
+    "artist": "Memories Of A Dead Man",
+    "title": "Spoken Yet Never Heard",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 66271
+  },
+  {
+    "artist": "Porcupine Tree",
+    "title": "The start of something beautyful",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 66272
+  },
+  {
+    "artist": "Auburn Lull",
+    "title": "Divaldlo pts. i, ii, iv",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 16499,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "79TQOYE5DTxuVfqQZLNboB",
+          "title": "Auburn - for Laura",
+          "artists": [
+            "Paulette Verlée"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6TClQCXbRlBuLm39Y8VKfX",
+          "title": "Zanna (feat. Anna Domino) - 2005 Remaster",
+          "artists": [
+            "Luc Van Acker",
+            "Anna Domino"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7ds5ZCFvvUOO4LfhjzsgLH",
+          "title": "Somehow",
+          "artists": [
+            "SONS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6yoOqYqzYZLiJDqeM0c0QW",
+          "title": "Auburn Lilies",
+          "artists": [
+            "Mosswhisper"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6jxYP7X3gz6KH54CZoosug",
+          "title": "Avó",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0OstErXYi79oIWePjhupzg",
+          "title": "Toverdrank",
+          "artists": [
+            "Guido Belcanto",
+            "An Pierlé"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "54X7VeCF3qgapvH8IcV15o",
+          "title": "De Ebbenhout blues",
+          "artists": [
+            "Wigbert"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Auburn Lull Divaldlo pts. i, ii, iv"
+      ],
+      "request_kind": "search",
+      "replay_query": "Auburn Lull Divaldlo pts. i, ii, iv",
+      "hints": [],
+      "queries": [
+        "Auburn Lull Divaldlo pts. i, ii, iv"
+      ],
+      "at": 1797426176,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797429776
   }
 ]
