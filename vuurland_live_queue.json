@@ -138705,12 +138705,6 @@
     "_v116_fifo_seq": 49493
   },
   {
-    "artist": "Danger Mouse & Black Thought",
-    "title": "Because (Feat. Joey Bada$$, Russ, And Dylan Cartlidge)",
-    "source": "rtbf_jam",
-    "_v116_fifo_seq": 49494
-  },
-  {
     "artist": "Jaz Karis",
     "title": "SUNSET BLVD",
     "source": "flux_lounge",
@@ -257326,5 +257320,212 @@
     "title": "Aint ready",
     "source": "eight_radio",
     "_v116_fifo_seq": 66567
+  },
+  {
+    "artist": "Courtney Barnett",
+    "title": "Pedestrian at Best",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 66568
+  },
+  {
+    "artist": "Magma Waves",
+    "title": "SCRT",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 66569
+  },
+  {
+    "artist": "Destroy Clocks",
+    "title": "Halifax Myst",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 66570
+  },
+  {
+    "artist": "Devendra Banhart",
+    "title": "Saturday Night",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 66571
+  },
+  {
+    "artist": "Arc Lab",
+    "title": "Versions",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 66572
+  },
+  {
+    "artist": "Lisa LaRue 2KX",
+    "title": "Recurring Dream",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 66573
+  },
+  {
+    "artist": "sleepmakeswaves",
+    "title": "Our Time Is Short But Your Watch Is Slow - 65 days Of Static",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 66574
+  },
+  {
+    "artist": "Danger Mouse & Black Thought",
+    "title": "Because (Feat. Joey Bada$$, Russ, And Dylan Cartlidge)",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 49494,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "64BcZhe3utI4UhRx4IueSU",
+          "title": "Because - feat. Joey Bada$$, Russ, and Dylan Cartlidge",
+          "artists": [
+            "Danger Mouse",
+            "Black Thought",
+            "Joey Bada$$",
+            "Russ",
+            "Dylan Cartlidge"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "3q3gOKM3jh26W5SKQUfDOh",
+          "title": "Because (feat. Joey Bada$$, Russ, and Dylan Cartlidge)",
+          "artists": [
+            "Danger Mouse",
+            "Black Thought",
+            "Joey Bada$$",
+            "Russ",
+            "Dylan Cartlidge"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "1mXGjZyCs7pGL6TjqEfDIC",
+          "title": "Because (feat. Joey Bada$$, Russ, and Dylan Cartlidge)",
+          "artists": [
+            "Danger Mouse",
+            "Black Thought",
+            "Joey Bada$$",
+            "Russ",
+            "Dylan Cartlidge"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "7Ad3vOePhRkXhrGkUHwdhM",
+          "title": "Because",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5YNdHRnR4jIlfjF3MDh5zR",
+          "title": "Dangerous",
+          "artists": [
+            "Warhaus",
+            "Sylvie Kreusch"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69Smy6tJSZhpTxyO2aEWi2",
+          "title": "The Mask",
+          "artists": [
+            "DANGERDOOM",
+            "MF DOOM",
+            "Danger Mouse",
+            "Ghostface Killah"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5X8Yo3zaMKunLmCb7qQL7Z",
+          "title": "Oh My My",
+          "artists": [
+            "Blue October"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2FAL6hxj5Qxuj0kWOkEOsF",
+          "title": "She Bop",
+          "artists": [
+            "Cyndi Lauper"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7xiNdmNQmMzuzWHjiWZSV8",
+          "title": "Danger (Spider)",
+          "artists": [
+            "Offset",
+            "JID"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "\"Danger Mouse\" Because"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"Danger Mouse\" Because",
+      "hints": [
+        {
+          "title": "Because - feat. Joey Bada$$, Russ, and Dylan Cartlidge",
+          "artists": [
+            "Danger Mouse",
+            "Black Thought",
+            "Joey Bada$$",
+            "Russ",
+            "Dylan Cartlidge"
+          ],
+          "id": "64BcZhe3utI4UhRx4IueSU",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Because (feat. Joey Bada$$, Russ, and Dylan Cartlidge)",
+          "artists": [
+            "Danger Mouse",
+            "Black Thought",
+            "Joey Bada$$",
+            "Russ",
+            "Dylan Cartlidge"
+          ],
+          "id": "3q3gOKM3jh26W5SKQUfDOh",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Because (feat. Joey Bada$$, Russ, and Dylan Cartlidge)",
+          "artists": [
+            "Danger Mouse",
+            "Black Thought",
+            "Joey Bada$$",
+            "Russ",
+            "Dylan Cartlidge"
+          ],
+          "id": "1mXGjZyCs7pGL6TjqEfDIC",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Danger Mouse\" Because"
+      ],
+      "at": 1797440146,
+      "reason": "identity_found_other_guard"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797443746
   }
 ]
