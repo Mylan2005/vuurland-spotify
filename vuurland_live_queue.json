@@ -129694,12 +129694,6 @@
     "_v116_fifo_seq": 47893
   },
   {
-    "artist": "Archivist",
-    "title": "Scorched Earth Policy",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 47894
-  },
-  {
     "artist": "Burst",
     "title": "Momentum",
     "source": "caprice_post_metal",
@@ -259284,5 +259278,140 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797459626
+  },
+  {
+    "artist": "Travis",
+    "title": "More Than Us",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 66884
+  },
+  {
+    "artist": "Sick Sad World",
+    "title": "Old Path",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 66885
+  },
+  {
+    "artist": "Smog",
+    "title": "Bad Investment",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 66886
+  },
+  {
+    "artist": "First Aid Kit",
+    "title": "Marianne's Son",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 66887
+  },
+  {
+    "artist": "Genesis",
+    "title": "I Know What I Like",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 66888
+  },
+  {
+    "artist": "Archivist",
+    "title": "Scorched Earth Policy",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 47894,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4hyYzQF9WCKX1tRkgz9l2r",
+          "title": "Scorched Earth",
+          "artists": [
+            "Cobra the Impaler"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4WR3um5jk0rehQBgIXFr2a",
+          "title": "Scorched Earth",
+          "artists": [
+            "Cobra the Impaler"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5PK0ZHSBDLkJTW6aPdnjL5",
+          "title": "Remember",
+          "artists": [
+            "Typhoon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Me8qiJo2j9CZDMM2UxAJm",
+          "title": "The Architect",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7DMU42WuSuC4nPspSJwW8v",
+          "title": "Scared of Yourself",
+          "artists": [
+            "Zornik"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Fqdip4cWZEFwtmdhX9iNq",
+          "title": "Wishing Wells",
+          "artists": [
+            "Parkway Drive"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3rR5VxlUqot0bWivET20tT",
+          "title": "Death Rattle",
+          "artists": [
+            "WARGASM (UK)"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6a6eJWL6uZRjdffM6lNXsd",
+          "title": "Death Rattle",
+          "artists": [
+            "WARGASM (UK)"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6q75BB2EgWNg15X8BZ04ax",
+          "title": "What You Call That",
+          "artists": [
+            "Kevin Cheek"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "72izeLqljlqVi23hJI4qBm",
+          "title": "What You Call That",
+          "artists": [
+            "Kevin Cheek"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Scorched Earth Policy Archivist"
+      ],
+      "request_kind": "search",
+      "replay_query": "Scorched Earth Policy Archivist",
+      "hints": [],
+      "queries": [
+        "Scorched Earth Policy Archivist"
+      ],
+      "at": 1797456276,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797459876
   }
 ]
