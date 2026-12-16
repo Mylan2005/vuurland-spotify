@@ -138639,12 +138639,6 @@
     "_v116_fifo_seq": 49298
   },
   {
-    "artist": "Yulyseus",
-    "title": "Veillands",
-    "source": "soma_n5md",
-    "_v116_fifo_seq": 49301
-  },
-  {
     "artist": "Autumn's Grey Solace",
     "title": "Deserted And Desolate",
     "source": "dkfm_shoegaze",
@@ -249403,5 +249397,35 @@
     "title": "Friend, You Will Never Learn",
     "source": "soma_fluid",
     "_v116_fifo_seq": 65308
+  },
+  {
+    "artist": "Tangent",
+    "title": "Hyperbolic Motion",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 65309
+  },
+  {
+    "artist": "Yulyseus",
+    "title": "Veillands",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 49301,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Yulyseus\" track:\"Veillands\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Yulyseus\" track:\"Veillands\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Yulyseus\" track:\"Veillands\""
+      ],
+      "at": 1797380294,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797383894
   }
 ]
