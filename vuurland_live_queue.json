@@ -249756,125 +249756,6 @@
     "_v116_fifo_seq": 65513
   },
   {
-    "artist": "CAVS",
-    "title": "First Light",
-    "source": "kexp_astral_plane",
-    "_v116_fifo_seq": 52380,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "0gzqZ9d1jIKo9psEIthwXe",
-          "title": "Beautiful Day",
-          "artists": [
-            "U2"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5r5cp9IpziiIsR6b93vcnQ",
-          "title": "Walking On A Dream",
-          "artists": [
-            "Empire Of The Sun"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6GrNKojZKE3DQdVCcb7raz",
-          "title": "First Light",
-          "artists": [
-            "Aural Depths"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4HlcgEL4LzAPTULjdotvqJ",
-          "title": "Cactus Rhythm - Mike Ferlin Mix",
-          "artists": [
-            "Plexus",
-            "Mike Ferlin"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5SobvSAHOiN96u9ciTiGid",
-          "title": "Producelast - Original Mix",
-          "artists": [
-            "Trancescape"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6pWyWrR9RTu3TbU3vUEfVn",
-          "title": "Walking On A Dream",
-          "artists": [
-            "Empire Of The Sun"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5riV5lZGD7sSdtCxhYTkxT",
-          "title": "Walking On A Dream",
-          "artists": [
-            "Empire Of The Sun"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "39VG7DftysitXfx3phgiYY",
-          "title": "Walking On A Dream",
-          "artists": [
-            "Empire Of The Sun"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5mabClkyl2sTCu2Onk610U",
-          "title": "Walking On A Dream",
-          "artists": [
-            "Empire Of The Sun"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6Eob4vmlBF2GBk6soMRfOc",
-          "title": "Producelast - Radio Edit",
-          "artists": [
-            "Trancescape"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "planned",
-      "v272_queries": [
-        "artist:\"CAVS\" track:\"First Light\"",
-        "CAVS First Light"
-      ],
-      "request_kind": "search",
-      "replay_query": "CAVS First Light",
-      "hints": [
-        {
-          "title": "First Light",
-          "artists": [
-            "Aural Depths"
-          ],
-          "id": "6GrNKojZKE3DQdVCcb7raz",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "artist:\"CAVS\" track:\"First Light\"",
-        "CAVS First Light"
-      ],
-      "at": 1797389826,
-      "reason": "title_found_credit_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 2,
-    "_v34_retry_at": 1797411426
-  },
-  {
     "artist": "Cold War Kids & Phantogram",
     "title": "Hang Me Up To Dry (Phantogram Version)",
     "source": "indie_x_fm",
@@ -253824,5 +253705,29 @@
     "title": "One Out Of nONE",
     "source": "laut_fm_prog_fm",
     "_v116_fifo_seq": 66013
+  },
+  {
+    "artist": "Glen Hansard",
+    "title": "What Are We Gonna Do",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 66014
+  },
+  {
+    "artist": "Tony Allen & Sampa the Great",
+    "title": "Stumbling Down",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 66015
+  },
+  {
+    "artist": "Eagles Of Death Metal",
+    "title": "Speaking in Tongues",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 66016
+  },
+  {
+    "artist": "Sandunes",
+    "title": "Feel Me From The Inside",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 66017
   }
 ]
