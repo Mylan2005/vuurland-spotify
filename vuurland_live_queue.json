@@ -256394,13 +256394,6 @@
     "_v116_fifo_seq": 66559
   },
   {
-    "artist": "Dean & Britta, Sonic Boom",
-    "title": "Christmas Can't Be Far Away",
-    "source": "kexp_astral_plane",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 66560
-  },
-  {
     "artist": "Ctrlaltdelete",
     "title": "Phosphenes",
     "source": "laut_fm_post_rock",
@@ -259756,5 +259749,167 @@
     "title": "Gangsters",
     "source": "radio_robotic",
     "_v116_fifo_seq": 66937
+  },
+  {
+    "artist": "Proem",
+    "title": "Coil In Small Field",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 66938
+  },
+  {
+    "artist": "Morning Parade",
+    "title": "Under The Stars",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 66939
+  },
+  {
+    "artist": "Lowly",
+    "title": "delicate delegates",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 66940
+  },
+  {
+    "artist": "Frightened Rabbit",
+    "title": "My Backwards Walk",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 66941
+  },
+  {
+    "artist": "Hand Habits",
+    "title": "motherless",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 66942
+  },
+  {
+    "artist": "Edamame",
+    "title": "Different Dialect",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 66943
+  },
+  {
+    "artist": "Dean & Britta, Sonic Boom",
+    "title": "Christmas Can't Be Far Away",
+    "source": "kexp_astral_plane",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 66560,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4Ze03sayKc5Ad3zfdsP3kv",
+          "title": "Christmas Can't Be Far Away",
+          "artists": [
+            "Dean & Britta",
+            "Sonic Boom",
+            "Dean Wareham",
+            "Britta Phillips"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42Ow7PS3YtCWplolUUigDo",
+          "title": "Right Now",
+          "artists": [
+            "Rihanna",
+            "David Guetta"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7KPZwV0b7aFQXhIPahLJdZ",
+          "title": "Bittersweet Baby",
+          "artists": [
+            "blackwave.",
+            "Konteks"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7uyB4jnRFKWzZeVTlG8brV",
+          "title": "Is This Heaven?",
+          "artists": [
+            "Between The Frames"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2CGDxXXYbkPOyRXHzQbqkT",
+          "title": "Click Click Boom",
+          "artists": [
+            "Saliva"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7fVSxx6LFcAVhBgDbCvV15",
+          "title": "White cat",
+          "artists": [
+            "Yves"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "260m9QWbSbcsDfV8kNJe5T",
+          "title": "miss you",
+          "artists": [
+            "m-flo",
+            "melody.",
+            "Ryohei Yamamoto"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6HSGMOYAFEARFbVdBAbh8i",
+          "title": "Het Kan Niet Zijn",
+          "artists": [
+            "Will Tura"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "\"Sonic Boom\" Christmas Can't Be Far Away"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"Sonic Boom\" Christmas Can't Be Far Away",
+      "hints": [
+        {
+          "title": "Christmas Can't Be Far Away",
+          "artists": [
+            "Dean & Britta",
+            "Sonic Boom",
+            "Dean Wareham",
+            "Britta Phillips"
+          ],
+          "id": "4Ze03sayKc5Ad3zfdsP3kv",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Sonic Boom\" Christmas Can't Be Far Away"
+      ],
+      "at": 1797458941,
+      "reason": "title_found_credit_differs"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797462541
   }
 ]
