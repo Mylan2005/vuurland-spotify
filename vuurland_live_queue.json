@@ -222253,50 +222253,6 @@
     "_v116_fifo_seq": 61737
   },
   {
-    "artist": "Broderick Smith",
-    "title": "Faded Roses",
-    "source": "kexp_astral_plane",
-    "_v116_fifo_seq": 52383,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "2N9TBIZ4Qay8ctjcR28MWc",
-          "title": "Faded Roses",
-          "artists": [
-            "Broderick Smith's Big Combo"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "v272_queries": [
-        "artist:\"Broderick Smith\" track:\"Faded Roses\""
-      ],
-      "request_kind": "search",
-      "replay_query": "artist:\"Broderick Smith\" track:\"Faded Roses\"",
-      "hints": [
-        {
-          "title": "Faded Roses",
-          "artists": [
-            "Broderick Smith's Big Combo"
-          ],
-          "id": "2N9TBIZ4Qay8ctjcR28MWc",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "artist:\"Broderick Smith\" track:\"Faded Roses\""
-      ],
-      "at": 1797234800,
-      "reason": "title_found_credit_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797238400
-  },
-  {
     "artist": "Andrew Cushin",
     "title": "New World Blazing",
     "source": "radio_britannia",
@@ -254531,5 +254487,147 @@
     "title": "Trespass (instrumental)",
     "source": "soma_fluid",
     "_v116_fifo_seq": 66138
+  },
+  {
+    "artist": "Michiganized",
+    "title": "Ballad",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 66139
+  },
+  {
+    "artist": "Skeleten",
+    "title": "Love Enemy",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 66140
+  },
+  {
+    "artist": "Barren Lands",
+    "title": "Never Meet Your Heroes",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 66141
+  },
+  {
+    "artist": "Tiny Lights",
+    "title": "Wave",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 66142
+  },
+  {
+    "artist": "Broderick Smith",
+    "title": "Faded Roses",
+    "source": "kexp_astral_plane",
+    "_v116_fifo_seq": 52383,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2N9TBIZ4Qay8ctjcR28MWc",
+          "title": "Faded Roses",
+          "artists": [
+            "Broderick Smith's Big Combo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1b18kmY8grhZx4vhGcfcVB",
+          "title": "Faded",
+          "artists": [
+            "Eslee Smith"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3TuITweXB29YB1Uo9O4KEZ",
+          "title": "Through the Barricades",
+          "artists": [
+            "Oscar van der Veer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4qp1TCRHHB9WtA0M4fvNg2",
+          "title": "Brood",
+          "artists": [
+            "peter lenaerts"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Wwf3ZzY5edNsU72x3ywAB",
+          "title": "We've Come",
+          "artists": [
+            "Tonya Gipson Miller"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6f9ExCaDFlgdkmrCfI5xSW",
+          "title": "Odar",
+          "artists": [
+            "Garnett Evey"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4bUpYFE27QZLcgEb4gNV0D",
+          "title": "Rise To The Surface",
+          "artists": [
+            "Andre Brouwer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "14LbxV20aBLzeqPBTOmKs0",
+          "title": "Relax To The Max",
+          "artists": [
+            "Jimmy Russo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2QCfH2PPpJrSUkLa7ljGeH",
+          "title": "SKYSCRAPERZ",
+          "artists": [
+            "younglegvcy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1bOWb2aeRk9Qm6ZcKAO6rH",
+          "title": "Dazed And Confused",
+          "artists": [
+            "Terry Dillon"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "v272_queries": [
+        "artist:\"Broderick Smith\" track:\"Faded Roses\"",
+        "Broderick Smith Faded Roses"
+      ],
+      "request_kind": "search",
+      "replay_query": "Broderick Smith Faded Roses",
+      "hints": [
+        {
+          "title": "Faded Roses",
+          "artists": [
+            "Broderick Smith's Big Combo"
+          ],
+          "id": "2N9TBIZ4Qay8ctjcR28MWc",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Broderick Smith\" track:\"Faded Roses\"",
+        "Broderick Smith Faded Roses"
+      ],
+      "at": 1797418808,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797440408
   }
 ]
