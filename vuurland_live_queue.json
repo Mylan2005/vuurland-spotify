@@ -129781,12 +129781,6 @@
     "_v116_fifo_seq": 48003
   },
   {
-    "artist": "Lizzy & Mitchell Yard",
-    "title": "Solar Eclipse",
-    "source": "flux_lounge",
-    "_v116_fifo_seq": 48006
-  },
-  {
     "artist": "Generation X",
     "title": "One Hundred Punks",
     "source": "indie_x_fm",
@@ -260248,12 +260242,6 @@
     "_v116_fifo_seq": 67222
   },
   {
-    "artist": "Bon Iver",
-    "title": "There's A Rhythmn",
-    "source": "flux_lounge",
-    "_v116_fifo_seq": 67223
-  },
-  {
     "artist": "Beth Orton",
     "title": "Corduroy Legs",
     "source": "caprice_indie_folk",
@@ -264945,5 +264933,162 @@
     "title": "Rêves",
     "source": "rtbf_jam",
     "_v116_fifo_seq": 67811
+  },
+  {
+    "artist": "Lana Del Rey",
+    "title": "Lies (with Zach Bryan)",
+    "source": "wbru",
+    "_v116_fifo_seq": 67812
+  },
+  {
+    "artist": "The Smashing Pumpkins",
+    "title": "1979",
+    "source": "wbru",
+    "_v116_fifo_seq": 67813
+  },
+  {
+    "artist": "Light Bearer",
+    "title": "Armoury Choir",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 67814
+  },
+  {
+    "artist": "Murder By Death",
+    "title": "The Day",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 67815
+  },
+  {
+    "artist": "Colette Rivers",
+    "title": "In the End",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 67816
+  },
+  {
+    "artist": "Nine Inch Nails",
+    "title": "All Time Low",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 67817
+  },
+  {
+    "artist": "Lizzy & Mitchell Yard",
+    "title": "Solar Eclipse",
+    "source": "flux_lounge",
+    "_v116_fifo_seq": 48006,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3CgrYEVZgoKZbmkKXFd32G",
+          "title": "Solar Eclipse",
+          "artists": [
+            "ZYHH",
+            "Mitchell Yard"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4IAWZw00ZI9DLKDjesx86u",
+          "title": "Solar Eclipse (feat. Don Toliver)",
+          "artists": [
+            "Drake",
+            "Don Toliver"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6D8y7Bck8h11byRY88Pt2z",
+          "title": "Houdini",
+          "artists": [
+            "Dua Lipa"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3qpJzh7qdmHVokaYdeZWfR",
+          "title": "Hi Ren",
+          "artists": [
+            "Ren"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ZidgUvrmVNhroQqjSpVYE",
+          "title": "Bug Powder Dust - Kruder & Dorfmeister Session",
+          "artists": [
+            "Bomb The Bass",
+            "Justin Warfield"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6bC9aCrFNtCrX3EErko1gL",
+          "title": "Eclipse",
+          "artists": [
+            "Solar Collective"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1lZioc9JUaOMmrhJqk0azV",
+          "title": "Solàr (feat. K1D)",
+          "artists": [
+            "Compact Disk Dummies",
+            "K1D"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5EfQP21Bj94Oxo4LVFYIHG",
+          "title": "Houdini - Extended",
+          "artists": [
+            "Dua Lipa"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2xhQYMQJVIuVgQv29knJBB",
+          "title": "Solar Echo",
+          "artists": [
+            "Aural Depths"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1twE3lS1NHuXGacZB6vkRA",
+          "title": "Solaris",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "\"Lizzy\" Solar Eclipse"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"Lizzy\" Solar Eclipse",
+      "hints": [
+        {
+          "title": "Solar Eclipse",
+          "artists": [
+            "ZYHH",
+            "Mitchell Yard"
+          ],
+          "id": "3CgrYEVZgoKZbmkKXFd32G",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Lizzy\" Solar Eclipse"
+      ],
+      "at": 1797504193,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797507793
   }
 ]
