@@ -70503,12 +70503,6 @@
     "_v116_fifo_seq": 38592
   },
   {
-    "artist": "Bob Moses",
-    "title": "Love Brand",
-    "source": "indie_x_fm",
-    "_v116_fifo_seq": 38594
-  },
-  {
     "artist": "SoftTop",
     "title": "Not Enough",
     "source": "radio_britannia",
@@ -259835,12 +259829,6 @@
     "_v116_fifo_seq": 67286
   },
   {
-    "artist": "EL VY",
-    "title": "Return to the Moon",
-    "source": "indie_x_fm",
-    "_v116_fifo_seq": 67287
-  },
-  {
     "artist": "Mano De Piedra",
     "title": "We Are Sickness",
     "source": "caprice_post_metal",
@@ -264717,12 +264705,6 @@
     "_v116_fifo_seq": 67897
   },
   {
-    "artist": "Cold War Kids & Phantogram",
-    "title": "Hang Me Up To Dry (Phantogram Version)",
-    "source": "indie_x_fm",
-    "_v116_fifo_seq": 67898
-  },
-  {
     "artist": "The Pax Cecilia",
     "title": "The Hymn",
     "source": "caprice_post_metal",
@@ -266743,12 +266725,6 @@
     "_v116_fifo_seq": 68143
   },
   {
-    "artist": "The Killers",
-    "title": "Mr. Brightside",
-    "source": "wbru",
-    "_v116_fifo_seq": 68144
-  },
-  {
     "artist": "Sullivan14",
     "title": "Preston",
     "source": "caprice_post_metal",
@@ -267372,5 +267348,191 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797531502
+  },
+  {
+    "artist": "Neurosis",
+    "title": "Tomorrows Reality",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 68214
+  },
+  {
+    "artist": "Bon Iver",
+    "title": "There's A Rhythmn",
+    "source": "flux_lounge",
+    "_v116_fifo_seq": 68215
+  },
+  {
+    "artist": "Josephine Foster",
+    "title": "I'm A Dreamer",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 68216
+  },
+  {
+    "artist": "Steve Hackett",
+    "title": "People of the Smoke",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 68217
+  },
+  {
+    "artist": "Shining",
+    "title": "Blackjazz Deathtrance",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 68218
+  },
+  {
+    "artist": "Bob Moses",
+    "title": "Love Brand",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 38594,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5dyUCoAK5epLtg3sej6BSq",
+          "title": "Love Brand New",
+          "artists": [
+            "Bob Moses"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "1rJgKcK3ilp4xg7WxTs4RG",
+          "title": "Love Brand New",
+          "artists": [
+            "Bob Moses"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "7sSfRGqa418Tjk6ej1HqSH",
+          "title": "Love Brand New (Vintage Culture Remix)",
+          "artists": [
+            "Bob Moses",
+            "Vintage Culture"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "1dkymlHmNbqYJdOm8Bgnvm",
+          "title": "Love Brand New (Eagles & Butterflies Remix)",
+          "artists": [
+            "Bob Moses",
+            "Eagles & Butterflies"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "3lpoFakL5hsleW3EdYNdxL",
+          "title": "Love Brand New",
+          "artists": [
+            "Bob Moses"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3FLTZ7x5oAaH4rb6HJYsmE",
+          "title": "Love Brand New",
+          "artists": [
+            "Bob Moses"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "27mMhnRZxQOWjvNCnJSxos",
+          "title": "Love Brand New",
+          "artists": [
+            "Bob Moses"
+          ],
+          "reason": "short_title_threshold"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Bob Moses\" track:\"Love Brand\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Bob Moses\" track:\"Love Brand\"",
+      "hints": [
+        {
+          "title": "Love Brand New",
+          "artists": [
+            "Bob Moses"
+          ],
+          "id": "5dyUCoAK5epLtg3sej6BSq",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Love Brand New",
+          "artists": [
+            "Bob Moses"
+          ],
+          "id": "1rJgKcK3ilp4xg7WxTs4RG",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Love Brand New (Vintage Culture Remix)",
+          "artists": [
+            "Bob Moses",
+            "Vintage Culture"
+          ],
+          "id": "7sSfRGqa418Tjk6ej1HqSH",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Love Brand New (Eagles & Butterflies Remix)",
+          "artists": [
+            "Bob Moses",
+            "Eagles & Butterflies"
+          ],
+          "id": "1dkymlHmNbqYJdOm8Bgnvm",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Love Brand New",
+          "artists": [
+            "Bob Moses"
+          ],
+          "id": "3lpoFakL5hsleW3EdYNdxL",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Love Brand New",
+          "artists": [
+            "Bob Moses"
+          ],
+          "id": "3FLTZ7x5oAaH4rb6HJYsmE",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Love Brand New",
+          "artists": [
+            "Bob Moses"
+          ],
+          "id": "27mMhnRZxQOWjvNCnJSxos",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Bob Moses\" track:\"Love Brand\""
+      ],
+      "at": 1797528120,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797531720
   }
 ]
