@@ -129469,12 +129469,6 @@
     "_v116_fifo_seq": 47925
   },
   {
-    "artist": "Dvne",
-    "title": "Sarmat?",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 47928
-  },
-  {
     "artist": "The Big Sleep",
     "title": "New Strings",
     "source": "laut_fm_post_rock",
@@ -263826,5 +263820,97 @@
     "title": "A Truly Gifted Man",
     "source": "morow_fm",
     "_v116_fifo_seq": 67682
+  },
+  {
+    "artist": "The Smashing Pumpkins",
+    "title": "1979",
+    "source": "wbru",
+    "_v116_fifo_seq": 67683
+  },
+  {
+    "artist": "All You Know Is Hell",
+    "title": "Lvoe",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 67684
+  },
+  {
+    "artist": "Regina Spektor",
+    "title": "Tornadoland",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 67685
+  },
+  {
+    "artist": "Father John Misty",
+    "title": "Birdie",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 67686
+  },
+  {
+    "artist": "Proem",
+    "title": "Give It Back",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 67687
+  },
+  {
+    "artist": "Dvne",
+    "title": "Sarmat?",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 47928,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1ay9BTuWlVy6u5GlXzZPzy",
+          "title": "Sarmatæ",
+          "artists": [
+            "Dvne"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "60rpZyLVrfPGCrnyeaPFKq",
+          "title": "Sarmatæ (Live)",
+          "artists": [
+            "Dvne"
+          ],
+          "reason": "short_title_threshold"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "artist:\"Dvne\" track:\"Sarmat?\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Dvne\" track:\"Sarmat?\"",
+      "hints": [
+        {
+          "title": "Sarmatæ",
+          "artists": [
+            "Dvne"
+          ],
+          "id": "1ay9BTuWlVy6u5GlXzZPzy",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Sarmatæ (Live)",
+          "artists": [
+            "Dvne"
+          ],
+          "id": "60rpZyLVrfPGCrnyeaPFKq",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Dvne\" track:\"Sarmat?\""
+      ],
+      "at": 1797496637,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797500237
   }
 ]
