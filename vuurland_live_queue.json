@@ -261278,12 +261278,6 @@
     "_v116_fifo_seq": 67320
   },
   {
-    "artist": "Don Gere",
-    "title": "There's A Star In You",
-    "source": "kexp_astral_plane",
-    "_v116_fifo_seq": 67321
-  },
-  {
     "artist": "The Olivia Tremor Control",
     "title": "Timewaster",
     "source": "kexp_astral_plane",
@@ -262575,5 +262569,134 @@
     "_v270_retry": true,
     "_v34_search_variant": 2,
     "_v34_retry_at": 1797507154
+  },
+  {
+    "artist": "Submotile",
+    "title": "Drop To Eternity",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 67491
+  },
+  {
+    "artist": "Finlay Hatton",
+    "title": "All Messages Are Broken",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 67492
+  },
+  {
+    "artist": "Mount Moriah",
+    "title": "Calvander",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 67493
+  },
+  {
+    "artist": "Hazel O'Connor",
+    "title": "Will you",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 67494
+  },
+  {
+    "artist": "Don Gere",
+    "title": "There's A Star In You",
+    "source": "kexp_astral_plane",
+    "_v116_fifo_seq": 67321,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "42ydLwx4i5V49RXHOozJZq",
+          "title": "Scars To Your Beautiful",
+          "artists": [
+            "Alessia Cara"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7cFCSiPKUrBtnPUOdpk9Sk",
+          "title": "The One",
+          "artists": [
+            "Kylie Minogue"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0TFTAtCYhp2tQ9KcJIZb55",
+          "title": "undressed",
+          "artists": [
+            "sombr"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "53b01BqAmdR1eojNyJmIk0",
+          "title": "Read Your Mind",
+          "artists": [
+            "Mark Dwyer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3TuITweXB29YB1Uo9O4KEZ",
+          "title": "Through the Barricades",
+          "artists": [
+            "Oscar van der Veer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0WW7gLArKZdrlAxKscu5w7",
+          "title": "Book of Liars - Live",
+          "artists": [
+            "Steely Dan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "49Enf7v0ADqAnqWvrbC4GT",
+          "title": "Our Strange Love",
+          "artists": [
+            "Malcom Bowman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5XKQclAoUvvfqpFEM0gBh7",
+          "title": "Leave Your Things Behind II",
+          "artists": [
+            "$uicideboy$"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Wwf3ZzY5edNsU72x3ywAB",
+          "title": "We've Come",
+          "artists": [
+            "Tonya Gipson Miller"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2V32pUTkdlfNE0xbtIffDT",
+          "title": "soil",
+          "artists": [
+            "Awake Again"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Don Gere There's A Star In You"
+      ],
+      "request_kind": "search",
+      "replay_query": "Don Gere There's A Star In You",
+      "hints": [],
+      "queries": [
+        "Don Gere There's A Star In You"
+      ],
+      "at": 1797485824,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797489424
   }
 ]
