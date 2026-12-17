@@ -137589,12 +137589,6 @@
     "_v116_fifo_seq": 49468
   },
   {
-    "artist": "Funckarma",
-    "title": "Strand & Tres- The way it was (Funckarma Inst.mx)",
-    "source": "soma_n5md",
-    "_v116_fifo_seq": 49471
-  },
-  {
     "artist": "Noel Gallaghers High Flying Birds",
     "title": "Easy Now",
     "source": "radio_britannia",
@@ -265850,5 +265844,144 @@
     "title": "Stages",
     "source": "eight_radio",
     "_v116_fifo_seq": 67953
+  },
+  {
+    "artist": "Satory",
+    "title": "The Heliums Edge",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 67954
+  },
+  {
+    "artist": "Janet Devlin",
+    "title": "River",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 67955
+  },
+  {
+    "artist": "Funckarma",
+    "title": "Strand & Tres- The way it was (Funckarma Inst.mx)",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 49471,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2EdcEOJf2V8xMOTO7q2gCN",
+          "title": "Love and Death",
+          "artists": [
+            "Ebo Taylor"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "24F7YFWPgvRnG8rMKPOKWq",
+          "title": "The Way It Was (Shadow Huntaz Instrumental Mix) [Strand & Tres]",
+          "artists": [
+            "Funckarma"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "1SgeDQjpEShwLAumaDLQQM",
+          "title": "The Way It Was (Funckarma Instrumental Mix) [Strand & Tres]",
+          "artists": [
+            "Funckarma"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "2BStkLc319RLLKVtYoZ9dd",
+          "title": "The Way That You Feel",
+          "artists": [
+            "Leif Vollebekk"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1KcZRMyC2tSs3CMIsng9wx",
+          "title": "Otha Fish",
+          "artists": [
+            "The Pharcyde"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5z7mYFfhw6N6f23VwrokJD",
+          "title": "The Way You Move (feat. Sleepy Brown)",
+          "artists": [
+            "Outkast",
+            "Sleepy Brown"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0bxRSMz5WY1VuMmOhanE4b",
+          "title": "Baptized In Fear",
+          "artists": [
+            "The Weeknd"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZQjemjjSjZMJ4Q76vvkKn",
+          "title": "Lift U Up",
+          "artists": [
+            "2 Fabiola"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Strand & Tres- The way it was Funckarma"
+      ],
+      "request_kind": "search",
+      "replay_query": "Strand & Tres- The way it was Funckarma",
+      "hints": [
+        {
+          "title": "The Way It Was (Shadow Huntaz Instrumental Mix) [Strand & Tres]",
+          "artists": [
+            "Funckarma"
+          ],
+          "id": "24F7YFWPgvRnG8rMKPOKWq",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "The Way It Was (Funckarma Instrumental Mix) [Strand & Tres]",
+          "artists": [
+            "Funckarma"
+          ],
+          "id": "1SgeDQjpEShwLAumaDLQQM",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Strand & Tres- The way it was Funckarma"
+      ],
+      "at": 1797511801,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797515401
   }
 ]
