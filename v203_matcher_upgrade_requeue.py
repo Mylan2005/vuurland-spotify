@@ -14,6 +14,7 @@ from v271_general_metadata import short_feature
 from v295_catalog_audit import verified_retry as v295_verified_retry
 from v297_miss_recovery import retry_relevant as v297_retry_relevant, radio_retry_relevant as v304_retry_relevant, encoding_retry_relevant as v306_retry_relevant, release_retry_relevant as v310_retry_relevant, dec15_retry_relevant
 from v293_matcher_recovery import retry_relevant as v293_retry_relevant, original_mix_core
+from v316_remaster import parts as v316_remaster_parts
 
 
 from v194_matcher_metadata import canonical_artist, canonical_title
@@ -90,6 +91,7 @@ MATCHER_RETRY_RULES = (
     "v306_encoding_retrieval",
     "v310_release_retrieval",
     "v312_dec15_release_recovery",
+    "v316_remaster_recovery",
 )
 _RULE_HISTORY = "__v203_matcher_upgrade_retried_rules"
 _LAST_RELEASE = "__v203_matcher_upgrade_last_release"
@@ -227,12 +229,14 @@ def applicable_rules(artist, title):
         hits.append("v310_release_retrieval")
     if dec15_retry_relevant(artist,title):
         hits.append("v312_dec15_release_recovery")
+    if v316_remaster_parts(title):
+        hits.append("v316_remaster_recovery")
     return tuple(rule for rule in MATCHER_RETRY_RULES if rule in hits)
 
 
 def release_for_matcher_upgrades(
     cache, live_queue, seen, *, active_sources, make_key,
-    in_playlist, eligible, now=None, max_per_round=1,
+    in_playlist, eligible, now=None, max_per_round=1, verified_key=None,
 ):
     """Release at most one proven relevant miss after matcher upgrades.
 
@@ -244,11 +248,15 @@ def release_for_matcher_upgrades(
     now = time.time() if now is None else float(now)
     if max_per_round < 1:
         return 0, 0
+    # At most the one freshly validated archived audit result from the
+    # reserved slot; all normal retry/dedupe/FIFO guards remain mandatory.
+    if verified_key is not None and not v295_verified_retry(cache,verified_key):
+        return 0, 0
     try:
         last_global = float(cache.get(_LAST_RELEASE, 0) or 0)
     except (ValueError, TypeError, OverflowError):
         return 0, 0
-    if last_global > now or (last_global > 0 and now - last_global < _MIN_GAP):
+    if verified_key is None and (last_global > now or (last_global > 0 and now - last_global < _MIN_GAP)):
         return 0, 0
 
     retry_history = cache.get(_RULE_HISTORY, {})
@@ -275,7 +283,8 @@ def release_for_matcher_upgrades(
     # Each selected item is still appended at the END of the normal FIFO.
     # This avoids old, unrelated historical misses indefinitely delaying the
     # user's freshly reported cases; their original arrival order stays stable.
-    pending_keys = tuple(dict.fromkeys((*parked, *failed, *duyster)))
+    pending_keys = ((verified_key,) if verified_key is not None
+                    else tuple(dict.fromkeys((*parked, *failed, *duyster))))
     lorelei_keys, reported_keys, other_keys = [], [], []
     for candidate_key in pending_keys:
         original = parked.get(candidate_key) or failed.get(candidate_key) or duyster.get(candidate_key)
@@ -365,7 +374,8 @@ def release_for_matcher_upgrades(
 
         retry_history[key] = sorted(set(previously) | set(new_rules))
         cache[_RULE_HISTORY] = retry_history
-        cache[_LAST_RELEASE] = now
+        if verified_key is None:
+            cache[_LAST_RELEASE] = now
         appended += 1
         print(f"♻️ v203: matcherverbetering ({', '.join(new_rules)}) "
               f"herprobeert achteraan FIFO [{source}]: {artist} — {title}")
