@@ -131,3 +131,6 @@ python3 test_v303_prog_sources_offline.py
 python3 -m unittest -v test_v305_spotify_quota_offline.py
 
 python3 -m unittest -v test_v315_radio_spelling_offline.py
+
+# v316: pure mastering variants and bounded historical miss recovery.
+python3 -m unittest -v test_v316_remaster_audit_offline.py
