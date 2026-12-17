@@ -267378,12 +267378,6 @@
     "_v116_fifo_seq": 68273
   },
   {
-    "artist": "Goodbye,Crybaby Room",
-    "title": "ghostpiece",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 68274
-  },
-  {
     "artist": "Lento",
     "title": "The Roof",
     "source": "caprice_post_metal",
@@ -268624,12 +268618,6 @@
     "_v116_fifo_seq": 68386
   },
   {
-    "artist": "Tokyo Shoegazer",
-    "title": "Remains",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 68387
-  },
-  {
     "artist": "Lotte Kestner",
     "title": "If I Laugh",
     "source": "caprice_indie_folk",
@@ -268730,12 +268718,6 @@
     "title": "Level",
     "source": "radio_robotic",
     "_v116_fifo_seq": 68404
-  },
-  {
-    "artist": "TOM ROSENTHAL",
-    "title": "Its OK",
-    "source": "vuurland",
-    "_v116_fifo_seq": 68405
   },
   {
     "artist": "Laura Marling",
@@ -269109,5 +269091,121 @@
     "title": "In The Shadow Of Death",
     "source": "morow_fm",
     "_v116_fifo_seq": 68445
+  },
+  {
+    "artist": "Goodbye,Crybaby Room",
+    "title": "ghostpiece",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 68274,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4KcjGEXDp7XW4mLkFW1MVp",
+          "title": "Goodbye",
+          "artists": [
+            "Tout Va Bien"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "40lBlTma14ZloISE5Sjf2C",
+          "title": "GOODBYE WORLD",
+          "artists": [
+            "Jan Verstraeten"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0qJNrkBr1Gx2J54CURV3Ae",
+          "title": "幽灵碎片（ghostpiece）",
+          "artists": [
+            "Goodbye, Crybaby Room"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3cfjTnB0fUB1V0GVmNAmdi",
+          "title": "Goodbye",
+          "artists": [
+            "Zornik"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3dyYVOZcDsqk3TiIyUJlqU",
+          "title": "Goodbye Letter",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0YS5GQ3hjT7tET0ligniuL",
+          "title": "GOODBYE",
+          "artists": [
+            "Danny Blue"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "47P6S2VA1uQeqJKo82FzLE",
+          "title": "Goodbye",
+          "artists": [
+            "Keysoul"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "55Vqw1djCKKs4UhfCohrgk",
+          "title": "Goodbye",
+          "artists": [
+            "Bleu nuage"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6QVc6VPiyyIKG7KulfEk2w",
+          "title": "Goodbye",
+          "artists": [
+            "Nick De La Hoyde"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6dJ5JyHPAYtgn6W6vWcnYj",
+          "title": "Ghosts",
+          "artists": [
+            "Emmy d'Arc"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "\"Goodbye\" ghostpiece"
+      ],
+      "request_kind": "search",
+      "replay_query": "\"Goodbye\" ghostpiece",
+      "hints": [
+        {
+          "title": "幽灵碎片（ghostpiece）",
+          "artists": [
+            "Goodbye, Crybaby Room"
+          ],
+          "id": "0qJNrkBr1Gx2J54CURV3Ae",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Goodbye\" ghostpiece"
+      ],
+      "at": 1797543984,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797547584
   }
 ]
