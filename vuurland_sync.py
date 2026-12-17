@@ -31,6 +31,7 @@ import v271_general_metadata as v271
 import v272_general_recovery as v272
 import v293_matcher_recovery as v293
 import v315_radio_spelling as v315
+import v316_remaster as v316
 import v295_catalog_audit as v295
 import v296_owner_volume4 as v296
 import v298_full_inventory as v298
@@ -3072,6 +3073,7 @@ def find_spotify_track(
     artist, title = v297.radio_metadata(artist, title)
     artist, title = v297.encoding_metadata(artist, title)
     artist, title = v297.release_metadata(artist, title)
+    title = v316.canonical(title)
     title = v293.bonus_title(title) or title
     _v238_radio_duo = _v238_re.fullmatch(r"\s*(.{2,}?)\s+x\s+(.{2,}?)\s*", str(artist or ""))
 
@@ -4266,6 +4268,12 @@ def find_spotify_track(
                 matcher_state["strategy"] = "distinct_final_retry"
                 print("🔎 v292: herhaalde zoekquery vervangen door een nieuwe strategie.")
                 v272.remember_query(matcher_state, query)
+    if not catalog_id:
+        _v316_query = v316.query(spotify_search_artist, title, matcher_state, search_variant)
+        if _v316_query:
+            query = _v316_query
+            matcher_state["strategy"] = "v316_remaster_core_search"
+            v272.remember_query(matcher_state, query)
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
         print(f"📀 {catalog_reason} cataloguscontrole: {artist} — {title} (geen Search nodig; volledige validatie)")
@@ -5408,6 +5416,9 @@ def find_spotify_track(
         if _v297_title != item.get("name", ""):
             item = dict(item, name=_v297_title)
         v277_raw_name = item.get("name", "")
+        _v316_candidate_title = v316.canonical(v277_raw_name)
+        if _v316_candidate_title != v277_raw_name:
+            item = dict(item, name=_v316_candidate_title)
         v277_bonus = None
         if not title_feature_artist and requested_version(title) is None:
             v277_bonus = v271.bonus_match_core(
@@ -6101,6 +6112,17 @@ def find_spotify_track(
         )
 
         spotify_version = spotify_candidate_version(item)
+        _v316_remaster_tier = None
+        if v316.parts(title):
+            _v316_remaster_tier = v316.preference(
+                title, item.get("name", ""), spotify_version, search_variant,
+                primary_artist_exact,
+                not missing_feature_count and not guest_only_catalog_match and not solo_collab_fallback,
+                bool(title_base(title)) and title_base(title) == spotify_title_base,
+                (item.get("album") or {}).get("name", ""))
+            if _v316_remaster_tier is None:
+                v268.reject(matcher_state, item, "remaster_identity_or_performance")
+                continue
         if v277_bonus and spotify_version is None:
             spotify_version = "bonus track"
         # Newly supported single joint catalog projects must not silently
@@ -6908,7 +6930,9 @@ def find_spotify_track(
         # v142d: expliciete Acoustic/Unplugged gaat vóór ordinary.
         # Op latere zoekrondes blijft ordinary een veilige fallback.
         # Andere versieaanvragen behouden hun oude gedrag.
-        if v_bare_live:
+        if _v316_remaster_tier is not None:
+            preferred_order[wanted_family] = ["remaster", "ordinary"]
+        elif v_bare_live:
             preferred_order[wanted_family] = ["ordinary", "remaster"]
         elif v263_family:
             preferred_order[wanted_family] = [wanted_family] + (["ordinary", "remaster"] if v263_fallback else [])
@@ -6962,6 +6986,8 @@ def find_spotify_track(
                 continue
             version_tier = 0
 
+        if _v316_remaster_tier is not None:
+            version_tier = _v316_remaster_tier
         if candidate_family == wanted_family:
             candidate_score += 0.60
         elif candidate_family == "ordinary":
@@ -9987,13 +10013,27 @@ def sync():
                   cache.get("__v221_last_selected_source")),
     )
     # v295: owner requested a complete read-only catalog audit of old misses.
-    # It consumes one of the existing Spotify slots every thirty rounds; no
+    # It consumes one of the existing Spotify slots every ten rounds; no
     # source cursor advancement, playlist writes or queue reorder here.
     _audit = v295.register(cache, live_queue, _v47_key)
-    _audit_next = v295.choose(_audit)
+    def _v316_audit_allowed(key, row):
+        a, t = row.get("artist"), row.get("title")
+        source = row.get("source")
+        return (isinstance(a, str) and isinstance(t, str)
+                and source in FIFO_SOURCE_ORDER and _v47_key(a, t) == key
+                and key not in seen and key not in playlist_keys
+                and _v194_eligible(a, t) and not global_music_reject_reason(a, t))
+    _v316_reopened = v295.reopen_observed(_audit, cache, live_queue, _v47_key, _v316_audit_allowed)
+    if _v316_reopened:
+        print(f"♻️ v316: {_v316_reopened} oude missers opnieuw voor audit ingepland.")
+    _audit_next = v295.choose(_audit, allowed=_v316_audit_allowed)
     save_cache(cache)
     if _audit_next:
         _audit_key, _audit_row = _audit_next
+        if radio_matches_playlist(_audit_row["artist"], _audit_row["title"], playlist_keys):
+            _audit_row["status"] = "already_present"
+            save_cache(cache)
+            return
         _audit_state = dict(_audit_row.get("state", {}))
         try:
             _audit_uri = v295.lookup(_audit_row, _audit_state, find_spotify_track)
@@ -10004,6 +10044,13 @@ def sync():
             save_cache(cache)
             return
         v295.finish(_audit_row, _audit_uri, _audit_state)
+        if _audit_uri:
+            # One locally validated audit result may rejoin its original
+            # station FIFO now. No direct URI addition or extra API request.
+            v203_release_matcher_upgrade(
+                cache, live_queue, seen, active_sources=RADIO_SOURCE_ORDER,
+                make_key=_v47_key, in_playlist=radio_matches_playlist,
+                eligible=_v194_eligible, verified_key=_audit_key)
         atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
         save_cache(cache)
         print(f"🔎 v295 audit: {_audit_row['artist']} — {_audit_row['title']}: {_audit_row['status']}; {v295.counts(_audit)}")

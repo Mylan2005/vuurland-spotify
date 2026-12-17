@@ -1,0 +1,114 @@
+"""Synthetic source metadata and mocked candidates; no real API or state."""
+import os
+import tempfile
+import unittest
+from unittest.mock import patch
+from contextlib import redirect_stdout
+from io import StringIO
+import v316_remaster as remaster
+import v295_catalog_audit as audit
+
+class Remaster(unittest.TestCase):
+    def test_metadata(self):
+        for label in (" - 2011 Remastered Version"," (2011 Remaster)",
+                      " - [2011 REMASTERED]"," [Remastered 2011]"):
+            self.assertEqual(remaster.canonical("Luminous Valley"+label),"Luminous Valley (2011 Remaster)")
+        self.assertEqual(remaster.canonical("Luminous Valley - Part 2 - 2011 Remaster"),
+                         "Luminous Valley - Part 2 (2011 Remaster)")
+        for title in ("Luminous Valley (Live) - 2011 Remaster",
+                      "Luminous Valley (2011 Live Remaster)",
+                      "Luminous Valley (1999 Version)", "Live Forever",
+                      "Luminous Valley (Named Remix) - 2011 Remaster"):
+            self.assertEqual(remaster.canonical(title),title)
+            self.assertIsNone(remaster.query("Example Band",title,{},0))
+    def test_queries(self):
+        state={"queries":[]}
+        for attempt in range(3):
+            q=remaster.query("Example Band","Luminous Valley - 2011 Remastered Version",state,attempt)
+            self.assertIsNotNone(q)
+            self.assertNotIn("Remastered Version",q)
+            state["queries"].append(q)
+        self.assertEqual(len(set(state["queries"])),3)
+        self.assertIsNone(remaster.query("Example Band","Luminous Valley - 2011 Remaster",state,3))
+    def test_mocked_production_matcher(self):
+        # Use the actual matching function; candidate objects are fictitious.
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,{"VUURLAND_DATA_DIR":tmp,"SPOTIFY_CLIENT_ID":"offline"}):
+            import vuurland_sync as sync
+            def row(title,name="Fictional Example Band",tag="1",album="Test Album",playable=True):
+                return {"name":title,"artists":[{"name":name}], "uri":"spotify:track:synthetic"+tag,
+                        "id":"synthetic"+tag,"album":{"name":album},"is_playable":playable}
+            source="Luminous Valley - 2011 Remastered Version"
+            def check(candidates,expected,attempt=0):
+                with patch.object(sync,"spotify_request",return_value={"tracks":{"items":candidates}}) as req, patch.object(sync,"load_cache",return_value={}), redirect_stdout(StringIO()):
+                    actual=sync.find_spotify_track("Fictional Example Band",source,search_variant=attempt)
+                self.assertEqual(actual,expected)
+                req.assert_called_once()
+            good=row("Luminous Valley - 2011 Remaster")
+            wrong=row("Luminous Valley (Live) - 2011 Remastered Version",tag="2")
+            other=row("Luminous Valley - 2018 Remaster",tag="3")
+            original=row("Luminous Valley",tag="4")
+            check([wrong,other,original,good],good["uri"])
+            check([wrong],None,2)
+            check([other],None)
+            check([other,original,good],good["uri"],1)
+            check([other,original],other["uri"],1)
+            check([original],original["uri"],1)
+            check([row("Luminous Valley - 2011 Remaster",name="Fictional Example Band Tribute")],None,2)
+            check([row("Another Valley - 2011 Remaster")],None,2)
+            check([row("Luminous Valley - 2011 Remaster",album="Live at the Arena")],None,2)
+            check([row("Luminous Valley - 2011 Remaster",playable=False)],None,2)
+    def test_retry_registration(self):
+        from v203_matcher_upgrade_requeue import applicable_rules
+        self.assertIn("v316_remaster_recovery",applicable_rules("Example Band","Luminous Valley - 2011 Remastered Version"))
+        self.assertNotIn("v316_remaster_recovery",applicable_rules("Example Band","Luminous Valley (Live) - 2011 Remaster"))
+
+class Reaudit(unittest.TestCase):
+    def test_validated_audit_requeues_only_one_observed_item(self):
+        from v203_matcher_upgrade_requeue import release_for_matcher_upgrades
+        def key(a,t): return a+"|"+t
+        a,t="Synthetic Band","Luminous Valley"
+        k=key(a,t)
+        original={"artist":a,"title":t,"source":"radio"}
+        cache={"__v51_radio_unmatched":{k:original},
+               "__v203_matcher_upgrade_last_release":100,
+               audit.AUDIT:{"rows":{k:{"archived":True,"status":"safe_match"}}}}
+        queue=[{"artist":"Already Queued","title":"Other Song","source":"radio"}]
+        kwargs=dict(active_sources=("radio",),make_key=key,
+                    in_playlist=lambda a,t,keys:False,eligible=lambda a,t:True,now=101)
+        self.assertEqual(release_for_matcher_upgrades(cache,queue,set(),verified_key="unknown",**kwargs),(0,0))
+        self.assertEqual(release_for_matcher_upgrades(cache,queue,set(),verified_key=k,**kwargs),(1,0))
+        self.assertEqual(queue[0]["artist"],"Already Queued")
+        self.assertEqual((queue[-1]["artist"],queue[-1]["title"],queue[-1]["source"]),(a,t,"radio"))
+        self.assertNotIn("uri",queue[-1])
+        self.assertEqual(cache["__v203_matcher_upgrade_last_release"],100)
+        self.assertEqual(release_for_matcher_upgrades(cache,queue,set(),verified_key=k,**kwargs),(0,0))
+
+    def test_once_with_source_evidence(self):
+        def key(a,t): return a+"|"+t
+        def row(title,source="station"):
+            return {"artist":"Band","title":title,"source":source}
+        items=[row(x) for x in ("First","Second","Blocked","Recovered","Luminous Valley - 2011 Remastered Version")]
+        cache={"__v51_radio_unmatched":{key(x["artist"],x["title"]):x for x in items}}
+        ledger=audit.register(cache,[],key)
+        for k,r in ledger["rows"].items():
+            r.update(attempts=3,status="no_safe_match")
+        ledger["rows"]["Band|Recovered"]["status"]="safe_match"
+        ledger["rows"]["Band|Stale"]={**row("Stale"),"status":"no_safe_match","attempts":3}
+        allowed=lambda k,r: "Blocked" not in k
+        self.assertEqual(audit.reopen_observed(ledger,cache,[],key,allowed),3)
+        self.assertEqual(audit.reopen_observed(ledger,cache,[],key,allowed),0)
+        self.assertEqual(ledger["rows"]["Band|First"]["attempts"],0)
+        self.assertEqual(ledger["rows"]["Band|Blocked"]["status"],"no_safe_match")
+        self.assertEqual(ledger["rows"]["Band|Recovered"]["status"],"safe_match")
+        self.assertEqual(ledger["rows"]["Band|Stale"]["status"],"no_safe_match")
+        for _ in range(audit.EVERY-1):
+            self.assertIsNone(audit.choose(ledger,allowed))
+        _,r=audit.choose(ledger,allowed)
+        self.assertIn("Remastered",r["title"])
+        audit.finish(r,None,{})
+        for _ in range(audit.EVERY-1): self.assertIsNone(audit.choose(ledger,allowed))
+        self.assertEqual(audit.choose(ledger,allowed)[0],"Band|First")
+        self.assertEqual(len(cache["__v51_radio_unmatched"]),5)
+
+if __name__=="__main__":
+    unittest.main()

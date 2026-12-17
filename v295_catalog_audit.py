@@ -6,7 +6,7 @@ import re
 from v263_matcher_core import identity
 
 AUDIT = "__v295_catalog_audit"
-EVERY = 30
+EVERY = 10  # Reserve existing slots; never increase the quota or request limit.
 MAX_ATTEMPTS = 3
 
 def evidence_key(a,t):
@@ -26,6 +26,10 @@ def register(cache, queue, make_key):
                                   "attempts":0,"status":"pending","state":{}})
         if archived:
             row["archived"]=True
+            if item.get("source"):
+                row["source"]=item["source"]
+        if item.get("failed_at"):
+            row["failed_at"]=max(row.get("failed_at",0),item["failed_at"])
     for name in ("__v51_radio_unmatched","__v47_failed_tracks","__v50_duyster_unmatched"):
         for item in cache.get(name,{}).values():
             add(item,True)
@@ -34,7 +38,34 @@ def register(cache, queue, make_key):
             add(item)
     return ledger
 
-def choose(ledger):
+def reopen_observed(ledger, cache, queue, make_key, allowed):
+    """One explicit full recheck of terminal failures, not a cache reset.
+
+    Only rows backed by a current failure archive or pending genuine retry
+    qualify. Preserve all original radio evidence and never reopen success.
+    """
+    observed=set()
+    for name in ("__v51_radio_unmatched","__v47_failed_tracks","__v50_duyster_unmatched"):
+        observed.update(cache.get(name,{}))
+    for item in queue:
+        if isinstance(item,dict) and (item.get("_v34_search_variant") or item.get("_v270_retry")):
+            observed.add(make_key(item.get("artist",""),item.get("title","")))
+    reopened=0
+    for key,row in ledger.get("rows",{}).items():
+        if key not in observed or row.get("v316_recheck"):
+            continue
+        if row.get("status") not in {"pending","no_safe_match"} or not allowed(key,row):
+            continue
+        row["v316_recheck"]=True
+        if row.get("status")=="no_safe_match":
+            row["v316_previous_attempts"]=row.get("attempts",0)
+            row["status"]="pending"
+            row["attempts"]=0
+            row["state"]={}
+            reopened+=1
+    return reopened
+
+def choose(ledger, allowed=None):
     rows=ledger.get("rows",{})
     pending=[(k,v) for k,v in rows.items() if v.get("status")=="pending"]
     if not pending:
@@ -42,8 +73,13 @@ def choose(ledger):
     ledger["slots"]=int(ledger.get("slots",0))+1
     if ledger["slots"] % EVERY:
         return None
-    # First pass across the whole corpus before second and third passes.
-    return min(pending,key=lambda kv: (int(kv[1].get("attempts",0)), kv[0]))
+    # Avoid expensive policy/playlist checks on every row on ordinary slots.
+    # First pass across the whole corpus; oldest first within the priority class.
+    from v316_remaster import parts
+    pending.sort(key=lambda kv: (int(kv[1].get("attempts",0)),
+                                not bool(parts(kv[1].get("title",""))),
+                                float(kv[1].get("failed_at",0) or 0),kv[0]))
+    return next((kv for kv in pending if allowed is None or allowed(*kv)),None)
 
 def finish(row,uri,state):
     row["attempts"]=int(row.get("attempts",0))+1
