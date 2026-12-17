@@ -12176,12 +12176,6 @@
     "_v116_fifo_seq": 24142
   },
   {
-    "artist": "Ian Brodie",
-    "title": "Something street",
-    "source": "indie_select",
-    "_v116_fifo_seq": 24145
-  },
-  {
     "artist": "Bored at My Grandmas House",
     "title": "Sometimes I Forget You're Human Too",
     "source": "dkfm_shoegaze",
@@ -264119,12 +264113,6 @@
     "_v116_fifo_seq": 67793
   },
   {
-    "artist": "Villagers",
-    "title": "A Trick of the Light (Bibio Remix)",
-    "source": "indie_select",
-    "_v116_fifo_seq": 67794
-  },
-  {
     "artist": "Barns Courtney",
     "title": "Hard To Be Alone",
     "source": "radio_britannia",
@@ -266868,5 +266856,120 @@
       "at": 1797520621,
       "reason": "neither_identity_found"
     }
+  },
+  {
+    "artist": "Buried At Sea",
+    "title": "Ghost",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 68098
+  },
+  {
+    "artist": "Ian Brodie",
+    "title": "Something street",
+    "source": "indie_select",
+    "_v116_fifo_seq": 24145,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1uD44X1B8XkLqTVxrmWgh0",
+          "title": "Something in mind",
+          "artists": [
+            "Andy Stott",
+            "Elaine Howley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5TJZsnGDxRe5ioPFC6IQYo",
+          "title": "Michael Picasso",
+          "artists": [
+            "Ian Hunter"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3YM5xsdAn0yMqCwOeyGa3K",
+          "title": "Something More",
+          "artists": [
+            "Julian Lage",
+            "John Medeski",
+            "Jorge Roeder",
+            "Kenny Wollesen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1sSrNEohyeBteB3NrIegH9",
+          "title": "Michael Picasso",
+          "artists": [
+            "Ian Hunter"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7ds5ZCFvvUOO4LfhjzsgLH",
+          "title": "Somehow",
+          "artists": [
+            "SONS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2B403qZVtvIgU8MGy6hLX5",
+          "title": "Good Samaritan",
+          "artists": [
+            "Ian Hunter"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Qig3auHwFlgO00p5QM6oJ",
+          "title": "Lost Boy",
+          "artists": [
+            "Jaden"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6dzixkZW2yPKrXpBT5fsZQ",
+          "title": "Somehow",
+          "artists": [
+            "SONS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1UNf3J2gyhzdPc8bUIeZ2l",
+          "title": "Something Good",
+          "artists": [
+            "Puggy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4dvtSNDtbTSAwynErD2GMt",
+          "title": "Blind With Blessings",
+          "artists": [
+            "Morce"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Ian Brodie Something street"
+      ],
+      "request_kind": "search",
+      "replay_query": "Ian Brodie Something street",
+      "hints": [],
+      "queries": [
+        "Ian Brodie Something street"
+      ],
+      "at": 1797520829,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797524429
   }
 ]
