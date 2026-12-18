@@ -10904,15 +10904,6 @@
     "_v116_fifo_seq": 23603
   },
   {
-    "artist": "The Giraffe Told Me in My Dream",
-    "title": "Glimpse",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 9215,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1794910174,
-    "_v270_retry": true
-  },
-  {
     "artist": "LAUREL",
     "title": "Best I Ever Had",
     "source": "dark_edge",
@@ -273693,12 +273684,6 @@
     "_v116_fifo_seq": 69316
   },
   {
-    "artist": "The Church",
-    "title": "Under The Milky Way",
-    "source": "mellow_mix",
-    "_v116_fifo_seq": 69317
-  },
-  {
     "artist": "Thee Silver Mt. Zion Memorial Orchestra",
     "title": "Built Then Burn (Hurrah! Hurrah!)",
     "source": "laut_fm_post_rock",
@@ -273982,12 +273967,6 @@
     "_v116_fifo_seq": 69344
   },
   {
-    "artist": "BON IVER",
-    "title": "Speyside",
-    "source": "vuurland",
-    "_v116_fifo_seq": 69345
-  },
-  {
     "artist": "Grimes",
     "title": "My Name Is Dark (Art Mix)",
     "source": "radio_robotic",
@@ -274140,5 +274119,55 @@
     "title": "Tangled Chimes",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 69355
+  },
+  {
+    "artist": "Lawrence Arabia",
+    "title": "Meaningless Words",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 69356
+  },
+  {
+    "artist": "The Giraffe Told Me in My Dream",
+    "title": "Glimpse",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 9215,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797625787,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "70pMYbJ7XDBrorkWofxya5",
+          "title": "Glimpse",
+          "artists": [
+            "我夢見長頸鹿對我說"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Giraffe Told Me in My Dream\" track:\"Glimpse\""
+      ],
+      "replay_query": "artist:\"Giraffe Told Me in My Dream\" track:\"Glimpse\"",
+      "hints": [
+        {
+          "title": "Glimpse",
+          "artists": [
+            "我夢見長頸鹿對我說"
+          ],
+          "id": "70pMYbJ7XDBrorkWofxya5",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Giraffe Told Me in My Dream\" track:\"Glimpse\""
+      ],
+      "at": 1797604187,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
