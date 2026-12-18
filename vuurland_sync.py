@@ -4226,7 +4226,6 @@ def find_spotify_track(
             if _v315_hint:
                 query = _v315_hint
                 matcher_state["strategy"] = "v315_independent_radio_spelling"
-        v272.remember_query(matcher_state, query)
     # v279: try the requested new credit without an extra Spotify request.
     # Known historical songs also get a label-verified original album query.
     if not catalog_id and v101_original_key[0] == "lorelei" and not protected_query:
@@ -4236,7 +4235,6 @@ def find_spotify_track(
             query = f'artist:"Lorelei Salone" track:"{_v279_title}"'
         elif _v279_album and search_variant == 1:
             query = f'artist:"Lorelei" track:"{_v279_title}" album:"{_v279_album}"'
-        v272.remember_query(matcher_state, query)
     # Final retry diversification: use the ACTUAL previous Spotify queries
     # (v264 records them after the response), not intermediate planner guesses.
     # Preserve the first search, catalog locators and all acceptance guards.
@@ -4267,13 +4265,11 @@ def find_spotify_track(
                 query = _v292_fresh
                 matcher_state["strategy"] = "distinct_final_retry"
                 print("🔎 v292: herhaalde zoekquery vervangen door een nieuwe strategie.")
-                v272.remember_query(matcher_state, query)
     if not catalog_id:
         _v316_query = v316.query(spotify_search_artist, title, matcher_state, search_variant)
         if _v316_query:
             query = _v316_query
             matcher_state["strategy"] = "v316_remaster_core_search"
-            v272.remember_query(matcher_state, query)
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
         print(f"📀 {catalog_reason} cataloguscontrole: {artist} — {title} (geen Search nodig; volledige validatie)")
@@ -4295,6 +4291,11 @@ def find_spotify_track(
             "market": "from_token",
             }
         )
+
+    if not catalog_id:
+        # Remember only the final query that was actually executed and
+        # answered, not intermediate plans from the recovery strategies.
+        v272.remember_query(matcher_state, query)
 
     items = data.get(
         "tracks",

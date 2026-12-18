@@ -48,10 +48,12 @@ def query(artist,title,state,attempt):
     t = core.replace('"',' ').strip()
     if not a or not t:
         return None
-    options = [
-        f'artist:"{a}" track:"{t}"',
-        f'artist:"{a}" track:"{t}" {year+" " if year else ""}remaster',
-        f'"{t}" "{a}"',
+    # Give the requested year its own first search; an unqualified search
+    # can fill the result page with the original and other editions.
+    core_query = f'artist:"{a}" track:"{t}"'
+    mastering_query = f'{core_query} {year+" " if year else ""}remaster'
+    options = [mastering_query, core_query, f'"{t}" "{a}"'] if year else [
+        core_query, mastering_query, f'"{t}" "{a}"',
     ]
     seen = {_key(q) for q in state.get("queries",[])}
     # Older audit entries sometimes lack query history; still diversify by attempt.
@@ -68,10 +70,14 @@ def preference(requested,candidate,family,attempt,exact_artist,full_credits,exac
     if re.search(r"\b(?:live (?:at|from|in|on)|acoustic sessions?|demos?|remixes|karaoke|bootleg|instrumental versions?)\b", str(album), re.I):
         return None
     c=parts(candidate)
+    # With a requested year, try the distinct searches before settling
+    # for a different master or an unlabelled original. The pipeline has
+    # exactly three existing attempts; this does not add a request.
+    fallback_attempt = 2 if p[1] else 1
     if family=="remaster" and c:
         if not p[1] or p[1]==c[1]:
             return 0
-        return 1 if attempt>=1 else None
-    if family in (None,"ordinary","album version","original version","single version") and attempt>=1:
+        return 1 if attempt>=fallback_attempt else None
+    if family in (None,"ordinary","album version","original version","single version") and attempt>=fallback_attempt:
         return 2
     return None

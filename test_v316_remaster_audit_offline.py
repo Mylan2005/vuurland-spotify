@@ -29,6 +29,12 @@ class Remaster(unittest.TestCase):
             self.assertNotIn("Remastered Version",q)
             state["queries"].append(q)
         self.assertEqual(len(set(state["queries"])),3)
+        self.assertTrue(state["queries"][0].endswith("2011 remaster"))
+        self.assertNotIn("remaster", state["queries"][1].lower())
+        # A retry started under the old search order must not repeat the core.
+        legacy = {"queries": ['artist:"Example Band" track:"Luminous Valley"']}
+        self.assertTrue(remaster.query("Example Band", "Luminous Valley - 2011 Remaster",
+                                       legacy, 1).endswith("2011 remaster"))
         self.assertIsNone(remaster.query("Example Band","Luminous Valley - 2011 Remaster",state,3))
     def test_mocked_production_matcher(self):
         # Use the actual matching function; candidate objects are fictitious.
@@ -51,12 +57,30 @@ class Remaster(unittest.TestCase):
             check([wrong],None,2)
             check([other],None)
             check([other,original,good],good["uri"],1)
-            check([other,original],other["uri"],1)
-            check([original],original["uri"],1)
+            check([other,original],None,1)
+            check([original],None,1)
+            check([other,original],other["uri"],2)
+            check([original],original["uri"],2)
             check([row("Luminous Valley - 2011 Remaster",name="Fictional Example Band Tribute")],None,2)
             check([row("Another Valley - 2011 Remaster")],None,2)
             check([row("Luminous Valley - 2011 Remaster",album="Live at the Arena")],None,2)
             check([row("Luminous Valley - 2011 Remaster",playable=False)],None,2)
+    def test_production_records_only_actual_queries(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(
+                os.environ, {"VUURLAND_DATA_DIR":tmp,"SPOTIFY_CLIENT_ID":"offline"}):
+            import vuurland_sync as sync
+            state = {}
+            with patch.object(sync,"spotify_request",return_value={"tracks":{"items":[]}}) as req, \
+                    patch.object(sync,"load_cache",return_value={}), redirect_stdout(StringIO()):
+                for attempt in range(3):
+                    self.assertIsNone(sync.find_spotify_track(
+                        "Fictional Example Band", "Luminous Valley - 2011 Remastered Version",
+                        search_variant=attempt, matcher_state=state))
+            actual = [call.kwargs["params"]["q"] for call in req.call_args_list]
+            self.assertEqual(len(set(actual)), 3)
+            self.assertEqual(state["v272_queries"], actual)
+            self.assertTrue(actual[0].endswith("2011 remaster"))
+
     def test_retry_registration(self):
         from v203_matcher_upgrade_requeue import applicable_rules
         self.assertIn("v316_remaster_recovery",applicable_rules("Example Band","Luminous Valley - 2011 Remastered Version"))
