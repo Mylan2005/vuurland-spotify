@@ -137741,12 +137741,6 @@
     "_v116_fifo_seq": 49765
   },
   {
-    "artist": "Mesparrow",
-    "title": "Danse Avec Moi (Featuring Francois)",
-    "source": "caprice_indie_folk",
-    "_v116_fifo_seq": 49766
-  },
-  {
     "artist": "spark",
     "title": "marshmallow roast",
     "source": "soma_n5md",
@@ -273769,5 +273763,150 @@
     "title": "The Dream Complete",
     "source": "morow_fm",
     "_v116_fifo_seq": 69320
+  },
+  {
+    "artist": "Tars",
+    "title": "The Surge",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 69321
+  },
+  {
+    "artist": "Hiss Golden Messenger",
+    "title": "Lucia",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 69322
+  },
+  {
+    "artist": "N.R.A",
+    "title": "Glitch",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 69323
+  },
+  {
+    "artist": "Steven Wilson",
+    "title": "Track One",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 69324
+  },
+  {
+    "artist": "Mesparrow",
+    "title": "Danse Avec Moi (Featuring Francois)",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 49766,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3wHkSlHlOfzJrA8rUSf279",
+          "title": "Danse avec moi (feat. Frànçois)",
+          "artists": [
+            "Mesparrow"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "1uFWyT4KLFXisiVkiBPCTb",
+          "title": "L'Aziza",
+          "artists": [
+            "Daniel Balavoine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6451LTc4RnRTqQzEtLLDvj",
+          "title": "Danse Avec Moi",
+          "artists": [
+            "Franz Gordon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6iUHeJeetiHa2olRVvtNXE",
+          "title": "Werewolf Disco Club",
+          "artists": [
+            "I Hate Models"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "79OPDy5QdvXTWwJdyQMuDZ",
+          "title": "Danse Avec Moi",
+          "artists": [
+            "Les Deesses",
+            "PAPA TANK"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1Ly6CEAmzyTOyBht79WO96",
+          "title": "Dis-moi que l'amour - Live Olympia 2003",
+          "artists": [
+            "Marc Lavoine",
+            "Bambou"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ml3q6JkvNnXsnyXAzYivM",
+          "title": "Dis-moi que l'amour",
+          "artists": [
+            "Marc Lavoine",
+            "Yasmine Lavoine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5R4cCwlRchmF13i2JjS40K",
+          "title": "Utopie",
+          "artists": [
+            "JusteNiels"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6yxs71vGV8X1C9xjdLLpA0",
+          "title": "Danse Macabre, de laatste Symfonie",
+          "artists": [
+            "Camille Saint-Saëns",
+            "Efteling",
+            "Ensemble Orchestral Mosan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6rMV0rKKGtxILco5JTohZ2",
+          "title": "Paterkesdans",
+          "artists": [
+            "Katastroof"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Danse Avec Moi Mesparrow"
+      ],
+      "request_kind": "search",
+      "replay_query": "Danse Avec Moi Mesparrow",
+      "hints": [
+        {
+          "title": "Danse avec moi (feat. Frànçois)",
+          "artists": [
+            "Mesparrow"
+          ],
+          "id": "3wHkSlHlOfzJrA8rUSf279",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Danse Avec Moi Mesparrow"
+      ],
+      "at": 1797601933,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797605533
   }
 ]
