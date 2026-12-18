@@ -906,12 +906,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "The House of Love",
-    "title": "On the Hill",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 16799
-  },
-  {
     "artist": "Brian Jonestown Massacre",
     "title": "She Made Me",
     "source": "dkfm_classic",
@@ -272550,5 +272544,129 @@
     "title": "Crazy",
     "source": "morow_fm",
     "_v116_fifo_seq": 69108
+  },
+  {
+    "artist": "Rosie Thomas",
+    "title": "Christmas Don't Be Late (Alvin and the Chipmunks cover)",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 69109
+  },
+  {
+    "artist": "Athlete",
+    "title": "Wires",
+    "source": "radio_x_chilled",
+    "_v116_fifo_seq": 69110
+  },
+  {
+    "artist": "This Is The Kit",
+    "title": "Christmas Time is Here",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 69111
+  },
+  {
+    "artist": "The House of Love",
+    "title": "On the Hill",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 16799,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2KdvyKruXZAAJ5xLu4xUpa",
+          "title": "House On The Hill",
+          "artists": [
+            "Kevin Coyne"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3dF3kvnHwiMOrTVSnDl6nY",
+          "title": "Little House on the Hill",
+          "artists": [
+            "Willie Nelson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5bIgzvxvlefRUCQK9JPocF",
+          "title": "Garden Song",
+          "artists": [
+            "Phoebe Bridgers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "12nDCh08hylIo5xldM8tq0",
+          "title": "The House on the Hillside",
+          "artists": [
+            "Ryoto"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HGxC4EXLfMXAeEaA233DZ",
+          "title": "The House on the Hill",
+          "artists": [
+            "Grumm"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7cR0i0Z0H4AlTLCtGNxQJS",
+          "title": "To Bid the Dog Goodbye",
+          "artists": [
+            "Raoul Vignal"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6t7DnGhWIYG7yd9fXCn1Rm",
+          "title": "Housewife",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5PaCrBjL6W6Gq60kJzuw9y",
+          "title": "Cynical One",
+          "artists": [
+            "TV Girl"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1hO0FeJtOXTDH1daeCeOFM",
+          "title": "Out the Window",
+          "artists": [
+            "Ray Terra",
+            "Raggz"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "On the Hill House of"
+      ],
+      "request_kind": "search",
+      "replay_query": "On the Hill House of",
+      "hints": [],
+      "queries": [
+        "On the Hill House of"
+      ],
+      "at": 1797587200,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797590800
   }
 ]
