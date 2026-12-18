@@ -149169,12 +149169,6 @@
     "_v116_fifo_seq": 51926
   },
   {
-    "artist": "Prince & the Revolution",
-    "title": "Sometimes It Snows in April",
-    "source": "eight_radio",
-    "_v116_fifo_seq": 51927
-  },
-  {
     "artist": "sleepmakeswaves",
     "title": "Hello Chip Mountain - Ten Thousand Free Men vs sleepmakeswaves",
     "source": "laut_fm_prog_fm",
@@ -272595,12 +272589,6 @@
     "_v116_fifo_seq": 69206
   },
   {
-    "artist": "Athlete",
-    "title": "Wires",
-    "source": "eight_radio",
-    "_v116_fifo_seq": 69207
-  },
-  {
     "artist": "Sykofant",
     "title": "Red Sun",
     "source": "morow_fm",
@@ -274482,5 +274470,128 @@
     "title": "LSD Polyphony",
     "source": "soma_fluid",
     "_v116_fifo_seq": 69421
+  },
+  {
+    "artist": "Prince & the Revolution",
+    "title": "Sometimes It Snows in April",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 51927,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1Az0fhiWi0EVS4cZ3FF20X",
+          "title": "Sometimes It Snows in April",
+          "artists": [
+            "Prince"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0pljph8DeydsETccs1ePUB",
+          "title": "Sometimes It Snows In April - Live from One Nite Alone Tour 2002",
+          "artists": [
+            "Prince",
+            "The New Power Generation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1AwGkIvH9GqDakWN0DrNfe",
+          "title": "Sometimes It Snows In April - Live At The Aladdin, Las Vegas, 12/15/2002",
+          "artists": [
+            "Prince"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0W3LwoVkRZEcyBxzZ2cs90",
+          "title": "April & June",
+          "artists": [
+            "The Sands",
+            "Guy Van Nueten"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "35UfFuEQM1Vp2e9Xw8saKH",
+          "title": "Cold April (ft. Kara Jackson, Denitia & Explore! Pop Choir)",
+          "artists": [
+            "Allison Russell",
+            "Kara Jackson",
+            "Denitia",
+            "Explore! Pop Choir"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7hZzQFvkzTA5YZXB10ZcFk",
+          "title": "Oh Darkness",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7M6yyDtLr2UvdSfpM30oDe",
+          "title": "Ride (feat. Do or Die)",
+          "artists": [
+            "Chance the Rapper",
+            "Do Or Die"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0BJpJFEPnEHKro9KLNeKKh",
+          "title": "These Things Happen",
+          "artists": [
+            "Donovan Woods"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "71L1bRnbFCKDgewLAFDpvo",
+          "title": "Class of '23",
+          "artists": [
+            "Jahshua Smith",
+            "Yellokake"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "\"Prince\" Sometimes It Snows in April"
+      ],
+      "replay_query": "\"Prince\" Sometimes It Snows in April",
+      "hints": [
+        {
+          "title": "Sometimes It Snows in April",
+          "artists": [
+            "Prince"
+          ],
+          "id": "1Az0fhiWi0EVS4cZ3FF20X",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Prince\" Sometimes It Snows in April"
+      ],
+      "at": 1797608870,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797612470
   }
 ]
