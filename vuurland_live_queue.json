@@ -266218,54 +266218,6 @@
     "_v116_fifo_seq": 68189
   },
   {
-    "artist": "BADBADNOTGOOD",
-    "title": "Time Moves Slow (Feat Sam Herring)",
-    "source": "vuurland",
-    "_v34_search_variant": 2,
-    "_v270_retry": true,
-    "_v116_fifo_seq": 67886,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "1IqF5PUDUnaykHLs0RWbDO",
-          "title": "Time Moves Slow",
-          "artists": [
-            "BADBADNOTGOOD",
-            "Samuel T. Herring"
-          ],
-          "reason": "mandatory_guest_missing"
-        }
-      ],
-      "strategy": "planned",
-      "v272_queries": [
-        "Time Moves Slow BADBADNOTGOOD",
-        "artist:\"BADBADNOTGOOD\" track:\"Time Moves Slow\""
-      ],
-      "request_kind": "search",
-      "replay_query": "artist:\"BADBADNOTGOOD\" track:\"Time Moves Slow\"",
-      "hints": [
-        {
-          "title": "Time Moves Slow",
-          "artists": [
-            "BADBADNOTGOOD",
-            "Samuel T. Herring"
-          ],
-          "id": "1IqF5PUDUnaykHLs0RWbDO",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Time Moves Slow BADBADNOTGOOD",
-        "artist:\"BADBADNOTGOOD\" track:\"Time Moves Slow\""
-      ],
-      "at": 1797526201,
-      "reason": "artist_found_title_differs"
-    },
-    "_v34_retry_at": 1797547801
-  },
-  {
     "artist": "Blitzen Trapper",
     "title": "The Tailor",
     "source": "caprice_indie_folk",
@@ -270013,5 +269965,29 @@
     "title": "Sick of Spiraling",
     "source": "eight_radio",
     "_v116_fifo_seq": 68635
+  },
+  {
+    "artist": "Nola",
+    "title": "Scythe",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 68637
+  },
+  {
+    "artist": "Marin Patenaude",
+    "title": "Nameless",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 68638
+  },
+  {
+    "artist": "Cut Off Your Hands",
+    "title": "Still Fond",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 68639
+  },
+  {
+    "artist": "Bell X1",
+    "title": "Pinball machine",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 68640
   }
 ]
