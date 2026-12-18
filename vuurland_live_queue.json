@@ -906,12 +906,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Cocteau Twins",
-    "title": "Peppermint Pig (7 version)",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 16819
-  },
-  {
     "artist": "Bethany Curve",
     "title": "Omaha Beach",
     "source": "dkfm_classic",
@@ -274766,5 +274760,155 @@
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 17400,
     "_v34_retry_at": 1797614492
+  },
+  {
+    "artist": "Arctic Sleep",
+    "title": "Welcome To The Harbor Light",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 69454
+  },
+  {
+    "artist": "Billie Marten",
+    "title": "Bird",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 69455
+  },
+  {
+    "artist": "Automatic",
+    "title": "Skyscraper",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 69456
+  },
+  {
+    "artist": "Cathy Davey",
+    "title": "Snitch",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 69457
+  },
+  {
+    "artist": "Cocteau Twins",
+    "title": "Peppermint Pig (7 version)",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 16819,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4EqYD0VgIPFHTFAZbliIB7",
+          "title": "Peppermint Pig - 7\" Version",
+          "artists": [
+            "Cocteau Twins"
+          ],
+          "reason": "named_variant_mismatch"
+        },
+        {
+          "id": "78Ozoo3NNxFlz5kMFJ0XZE",
+          "title": "Peppermint Pig - 7\" Version",
+          "artists": [
+            "Cocteau Twins"
+          ],
+          "reason": "named_variant_mismatch"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7t6PiXtldHUyVEguxaDT2y",
+          "title": "Monday Mornings",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6rd3MctxNvnAJi7sihwAGS",
+          "title": "Groove Armada - Live at Portola Music Festival 2026",
+          "artists": [
+            "Groove Armada"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1uv1c7IVCiudFIqYx9mlJt",
+          "title": "Freaky Tales",
+          "artists": [
+            "Insane Clown Posse"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5NlIknnZJ0C26LzeXKoP0X",
+          "title": "Freaky Tales",
+          "artists": [
+            "Unknown Artist"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "18TsjGnnbWgbbJI3SdlMs6",
+          "title": "Wachten op Gedoe ONOMATOPEE/BLAUWDRUK/ONDERGRENS",
+          "artists": [
+            "Pommelien Thijs"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Cocteau Twins Peppermint Pig (7 version)"
+      ],
+      "replay_query": "Cocteau Twins Peppermint Pig (7 version)",
+      "hints": [
+        {
+          "title": "Peppermint Pig - 7\" Version",
+          "artists": [
+            "Cocteau Twins"
+          ],
+          "id": "4EqYD0VgIPFHTFAZbliIB7",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Peppermint Pig - 7\" Version",
+          "artists": [
+            "Cocteau Twins"
+          ],
+          "id": "78Ozoo3NNxFlz5kMFJ0XZE",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Cocteau Twins Peppermint Pig (7 version)"
+      ],
+      "at": 1797611114,
+      "reason": "identity_found_other_guard"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797614714
   }
 ]
