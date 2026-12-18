@@ -137082,12 +137082,6 @@
     "_v116_fifo_seq": 49546
   },
   {
-    "artist": "Collection",
-    "title": "Bandages Of Time",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 49547
-  },
-  {
     "artist": "Toy Dolls",
     "title": "Nellie The Elephant",
     "source": "pinguin_indie",
@@ -270967,5 +270961,169 @@
     "title": "Headlights on the Parade",
     "source": "eight_radio",
     "_v116_fifo_seq": 68839
+  },
+  {
+    "artist": "frown line",
+    "title": "September",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 68840
+  },
+  {
+    "artist": "May & Robot Koch",
+    "title": "Bad Kingdom",
+    "source": "egofm_chillout",
+    "_v116_fifo_seq": 68841
+  },
+  {
+    "artist": "Tesa",
+    "title": "Part 37",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 68842
+  },
+  {
+    "artist": "Angel Olsen",
+    "title": "Forever Young",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 68843
+  },
+  {
+    "artist": "Jerry Paper",
+    "title": "Just Say Play",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 68844
+  },
+  {
+    "artist": "Metronomy",
+    "title": "A Thing For Me",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 68845
+  },
+  {
+    "artist": "Spiritualised",
+    "title": "Always together with you",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 68846
+  },
+  {
+    "artist": "Riverside",
+    "title": "Acronym Love",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 68847
+  },
+  {
+    "artist": "Collection",
+    "title": "Bandages Of Time",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 49547,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0CFt8KrDcCTBwFg4T1SeHN",
+          "title": "Bandages of Time",
+          "artists": [
+            "David Wimbish & The Collection"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "36HznXQNGoen7dwq4Vv6nP",
+          "title": "Twenty Four Hours (2007 Remaster)",
+          "artists": [
+            "Joy Division"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6achRVacU56vyd2PerJDxr",
+          "title": "Land Where I Land",
+          "artists": [
+            "Novo Amor"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "26azlyGxRMkvwwJz2P5WJp",
+          "title": "Kings Of Speed",
+          "artists": [
+            "Archive"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0kHIEdWbOvnrvTmRfPtHDN",
+          "title": "Memories Live",
+          "artists": [
+            "Reflection Eternal"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0n9B2zPLq1AOlUqsENmqLz",
+          "title": "Have You Ever Been in Love",
+          "artists": [
+            "The Ivy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "05zgKmDFu6xvnaPcGD6DhA",
+          "title": "Time To Talk",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "187aseg1zG6J7RW5sRWYht",
+          "title": "DAVINCI",
+          "artists": [
+            "Bugzy Malone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2NRXyreBfm9tAdrr284Gbb",
+          "title": "En Toen Was Er Niets Meer",
+          "artists": [
+            "De Brassers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1GlG105ZuM1Tbyxk67M9zw",
+          "title": "Tomb of the Giant",
+          "artists": [
+            "Thomas Frank Hopper"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "v272_queries": [
+        "Bandages Of Time Collection"
+      ],
+      "request_kind": "search",
+      "replay_query": "Bandages Of Time Collection",
+      "hints": [
+        {
+          "title": "Bandages of Time",
+          "artists": [
+            "David Wimbish & The Collection"
+          ],
+          "id": "0CFt8KrDcCTBwFg4T1SeHN",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Bandages Of Time Collection"
+      ],
+      "at": 1797568439,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797572039
   }
 ]
