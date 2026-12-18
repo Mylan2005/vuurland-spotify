@@ -190915,12 +190915,6 @@
     "_v116_fifo_seq": 57956
   },
   {
-    "artist": "Mans O",
-    "title": "Freed",
-    "source": "soma_fluid",
-    "_v116_fifo_seq": 57957
-  },
-  {
     "artist": "Samiyam",
     "title": "Snakes On The Moon",
     "source": "soma_fluid",
@@ -276819,5 +276813,99 @@
     "title": "Realm of You and Me",
     "source": "morow_fm",
     "_v116_fifo_seq": 69786
+  },
+  {
+    "artist": "Bolywool",
+    "title": "Perfume (Junkies)",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 69787
+  },
+  {
+    "artist": "Spektre",
+    "title": "Fade Into You (Original Mix)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 69788
+  },
+  {
+    "artist": "Bossk",
+    "title": "Atom Smasher",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 69789
+  },
+  {
+    "artist": "Alamo Race Track",
+    "title": "I Have Seen the Light",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 69790
+  },
+  {
+    "artist": "Kerbdog",
+    "title": "Mexican Wave",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 69791
+  },
+  {
+    "artist": "Mans O",
+    "title": "Freed",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 57957,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1scW7K1nkug0lDdnMSgxcD",
+          "title": "Oh Freedom!",
+          "artists": [
+            "Traditional",
+            "Urker Mannen Ensemble",
+            "Martin Mans",
+            "Pieter Jan Leusink"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5sTadCOC0atYcQnT1RBaCP",
+          "title": "The Gospel for Freedom",
+          "artists": [
+            "Traditional",
+            "Urker Mannen Ensemble",
+            "Martin Mans",
+            "Pieter Jan Leusink"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "29etWTNhi6J9VSbEPGENVk",
+          "title": "Highway of Freedom",
+          "artists": [
+            "Old Man's Ledger"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6SOwyEV5I2j2jX61tqhSxz",
+          "title": "Panvane for Freedom",
+          "artists": [
+            "Adam F. Brennan",
+            "Commonwealth University of PA - Mansfield Concert Wind Ensemble"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Mans O\" track:\"Freed\""
+      ],
+      "replay_query": "artist:\"Mans O\" track:\"Freed\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Mans O\" track:\"Freed\""
+      ],
+      "at": 1797636464,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797640064
   }
 ]
