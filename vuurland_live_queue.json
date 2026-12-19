@@ -117167,12 +117167,6 @@
     "_v116_fifo_seq": 46569
   },
   {
-    "artist": "Condre Scr",
-    "title": "Ask The Ones You Know",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 46571
-  },
-  {
     "artist": "THE DEREVOLUTIONS",
     "title": "Now You Know My Name",
     "source": "dark_edge",
@@ -280133,13 +280127,6 @@
     "_v116_fifo_seq": 70339
   },
   {
-    "artist": "Capulet",
-    "title": "Champ",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 46510,
-    "_v34_retry_at": 1797686574
-  },
-  {
     "artist": "Josh Garrels",
     "title": "At The Table",
     "source": "caprice_indie_folk",
@@ -280956,5 +280943,136 @@
     "source": "post_rock_nation",
     "_v116_fifo_seq": 69397,
     "_v34_retry_at": 1797692919
+  },
+  {
+    "artist": "Atlases",
+    "title": "Neophyte",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 70428
+  },
+  {
+    "artist": "Bill Callahan",
+    "title": "The Wind and the Dove",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70429
+  },
+  {
+    "artist": "Lynrd Skynrd",
+    "title": "Freebird",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 70430
+  },
+  {
+    "artist": "Capulet",
+    "title": "Champ",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 46510,
+    "_v34_retry_at": 1797693151
+  },
+  {
+    "artist": "Condre Scr",
+    "title": "Ask The Ones You Know",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 46571,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "74TXdcQpZrMFsxunV8jjkb",
+          "title": "535 Alameda",
+          "artists": [
+            "Gottlieb"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "53b01BqAmdR1eojNyJmIk0",
+          "title": "Read Your Mind",
+          "artists": [
+            "Mark Dwyer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1XiPouKyJL5B0marhuVxlI",
+          "title": "Graves",
+          "artists": [
+            "Like Roses"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2dJ4rGtsOHOgvTQawsCRtg",
+          "title": "Pray 4 Love (feat. The Weeknd)",
+          "artists": [
+            "Travis Scott",
+            "The Weeknd"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1WT11QmhZutciEv1NsHt1R",
+          "title": "Mortal Man",
+          "artists": [
+            "Kendrick Lamar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3TuITweXB29YB1Uo9O4KEZ",
+          "title": "Through the Barricades",
+          "artists": [
+            "Oscar van der Veer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6ZreZjgv1EROk51DFTlcvc",
+          "title": "Didja Know",
+          "artists": [
+            "Groove Theory"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "73H0ETTpv2iavuUyOgipSQ",
+          "title": "Sixteen",
+          "artists": [
+            "Buboy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4izR6mPIvdwnxAU5ZJvVFK",
+          "title": "Cooking With Uncle Carl",
+          "artists": [
+            "Xander Seddon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0lHAxdcCezrZzJeWDA7ffa",
+          "title": "Consoling",
+          "artists": [
+            "Miriam van Steeg"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Condre Scr Ask The Ones You Know"
+      ],
+      "replay_query": "Condre Scr Ask The Ones You Know",
+      "hints": [],
+      "queries": [
+        "Condre Scr Ask The Ones You Know"
+      ],
+      "at": 1797689557,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797693157
   }
 ]
