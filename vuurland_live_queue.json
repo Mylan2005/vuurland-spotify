@@ -14387,12 +14387,6 @@
     "_v116_fifo_seq": 25500
   },
   {
-    "artist": "Asian Glow",
-    "title": "The Flag Is Raised",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 25503
-  },
-  {
     "artist": "The Joy Formidable",
     "title": "9669",
     "source": "indie_select",
@@ -278516,13 +278510,6 @@
     "_v116_fifo_seq": 70085
   },
   {
-    "artist": "Toner",
-    "title": "Tar",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 25450,
-    "_v34_retry_at": 1797666105
-  },
-  {
     "artist": "Apocalipsis",
     "title": "En lo sagrado esta el enemigo",
     "source": "caprice_post_metal",
@@ -279321,5 +279308,157 @@
     "title": "All The Lighthouses",
     "source": "soma_n5md",
     "_v116_fifo_seq": 70156
+  },
+  {
+    "artist": "Maria Solheim",
+    "title": "Cuculus Canorus",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70157
+  },
+  {
+    "artist": "Marillion",
+    "title": "Don't Hurt Yourself",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 70158
+  },
+  {
+    "artist": "Can",
+    "title": "Tango Whiskeyman",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 70159
+  },
+  {
+    "artist": "Eloy",
+    "title": "Inside",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 70160
+  },
+  {
+    "artist": "Toner",
+    "title": "Tar",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 25450,
+    "_v34_retry_at": 1797672515
+  },
+  {
+    "artist": "Asian Glow",
+    "title": "The Flag Is Raised",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 25503,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7mebNFbb0ehL1IX1DMktdC",
+          "title": "The Flag is Raised",
+          "artists": [
+            "Bladee",
+            "Ecco2k"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5IwaP7cqLDFi0RJTA5laG4",
+          "title": "Like A Sister",
+          "artists": [
+            "Susannah Joffe"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1kl06m6FdXWdNPpatOY6me",
+          "title": "Chumming the Ocean",
+          "artists": [
+            "Archers Of Loaf"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3avoaK4ZZV2PWxc6wMIZxY",
+          "title": "Chumming the Ocean",
+          "artists": [
+            "Archers Of Loaf"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1e8Fc1ShgQEtDPdnom8RvY",
+          "title": "Rise As One",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Lo5Y4Gc34N8lxrhgAtGCK",
+          "title": "Stoner",
+          "artists": [
+            "Bladee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "43f779NLWgNl5Gs2z51a7i",
+          "title": "Stoner",
+          "artists": [
+            "Bladee"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Asian Glow The Flag Is Raised"
+      ],
+      "replay_query": "Asian Glow The Flag Is Raised",
+      "hints": [
+        {
+          "title": "The Flag is Raised",
+          "artists": [
+            "Bladee",
+            "Ecco2k"
+          ],
+          "id": "7mebNFbb0ehL1IX1DMktdC",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Asian Glow The Flag Is Raised"
+      ],
+      "at": 1797668920,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797672520
   }
 ]
