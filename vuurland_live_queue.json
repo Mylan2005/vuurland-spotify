@@ -128674,12 +128674,6 @@
     "_v116_fifo_seq": 48108
   },
   {
-    "artist": "Blindead",
-    "title": "Phaze II: Symmetry",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48119
-  },
-  {
     "artist": "Faye Webster",
     "title": "Underdressed At The Symphony",
     "source": "flux_lounge",
@@ -280145,13 +280139,6 @@
     "_v116_fifo_seq": 70342
   },
   {
-    "artist": "Year Of No Light",
-    "title": "Saignee/Revelations",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48048,
-    "_v34_retry_at": 1797686800
-  },
-  {
     "artist": "Black Sea",
     "title": "300ml",
     "source": "caprice_post_metal",
@@ -281074,5 +281061,104 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797693157
+  },
+  {
+    "artist": "The Low Anthem",
+    "title": "River Brine",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70431
+  },
+  {
+    "artist": "Vuvuzela",
+    "title": "Rings and Things",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 70432
+  },
+  {
+    "artist": "Shlohmo",
+    "title": "Couch",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 70433
+  },
+  {
+    "artist": "Year Of No Light",
+    "title": "Saignee/Revelations",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48048,
+    "_v34_retry_at": 1797693374
+  },
+  {
+    "artist": "Blindead",
+    "title": "Phaze II: Symmetry",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48119,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6LhKcgRzNava3pWM3yxoyo",
+          "title": "Nadir",
+          "artists": [
+            "Phase"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GHhjniNOF0gDQs8zAz6FV",
+          "title": "Phaze-Shift",
+          "artists": [
+            "Forest Drive West"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6YqXFlK3uGeuLTW6ypPEb0",
+          "title": "Chrom.a",
+          "artists": [
+            "Niels Orens"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "55CQWEXrp7IUgKs028qy6N",
+          "title": "Sonneblijfstillestaen",
+          "artists": [
+            "Vitja Pauwels",
+            "Early Life Forms"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Hf4OzedMtiuNExNZrFNwQ",
+          "title": "Blinded By Stars",
+          "artists": [
+            "Kristo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "76eRWUypaYjpJMhpHNtJJH",
+          "title": "We Not Tired",
+          "artists": [
+            "BLOND:ISH"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Phaze II: Symmetry Blindead"
+      ],
+      "replay_query": "Phaze II: Symmetry Blindead",
+      "hints": [],
+      "queries": [
+        "Phaze II: Symmetry Blindead"
+      ],
+      "at": 1797689780,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797693380
   }
 ]
