@@ -278822,30 +278822,6 @@
     "_v116_fifo_seq": 70304
   },
   {
-    "artist": "Dead Can Dance",
-    "title": "The Carnival Is Over / Ariadne (Remastered)",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 9851,
-    "_v34_search_variant": 2,
-    "_v34_retry_at": 1797702089,
-    "_v270_retry": true,
-    "_v264_matcher": {
-      "rejections": [],
-      "strategy": "v316_remaster_core_search",
-      "request_kind": "search",
-      "v272_queries": [
-        "artist:\"Dead Can Dance\" track:\"The Carnival Is Over / Ariadne\" remaster"
-      ],
-      "replay_query": "artist:\"Dead Can Dance\" track:\"The Carnival Is Over / Ariadne\" remaster",
-      "hints": [],
-      "queries": [
-        "artist:\"Dead Can Dance\" track:\"The Carnival Is Over / Ariadne\" remaster"
-      ],
-      "at": 1797680489,
-      "reason": "no_results"
-    }
-  },
-  {
     "artist": "Sufjan Stevens",
     "title": "It's Christmas! Let's Be Glad!",
     "source": "indie_x_fm",
@@ -282656,12 +282632,6 @@
     "_v34_retry_at": 1797712587
   },
   {
-    "artist": "Grateful Dead",
-    "title": "Friend Of The Devil",
-    "source": "mellow_mix",
-    "_v116_fifo_seq": 70679
-  },
-  {
     "artist": "Aeir",
     "title": "The Threshing Floor",
     "source": "caprice_post_metal",
@@ -283224,5 +283194,17 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797717522
+  },
+  {
+    "artist": "Clivilles & Cole",
+    "title": "A deeper love",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 70743
+  },
+  {
+    "artist": "Broken Records",
+    "title": "A Leaving Song",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70744
   }
 ]
