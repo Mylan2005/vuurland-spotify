@@ -278454,12 +278454,6 @@
     "_v116_fifo_seq": 70194
   },
   {
-    "artist": "B.B.d00M",
-    "title": "Memories",
-    "source": "kexp_mechanical_breakdown",
-    "_v116_fifo_seq": 70196
-  },
-  {
     "artist": "Seven Nautical Miles",
     "title": "Take Me Away",
     "source": "caprice_post_metal",
@@ -282816,5 +282810,79 @@
     "title": "Out Here",
     "source": "soma_fluid",
     "_v116_fifo_seq": 70649
+  },
+  {
+    "artist": "Rea Garvey",
+    "title": "Can't Stand The Silence",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 70650
+  },
+  {
+    "artist": "Drom",
+    "title": "Cesta, Ktera Nevede Domu",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 70651
+  },
+  {
+    "artist": "22AD",
+    "title": "Desert of disappointment",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 70652
+  },
+  {
+    "artist": "This Is The Kit",
+    "title": "Two Pence Piece",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70653
+  },
+  {
+    "artist": "Tombstones in Their Eyes",
+    "title": "In Your Eyes",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 70654
+  },
+  {
+    "artist": "Desmond Dekker",
+    "title": "Israelites",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 70655
+  },
+  {
+    "artist": "B.B.d00M",
+    "title": "Memories",
+    "source": "kexp_mechanical_breakdown",
+    "_v116_fifo_seq": 70196,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6x3nt9YUljaff1Cq7v9QIy",
+          "title": "Osud (Fate), JW I/5, Act III: Bitter memories! (Živný, Verva, Chorus)",
+          "artists": [
+            "Leoš Janáček",
+            "Sir Charles Mackerras",
+            "Welsh National Opera Orchestra",
+            "Philip Langridge",
+            "Barry Mora",
+            "Welsh National Opera Chorus"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"B.B.d00M\" track:\"Memories\""
+      ],
+      "replay_query": "artist:\"B.B.d00M\" track:\"Memories\"",
+      "hints": [],
+      "queries": [
+        "artist:\"B.B.d00M\" track:\"Memories\""
+      ],
+      "at": 1797707119,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797710719
   }
 ]
