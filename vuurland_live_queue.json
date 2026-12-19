@@ -1422,12 +1422,6 @@
     "_v116_fifo_seq": 17504
   },
   {
-    "artist": "BIZOU",
-    "title": "Ahead (Wire Cover)",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17508
-  },
-  {
     "artist": "SIMPLE MINDS",
     "title": "She's A River",
     "source": "dark_edge",
@@ -279504,13 +279498,6 @@
     "_v116_fifo_seq": 70226
   },
   {
-    "artist": "highspire",
-    "title": "joke's on you",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17400,
-    "_v34_retry_at": 1797678430
-  },
-  {
     "artist": "Blitzen Trapper",
     "title": "The Tree (featuring Alela Diane)",
     "source": "caprice_indie_folk",
@@ -280120,5 +280107,131 @@
     "title": "Over and Done",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 70314
+  },
+  {
+    "artist": "Kurt Vile",
+    "title": "Unknown 2",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70315
+  },
+  {
+    "artist": "Vuvuzela",
+    "title": "The Hollow Choir",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 70316
+  },
+  {
+    "artist": "highspire",
+    "title": "joke's on you",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17400,
+    "_v34_retry_at": 1797684991
+  },
+  {
+    "artist": "BIZOU",
+    "title": "Ahead (Wire Cover)",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17508,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3iaik43VOtFnqtExDXi6Dq",
+          "title": "The Big Picture",
+          "artists": [
+            "Bright Eyes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6C7S3LAPokFppY2ttt6VSi",
+          "title": "Healing",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7fJfjy8oXK9f5IGbmmUP3s",
+          "title": "Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5gVEedqUjjEvGkyKXqUfLm",
+          "title": "Looks Like The End Of The Road",
+          "artists": [
+            "Alison Krauss & Union Station",
+            "Alison Krauss"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Q9ljh3xWnWJpzGYDY0qfP",
+          "title": "Begin Opnieuw",
+          "artists": [
+            "Bazart"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1CH8obZAXaZleF0NhKtG4R",
+          "title": "Bank Holiday",
+          "artists": [
+            "David Moore"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2TtU6Kp9RLbQb7mji0Z7oO",
+          "title": "Nestled in the Woods",
+          "artists": [
+            "Steve Dale"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3wNeqypRoB0vGfg7jZfCAO",
+          "title": "FRESH PRINCE!",
+          "artists": [
+            "Glokey"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3DNG3g8HiQzt0ffidc6UrX",
+          "title": "CRÈME BRÛLÉE",
+          "artists": [
+            "Robscure",
+            "Jarv"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Ahead (Wire Cover) BIZOU"
+      ],
+      "replay_query": "Ahead (Wire Cover) BIZOU",
+      "hints": [],
+      "queries": [
+        "Ahead (Wire Cover) BIZOU"
+      ],
+      "at": 1797681397,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797684997
   }
 ]
