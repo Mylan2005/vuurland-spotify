@@ -12392,12 +12392,6 @@
     "_v116_fifo_seq": 24632
   },
   {
-    "artist": "E=mc2",
-    "title": "Extended Remix Bert Bevans",
-    "source": "indie_select",
-    "_v116_fifo_seq": 24638
-  },
-  {
     "artist": "DEATH CAB FOR CUTIE",
     "title": "Crooked Teeth",
     "source": "dark_edge",
@@ -282559,12 +282553,6 @@
     "_v34_retry_at": 1797711654
   },
   {
-    "artist": "José González",
-    "title": "Heartbeats (filous & MOUNT Remix)",
-    "source": "dreampop_radio",
-    "_v116_fifo_seq": 70668
-  },
-  {
     "artist": "Lento",
     "title": "Limb",
     "source": "caprice_post_metal",
@@ -282642,12 +282630,6 @@
     "title": "Firefly",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 70681
-  },
-  {
-    "artist": "Moby & Damien Jurado",
-    "title": "Almost Home (Sebastian Edit)",
-    "source": "dreampop_radio",
-    "_v116_fifo_seq": 70682
   },
   {
     "artist": "Echospace",
@@ -282872,12 +282854,6 @@
     "_v34_retry_at": 1797715337
   },
   {
-    "artist": "Badly Drawn Boy",
-    "title": "Once Around The Block (Live For Radio X)",
-    "source": "radio_x_chilled",
-    "_v116_fifo_seq": 70715
-  },
-  {
     "artist": "The Paper Kites",
     "title": "Portrait 19",
     "source": "caprice_indie_folk",
@@ -283070,12 +283046,6 @@
     "_v116_fifo_seq": 70739
   },
   {
-    "artist": "Jose Gonzales",
-    "title": "Heartbeats",
-    "source": "dreampop_radio",
-    "_v116_fifo_seq": 70740
-  },
-  {
     "artist": "Innocence Mission",
     "title": "Bright As Yellow",
     "source": "dkfm_classic",
@@ -283206,5 +283176,109 @@
     "title": "A Leaving Song",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 70744
+  },
+  {
+    "artist": "dEUS",
+    "title": "The Architect",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 70745
+  },
+  {
+    "artist": "E=mc2",
+    "title": "Extended Remix Bert Bevans",
+    "source": "indie_select",
+    "_v116_fifo_seq": 24638,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1WyMzhRWLIRbtKn3FNomZ6",
+          "title": "Zero + Imagination - Radio Edit",
+          "artists": [
+            "Dave Kane"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2x9sSaWVwkJV8EhLoifpd2",
+          "title": "I Am Free",
+          "artists": [
+            "The Mackenzie",
+            "Jessy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JqzwahSdGwL79d4QRHFZ9",
+          "title": "Virtual Zone - Club Mix",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0E4rdzKGOOVrk0blU7iDHo",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2VCgXl6dU4VEDrDjoKWTlp",
+          "title": "On and On",
+          "artists": [
+            "X-Session"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Extended Remix Bert Bevans E=mc2"
+      ],
+      "replay_query": "Extended Remix Bert Bevans E=mc2",
+      "hints": [],
+      "queries": [
+        "Extended Remix Bert Bevans E=mc2"
+      ],
+      "at": 1797714348,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797717948
   }
 ]
