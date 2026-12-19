@@ -260822,117 +260822,6 @@
     "_v116_fifo_seq": 67976
   },
   {
-    "artist": "Fairfield Parlour",
-    "title": "In My Box",
-    "source": "kexp_astral_plane",
-    "_v116_fifo_seq": 67349,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "5n5uyFpfopa4mNdSN0gTaH",
-          "title": "Wing$",
-          "artists": [
-            "Macklemore & Ryan Lewis",
-            "Macklemore",
-            "Ryan Lewis"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6gZVQvQZOFpzIy3HblJ20F",
-          "title": "Man in the Box",
-          "artists": [
-            "Alice In Chains"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0trHOzAhNpGCsGBEu7dOJo",
-          "title": "N.Y. State of Mind",
-          "artists": [
-            "Nas"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "53b01BqAmdR1eojNyJmIk0",
-          "title": "Read Your Mind",
-          "artists": [
-            "Mark Dwyer"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2NywFcoD8G4U5SyIh8CWQ3",
-          "title": "Wing$",
-          "artists": [
-            "Macklemore & Ryan Lewis",
-            "Macklemore",
-            "Ryan Lewis"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2mtB7ekPzvNoieI62jYeJD",
-          "title": "Wing$",
-          "artists": [
-            "Macklemore & Ryan Lewis",
-            "Macklemore",
-            "Ryan Lewis"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1SGvjfc85yzqKXsfKcCxn2",
-          "title": "heart pt. 6",
-          "artists": [
-            "Kendrick Lamar"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1vMJkB95UgXQppme7sSTml",
-          "title": "Take Me",
-          "artists": [
-            "Scout Willis"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5cys4ekUmMylXZJFCJKmkA",
-          "title": "Not My Circus",
-          "artists": [
-            "Henrik Flyman"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6f9ExCaDFlgdkmrCfI5xSW",
-          "title": "Odar",
-          "artists": [
-            "Garnett Evey"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "v272_queries": [
-        "Fairfield Parlour In My Box"
-      ],
-      "request_kind": "search",
-      "replay_query": "Fairfield Parlour In My Box",
-      "hints": [],
-      "queries": [
-        "Fairfield Parlour In My Box"
-      ],
-      "at": 1797513168,
-      "reason": "neither_identity_found"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797516768
-  },
-  {
     "artist": "Car Crash Sisters",
     "title": "Broken",
     "source": "dkfm_shoegaze",
@@ -283639,5 +283528,49 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797722294
+  },
+  {
+    "artist": "Thumos",
+    "title": "Socrates",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 70801
+  },
+  {
+    "artist": "Fontaines D.C",
+    "title": "Where Is Gone feat. Rosalía",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 70802
+  },
+  {
+    "artist": "Tom Brosseau",
+    "title": "Take Fountain",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70803
+  },
+  {
+    "artist": "Fairfield Parlour",
+    "title": "In My Box",
+    "source": "kexp_astral_plane",
+    "_v116_fifo_seq": 67349,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "planned",
+      "v272_queries": [
+        "Fairfield Parlour In My Box",
+        "artist:\"Fairfield Parlour\" In My Box"
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Fairfield Parlour\" In My Box",
+      "hints": [],
+      "queries": [
+        "Fairfield Parlour In My Box",
+        "artist:\"Fairfield Parlour\" In My Box"
+      ],
+      "at": 1797718902,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797740502
   }
 ]
