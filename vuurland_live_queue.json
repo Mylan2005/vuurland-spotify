@@ -277443,13 +277443,6 @@
     "_v116_fifo_seq": 69866
   },
   {
-    "artist": "BADBADNOTGOOD",
-    "title": "Time Moves Slow (Feat Sam Herring)",
-    "source": "vuurland",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 69867
-  },
-  {
     "artist": "Samiyam",
     "title": "Snakes On The Moon",
     "source": "soma_fluid",
@@ -277555,5 +277548,143 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797646022
+  },
+  {
+    "artist": "Nick Drake",
+    "title": "Cello Song",
+    "source": "mellow_mix",
+    "_v116_fifo_seq": 69868
+  },
+  {
+    "artist": "William Fitzsimmons",
+    "title": "What Hold",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 69869
+  },
+  {
+    "artist": "subtractiveLAD",
+    "title": "soft inside",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 69870
+  },
+  {
+    "artist": "BADBADNOTGOOD",
+    "title": "Time Moves Slow (Feat Sam Herring)",
+    "source": "vuurland",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 69867,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1IqF5PUDUnaykHLs0RWbDO",
+          "title": "Time Moves Slow",
+          "artists": [
+            "BADBADNOTGOOD",
+            "Samuel T. Herring"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "5kluV7n8W3r1c4GJpqYkYB",
+          "title": "Time Moves Slow (8-Bit BADBADNOTGOOD & Sam Herring Emulation)",
+          "artists": [
+            "8-Bit Arcade"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0wGc0Tr9sNUqdh6X7t7ZYR",
+          "title": "Time Moves Slow (Originally Performed by BADBADNOTGOOD & Sam Herring) [Instrumental Version]",
+          "artists": [
+            "Backing Business"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1LbuBcnY57NRCCVhAqTfDe",
+          "title": "Time",
+          "artists": [
+            "A Brand"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "168Fq70LXyw1txoOIB45De",
+          "title": "Time Moves Slow (16-Bit BADBADNOTGOOD & Sam Herring Emulation)",
+          "artists": [
+            "Arcade Player"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1vfBfRJaHRFVRRYMoJNg7N",
+          "title": "Self Control",
+          "artists": [
+            "Lynnic",
+            "ItsArius",
+            "Lilly"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0jkzxxDG8z3Y5OmfNl1VM0",
+          "title": "Homesick",
+          "artists": [
+            "Noah Kahan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "20aQNDzbtnkpkshyrMQk3M",
+          "title": "I'm Your Wreck",
+          "artists": [
+            "Mt. Joy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3TCADnvaBftMuVZMxMNJV3",
+          "title": "High On My Lows",
+          "artists": [
+            "Sawyer Hill"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Time Moves Slow BADBADNOTGOOD"
+      ],
+      "replay_query": "Time Moves Slow BADBADNOTGOOD",
+      "hints": [
+        {
+          "title": "Time Moves Slow",
+          "artists": [
+            "BADBADNOTGOOD",
+            "Samuel T. Herring"
+          ],
+          "id": "1IqF5PUDUnaykHLs0RWbDO",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Time Moves Slow BADBADNOTGOOD"
+      ],
+      "at": 1797642632,
+      "reason": "artist_found_title_differs"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797646232
   }
 ]
