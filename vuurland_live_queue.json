@@ -189939,12 +189939,6 @@
     "_v116_fifo_seq": 58004
   },
   {
-    "artist": "Sango",
-    "title": "All of You (Feat. Brea)",
-    "source": "soma_fluid",
-    "_v116_fifo_seq": 58005
-  },
-  {
     "artist": "Annette Wasilik",
     "title": "You Are Free",
     "source": "caprice_indie_folk",
@@ -282067,5 +282061,149 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797703207
+  },
+  {
+    "artist": "Gozer",
+    "title": "A Fading Light",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 70556
+  },
+  {
+    "artist": "Martijn Vet en Marèse Peters",
+    "title": "Snob 19 dec - 18 tot 19 uur",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 70557
+  },
+  {
+    "artist": "Our Broken Garden",
+    "title": "Lost",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70558
+  },
+  {
+    "artist": "Lotte Kestner",
+    "title": "No One (Solo, 2004)",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70559
+  },
+  {
+    "artist": "Sango",
+    "title": "All of You (Feat. Brea)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 58005,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6crF6r7jRfk0zTQute9kYy",
+          "title": "All of You",
+          "artists": [
+            "Sango"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "4lyIHAc8sk6lm9iN5B8nmj",
+          "title": "All of Me Wants All of You",
+          "artists": [
+            "Sufjan Stevens"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "21HG0QIgIcVQ2EZeXubaqL",
+          "title": "All of You (feat. John Coltrane, Red Garland, Paul Chambers & Philly Joe Jones)",
+          "artists": [
+            "Miles Davis",
+            "John Coltrane",
+            "Red Garland",
+            "Paul Chambers",
+            "Philly Joe Jones"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2B52wafRNWOxZTD2lmY6y2",
+          "title": "To All of You",
+          "artists": [
+            "Syd Matters"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Lumsra3kuU61wXkEKzKaK",
+          "title": "Disco",
+          "artists": [
+            "Surf Curse"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "40bm28QcJT5My540ymSQ2y",
+          "title": "Untouched",
+          "artists": [
+            "The Veronicas"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "02lTDOxHeXTHsdwXoz6lpC",
+          "title": "In the Meantime",
+          "artists": [
+            "Spacehog"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Ui2JtVjnbHZuExldryCOA",
+          "title": "In My Room",
+          "artists": [
+            "Julia Wolf"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7oekY5PHQ5ZBCvvWOJJHFl",
+          "title": "United States of Smash! / IngeniumThe Day / Peace Sign / Merry Go Round / You Say Run / You Can Become A Hero / Polaris / All For One Theme / Kokoro no Yoridokoro / Make My Story /",
+          "artists": [
+            "JaianMusic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ts3nBCGF7K9JvSjWVQfX8",
+          "title": "All of Me",
+          "artists": [
+            "Michael Bublé"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "All of You Sango"
+      ],
+      "replay_query": "All of You Sango",
+      "hints": [
+        {
+          "title": "All of You",
+          "artists": [
+            "Sango"
+          ],
+          "id": "6crF6r7jRfk0zTQute9kYy",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "All of You Sango"
+      ],
+      "at": 1797699837,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797703437
   }
 ]
