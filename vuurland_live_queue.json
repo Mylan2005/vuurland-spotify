@@ -136440,12 +136440,6 @@
     "_v116_fifo_seq": 49608
   },
   {
-    "artist": "Yulyseus",
-    "title": "Nothing Under Heaven",
-    "source": "soma_n5md",
-    "_v116_fifo_seq": 49609
-  },
-  {
     "artist": "Suffocate for Fuck Sake",
     "title": "To Fall Apart",
     "source": "caprice_post_metal",
@@ -276467,13 +276461,6 @@
     "_v116_fifo_seq": 69759
   },
   {
-    "artist": "Jason van Wyk",
-    "title": "Shine",
-    "source": "soma_n5md",
-    "_v116_fifo_seq": 49590,
-    "_v34_retry_at": 1797638421
-  },
-  {
     "artist": "Digitalism",
     "title": "Idealistic (Culture Prophet Remix)",
     "source": "dj_neihtul",
@@ -277204,5 +277191,135 @@
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 49776,
     "_v34_retry_at": 1797644169
+  },
+  {
+    "artist": "Hurt Valley",
+    "title": "Immaterial Worlds",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 69838
+  },
+  {
+    "artist": "Gazpacho",
+    "title": "Vera",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 69839
+  },
+  {
+    "artist": "Jason van Wyk",
+    "title": "Shine",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 49590,
+    "_v34_retry_at": 1797644376
+  },
+  {
+    "artist": "Yulyseus",
+    "title": "Nothing Under Heaven",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 49609,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0lFvCRFdgPtm9uRFOsMxGS",
+          "title": "Heart Heart (2022 Remaster)",
+          "artists": [
+            "Withered Hand"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1WvInhbItBzIuuVpQIXgPP",
+          "title": "Nothing Really Ends",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2sSHtceOBuK9y63ruNK9r0",
+          "title": "Howl - Live / 1/29/1959",
+          "artists": [
+            "Allen Ginsberg"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2WrxJ6w8SWXFtCRs14cpso",
+          "title": "Simple Pleasures",
+          "artists": [
+            "Warhaus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "67HM3S2jXgnuCKQfULZKtx",
+          "title": "Nothing To Fear",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6CCjbWdVB3BvHcSbjRaHwS",
+          "title": "The Balancer's Eye",
+          "artists": [
+            "Lord Huron"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5YNdHRnR4jIlfjF3MDh5zR",
+          "title": "Dangerous",
+          "artists": [
+            "Warhaus",
+            "Sylvie Kreusch"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3jaVs4siORt8woMSSH54yV",
+          "title": "Rule (feat. Amerie)",
+          "artists": [
+            "Nas",
+            "Amerie"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7uE6JmMdX6amYTERPKiQUz",
+          "title": "Daddy's Home",
+          "artists": [
+            "Sebastian j",
+            "HALF MASKED"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2WqQ4vbj3oyj2gXtLorczx",
+          "title": "Credo",
+          "artists": [
+            "Thoushaltnot"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Nothing Under Heaven Yulyseus"
+      ],
+      "replay_query": "Nothing Under Heaven Yulyseus",
+      "hints": [],
+      "queries": [
+        "Nothing Under Heaven Yulyseus"
+      ],
+      "at": 1797640781,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797644381
   }
 ]
