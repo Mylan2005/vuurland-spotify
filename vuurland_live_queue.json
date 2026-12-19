@@ -969,12 +969,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Jupiter",
-    "title": "Leave the ground",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 16941
-  },
-  {
     "artist": "The Wedding Present",
     "title": "Blonde",
     "source": "dkfm_classic",
@@ -275535,12 +275529,6 @@
     "_v116_fifo_seq": 69776
   },
   {
-    "artist": "Church",
-    "title": "Under The Milky Way",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 69777
-  },
-  {
     "artist": "Pearl Charles",
     "title": "As Long As You're Mine",
     "source": "caprice_indie_folk",
@@ -275783,12 +275771,6 @@
     "title": "Jewel",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 69807
-  },
-  {
-    "artist": "Innocence Mission",
-    "title": "Brave",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 69808
   },
   {
     "artist": "Lazuli",
@@ -279312,12 +279294,6 @@
     "_v116_fifo_seq": 70199
   },
   {
-    "artist": "Church",
-    "title": "Reptile",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 70200
-  },
-  {
     "artist": "Sunrot",
     "title": "Love",
     "source": "caprice_post_metal",
@@ -280233,5 +280209,134 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797684997
+  },
+  {
+    "artist": "Slow Six",
+    "title": "Sympathetic Response System (Part 2)",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 70317
+  },
+  {
+    "artist": "Glen Hansard",
+    "title": "Bird of Sorrow",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70318
+  },
+  {
+    "artist": "Vanessa Paradis",
+    "title": "Love Song",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 70319
+  },
+  {
+    "artist": "Crippled Black Phaenix",
+    "title": "Laying Traps",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 70320
+  },
+  {
+    "artist": "Jupiter",
+    "title": "Leave the ground",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 16941,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2R3wzFFjNYc1z3PSoO8FNV",
+          "title": "City Of Blinding Lights",
+          "artists": [
+            "U2"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ZCDC8uwT8p6FCRC2UI6xe",
+          "title": "Until We Leave the Ground",
+          "artists": [
+            "Emmit Fenn"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3NbT4nUYjOp5cIFpWwV1oQ",
+          "title": "Jupiter",
+          "artists": [
+            "Steve Hensby Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3gcoR16CkIlg06NT3nNrPY",
+          "title": "Until We Leave the Ground",
+          "artists": [
+            "Emmit Fenn"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7yttZmULyoii3eQ8fVZSrB",
+          "title": "High And Dry",
+          "artists": [
+            "Rosie Carney"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7d0VYHsLGjonizpQboVOL2",
+          "title": "Leave A Light On",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "33ALuUDfftTs2NEszyvJRm",
+          "title": "Night Fever - From \"Saturday Night Fever\" Soundtrack",
+          "artists": [
+            "Bee Gees"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZYM6R5nOZywxACY90Bsla",
+          "title": "Playaz Club",
+          "artists": [
+            "Rappin' 4-Tay"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22BsaY5WtQltXnmi6WkP7F",
+          "title": "Superficial Horse",
+          "artists": [
+            "Dewith"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0FAZa7XKY29DB7BS5I7DhE",
+          "title": "Superficial Horse",
+          "artists": [
+            "Dewith"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Leave the ground Jupiter"
+      ],
+      "replay_query": "Leave the ground Jupiter",
+      "hints": [],
+      "queries": [
+        "Leave the ground Jupiter"
+      ],
+      "at": 1797681618,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797685218
   }
 ]
