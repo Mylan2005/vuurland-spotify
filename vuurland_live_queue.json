@@ -278264,12 +278264,6 @@
     "_v116_fifo_seq": 70206
   },
   {
-    "artist": "Plague Pits",
-    "title": "Cartographies",
-    "source": "kexp_mechanical_breakdown",
-    "_v116_fifo_seq": 70207
-  },
-  {
     "artist": "Lebanon Hanover",
     "title": "Far Too Cold",
     "source": "kexp_mechanical_breakdown",
@@ -283104,5 +283098,131 @@
     "title": "Nervous Wreck",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 70739
+  },
+  {
+    "artist": "Jose Gonzales",
+    "title": "Heartbeats",
+    "source": "dreampop_radio",
+    "_v116_fifo_seq": 70740
+  },
+  {
+    "artist": "Innocence Mission",
+    "title": "Bright As Yellow",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 70741
+  },
+  {
+    "artist": "Bear's Den",
+    "title": "Stubborn Beast",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70742
+  },
+  {
+    "artist": "Plague Pits",
+    "title": "Cartographies",
+    "source": "kexp_mechanical_breakdown",
+    "_v116_fifo_seq": 70207,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5V3bub6u3cRMleLvokIiWh",
+          "title": "Pyroclastic Annihilation",
+          "artists": [
+            "Demolition Hammer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6qfovhuEiazhpsIe4UqirU",
+          "title": "The Holy Drinker",
+          "artists": [
+            "Steven Wilson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "113EVghey6uEB0wyplsY5F",
+          "title": "Fear Tomorrow",
+          "artists": [
+            "Fit For An Autopsy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1cYY4JdIS0Mmx7ea9rjt38",
+          "title": "Kittysuck",
+          "artists": [
+            "Tigerhorse"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ifhuqHixRseGujnENtfbl",
+          "title": "Hellions",
+          "artists": [
+            "Fit For An Autopsy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ntgBmbCmFYu3hGpUscH7i",
+          "title": "Spiegel",
+          "artists": [
+            "Tourist LeMC",
+            "Raymond Van Het Groenewoud"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2wpZq7sSxrP8PL6kDtdAoE",
+          "title": "Spiegel",
+          "artists": [
+            "Tourist LeMC",
+            "Raymond Van Het Groenewoud"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2gsapQf1taa85wBXHSUbgX",
+          "title": "Bite of Death",
+          "artists": [
+            "Witchfang"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4duhsvYeaTYV9IgXLicWtl",
+          "title": "You know the Dilly",
+          "artists": [
+            "Dylamic",
+            "The Kid Selim"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Plague Pits Cartographies"
+      ],
+      "replay_query": "Plague Pits Cartographies",
+      "hints": [],
+      "queries": [
+        "Plague Pits Cartographies"
+      ],
+      "at": 1797713922,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797717522
   }
 ]
