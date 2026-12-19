@@ -190011,12 +190011,6 @@
     "_v116_fifo_seq": 57993
   },
   {
-    "artist": "Edamame",
-    "title": "Gold (feat. Drew Major)",
-    "source": "soma_fluid",
-    "_v116_fifo_seq": 57995
-  },
-  {
     "artist": "Cult of Luna",
     "title": "Into The Beyond",
     "source": "caprice_post_metal",
@@ -281550,5 +281544,85 @@
     "title": "are you there",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 70470
+  },
+  {
+    "artist": "BONDI & SAAND",
+    "title": "Mission Control",
+    "source": "indie_select",
+    "_v116_fifo_seq": 70471
+  },
+  {
+    "artist": "Impure Wilhelmina",
+    "title": "As we kneel",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 70472
+  },
+  {
+    "artist": "Sufjan Stevens",
+    "title": "Jason",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70473
+  },
+  {
+    "artist": "Edamame",
+    "title": "Gold (feat. Drew Major)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 57995,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "64duGRucwckFc8HpujWldV",
+          "title": "Goldfoil",
+          "artists": [
+            "Edamame"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "32Ql6gpIec7sRguCq2n84g",
+          "title": "Gold",
+          "artists": [
+            "Edamame"
+          ],
+          "reason": "mandatory_guest_missing"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Edamame\" track:\"Gold\""
+      ],
+      "replay_query": "artist:\"Edamame\" track:\"Gold\"",
+      "hints": [
+        {
+          "title": "Goldfoil",
+          "artists": [
+            "Edamame"
+          ],
+          "id": "64duGRucwckFc8HpujWldV",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Gold",
+          "artists": [
+            "Edamame"
+          ],
+          "id": "32Ql6gpIec7sRguCq2n84g",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Edamame\" track:\"Gold\""
+      ],
+      "at": 1797693178,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797696778
   }
 ]
