@@ -1371,12 +1371,6 @@
     "_v116_fifo_seq": 17515
   },
   {
-    "artist": "MATCHBOX 20",
-    "title": "Back 2 Good",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 17530
-  },
-  {
     "artist": "MUSE",
     "title": "Feeling Good",
     "source": "dark_edge",
@@ -277562,12 +277556,6 @@
     "_v116_fifo_seq": 70178
   },
   {
-    "artist": "THE SMASHING PUMPKINS",
-    "title": "1979",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 70179
-  },
-  {
     "artist": "Malammar",
     "title": "Magia Roja",
     "source": "caprice_post_metal",
@@ -284674,5 +284662,149 @@
     "title": "A Kid That Used to Look Like Me",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 70960
+  },
+  {
+    "artist": "Kings Of Convenience",
+    "title": "Riot On An Empty Street",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70961
+  },
+  {
+    "artist": "MATCHBOX 20",
+    "title": "Back 2 Good",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 17530,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "64XSAtXpCJUmadm3fkpH4z",
+          "title": "Back 2 Good",
+          "artists": [
+            "Matchbox Twenty"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5v7Q7cLMmFp1wp4BVd5D0d",
+          "title": "Back 2 Good",
+          "artists": [
+            "Matchbox Twenty"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4cw4YXhPVBgQJCZWpLBs2A",
+          "title": "Back 2 Good",
+          "artists": [
+            "Matchbox Twenty"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "333eALxCVc4FWjNaAy4MMv",
+          "title": "Matchbox Car",
+          "artists": [
+            "The Scabs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GUFcn27L50HJk6PBqg7bP",
+          "title": "Back 2 Good (2007 Remaster)",
+          "artists": [
+            "Matchbox Twenty"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7mrKDTg9hyGJYwNWPczjQT",
+          "title": "Goud",
+          "artists": [
+            "Bazart"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2tPcTFiQF9MbVUyjZ3zDhA",
+          "title": "Paramedic!",
+          "artists": [
+            "SOB X RBE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7lsJQ4E8UAJ5hTlRFpfZE3",
+          "title": "Big Dawgs (Remix) [with A$AP Rocky]",
+          "artists": [
+            "Hanumankind",
+            "Kalmi",
+            "A$AP Rocky"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0p7H3kcuqKSzrJhEEAQZKc",
+          "title": "Devil Without a Cause",
+          "artists": [
+            "Kid Rock"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5yHevmbP3PEex0kxP2cBc5",
+          "title": "Shoes",
+          "artists": [
+            "Lil Wayne"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "MATCHBOX 20 Back 2 Good"
+      ],
+      "replay_query": "MATCHBOX 20 Back 2 Good",
+      "hints": [
+        {
+          "title": "Back 2 Good",
+          "artists": [
+            "Matchbox Twenty"
+          ],
+          "id": "64XSAtXpCJUmadm3fkpH4z",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Back 2 Good",
+          "artists": [
+            "Matchbox Twenty"
+          ],
+          "id": "5v7Q7cLMmFp1wp4BVd5D0d",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Back 2 Good",
+          "artists": [
+            "Matchbox Twenty"
+          ],
+          "id": "4cw4YXhPVBgQJCZWpLBs2A",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "MATCHBOX 20 Back 2 Good"
+      ],
+      "at": 1797732631,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797736231
   }
 ]
