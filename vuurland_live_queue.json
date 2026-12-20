@@ -134999,12 +134999,6 @@
     "_v116_fifo_seq": 49756
   },
   {
-    "artist": "Gregory Alan Isakov",
-    "title": "Saint Valentine [Explicit]",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 49757
-  },
-  {
     "artist": "Baby Rose & BADBADNOTGOOD",
     "title": "One Last Dance",
     "source": "radio_phenix",
@@ -290358,5 +290352,170 @@
     "title": "Vacation",
     "source": "radio_robotic",
     "_v116_fifo_seq": 71760
+  },
+  {
+    "artist": "JOSE GONZALEZ",
+    "title": "Crosses (Bibio remix)",
+    "source": "vuurland",
+    "_v116_fifo_seq": 71761
+  },
+  {
+    "artist": "2beef",
+    "title": "silver key",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 71762
+  },
+  {
+    "artist": "Afterlife",
+    "title": "Cry",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 71763
+  },
+  {
+    "artist": "Delta Spirit",
+    "title": "Salt in the Wound",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71764
+  },
+  {
+    "artist": "Lloyd Cole and the Commotions",
+    "title": "Lost Weekend",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 71765
+  },
+  {
+    "artist": "Vampire Weekend",
+    "title": "Mansard Roof",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 71766
+  },
+  {
+    "artist": "Gregory Alan Isakov",
+    "title": "Saint Valentine [Explicit]",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 49757,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "739oqfjALCWZgSNhyanIXC",
+          "title": "Saint Valentine",
+          "artists": [
+            "Gregory Alan Isakov"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "3ol2P4fhJGoKMb4sHUx9kY",
+          "title": "Saint Valentine",
+          "artists": [
+            "Gregory Alan Isakov"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "4xkAlQGlKDHpEcRcmtWfc4",
+          "title": "How Does It Feel?",
+          "artists": [
+            "Lézard"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1MK5pRGoWNlexPyzvFscRq",
+          "title": "How Does It Feel ?",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6BtvyHYabaP6cfzktPaPsz",
+          "title": "Sensational",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1M4DLMsOQOrBxY8Qiq6kzE",
+          "title": "Scars",
+          "artists": [
+            "Stan Van Samang"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "44VCvqSHdbU2ZJqmI5rjph",
+          "title": "Gregor Samsa",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6cCEmYRUrjcBi7PcnH7vRP",
+          "title": "Brotherhood",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Saint Valentine [Explicit] Gregory Alan"
+      ],
+      "replay_query": "Saint Valentine [Explicit] Gregory Alan",
+      "hints": [
+        {
+          "title": "Saint Valentine",
+          "artists": [
+            "Gregory Alan Isakov"
+          ],
+          "id": "739oqfjALCWZgSNhyanIXC",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Saint Valentine",
+          "artists": [
+            "Gregory Alan Isakov"
+          ],
+          "id": "3ol2P4fhJGoKMb4sHUx9kY",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Saint Valentine [Explicit] Gregory Alan"
+      ],
+      "at": 1797804106,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797807706
   }
 ]
