@@ -14186,12 +14186,6 @@
     "_v116_fifo_seq": 25611
   },
   {
-    "artist": "Billy Corgan",
-    "title": "Squirrels With Tails",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 25613
-  },
-  {
     "artist": "PAOLO NUTINI",
     "title": "Growing Up Beside You",
     "source": "dark_edge",
@@ -289126,13 +289120,6 @@
     "_v116_fifo_seq": 71629
   },
   {
-    "artist": "Toner",
-    "title": "Tar",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 25450,
-    "_v34_retry_at": 1797796045
-  },
-  {
     "artist": "Moonpools",
     "title": "Better Than Sorry",
     "source": "big_sonic_heaven",
@@ -290038,5 +290025,143 @@
     "title": "I Could Be Happy",
     "source": "eight_radio",
     "_v116_fifo_seq": 71732
+  },
+  {
+    "artist": "The Ocean",
+    "title": "Bathyalpelagic II: The Wish in Dreams",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 71733
+  },
+  {
+    "artist": "Mree",
+    "title": "To See The Light",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71734
+  },
+  {
+    "artist": "Teebs",
+    "title": "Long Distance feat. Gaby Hernandez",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 71735
+  },
+  {
+    "artist": "Kastle",
+    "title": "Way Too Deep",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 71736
+  },
+  {
+    "artist": "Toner",
+    "title": "Tar",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 25450,
+    "_v34_retry_at": 1797804975
+  },
+  {
+    "artist": "Billy Corgan",
+    "title": "Squirrels With Tails",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 25613,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "20dkebBtPR4AJ8vVos41Gw",
+          "title": "Rock Salt and Nails (Live)",
+          "artists": [
+            "Tyler Childers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1dweKU8iF2uPLBxHdUBMsl",
+          "title": "Rock Salt & Nails",
+          "artists": [
+            "John Martyn"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1vd6RAAMj6SZyXFKtsW2jl",
+          "title": "The Interview",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4hFUIiXi1V4vGQkd7mzfNQ",
+          "title": "Rock Salt & Nails",
+          "artists": [
+            "Steve Young"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6lQfheUKVshHSXHNk6IHAp",
+          "title": "Dancing After All",
+          "artists": [
+            "Faces on TV"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2d0Px37mR8UV8xtB4wgBap",
+          "title": "Orange",
+          "artists": [
+            "Metal Molly"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4MpKSiy5RcAi0WKk0mrEjW",
+          "title": "Rock Salt & Nails",
+          "artists": [
+            "Steve Young"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6l3wRiPxnb2YJs97ygzNrl",
+          "title": "The Reeling",
+          "artists": [
+            "Compact Disk Dummies"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "56DqIsrDZzhULt30k4Y4JY",
+          "title": "Summer Long",
+          "artists": [
+            "MASTERPIECE",
+            "DRIEL",
+            "Xaje"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Billy Corgan Squirrels With Tails"
+      ],
+      "replay_query": "Billy Corgan Squirrels With Tails",
+      "hints": [],
+      "queries": [
+        "Billy Corgan Squirrels With Tails"
+      ],
+      "at": 1797801381,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797804981
   }
 ]
