@@ -1542,12 +1542,6 @@
     "_v116_fifo_seq": 17600
   },
   {
-    "artist": "Proto",
-    "title": "pas dormir",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17603
-  },
-  {
     "artist": "Astrobrite",
     "title": "Orange Creamsickle",
     "source": "dkfm_classic",
@@ -280027,12 +280021,6 @@
     "_v116_fifo_seq": 70469
   },
   {
-    "artist": "hazy waters",
-    "title": "are you there",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 70470
-  },
-  {
     "artist": "BONDI & SAAND",
     "title": "Mission Control",
     "source": "indie_select",
@@ -282046,12 +282034,6 @@
     "_v116_fifo_seq": 70693
   },
   {
-    "artist": "Kallsup",
-    "title": "Min storsta van",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 70694
-  },
-  {
     "artist": "Hidden Pathways",
     "title": "Between the Worlds",
     "source": "pinguin_indie",
@@ -284003,13 +283985,6 @@
     "_v116_fifo_seq": 70903
   },
   {
-    "artist": "highspire",
-    "title": "joke's on you",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17400,
-    "_v34_retry_at": 1797730436
-  },
-  {
     "artist": "Vic Chesnutt and Mr. and Mrs. Kneipp",
     "title": "Deeper Currents",
     "source": "caprice_indie_folk",
@@ -284806,5 +284781,48 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797736231
+  },
+  {
+    "artist": "UNKLE",
+    "title": "Trouble In Paradise (Variation On A Theme) (UNKLE Surrender Sounds Session #11)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 70962
+  },
+  {
+    "artist": "Dana Gavanski",
+    "title": "Trouble",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70963
+  },
+  {
+    "artist": "highspire",
+    "title": "joke's on you",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17400,
+    "_v34_retry_at": 1797736441
+  },
+  {
+    "artist": "Proto",
+    "title": "pas dormir",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17603,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Proto\" track:\"pas dormir\""
+      ],
+      "replay_query": "artist:\"Proto\" track:\"pas dormir\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Proto\" track:\"pas dormir\""
+      ],
+      "at": 1797732845,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797736445
   }
 ]
