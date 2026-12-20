@@ -148505,12 +148505,6 @@
     "_v116_fifo_seq": 52437
   },
   {
-    "artist": "Kayo Dot",
-    "title": "A Pitcher of Summer",
-    "source": "laut_fm_prog_fm",
-    "_v116_fifo_seq": 52438
-  },
-  {
     "artist": "Opal",
     "title": "Lullabye",
     "source": "caprice_indie_folk",
@@ -288975,5 +288969,114 @@
     "source": "morow_fm",
     "_v116_fifo_seq": 52069,
     "_v34_retry_at": 1797792203
+  },
+  {
+    "artist": "Kayo Dot",
+    "title": "A Pitcher of Summer",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 52438,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "61NuERgW2NGX37TcCcoVfm",
+          "title": "Portrait Of A Clear Day",
+          "artists": [
+            "Julie Byrne"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "12SQnurCPli8LkrsiPUcjI",
+          "title": "Coyote Summer",
+          "artists": [
+            "Aesop Rock",
+            "Blockhead",
+            "Hanni El Khatib"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2OvVZYQ8NqEac8HFHxdDbx",
+          "title": "I Love It Restrung",
+          "artists": [
+            "Hilltop Hoods",
+            "Sia"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3TuITweXB29YB1Uo9O4KEZ",
+          "title": "Through the Barricades",
+          "artists": [
+            "Oscar van der Veer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6GzekfhgfZD35AFhW2H60W",
+          "title": "Only You",
+          "artists": [
+            "Bears Of Legend"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2TrCpORcAc1tkZ0xeYRi3T",
+          "title": "In Your Orbit",
+          "artists": [
+            "Savanna Ruth"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7IK9LhpoAg8xGzAlGMRfeS",
+          "title": "In Your Orbit",
+          "artists": [
+            "Savanna Ruth"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0rHodQSOG8YEtgYIICIlWP",
+          "title": "book 7, the Phaeacians",
+          "artists": [
+            "Lou Veegh",
+            "LMR"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7Ek1F7Cc8oqWGuOp2QO5fE",
+          "title": "easy (interlude)",
+          "artists": [
+            "Brett Franklin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0zIOXF8VDhy7uyYrVgRrlf",
+          "title": "Metaphorical",
+          "artists": [
+            "Pulse Riviera"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Kayo Dot A Pitcher of Summer"
+      ],
+      "replay_query": "Kayo Dot A Pitcher of Summer",
+      "hints": [],
+      "queries": [
+        "Kayo Dot A Pitcher of Summer"
+      ],
+      "at": 1797788916,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797792516
   }
 ]
