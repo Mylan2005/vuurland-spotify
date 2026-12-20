@@ -10,7 +10,7 @@ import requests
 
 from duyster_archive_fifo import is_non_music_title, canonical_duyster_title
 from duyster_weekly_update import (
-    get_episode, update_archive, read_archive, DuysterEpisodeSourceError,
+    get_archive_episode, get_episode, update_archive, read_archive, DuysterEpisodeSourceError,
 )
 
 
@@ -105,6 +105,58 @@ def timeout_source(*_args, **_kwargs):
 strict_error(timeout_source, "source_request_error")
 assert get_episode(251, request_get=lambda *_args, **_kwargs: Response(404)) is None
 
+# A connection reset on the numbered URL is retried once and does not
+# need the fallback URL if the retry succeeds.
+calls, waits = [], []
+def transient_reset(url, **_kwargs):
+    calls.append(url)
+    assert url.endswith("pid=834")
+    if len(calls) == 1:
+        raise requests.ConnectionError("simulated connection reset")
+    return Response(200, page(834, playlist_834))
+
+assert get_archive_episode(834, request_get=transient_reset, sleep=waits.append)["pid"] == 834
+assert len(calls) == 2 and calls[0] == calls[1] and waits == [2]
+
+# A genuine missing response is not retried. The exact-pid fallback still works.
+calls.clear()
+waits.clear()
+def record_missing(url, **kwargs):
+    calls.append(url)
+    return current_page_rescue(url, **kwargs)
+
+assert get_archive_episode(834, request_get=record_missing, sleep=waits.append)["pid"] == 834
+assert len(calls) == 2 and calls[0] != calls[1] and waits == []
+
+# A sustained transport outage stays visible, with a bounded request budget.
+calls.clear()
+def down(url, **_kwargs):
+    calls.append(url)
+    raise requests.Timeout("simulated outage")
+
+try:
+    get_archive_episode(834, request_get=down, sleep=waits.append)
+except requests.Timeout:
+    pass
+else:
+    raise AssertionError("an unreachable source is not an unpublished episode")
+assert len(calls) == 4 and len(set(calls)) == 2 and waits == [2, 2]
+
+# A TLS error is not a transient request to replay.
+calls.clear()
+waits.clear()
+def tls_failure(url, **_kwargs):
+    calls.append(url)
+    raise requests.exceptions.SSLError("simulated TLS validation failure")
+
+try:
+    get_archive_episode(834, request_get=tls_failure, sleep=waits.append)
+except requests.exceptions.SSLError:
+    pass
+else:
+    raise AssertionError("TLS validation failure should remain visible")
+assert len(calls) == 2 and waits == []
+
 for entry in ("Interview", "Sessie", "Interview + Sessie", "interview & sessie"):
     assert is_non_music_title(entry)
 assert is_non_music_title("Radio 1 Sessie")
@@ -172,6 +224,31 @@ with tempfile.TemporaryDirectory() as tmp:
     assert len(newrows) == 10
     assert next(x for x in newrows if x["title"] == "Night and Morning")["seen_in"] == "2"
     assert json.loads(state_file.read_text(encoding="utf-8"))["next_pid"] == 836
+
+    # A verified contiguous prefix may be published even when the next
+    # page is unreachable. The unavailable episode remains the next cursor.
+    requested = []
+    def newer_then_outage(pid):
+        requested.append(pid)
+        if pid == 836:
+            return {"pid": pid, "songs": [("Test Artist", "Verified Song")],
+                    "skipped_non_music": 0}
+        raise requests.ConnectionError("simulated outage")
+
+    assert update_archive(archive=archive, state_file=state_file, get_page=newer_then_outage) == 1
+    assert requested == [836, 837]
+    assert json.loads(state_file.read_text(encoding="utf-8"))["next_pid"] == 837
+    saved_csv = archive.read_bytes()
+    saved_state = state_file.read_bytes()
+    try:
+        update_archive(archive=archive, state_file=state_file, get_page=newer_then_outage)
+    except requests.ConnectionError:
+        pass
+    else:
+        raise AssertionError("an outage at the first pending episode must stay visible")
+    assert requested == [836, 837, 837]
+    assert archive.read_bytes() == saved_csv
+    assert state_file.read_bytes() == saved_state
 
 print("✅ Duyster woensdag: episode 834/835 herkend, unieke tracks en seen_in bijgewerkt.")
 print("✅ Interview, Sessie, Interview + Sessie en Radio 1 Sessie worden uitgesloten.")

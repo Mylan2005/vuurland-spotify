@@ -10,6 +10,7 @@ import os
 import re
 import sys
 import tempfile
+import time
 import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
@@ -152,6 +153,23 @@ def get_episode(pid, *, request_get=requests.get, strict=False):
     return None
 
 
+def get_archive_episode(pid, *, request_get=requests.get, sleep=time.sleep):
+    """Retry one transient transport failure per URL for scheduled imports only."""
+    def fetch(url, **kwargs):
+        try:
+            return request_get(url, **kwargs)
+        except (requests.ConnectionError, requests.Timeout) as error:
+            if isinstance(error, requests.exceptions.SSLError):
+                raise
+            print(f"⚠️ Duyster aflevering {pid}: tijdelijke verbindingsfout "
+                  f"({type(error).__name__}); één nieuwe poging.",
+                  file=sys.stderr)
+            sleep(2)
+            return request_get(url, **kwargs)
+
+    return get_episode(pid, request_get=fetch)
+
+
 def read_archive(path):
     with Path(path).open("r", encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)
@@ -188,7 +206,7 @@ def atomic_write(path, content):
             os.unlink(temporary)
 
 
-def update_archive(*, archive=ARCHIVE, state_file=STATE, get_page=get_episode):
+def update_archive(*, archive=ARCHIVE, state_file=STATE, get_page=get_archive_episode):
     """Import subsequent episodes only after verifying all their metadata."""
     state = read_state(state_file)
     rows, lookup = read_archive(archive)
@@ -197,7 +215,17 @@ def update_archive(*, archive=ARCHIVE, state_file=STATE, get_page=get_episode):
         next_pid = max(838, next_pid)
     episodes = []
     for pid in range(next_pid, next_pid + MAX_EPISODES_PER_CHECK):
-        episode = get_page(pid)
+        try:
+            episode = get_page(pid)
+        except requests.RequestException as error:
+            if not episodes:
+                raise
+            # Keep the verified contiguous prefix, but never skip the unavailable pid.
+            print(f"⚠️ Duyster aflevering {pid}: broncontrole mislukt "
+                  f"({type(error).__name__}); eerdere bevestigde afleveringen "
+                  "worden bewaard. Volgende controle probeert dit nummer opnieuw.",
+                  file=sys.stderr)
+            break
         if episode is None:
             print(f"📻 Duyster aflevering {pid} nog niet gepubliceerd of niet volledig.")
             break
