@@ -19995,12 +19995,6 @@
     "_v116_fifo_seq": 27495
   },
   {
-    "artist": "Monkey Safari",
-    "title": "Odyssey (Original Mix)",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 27500
-  },
-  {
     "artist": "trauma ray",
     "title": "U.S.D.D.O.S.",
     "source": "ignoreradio_shoegaze",
@@ -222224,12 +222218,6 @@
     "_v116_fifo_seq": 62933
   },
   {
-    "artist": "Chromatics",
-    "title": "Cherry",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 62934
-  },
-  {
     "artist": "Minsk",
     "title": "When the Walls Fell",
     "source": "caprice_post_metal",
@@ -238261,12 +238249,6 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797373866
-  },
-  {
-    "artist": "Alan Parsons Project",
-    "title": "Eye In The Sky",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 65109
   },
   {
     "artist": "Obscure Sphinx",
@@ -256765,12 +256747,6 @@
     "_v116_fifo_seq": 67624
   },
   {
-    "artist": "Mum",
-    "title": "The ballad of the broken birdie records (Ruxpin Rmx II)",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 67625
-  },
-  {
     "artist": "Isis",
     "title": "Hall of the Dead",
     "source": "caprice_post_metal",
@@ -269461,12 +269437,6 @@
     "_v116_fifo_seq": 69299
   },
   {
-    "artist": "RY X",
-    "title": "Sweat - Dusk Session",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 69300
-  },
-  {
     "artist": "EF",
     "title": "Tomorrow My Friend...",
     "source": "laut_fm_post_rock",
@@ -275827,12 +275797,6 @@
     "title": "The Book and the Canal",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 70100
-  },
-  {
-    "artist": "Julee Cruise",
-    "title": "Falling, (Twin Peaks Theme)",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 70103
   },
   {
     "artist": "Cult of Luna & Julie Christmas",
@@ -287767,5 +287731,163 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797776353
+  },
+  {
+    "artist": "Steak Number Eight",
+    "title": "Slumber",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 71415
+  },
+  {
+    "artist": "Common & Dear",
+    "title": "Learn to Breathe",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71416
+  },
+  {
+    "artist": "David Bowie",
+    "title": "What in the World",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 71417
+  },
+  {
+    "artist": "Monkey Safari",
+    "title": "Odyssey (Original Mix)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 27500,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1FnHivbTHgjOVyY3a4bjG1",
+          "title": "Odyssey",
+          "artists": [
+            "Monkey Safari"
+          ],
+          "reason": "instrumental_original_fallback"
+        },
+        {
+          "id": "2cVGCUx6xnmcdIz2Ns9OLw",
+          "title": "Safe - Joris Voorn Remix",
+          "artists": [
+            "Monkey Safari",
+            "Joris Voorn"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "4PKp0KbO2W70oAXc43O3RG",
+          "title": "Safe",
+          "artists": [
+            "Monkey Safari"
+          ],
+          "reason": "instrumental_original_fallback"
+        },
+        {
+          "id": "6VHPr0cANV9LuNQUIFyhfC",
+          "title": "Monkey Mind",
+          "artists": [
+            "Zwangere Guy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0lGgRLqCEBJYMJK9N6YB7I",
+          "title": "Kronkite",
+          "artists": [
+            "Phil The Agony"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6VxrewXPPshToXqxmb4rYh",
+          "title": "It's On (Remaster)",
+          "artists": [
+            "Naughty By Nature"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "62PjFGme7c3eLIUZJTCp0A",
+          "title": "It's On - Beatnuts Remix - Acapella",
+          "artists": [
+            "Naughty By Nature"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3SrajIXCOqGCD20foyVsVg",
+          "title": "Forever",
+          "artists": [
+            "Acoustic Hits"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1fRPscrDinCpfPMKj48x6v",
+          "title": "Berna Reloaded",
+          "artists": [
+            "Flavour",
+            "Fally Ipupa",
+            "Diamond Platnumz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1fBDFpfI65mN8vj3I4EGdS",
+          "title": "It's On (Sunship Edit) - Remastered",
+          "artists": [
+            "Naughty By Nature"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Monkey Safari \"Odyssey\" original mix"
+      ],
+      "replay_query": "Monkey Safari \"Odyssey\" original mix",
+      "hints": [
+        {
+          "title": "Odyssey",
+          "artists": [
+            "Monkey Safari"
+          ],
+          "id": "1FnHivbTHgjOVyY3a4bjG1",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Safe - Joris Voorn Remix",
+          "artists": [
+            "Monkey Safari",
+            "Joris Voorn"
+          ],
+          "id": "2cVGCUx6xnmcdIz2Ns9OLw",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Safe",
+          "artists": [
+            "Monkey Safari"
+          ],
+          "id": "4PKp0KbO2W70oAXc43O3RG",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Monkey Safari \"Odyssey\" original mix"
+      ],
+      "at": 1797772988,
+      "reason": "identity_found_other_guard"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797776588
   }
 ]
