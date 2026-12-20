@@ -147605,12 +147605,6 @@
     "_v116_fifo_seq": 52268
   },
   {
-    "artist": "The Deadly Deaths",
-    "title": "See The World",
-    "source": "radio_robotic",
-    "_v116_fifo_seq": 52269
-  },
-  {
     "artist": "Rocky Votolato",
     "title": "Where We Started",
     "source": "soma_folkfwd",
@@ -289354,13 +289348,6 @@
     "_v116_fifo_seq": 71686
   },
   {
-    "artist": "King Tuff",
-    "title": "Alone & Stoned",
-    "source": "radio_robotic",
-    "_v116_fifo_seq": 51827,
-    "_v34_retry_at": 1797800750
-  },
-  {
     "artist": "Courteeners",
     "title": "Van Der Graaff",
     "source": "radio_britannia",
@@ -290529,5 +290516,136 @@
     "source": "rtbf_jam",
     "_v116_fifo_seq": 50271,
     "_v34_retry_at": 1797808455
+  },
+  {
+    "artist": "Archivist",
+    "title": "The Theosophical Digressions Of Artificial Intelligence",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 71774
+  },
+  {
+    "artist": "The Walkabouts",
+    "title": "More Heat Than Light",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71775
+  },
+  {
+    "artist": "hyperforms",
+    "title": "luv",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 71776
+  },
+  {
+    "artist": "King Tuff",
+    "title": "Alone & Stoned",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 51827,
+    "_v34_retry_at": 1797808702
+  },
+  {
+    "artist": "The Deadly Deaths",
+    "title": "See The World",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 52269,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "54KFQB6N4pn926IUUYZGzK",
+          "title": "To Build A Home",
+          "artists": [
+            "The Cinematic Orchestra",
+            "Patrick Watson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0fxSqYqpzJkHNzJzjh8TjM",
+          "title": "The Cave",
+          "artists": [
+            "Mumford & Sons"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5BkH8IbBjyf8QdEKtc0plV",
+          "title": "Minus Sixty One",
+          "artists": [
+            "Woodkid"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6MEDfjHxnVNcYmHe3mM6L2",
+          "title": "Sweet Life",
+          "artists": [
+            "Frank Ocean"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "765qkZudzk4dDvEKajyTYY",
+          "title": "The Deadly Rhythm",
+          "artists": [
+            "Brutus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6ddWHN54KXzPbZxn4avx7l",
+          "title": "Fading Like A Flower (Every Time You Leave)",
+          "artists": [
+            "Roxette"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6YjBdcSG9xzhVfY8OjaOHy",
+          "title": "Love / Dead",
+          "artists": [
+            "Faces on TV"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ct0e4mIHAkaBbVsRyp92v",
+          "title": "Lost Words",
+          "artists": [
+            "Mutilator"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Deadly Deaths See The World"
+      ],
+      "replay_query": "Deadly Deaths See The World",
+      "hints": [],
+      "queries": [
+        "Deadly Deaths See The World"
+      ],
+      "at": 1797805108,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797808708
   }
 ]
