@@ -285362,50 +285362,6 @@
     "_v116_fifo_seq": 71232
   },
   {
-    "artist": "Yatha Sidhra",
-    "title": "Part 3",
-    "source": "wa3_psyrock",
-    "_v116_fifo_seq": 71093,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "3A5xSU08SQYjbHHMWBytoV",
-          "title": "A Meditation Mass Part 3",
-          "artists": [
-            "Yatha Sidhra"
-          ],
-          "reason": "short_title_threshold"
-        }
-      ],
-      "strategy": "initial",
-      "request_kind": "search",
-      "v272_queries": [
-        "artist:\"Yatha Sidhra\" track:\"Part 3\""
-      ],
-      "replay_query": "artist:\"Yatha Sidhra\" track:\"Part 3\"",
-      "hints": [
-        {
-          "title": "A Meditation Mass Part 3",
-          "artists": [
-            "Yatha Sidhra"
-          ],
-          "id": "3A5xSU08SQYjbHHMWBytoV",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "artist:\"Yatha Sidhra\" track:\"Part 3\""
-      ],
-      "at": 1797756163,
-      "reason": "artist_found_title_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797759763
-  },
-  {
     "artist": "The Guggenheim Grotto",
     "title": "Oh Nikita",
     "source": "caprice_indie_folk",
@@ -288967,5 +288923,130 @@
     "title": "Asleep on the Subway",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 71573
+  },
+  {
+    "artist": "Anadel",
+    "title": "Through Houston",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71574
+  },
+  {
+    "artist": "Jamie T",
+    "title": "Hippodrome",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 71575
+  },
+  {
+    "artist": "Fred again.... feat Sidhu Moose Wala",
+    "title": "Lights Burn",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 71576
+  },
+  {
+    "artist": "SWOON.",
+    "title": "Haunt My Dreams",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 71577
+  },
+  {
+    "artist": "Sango",
+    "title": "Wake Up, Soul (Feat. Isles & Dpat)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 71578
+  },
+  {
+    "artist": "Yatha Sidhra",
+    "title": "Part 3",
+    "source": "wa3_psyrock",
+    "_v116_fifo_seq": 71093,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3A5xSU08SQYjbHHMWBytoV",
+          "title": "A Meditation Mass Part 3",
+          "artists": [
+            "Yatha Sidhra"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "13mRdBKMwgZEHnwp72SbJg",
+          "title": "Tarha Tadagh",
+          "artists": [
+            "Imarhan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5s6dJxZJ5FwYXBzjmSn8t8",
+          "title": "Antwerps Testament",
+          "artists": [
+            "Tourist LeMC"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0IXzw1FOFu1kAYQxtgBPnr",
+          "title": "Waarheid",
+          "artists": [
+            "Ramzi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0OChGtgYWrcyuSFL0hl6nT",
+          "title": "Yakhs Adiaawad Ramrach",
+          "artists": [
+            "Najat Tazi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42ZyptAJg6jfugm3ORjRX1",
+          "title": "Zwart / Wit",
+          "artists": [
+            "Yannish"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2X7bAJvnzw8Pcqji0VmHxj",
+          "title": "Yahasra Kidam Yanogh",
+          "artists": [
+            "Brahim Wassim",
+            "Said Rami"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Yatha Sidhra\" track:\"Part 3\"",
+        "Yatha Sidhra Part 3"
+      ],
+      "replay_query": "Yatha Sidhra Part 3",
+      "hints": [
+        {
+          "title": "A Meditation Mass Part 3",
+          "artists": [
+            "Yatha Sidhra"
+          ],
+          "id": "3A5xSU08SQYjbHHMWBytoV",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Yatha Sidhra\" track:\"Part 3\"",
+        "Yatha Sidhra Part 3"
+      ],
+      "at": 1797787964,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797809564
   }
 ]
