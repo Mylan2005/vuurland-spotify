@@ -147821,12 +147821,6 @@
     "_v116_fifo_seq": 52236
   },
   {
-    "artist": "Paul Simon",
-    "title": "Rene And Georgette Magritte With Their Dog Af",
-    "source": "eight_radio",
-    "_v116_fifo_seq": 52237
-  },
-  {
     "artist": "Astronoid",
     "title": "Orchid",
     "source": "caprice_post_metal",
@@ -285349,12 +285343,6 @@
     "_v116_fifo_seq": 71186
   },
   {
-    "artist": "Jose Gonzalez",
-    "title": "You and we",
-    "source": "eight_radio",
-    "_v116_fifo_seq": 71187
-  },
-  {
     "artist": "Brother Ape",
     "title": "After Rain",
     "source": "morow_fm",
@@ -288165,5 +288153,172 @@
     "source": "radio_robotic",
     "_v116_fifo_seq": 51827,
     "_v34_retry_at": 1797780983
+  },
+  {
+    "artist": "Pluramon",
+    "title": "Have You Seen",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 71462
+  },
+  {
+    "artist": "Zozobra",
+    "title": "Invisible Wolves",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 71463
+  },
+  {
+    "artist": "Deb Talan",
+    "title": "Ashes on Your Eyes",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71464
+  },
+  {
+    "artist": "Paul Simon",
+    "title": "Rene And Georgette Magritte With Their Dog Af",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 52237,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6P3h4US9KBQLT9j6VZmIrq",
+          "title": "René and Georgette Magritte with Their Dog After the War",
+          "artists": [
+            "Paul Simon"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "2ngP1nI1hQepXw4Zke4ODi",
+          "title": "René and Georgette Magritte with Their Dog After the War",
+          "artists": [
+            "Paul Simon"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "0KKbOktlAQuZDpEGzWTUfJ",
+          "title": "René and Georgette Magritte with Their Dog After the War - Live at McCaw Hall, Seattle, 2025",
+          "artists": [
+            "Paul Simon"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "6hLowwg8dBxdekIm8wSTi8",
+          "title": "Rene and Georgette Magritte with Their Dog After the War (Original Acoustic Demo)",
+          "artists": [
+            "Paul Simon"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "4X2ZCX4JWQlkFzT9gWvg4Y",
+          "title": "René and Georgette Magritte with Their Dog After the War",
+          "artists": [
+            "Jeremy Siskind",
+            "Claire Martin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4x2PtwJgbXgMgdRaWG9O43",
+          "title": "René and Georgette Magritte With Their Dog After the War",
+          "artists": [
+            "Eva Verde",
+            "Publio Delgado"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0R8WdtJwbmvEY60Wv21Eh4",
+          "title": "Geen Wonder Dat Ik Ween",
+          "artists": [
+            "Paul Severs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3tiIEJV2ICAvIYl3WnrfBB",
+          "title": "Zeg 'ns Meisje",
+          "artists": [
+            "Paul Severs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1iUsJr7Poavlvrt85L1l7q",
+          "title": "EAULDIE",
+          "artists": [
+            "FLEAU",
+            "SOLZONE"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Paul Simon Rene And Georgette Magritte With Their Dog Af"
+      ],
+      "replay_query": "Paul Simon Rene And Georgette Magritte With Their Dog Af",
+      "hints": [
+        {
+          "title": "René and Georgette Magritte with Their Dog After the War",
+          "artists": [
+            "Paul Simon"
+          ],
+          "id": "6P3h4US9KBQLT9j6VZmIrq",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "René and Georgette Magritte with Their Dog After the War",
+          "artists": [
+            "Paul Simon"
+          ],
+          "id": "2ngP1nI1hQepXw4Zke4ODi",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "René and Georgette Magritte with Their Dog After the War - Live at McCaw Hall, Seattle, 2025",
+          "artists": [
+            "Paul Simon"
+          ],
+          "id": "0KKbOktlAQuZDpEGzWTUfJ",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Rene and Georgette Magritte with Their Dog After the War (Original Acoustic Demo)",
+          "artists": [
+            "Paul Simon"
+          ],
+          "id": "6hLowwg8dBxdekIm8wSTi8",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Paul Simon Rene And Georgette Magritte With Their Dog Af"
+      ],
+      "at": 1797777702,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797781302
   }
 ]
