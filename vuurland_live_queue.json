@@ -128308,12 +128308,6 @@
     "_v34_retry_at": 1796727917
   },
   {
-    "artist": "Neurosis",
-    "title": "Hear Nothing, See Nothing, Say Nothing",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48214
-  },
-  {
     "artist": "Lorenz Ambeek",
     "title": "The Weatherman",
     "source": "flux_lounge",
@@ -289258,13 +289252,6 @@
     "_v116_fifo_seq": 71659
   },
   {
-    "artist": "Year Of No Light",
-    "title": "Saignee/Revelations",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48048,
-    "_v34_retry_at": 1797798292
-  },
-  {
     "artist": "Tars",
     "title": "Higgs Field",
     "source": "caprice_post_metal",
@@ -290199,5 +290186,135 @@
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 46510,
     "_v34_retry_at": 1797806215
+  },
+  {
+    "artist": "Pelican",
+    "title": "Geometry of Murder (originally written by Earth)",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 71748
+  },
+  {
+    "artist": "Hiss Golden Messenger",
+    "title": "Tell Her I'm Just Dancing",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71749
+  },
+  {
+    "artist": "Bill Callahan",
+    "title": "First Bird",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71750
+  },
+  {
+    "artist": "Year Of No Light",
+    "title": "Saignee/Revelations",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48048,
+    "_v34_retry_at": 1797806463
+  },
+  {
+    "artist": "Neurosis",
+    "title": "Hear Nothing, See Nothing, Say Nothing",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48214,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3V3brSzPO4pr4ioNqK61mw",
+          "title": "Dyers Eve",
+          "artists": [
+            "Metallica"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mkchG8YOueEJympSxy3Xx",
+          "title": "Who Are You, Really?",
+          "artists": [
+            "Mikky Ekko"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4KU3A3VlCDwPJVxLz3WM3z",
+          "title": "Windswept",
+          "artists": [
+            "Bryan Ferry"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1SP9lWrpgcMbTJqEcYMao5",
+          "title": "My Heroics, Part One - Radio Edit",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "07oRM1c6VtzDpxjTn8w6Hm",
+          "title": "Tangled",
+          "artists": [
+            "Maroon 5"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4c0Arzex2NVpiCePeB5rf5",
+          "title": "Tangled",
+          "artists": [
+            "Maroon 5"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "09aWf4MgthWmyQKKbmDDui",
+          "title": "Morregen",
+          "artists": [
+            "Belgian Asociality"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5bWhnenPGtHRnSPoFFNeY4",
+          "title": "Fall of Reason",
+          "artists": [
+            "Hated"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Hear Nothing, See Nothing, Say Nothing Neurosis"
+      ],
+      "replay_query": "Hear Nothing, See Nothing, Say Nothing Neurosis",
+      "hints": [],
+      "queries": [
+        "Hear Nothing, See Nothing, Say Nothing Neurosis"
+      ],
+      "at": 1797802869,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797806469
   }
 ]
