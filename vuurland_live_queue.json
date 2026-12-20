@@ -286632,117 +286632,6 @@
     "_v116_fifo_seq": 71389
   },
   {
-    "artist": "Bobby Brown",
-    "title": "My Hawaiian Home",
-    "source": "wa3_psyrock",
-    "_v116_fifo_seq": 71095,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "2B7h856iVv6UGfWOibyg4Z",
-          "title": "My Hawaiian Home (Kids Prophesies Revolutionizing Physics)",
-          "artists": [
-            "Bobby Frank Brown"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1IqFh00G2kvvMm8pRMpehA",
-          "title": "Me and Bobby McGee",
-          "artists": [
-            "Janis Joplin"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
-          "title": "Four Times More",
-          "artists": [
-            "Elisa Waut"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3hUSTeZvKBhIq52JC35j4Y",
-          "title": "Rags 'n' Run",
-          "artists": [
-            "Admiral Freebee"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2zNkzCAijAuCYWzxKJeYO2",
-          "title": "Waitin' for the Bus (2006 Remaster)",
-          "artists": [
-            "ZZ Top"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5mbbTVHb8grXHGZPJr3raB",
-          "title": "Seven Horses In The Sky",
-          "artists": [
-            "The Pebbles"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0Dc7J9VPV4eOInoxUiZrsL",
-          "title": "Don't Tell 'Em",
-          "artists": [
-            "Jeremih",
-            "YG"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6K07Ahf6V7CAQn0ikrOztl",
-          "title": "So Appalled",
-          "artists": [
-            "Kanye West",
-            "JAŸ-Z",
-            "Pusha T",
-            "CyHi",
-            "Swizz Beatz",
-            "RZA"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6cCEmYRUrjcBi7PcnH7vRP",
-          "title": "Brotherhood",
-          "artists": [
-            "Isaac Roux"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0hW72l6tZgSY7Od2OUVDIC",
-          "title": "Land Of The Snakes",
-          "artists": [
-            "J. Cole"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "request_kind": "search",
-      "v272_queries": [
-        "Bobby Brown My Hawaiian Home"
-      ],
-      "replay_query": "Bobby Brown My Hawaiian Home",
-      "hints": [],
-      "queries": [
-        "Bobby Brown My Hawaiian Home"
-      ],
-      "at": 1797770183,
-      "reason": "neither_identity_found"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797773783
-  },
-  {
     "artist": "Matthew Perryman Jones",
     "title": "Half Hearted Love",
     "source": "caprice_indie_folk",
@@ -289871,5 +289760,52 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797801004
+  },
+  {
+    "artist": "Warpaint",
+    "title": "Undertow (Edit)",
+    "source": "indie_select",
+    "_v116_fifo_seq": 71692
+  },
+  {
+    "artist": "Lotte Kestner",
+    "title": "Wrestler",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71693
+  },
+  {
+    "artist": "Bobby Brown",
+    "title": "My Hawaiian Home",
+    "source": "wa3_psyrock",
+    "_v116_fifo_seq": 71095,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2B7h856iVv6UGfWOibyg4Z",
+          "title": "My Hawaiian Home (Kids Prophesies Revolutionizing Physics)",
+          "artists": [
+            "Bobby Frank Brown"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "request_kind": "search",
+      "v272_queries": [
+        "Bobby Brown My Hawaiian Home",
+        "artist:\"Bobby Brown\" My Hawaiian Home"
+      ],
+      "replay_query": "artist:\"Bobby Brown\" My Hawaiian Home",
+      "hints": [],
+      "queries": [
+        "Bobby Brown My Hawaiian Home",
+        "artist:\"Bobby Brown\" My Hawaiian Home"
+      ],
+      "at": 1797797650,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797819250
   }
 ]
