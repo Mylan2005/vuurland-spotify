@@ -135360,12 +135360,6 @@
     "_v116_fifo_seq": 49702
   },
   {
-    "artist": "Mappe Of",
-    "title": "All That's Ever Mattered Is In",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 49706
-  },
-  {
     "artist": "Trockener Kecks",
     "title": "Met Hart En Ziel",
     "source": "pinguin_indie",
@@ -285529,5 +285523,127 @@
     "title": "Second Lover",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 71073
+  },
+  {
+    "artist": "Jonathan Richman",
+    "title": "That Summer Feeling",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 71074
+  },
+  {
+    "artist": "Mappe Of",
+    "title": "All That's Ever Mattered Is In",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 49706,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7C7sBDbzimLhWDc2OGBdx4",
+          "title": "All That's Ever Mattered Is In This Greenhouse",
+          "artists": [
+            "Mappe Of"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "23SOECuqmODQaF6GZXSQ8H",
+          "title": "Matter Of Time",
+          "artists": [
+            "J.Bernardt"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5YXr4AGfUQpLSxtFSsKUh6",
+          "title": "Map of the Problematique",
+          "artists": [
+            "Muse"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3CRDbSIZ4r5MsZ0YwxuEkn",
+          "title": "Stressed Out",
+          "artists": [
+            "Twenty One Pilots"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6zhamffEuVwwor417bc3VV",
+          "title": "Edge of Seventeen (2016 Remaster)",
+          "artists": [
+            "Stevie Nicks"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0KTNZte4LPPKq9t5lRwHB9",
+          "title": "Envoi",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0Zt6OTc50MXahVMsjI8Eby",
+          "title": "Edge of Seventeen (2016 Remaster)",
+          "artists": [
+            "Stevie Nicks"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1zmYKWRnreAyeuNaLa5h1T",
+          "title": "Edge of Seventeen (2016 Remaster)",
+          "artists": [
+            "Stevie Nicks"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6dC21zs6b7jJFBigmXbRvN",
+          "title": "Edge of Seventeen",
+          "artists": [
+            "Stevie Nicks"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Mappe Of All That's Ever Mattered Is In"
+      ],
+      "replay_query": "Mappe Of All That's Ever Mattered Is In",
+      "hints": [
+        {
+          "title": "All That's Ever Mattered Is In This Greenhouse",
+          "artists": [
+            "Mappe Of"
+          ],
+          "id": "7C7sBDbzimLhWDc2OGBdx4",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Mappe Of All That's Ever Mattered Is In"
+      ],
+      "at": 1797741782,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797745382
   }
 ]
