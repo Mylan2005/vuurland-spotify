@@ -262147,30 +262147,6 @@
     "_v116_fifo_seq": 68175
   },
   {
-    "artist": "Ram & Sel",
-    "title": "Screw You",
-    "source": "kexp_astral_plane",
-    "_v116_fifo_seq": 67375,
-    "_v264_matcher": {
-      "rejections": [],
-      "strategy": "initial",
-      "v272_queries": [
-        "artist:\"Ram & Sel\" track:\"Screw You\""
-      ],
-      "request_kind": "search",
-      "replay_query": "artist:\"Ram & Sel\" track:\"Screw You\"",
-      "hints": [],
-      "queries": [
-        "artist:\"Ram & Sel\" track:\"Screw You\""
-      ],
-      "at": 1797525342,
-      "reason": "no_results"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797528942
-  },
-  {
     "artist": "Houndmouth",
     "title": "Big Oil Spill",
     "source": "caprice_indie_folk",
@@ -284029,5 +284005,72 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797728334
+  },
+  {
+    "artist": "Light Bearer",
+    "title": "Aggressor & Usurper",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 70877
+  },
+  {
+    "artist": "Johnny Flynn",
+    "title": "The Prizefighter and the Heiress",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 70878
+  },
+  {
+    "artist": "Talking Heads",
+    "title": "Slippery People",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 70879
+  },
+  {
+    "artist": "The Room",
+    "title": "Clover - Live in Nice",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 70880
+  },
+  {
+    "artist": "Ram & Sel",
+    "title": "Screw You",
+    "source": "kexp_astral_plane",
+    "_v116_fifo_seq": 67375,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0nRCsrRWNMfhmR7ay0Q4jf",
+          "title": "You've got a screw",
+          "artists": [
+            "Alexx Ram"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Cn4Q2lojoE8fPDhNh05xQ",
+          "title": "You've got a screw - Acoustic Version",
+          "artists": [
+            "Alexx Ram"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "v293_complete_credit_search",
+      "v272_queries": [
+        "artist:\"Ram & Sel\" track:\"Screw You\"",
+        "artist:\"Ram\" track:\"Screw You\""
+      ],
+      "request_kind": "search",
+      "replay_query": "artist:\"Ram\" track:\"Screw You\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Ram & Sel\" track:\"Screw You\"",
+        "artist:\"Ram\" track:\"Screw You\""
+      ],
+      "at": 1797724946,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797746546
   }
 ]
