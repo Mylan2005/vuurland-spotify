@@ -17977,15 +17977,6 @@
     "_v116_fifo_seq": 26819
   },
   {
-    "artist": "Sway",
-    "title": "what i know",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 10617,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795070320,
-    "_v270_retry": true
-  },
-  {
     "artist": "Rumskib",
     "title": "Crucial Love Games",
     "source": "ignoreradio_shoegaze",
@@ -286225,12 +286216,6 @@
     "_v116_fifo_seq": 71211
   },
   {
-    "artist": "Encarta 98",
-    "title": "destello",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 71212
-  },
-  {
     "artist": "Astronoid",
     "title": "Up and Atom",
     "source": "caprice_post_metal",
@@ -286684,5 +286669,140 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797760928
+  },
+  {
+    "artist": "Henk Kanning",
+    "title": "Snob 20 dec - 10 tot 11 uur",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 71246
+  },
+  {
+    "artist": "Webb Sisters",
+    "title": "Blue and You",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71247
+  },
+  {
+    "artist": "Sway",
+    "title": "what i know",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 10617,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797779165,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "40LGKU0kbnbx4NXEMhTTXT",
+          "title": "Sway",
+          "artists": [
+            "The Kooks"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2nO1wwo23bhDIHsgBYfaqo",
+          "title": "What You Know - Two Fingers Remix",
+          "artists": [
+            "Two Fingers",
+            "Sway"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "2447kmmuvZ1GsqUczFZZoj",
+          "title": "I Know",
+          "artists": [
+            "Tom Odell"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "429BXmEpgixjQAy2SggfDY",
+          "title": "Crazy Swing",
+          "artists": [
+            "Deladap"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1nkRwGuEnySwY2PbdT25Hb",
+          "title": "You Don't Know",
+          "artists": [
+            "Milow"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1XnM9Xdv3XupNmZtNZXMcI",
+          "title": "You Know What's in There",
+          "artists": [
+            "Nicole Mitchell",
+            "Alexis Lombre",
+            "Coco Elysses",
+            "JoVia Armstrong"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7ADCtuVkoSk1mJVGQsSYl3",
+          "title": "I Feel It",
+          "artists": [
+            "South Summit"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5I79GNku8Oa7dhfM9ZOmuZ",
+          "title": "Black and Yellow",
+          "artists": [
+            "Wiz Khalifa"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4wwRROf47MXBX5u5Knwixx",
+          "title": "We Trying to Stay Alive (feat. John Forté & Pras)",
+          "artists": [
+            "Wyclef Jean",
+            "John Forte",
+            "Pras"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3RuBZn070aX9XULIFyEQBA",
+          "title": "No Permission Slips",
+          "artists": [
+            "Johnny CashFlow"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "request_kind": "search",
+      "v272_queries": [
+        "Sway what i know"
+      ],
+      "replay_query": "Sway what i know",
+      "hints": [
+        {
+          "title": "What You Know - Two Fingers Remix",
+          "artists": [
+            "Two Fingers",
+            "Sway"
+          ],
+          "id": "2nO1wwo23bhDIHsgBYfaqo",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Sway what i know"
+      ],
+      "at": 1797757565,
+      "reason": "neither_identity_found"
+    }
   }
 ]
