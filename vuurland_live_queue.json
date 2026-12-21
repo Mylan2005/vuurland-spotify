@@ -128140,12 +128140,6 @@
     "_v116_fifo_seq": 48238
   },
   {
-    "artist": "Kingdom",
-    "title": "The Rivers Rage",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48239
-  },
-  {
     "artist": "snarls",
     "title": "Marbles",
     "source": "dkfm_shoegaze",
@@ -291455,13 +291449,6 @@
     "_v116_fifo_seq": 71978
   },
   {
-    "artist": "Year Of No Light",
-    "title": "Saignee/Revelations",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48048,
-    "_v34_retry_at": 1797829848
-  },
-  {
     "artist": "Mortal Tides",
     "title": "No Midas",
     "source": "caprice_indie_folk",
@@ -292221,5 +292208,130 @@
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 46510,
     "_v34_retry_at": 1797837447
+  },
+  {
+    "artist": "Fistful of Mercy",
+    "title": "Restore Me",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 72052
+  },
+  {
+    "artist": "The Smithereens",
+    "title": "Blue Period",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 72053
+  },
+  {
+    "artist": "Year Of No Light",
+    "title": "Saignee/Revelations",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48048,
+    "_v34_retry_at": 1797837709
+  },
+  {
+    "artist": "Kingdom",
+    "title": "The Rivers Rage",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48239,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "17CEV2efL5t6TWx7pis3iL",
+          "title": "The Celebration of the Lizard",
+          "artists": [
+            "The Doors"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "31GAlUeCLW7X2wabzWaCYM",
+          "title": "Tea Time",
+          "artists": [
+            "Alabama Shakes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6lQCFhlbA7boPBesUokiDU",
+          "title": "I Got So High That I Saw Jesus (feat. Miley Cyrus) - Live Recording",
+          "artists": [
+            "Noah Cyrus",
+            "Miley Cyrus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3zQikNPCgTVnQLmj5RPn1k",
+          "title": "I Got So High That I Saw Jesus",
+          "artists": [
+            "Noah Cyrus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3e8Tr6rsHLNeoUwYCLZgvy",
+          "title": "Blood On Blood",
+          "artists": [
+            "Bon Jovi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4MIqZMwTzzHrSWAFwOd1Mz",
+          "title": "Your Mind Is A Picture",
+          "artists": [
+            "Sean Koch"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6M90eKi3Y5qNs2UenJ8XbF",
+          "title": "Tower Of Joking",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ibaGJk490U8ZabTU6vJVN",
+          "title": "I Am Colossus - Live",
+          "artists": [
+            "Meshuggah"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ArlKQCFe4kNBrSD9OPPc0",
+          "title": "Rivers",
+          "artists": [
+            "CaRob"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "The Rivers Rage Kingdom"
+      ],
+      "replay_query": "The Rivers Rage Kingdom",
+      "hints": [],
+      "queries": [
+        "The Rivers Rage Kingdom"
+      ],
+      "at": 1797834115,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797837715
   }
 ]
