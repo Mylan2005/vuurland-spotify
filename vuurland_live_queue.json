@@ -134550,12 +134550,6 @@
     "_v116_fifo_seq": 49803
   },
   {
-    "artist": "Lissie",
-    "title": "First To Say Goodbye",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 49804
-  },
-  {
     "artist": "Mountain Caller",
     "title": "Dead Language",
     "source": "caprice_post_metal",
@@ -294608,5 +294602,131 @@
     "title": "Radio Head",
     "source": "eight_radio",
     "_v116_fifo_seq": 72422
+  },
+  {
+    "artist": "FRITZ",
+    "title": "Sweetie",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 72423
+  },
+  {
+    "artist": "Tom Grennan",
+    "title": "This Is the Age",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 72424
+  },
+  {
+    "artist": "Dirty Projectors",
+    "title": "Cool Your Heart (feat. Dawn Richard)",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 72425
+  },
+  {
+    "artist": "Lissie",
+    "title": "First To Say Goodbye",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 49804,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6b5IJEVYFEZ1YkgZ0oXaJK",
+          "title": "Final Credits",
+          "artists": [
+            "Midland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7dFvYtokT2xQH1HvaQgbgY",
+          "title": "Pick Up",
+          "artists": [
+            "DJ Koze"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3dyYVOZcDsqk3TiIyUJlqU",
+          "title": "Goodbye Letter",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1wyzwFsSpEh65mQqApmd7o",
+          "title": "Memories",
+          "artists": [
+            "Interplanetary Criminal"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5sNESr6pQfIhL3krM8CtZn",
+          "title": "Numb / Encore",
+          "artists": [
+            "JAŸ-Z",
+            "Linkin Park"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4UEtnvM7q39HI5yKRN7luF",
+          "title": "Si Ya No Vuelvo",
+          "artists": [
+            "Mime 871",
+            "V1c3"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "61lz4WmSjeT1X00BC4xcVb",
+          "title": "Si Ya No Vuelvo",
+          "artists": [
+            "Mime 871",
+            "V1c3"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4PGp7rHFueF44eqnwjDSRO",
+          "title": "Quiet River",
+          "artists": [
+            "YoungYota"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "First To Say Goodbye Lissie"
+      ],
+      "replay_query": "First To Say Goodbye Lissie",
+      "hints": [],
+      "queries": [
+        "First To Say Goodbye Lissie"
+      ],
+      "at": 1797868956,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797872556
   }
 ]
