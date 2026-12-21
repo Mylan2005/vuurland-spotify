@@ -288073,101 +288073,6 @@
     "_v116_fifo_seq": 71578
   },
   {
-    "artist": "Yatha Sidhra",
-    "title": "Part 3",
-    "source": "wa3_psyrock",
-    "_v116_fifo_seq": 71093,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "3A5xSU08SQYjbHHMWBytoV",
-          "title": "A Meditation Mass Part 3",
-          "artists": [
-            "Yatha Sidhra"
-          ],
-          "reason": "short_title_threshold"
-        },
-        {
-          "id": "13mRdBKMwgZEHnwp72SbJg",
-          "title": "Tarha Tadagh",
-          "artists": [
-            "Imarhan"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5s6dJxZJ5FwYXBzjmSn8t8",
-          "title": "Antwerps Testament",
-          "artists": [
-            "Tourist LeMC"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0IXzw1FOFu1kAYQxtgBPnr",
-          "title": "Waarheid",
-          "artists": [
-            "Ramzi"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0OChGtgYWrcyuSFL0hl6nT",
-          "title": "Yakhs Adiaawad Ramrach",
-          "artists": [
-            "Najat Tazi"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "42ZyptAJg6jfugm3ORjRX1",
-          "title": "Zwart / Wit",
-          "artists": [
-            "Yannish"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2X7bAJvnzw8Pcqji0VmHxj",
-          "title": "Yahasra Kidam Yanogh",
-          "artists": [
-            "Brahim Wassim",
-            "Said Rami"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "planned",
-      "request_kind": "search",
-      "v272_queries": [
-        "artist:\"Yatha Sidhra\" track:\"Part 3\"",
-        "Yatha Sidhra Part 3"
-      ],
-      "replay_query": "Yatha Sidhra Part 3",
-      "hints": [
-        {
-          "title": "A Meditation Mass Part 3",
-          "artists": [
-            "Yatha Sidhra"
-          ],
-          "id": "3A5xSU08SQYjbHHMWBytoV",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "artist:\"Yatha Sidhra\" track:\"Part 3\"",
-        "Yatha Sidhra Part 3"
-      ],
-      "at": 1797787964,
-      "reason": "artist_found_title_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 2,
-    "_v34_retry_at": 1797809564
-  },
-  {
     "artist": "General Lee",
     "title": "Control",
     "source": "caprice_post_metal",
@@ -291252,5 +291157,23 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797816651
+  },
+  {
+    "artist": "The Fixx",
+    "title": "Secret Separation",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 71862
+  },
+  {
+    "artist": "Destroyer",
+    "title": "The Television Music Supervisor",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71863
+  },
+  {
+    "artist": "The Flaming Lips",
+    "title": "It's Summertime",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 71864
   }
 ]
