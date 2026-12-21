@@ -1764,12 +1764,6 @@
     "_v116_fifo_seq": 17785
   },
   {
-    "artist": "The Stargazer Lilies",
-    "title": "Setting Son",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17787
-  },
-  {
     "artist": "BALLET SCHOOL",
     "title": "Ghost",
     "source": "dark_edge",
@@ -293407,13 +293401,6 @@
     "_v116_fifo_seq": 72267
   },
   {
-    "artist": "highspire",
-    "title": "joke's on you",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17400,
-    "_v34_retry_at": 1797859193
-  },
-  {
     "artist": "Tennis System",
     "title": "Third Time",
     "source": "dkfm_shoegaze",
@@ -294380,5 +294367,54 @@
     "title": "Hungry for the prize",
     "source": "eight_radio",
     "_v116_fifo_seq": 72376
+  },
+  {
+    "artist": "The Undertones",
+    "title": "My Perfect Cousin",
+    "source": "indie_select",
+    "_v116_fifo_seq": 72377
+  },
+  {
+    "artist": "Kicking",
+    "title": "Catacombs",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 72378
+  },
+  {
+    "artist": "Our Common Sense",
+    "title": "Medusa",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 72379
+  },
+  {
+    "artist": "highspire",
+    "title": "joke's on you",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17400,
+    "_v34_retry_at": 1797868381
+  },
+  {
+    "artist": "The Stargazer Lilies",
+    "title": "Setting Son",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17787,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"The Stargazer Lilies\" track:\"Setting Son\""
+      ],
+      "replay_query": "artist:\"The Stargazer Lilies\" track:\"Setting Son\"",
+      "hints": [],
+      "queries": [
+        "artist:\"The Stargazer Lilies\" track:\"Setting Son\""
+      ],
+      "at": 1797864788,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797868388
   }
 ]
