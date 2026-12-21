@@ -259993,13 +259993,6 @@
     "_v116_fifo_seq": 68206
   },
   {
-    "artist": "Broderick Smith",
-    "title": "Faded Roses",
-    "source": "kexp_astral_plane",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 68207
-  },
-  {
     "artist": "Submotile",
     "title": "Foreshadowing",
     "source": "dkfm_shoegaze",
@@ -293321,5 +293314,73 @@
     "title": "The sun in my eyes",
     "source": "morow_fm",
     "_v116_fifo_seq": 72238
+  },
+  {
+    "artist": "DANIEL NORGREN",
+    "title": "Why may I not go out and climb the trees",
+    "source": "vuurland",
+    "_v116_fifo_seq": 72239
+  },
+  {
+    "artist": "Sentinels of Leda",
+    "title": "The Dead III: Restless",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 72240
+  },
+  {
+    "artist": "Maya Isacowitz",
+    "title": "Roses",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 72241
+  },
+  {
+    "artist": "Teleman",
+    "title": "Spectre",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 72242
+  },
+  {
+    "artist": "Broderick Smith",
+    "title": "Faded Roses",
+    "source": "kexp_astral_plane",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 68207,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2N9TBIZ4Qay8ctjcR28MWc",
+          "title": "Faded Roses",
+          "artists": [
+            "Broderick Smith's Big Combo"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Broderick Smith\" track:\"Faded Roses\""
+      ],
+      "replay_query": "artist:\"Broderick Smith\" track:\"Faded Roses\"",
+      "hints": [
+        {
+          "title": "Faded Roses",
+          "artists": [
+            "Broderick Smith's Big Combo"
+          ],
+          "id": "2N9TBIZ4Qay8ctjcR28MWc",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Broderick Smith\" track:\"Faded Roses\""
+      ],
+      "at": 1797853225,
+      "reason": "title_found_credit_differs"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797856825
   }
 ]
