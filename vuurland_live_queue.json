@@ -147347,12 +147347,6 @@
     "_v116_fifo_seq": 52336
   },
   {
-    "artist": "Minnie Riperton",
-    "title": "I Am The Black Gold Of The Sun",
-    "source": "eight_radio",
-    "_v116_fifo_seq": 52337
-  },
-  {
     "artist": "Joan As Police Woman",
     "title": "The Ride",
     "source": "eight_radio",
@@ -290989,12 +290983,6 @@
     "_v116_fifo_seq": 71952
   },
   {
-    "artist": "Jose Gonzalez",
-    "title": "You and we",
-    "source": "eight_radio",
-    "_v116_fifo_seq": 71953
-  },
-  {
     "artist": "Transatlantic",
     "title": "pieces of heaven",
     "source": "morow_fm",
@@ -292765,5 +292753,135 @@
     "title": "You Better Mind",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 72162
+  },
+  {
+    "artist": "Josephine Foster",
+    "title": "Celebrant's Song",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 72163
+  },
+  {
+    "artist": "Bonny Light Horseman",
+    "title": "Mountain Rain",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 72164
+  },
+  {
+    "artist": "Minnie Riperton",
+    "title": "I Am The Black Gold Of The Sun",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 52337,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7jcMYtdnWiVWaCatYBAVqc",
+          "title": "I Am The Black Gold Of The Sun",
+          "artists": [
+            "Nuyorican Soul",
+            "Jocelyn Brown"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1PozfrmQR5uQj7GlB5DObl",
+          "title": ".Le Fils Des Faux.",
+          "artists": [
+            "Amenra"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6cy83P2limyzaFSl3OoQe0",
+          "title": "Towards The Sun - From The \"Home\" Soundtrack",
+          "artists": [
+            "Rihanna"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4H21mzpU1FLeBF2c9YkGuy",
+          "title": "Ghost of the Bloomfield Road",
+          "artists": [
+            "Joshua Burnside"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6e13443Ve7RGcAUScTgYtl",
+          "title": "The Last Of The Real Ones",
+          "artists": [
+            "Fall Out Boy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "62T41keiICI0ijAZi4JSjq",
+          "title": "Man In The Long Black Coat - Acoustic",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7s4JCyY8YIZSsKvtwStBQ6",
+          "title": "Rain King",
+          "artists": [
+            "Counting Crows"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Wwf3ZzY5edNsU72x3ywAB",
+          "title": "We've Come",
+          "artists": [
+            "Tonya Gipson Miller"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6JVUDd1x5IuDrfEtbLGmMZ",
+          "title": "Hear Me Talking",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3rssNOLucK9fzsRcKonhYu",
+          "title": "Firm Friends",
+          "artists": [
+            "Drake"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Minnie Riperton I Am The Black Gold Of The Sun"
+      ],
+      "replay_query": "Minnie Riperton I Am The Black Gold Of The Sun",
+      "hints": [
+        {
+          "title": "I Am The Black Gold Of The Sun",
+          "artists": [
+            "Nuyorican Soul",
+            "Jocelyn Brown"
+          ],
+          "id": "7jcMYtdnWiVWaCatYBAVqc",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Minnie Riperton I Am The Black Gold Of The Sun"
+      ],
+      "at": 1797845127,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797848727
   }
 ]
