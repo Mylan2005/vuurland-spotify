@@ -14156,12 +14156,6 @@
     "_v116_fifo_seq": 25641
   },
   {
-    "artist": "The Ecstasy of Saint Theresa",
-    "title": "Alpha Centauri",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 25642
-  },
-  {
     "artist": "FIERBINTEANU",
     "title": "I Want To Reach The Stars With You",
     "source": "dark_edge",
@@ -291425,13 +291419,6 @@
     "_v116_fifo_seq": 71965
   },
   {
-    "artist": "Toner",
-    "title": "Tar",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 25450,
-    "_v34_retry_at": 1797828541
-  },
-  {
     "artist": "Lybica",
     "title": "Resonance",
     "source": "caprice_post_metal",
@@ -291927,5 +291914,186 @@
     "title": "You Should Do It Now While It's On Your Mind",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 72037
+  },
+  {
+    "artist": "Daishi",
+    "title": "The Lost Metropolis",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 72038
+  },
+  {
+    "artist": "American Music Club",
+    "title": "Heaven of Your Hands",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 72039
+  },
+  {
+    "artist": "Anathema",
+    "title": "A Simple Mistake",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 72040
+  },
+  {
+    "artist": "Toner",
+    "title": "Tar",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 25450,
+    "_v34_retry_at": 1797836398
+  },
+  {
+    "artist": "The Ecstasy of Saint Theresa",
+    "title": "Alpha Centauri",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 25642,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7IfZnBSr1pT6DbBiAAFqRx",
+          "title": "Alpha Centauri",
+          "artists": [
+            "Ronald Langestraat"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6SKxBPDgYgyMjRdGqVwIWm",
+          "title": "Alpha Centauri",
+          "artists": [
+            "Marta Del Grandi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2tQBCnq4NmVO4893xO3oUJ",
+          "title": "Alpha Centauri",
+          "artists": [
+            "Marta Del Grandi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6S4wBzoND228WZqdeApyjB",
+          "title": "S.A.D. Light",
+          "artists": [
+            "Glasvegas"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2TCXS24iBJBjq1u8U92XYb",
+          "title": "Alpha Centauri",
+          "artists": [
+            "Cloudstate"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6SHHRuUErcdV5AYVGvzCls",
+          "title": "Alpha Centauri",
+          "artists": [
+            "Orion Sol."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5gyffdK96WplmhDrfFwUQv",
+          "title": "The Agony And Ecstasy Of Space Travel",
+          "artists": [
+            "ROBOT RENAISSANCE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3xIeLpmmiw1nYm8IRzIAf7",
+          "title": "Dark Sky Island",
+          "artists": [
+            "Enya"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5vU7lm9m3RmVOSzBbqXyIN",
+          "title": "Dark Sky Island",
+          "artists": [
+            "Enya"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0F1oz4zbza8C6YCOIccLBR",
+          "title": "Axis of Rotation",
+          "artists": [
+            "Alfa Cognitive"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Alpha Centauri Ecstasy of"
+      ],
+      "replay_query": "Alpha Centauri Ecstasy of",
+      "hints": [
+        {
+          "title": "Alpha Centauri",
+          "artists": [
+            "Ronald Langestraat"
+          ],
+          "id": "7IfZnBSr1pT6DbBiAAFqRx",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Alpha Centauri",
+          "artists": [
+            "Marta Del Grandi"
+          ],
+          "id": "6SKxBPDgYgyMjRdGqVwIWm",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Alpha Centauri",
+          "artists": [
+            "Marta Del Grandi"
+          ],
+          "id": "2tQBCnq4NmVO4893xO3oUJ",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Alpha Centauri",
+          "artists": [
+            "Cloudstate"
+          ],
+          "id": "2TCXS24iBJBjq1u8U92XYb",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Alpha Centauri",
+          "artists": [
+            "Orion Sol."
+          ],
+          "id": "6SHHRuUErcdV5AYVGvzCls",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Alpha Centauri Ecstasy of"
+      ],
+      "at": 1797832805,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797836405
   }
 ]
