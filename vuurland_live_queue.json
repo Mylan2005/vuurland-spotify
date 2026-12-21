@@ -24600,12 +24600,6 @@
     "_v116_fifo_seq": 28779
   },
   {
-    "artist": "The Sea",
-    "title": "New York",
-    "source": "radio_britannia",
-    "_v116_fifo_seq": 28780
-  },
-  {
     "artist": "OH WONDER",
     "title": "Bigger Than Love",
     "source": "dark_edge",
@@ -261633,12 +261627,6 @@
     "_v116_fifo_seq": 68427
   },
   {
-    "artist": "Editors",
-    "title": "You Dont Know Love",
-    "source": "radio_britannia",
-    "_v116_fifo_seq": 68428
-  },
-  {
     "artist": "Ane Brun",
     "title": "Lullaby for Grown-ups",
     "source": "caprice_indie_folk",
@@ -269264,12 +269252,6 @@
     "title": "LOML",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 69485
-  },
-  {
-    "artist": "Noel Gallaghers High Flying Birds",
-    "title": "Council Skies",
-    "source": "radio_britannia",
-    "_v116_fifo_seq": 69486
   },
   {
     "artist": "The Walkabouts",
@@ -287472,12 +287454,6 @@
     "_v116_fifo_seq": 71686
   },
   {
-    "artist": "Courteeners",
-    "title": "Van Der Graaff",
-    "source": "radio_britannia",
-    "_v116_fifo_seq": 71687
-  },
-  {
     "artist": "Julia Blair",
     "title": "Lullaby Two",
     "source": "caprice_indie_folk",
@@ -291538,12 +291514,6 @@
     "title": "Panic Song",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 72117
-  },
-  {
-    "artist": "Arctic Monkeys",
-    "title": "Do I Wanna Know?",
-    "source": "radio_britannia",
-    "_v116_fifo_seq": 72118
   },
   {
     "artist": "Sleater-Kinney",
@@ -296184,5 +296154,126 @@
     "source": "ignoreradio_shoegaze",
     "_v116_fifo_seq": 25450,
     "_v34_retry_at": 1797896841
+  },
+  {
+    "artist": "The Ocean Collective",
+    "title": "Palaeocene",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 72697
+  },
+  {
+    "artist": "The Weepies",
+    "title": "Simple Life",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 72698
+  },
+  {
+    "artist": "The Sea",
+    "title": "New York",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 28780,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4YGOAIvdZKCP1nJLz2zau8",
+          "title": "New York Fenian Bhoys",
+          "artists": [
+            "Seanchai & the Unity Squad",
+            "Gary Óg"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4HlUzllE040XHmEP2Nmfk5",
+          "title": "The Sidewalks Of New York",
+          "artists": [
+            "Carousel Memories - The Band Organ At Seabreeze Park On Lake Ont"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6EdxNU0cijis8E1c8DvmH4",
+          "title": "New York City Horse Show",
+          "artists": [
+            "ON THE SEA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7l4JEPeES7A9ZcliVR9wUl",
+          "title": "Fairytale of New York",
+          "artists": [
+            "Piano Seasons",
+            "The Christmas Collective"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3QGQQp0Mx32XWD0nfxAkn0",
+          "title": "New Yorks Gals",
+          "artists": [
+            "The Seadogs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6D77SKwhZDChYFXm38yA6l",
+          "title": "New York Curls",
+          "artists": [
+            "May the Peace of the Sea Be with You"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4KzP2UYMDb5qKg9Ihsa244",
+          "title": "Fairytale of New York (Guitar Version)",
+          "artists": [
+            "Guitar Seasons",
+            "The Christmas Collective"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "27UYEHssL0tdyajHwvrljq",
+          "title": "New York Street Song (No Easy Way)",
+          "artists": [
+            "Frankie Valli & The Four Seasons"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5li5TqQH7IbEFFtrSbEtvR",
+          "title": "New York Street Song (No Easy Way)",
+          "artists": [
+            "The Four Seasons"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0WoGtUpRVpeVkqpbP9cQWr",
+          "title": "125th Street, New York (Remaster)",
+          "artists": [
+            "Al Sears",
+            "The Sparrows"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"The Sea\" track:\"New York\""
+      ],
+      "replay_query": "artist:\"The Sea\" track:\"New York\"",
+      "hints": [],
+      "queries": [
+        "artist:\"The Sea\" track:\"New York\""
+      ],
+      "at": 1797893529,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797897129
   }
 ]
