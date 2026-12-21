@@ -148295,12 +148295,6 @@
     "_v116_fifo_seq": 52485
   },
   {
-    "artist": "Arena",
-    "title": "The Theory of Molecular Inheritance",
-    "source": "morow_fm",
-    "_v116_fifo_seq": 52487
-  },
-  {
     "artist": "CMAT",
     "title": "EURO-COUNTRY",
     "source": "radio_britannia",
@@ -290811,13 +290805,6 @@
     "_v116_fifo_seq": 71874
   },
   {
-    "artist": "Saga",
-    "title": "Till The Well Runs Dry",
-    "source": "morow_fm",
-    "_v116_fifo_seq": 52069,
-    "_v34_retry_at": 1797817663
-  },
-  {
     "artist": "Cunabula",
     "title": "The Weight Of Sleep",
     "source": "caprice_post_metal",
@@ -291584,5 +291571,166 @@
     },
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797825408
+  },
+  {
+    "artist": "The Swell Season",
+    "title": "Paper Cup",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71945
+  },
+  {
+    "artist": "Saga",
+    "title": "Till The Well Runs Dry",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 52069,
+    "_v34_retry_at": 1797825670
+  },
+  {
+    "artist": "Arena",
+    "title": "The Theory of Molecular Inheritance",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 52487,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2vCTXSvuatG3gCQ15rU1Sq",
+          "title": "The Heiligenstadt Legacy",
+          "artists": [
+            "Arena"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "0Mdrqs4YFUD40bTS0MyaKE",
+          "title": "Life Goes On",
+          "artists": [
+            "Arena"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "3NGvDccyfAt2IJgulh71sA",
+          "title": "21 Grams",
+          "artists": [
+            "Arena"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "1aAnY5HYRTvP2wweZ5HPL2",
+          "title": "The Equation (The Science of Magic)",
+          "artists": [
+            "Arena"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "5fJD7wh9yoSTpl9d5rgl7l",
+          "title": "The Theory of Everything",
+          "artists": [
+            "Jóhann Jóhannsson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ay0cvjtVAbMLOe8gTadFh",
+          "title": "A Model of the Universe",
+          "artists": [
+            "Jóhann Jóhannsson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5hbttdGGhvN9PUZDwgCk67",
+          "title": "The Great Debate",
+          "artists": [
+            "Randy Newman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1swp5HFPlnZdtbiwRrjuFq",
+          "title": "Black Snow",
+          "artists": [
+            "Aesop Rock",
+            "Nikki Jean"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5IDxC0y0IWLzjhCzFcbqt0",
+          "title": "Black Snow",
+          "artists": [
+            "Aesop Rock",
+            "Nikki Jean"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5s8BtqPmWyTRNeitJcAoIY",
+          "title": "Refuge",
+          "artists": [
+            "Izzy Lion"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "The Theory of Molecular Inheritance Arena"
+      ],
+      "replay_query": "The Theory of Molecular Inheritance Arena",
+      "hints": [
+        {
+          "title": "The Heiligenstadt Legacy",
+          "artists": [
+            "Arena"
+          ],
+          "id": "2vCTXSvuatG3gCQ15rU1Sq",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Life Goes On",
+          "artists": [
+            "Arena"
+          ],
+          "id": "0Mdrqs4YFUD40bTS0MyaKE",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "21 Grams",
+          "artists": [
+            "Arena"
+          ],
+          "id": "3NGvDccyfAt2IJgulh71sA",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "The Equation (The Science of Magic)",
+          "artists": [
+            "Arena"
+          ],
+          "id": "1aAnY5HYRTvP2wweZ5HPL2",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "The Theory of Molecular Inheritance Arena"
+      ],
+      "at": 1797822076,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797825676
   }
 ]
