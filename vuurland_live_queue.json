@@ -147599,12 +147599,6 @@
     "_v116_fifo_seq": 52292
   },
   {
-    "artist": "Grandaddy",
-    "title": "He's Simple, He's Dumb, He's T",
-    "source": "eight_radio",
-    "_v116_fifo_seq": 52293
-  },
-  {
     "artist": "Angel Falls",
     "title": "MARFELIZ",
     "source": "dkfm_shoegaze",
@@ -291109,5 +291103,154 @@
     "source": "radio_robotic",
     "_v116_fifo_seq": 51827,
     "_v34_retry_at": 1797816402
+  },
+  {
+    "artist": "Bill Ryder-Jones",
+    "title": "Put It Down Before You Break It",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71860
+  },
+  {
+    "artist": "Pink Mountaintops",
+    "title": "Ambulance City",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 71861
+  },
+  {
+    "artist": "Grandaddy",
+    "title": "He's Simple, He's Dumb, He's T",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 52293,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6WDgN0IgzT40Ae08rCssLi",
+          "title": "He's Simple, He's Dumb, He's The Pilot",
+          "artists": [
+            "Grandaddy"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "5XAvk2g3LMtirzzziGtW7y",
+          "title": "He's Simple, He's Dumb, He's the Pilot - Piano Version",
+          "artists": [
+            "Grandaddy"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "6fe4vYjjaql4E5vJ87bqUc",
+          "title": "He's Simple, He's Dumb, He's The Pilot",
+          "artists": [
+            "Grandaddy"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "1bFPKxP56XWDXJOwo3Kvfp",
+          "title": "Needle In The Hay",
+          "artists": [
+            "Elliott Smith"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5uv1N43VjejrBk6An27k0T",
+          "title": "Christmas Drillings",
+          "artists": [
+            "Sidemen",
+            "Vikkstar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4wEbikMfcSFAukCbbL06si",
+          "title": "No Vaseline",
+          "artists": [
+            "Ice Cube"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5kueDiPjlrJgAj7tjyznMz",
+          "title": "Girls Keep Drinking",
+          "artists": [
+            "Compact Disk Dummies"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6t7DnGhWIYG7yd9fXCn1Rm",
+          "title": "Housewife",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "215eHIzIjIi9F65zFNg9Xy",
+          "title": "Meet the worm (ladybugs)",
+          "artists": [
+            "Thomekk"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "He's Simple, He's Dumb, He's T Grandaddy"
+      ],
+      "replay_query": "He's Simple, He's Dumb, He's T Grandaddy",
+      "hints": [
+        {
+          "title": "He's Simple, He's Dumb, He's The Pilot",
+          "artists": [
+            "Grandaddy"
+          ],
+          "id": "6WDgN0IgzT40Ae08rCssLi",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "He's Simple, He's Dumb, He's the Pilot - Piano Version",
+          "artists": [
+            "Grandaddy"
+          ],
+          "id": "5XAvk2g3LMtirzzziGtW7y",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "He's Simple, He's Dumb, He's The Pilot",
+          "artists": [
+            "Grandaddy"
+          ],
+          "id": "6fe4vYjjaql4E5vJ87bqUc",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "He's Simple, He's Dumb, He's T Grandaddy"
+      ],
+      "at": 1797813051,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797816651
   }
 ]
