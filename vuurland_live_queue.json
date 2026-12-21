@@ -128212,12 +128212,6 @@
     "_v116_fifo_seq": 48223
   },
   {
-    "artist": "DeZafra Ridge",
-    "title": "Black Mass",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48224
-  },
-  {
     "artist": "Coco Elise",
     "title": "Colour The Stencil",
     "source": "flux_lounge",
@@ -290548,13 +290542,6 @@
     "_v116_fifo_seq": 71834
   },
   {
-    "artist": "Year Of No Light",
-    "title": "Saignee/Revelations",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48048,
-    "_v34_retry_at": 1797814163
-  },
-  {
     "artist": "Father John Misty",
     "title": "I Guess Time Just Makes Fools of Us All",
     "source": "indie_x_fm",
@@ -291299,5 +291286,54 @@
     "source": "laut_fm_post_rock",
     "_v116_fifo_seq": 46510,
     "_v34_retry_at": 1797821734
+  },
+  {
+    "artist": "BARBAROSSA",
+    "title": "Aluminium Skies",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 71905
+  },
+  {
+    "artist": "Leddra Chapman",
+    "title": "Tongue Tied",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71906
+  },
+  {
+    "artist": "The Coral",
+    "title": "Holy Revelation",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 71907
+  },
+  {
+    "artist": "Year Of No Light",
+    "title": "Saignee/Revelations",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48048,
+    "_v34_retry_at": 1797822001
+  },
+  {
+    "artist": "DeZafra Ridge",
+    "title": "Black Mass",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48224,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"DeZafra Ridge\" track:\"Black Mass\""
+      ],
+      "replay_query": "artist:\"DeZafra Ridge\" track:\"Black Mass\"",
+      "hints": [],
+      "queries": [
+        "artist:\"DeZafra Ridge\" track:\"Black Mass\""
+      ],
+      "at": 1797818407,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797822007
   }
 ]
