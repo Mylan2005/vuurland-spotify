@@ -1728,12 +1728,6 @@
     "_v116_fifo_seq": 17757
   },
   {
-    "artist": "starbelliedbug",
-    "title": "april skies demo",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17759
-  },
-  {
     "artist": "POLICE ACADEMY 6",
     "title": "Icarus (featuring unouomedude)",
     "source": "dark_edge",
@@ -292299,13 +292293,6 @@
     "_v116_fifo_seq": 72111
   },
   {
-    "artist": "highspire",
-    "title": "joke's on you",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17400,
-    "_v34_retry_at": 1797843745
-  },
-  {
     "artist": "Obake",
     "title": "Transfiguration",
     "source": "caprice_post_metal",
@@ -293029,5 +293016,130 @@
     "title": "White Lights",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 72188
+  },
+  {
+    "artist": "Palm Haze",
+    "title": "Stay Cool",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 72189
+  },
+  {
+    "artist": "H-Burns",
+    "title": "Kid We Own The Summer",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 72190
+  },
+  {
+    "artist": "highspire",
+    "title": "joke's on you",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17400,
+    "_v34_retry_at": 1797851591
+  },
+  {
+    "artist": "starbelliedbug",
+    "title": "april skies demo",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17759,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7hs0Q5T9oyYMuGg4EQZenj",
+          "title": "April Skies",
+          "artists": [
+            "The Jesus and Mary Chain"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1tYeax0qrIkT2ECT3OJSNp",
+          "title": "April Skies",
+          "artists": [
+            "The Jesus and Mary Chain"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6J0OvmRxVmiRyLeJ0aBryf",
+          "title": "April",
+          "artists": [
+            "Nick Mulvey"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0W3LwoVkRZEcyBxzZ2cs90",
+          "title": "April & June",
+          "artists": [
+            "The Sands",
+            "Guy Van Nueten"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7bFwlZNgtQ3lgWP1x8tDtr",
+          "title": "april",
+          "artists": [
+            "Judith"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0djZ2ndRfAL69WYNra5jRC",
+          "title": "April Come She Will",
+          "artists": [
+            "Simon & Garfunkel"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0U4cC6RiuP8vWiWwtsL5xq",
+          "title": "April Limousine",
+          "artists": [
+            "Dummy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7xba9o02EQR0YMrBOZ4d10",
+          "title": "april",
+          "artists": [
+            "Judith"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3EgKkA6iQQuLPslOjBhCKy",
+          "title": "April May July",
+          "artists": [
+            "OSKA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2gpmGNcY3jlz1hFFapK6rh",
+          "title": "She Talks, I Write a Song (Live)",
+          "artists": [
+            "THE SPILDERS"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "april skies demo starbelliedbug"
+      ],
+      "replay_query": "april skies demo starbelliedbug",
+      "hints": [],
+      "queries": [
+        "april skies demo starbelliedbug"
+      ],
+      "at": 1797847997,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797851597
   }
 ]
