@@ -293813,14 +293813,6 @@
     "_v116_fifo_seq": 72319
   },
   {
-    "artist": "All Get Out",
-    "title": "Time And Place",
-    "source": "dreampop_radio",
-    "_v34_search_variant": 0,
-    "_v270_retry": true,
-    "_v116_fifo_seq": 72320
-  },
-  {
     "artist": "The Magician Reversed",
     "title": "The Madness",
     "source": "caprice_post_metal",
@@ -294199,5 +294191,128 @@
     "title": "Homo Sapien",
     "source": "eight_radio",
     "_v116_fifo_seq": 72360
+  },
+  {
+    "artist": "Murder By Death",
+    "title": "Canyon Inn, Room 16",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 72361
+  },
+  {
+    "artist": "Queens Of The Stone Age",
+    "title": "Burn The Witch",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 72362
+  },
+  {
+    "artist": "Dream Theater",
+    "title": "Constant Motion",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 72363
+  },
+  {
+    "artist": "All Get Out",
+    "title": "Time And Place",
+    "source": "dreampop_radio",
+    "_v34_search_variant": 1,
+    "_v270_retry": true,
+    "_v116_fifo_seq": 72320,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1LbuBcnY57NRCCVhAqTfDe",
+          "title": "Time",
+          "artists": [
+            "A Brand"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6zbFTYeqNvZdms60HouEFT",
+          "title": "Get Down Tonight (2004 Remaster)",
+          "artists": [
+            "KC & The Sunshine Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7dNUfw7xbVXz4wyQTsMYmt",
+          "title": "Get Down Tonight",
+          "artists": [
+            "KC & The Sunshine Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5N5QH7yYyJMgKa687MBm1S",
+          "title": "Solidarity",
+          "artists": [
+            "Willow Saan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69jKWozqWaq9aPzOQZ9fL3",
+          "title": "Wrong Place Wrong Time",
+          "artists": [
+            "Ryan Allen And His Extra Arms"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "152lZdxL1OR0ZMW6KquMif",
+          "title": "Location",
+          "artists": [
+            "Khalid"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6ldwfK0yWgTAlmIfuQkTYN",
+          "title": "I'm A Slave 4 U",
+          "artists": [
+            "Britney Spears"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2VCgXl6dU4VEDrDjoKWTlp",
+          "title": "On and On",
+          "artists": [
+            "X-Session"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4SsmAKtWGU0MOPKrPiI74l",
+          "title": "Right My Wrongs",
+          "artists": [
+            "Tyree"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3gJlrSc89aohEc0Opj9oqz",
+          "title": "09.09.2000",
+          "artists": [
+            "Mystagy"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Time And Place All Get"
+      ],
+      "replay_query": "Time And Place All Get",
+      "hints": [],
+      "queries": [
+        "Time And Place All Get"
+      ],
+      "at": 1797863494,
+      "reason": "neither_identity_found"
+    },
+    "_v34_retry_at": 1797867094
   }
 ]
