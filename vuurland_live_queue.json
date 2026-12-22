@@ -1803,12 +1803,6 @@
     "_v116_fifo_seq": 17836
   },
   {
-    "artist": "Proto",
-    "title": "nickel",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17841
-  },
-  {
     "artist": "SECOND WAVE",
     "title": "Never Enough",
     "source": "dark_edge",
@@ -294264,12 +294258,6 @@
     "_v116_fifo_seq": 72553
   },
   {
-    "artist": "hazy waters",
-    "title": "are you there",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 72554
-  },
-  {
     "artist": "Isis",
     "title": "Ochre",
     "source": "caprice_post_metal",
@@ -297062,13 +297050,6 @@
     "_v116_fifo_seq": 72860
   },
   {
-    "artist": "highspire",
-    "title": "joke's on you",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17400,
-    "_v34_retry_at": 1797911835
-  },
-  {
     "artist": "Kehlvin",
     "title": "Red Diesel Revolver",
     "source": "caprice_post_metal",
@@ -298160,5 +298141,60 @@
     "title": "Dancing in the Dark",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 72934
+  },
+  {
+    "artist": "Tallest Man On Earth",
+    "title": "Sagres",
+    "source": "dreampop_radio",
+    "_v116_fifo_seq": 72935
+  },
+  {
+    "artist": "LEMOLO",
+    "title": "Fuel",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 72936
+  },
+  {
+    "artist": "Tindersticks",
+    "title": "Tiny Tears",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 72937
+  },
+  {
+    "artist": "Omar Rodriguez Lopez & John Frusciante",
+    "title": "ZIM",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 72938
+  },
+  {
+    "artist": "highspire",
+    "title": "joke's on you",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17400,
+    "_v34_retry_at": 1797918712
+  },
+  {
+    "artist": "Proto",
+    "title": "nickel",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17841,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Proto\" track:\"nickel\""
+      ],
+      "replay_query": "artist:\"Proto\" track:\"nickel\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Proto\" track:\"nickel\""
+      ],
+      "at": 1797915118,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797918718
   }
 ]
