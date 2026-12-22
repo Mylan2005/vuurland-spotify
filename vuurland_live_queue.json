@@ -186696,12 +186696,6 @@
     "_v116_fifo_seq": 58205
   },
   {
-    "artist": "Sibewest",
-    "title": "Summer Memories",
-    "source": "soma_fluid",
-    "_v116_fifo_seq": 58207
-  },
-  {
     "artist": "Steve Arrington",
     "title": "Dancing in the Key of Life (for laut.fm by radioinstrumental)",
     "source": "dj_neihtul",
@@ -300846,5 +300840,155 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797956843
+  },
+  {
+    "artist": "Izah",
+    "title": "Finite Horizon",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 73380
+  },
+  {
+    "artist": "There Will Be Fireworks",
+    "title": "Roots",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 73381
+  },
+  {
+    "artist": "Kom",
+    "title": "008",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 73382
+  },
+  {
+    "artist": "Dirty Projectors",
+    "title": "The Bride",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 73383
+  },
+  {
+    "artist": "Sibewest",
+    "title": "Summer Memories",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 58207,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1BQcGLosFe4mZrXwr2wDSZ",
+          "title": "Le temps se fuit",
+          "artists": [
+            "Black Sea Dahu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0b3j8TPJavyAb3YZEHpZvh",
+          "title": "Summer Memories",
+          "artists": [
+            "Roman Nagel"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6N4PYS4Go8XrcRMAwJW0Go",
+          "title": "Sunset Memories",
+          "artists": [
+            "Sum Wave"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7bFmXanwZQm6BMV9Nka6Hk",
+          "title": "Our Last Summer - From 'Mamma Mia!' Original Motion Picture Soundtrack",
+          "artists": [
+            "Colin Firth",
+            "Pierce Brosnan",
+            "Stellan Skarsgård",
+            "Amanda Seyfried",
+            "Meryl Streep"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6hHXft1nFyvfVv6UoRToPZ",
+          "title": "Our Last Summer",
+          "artists": [
+            "ABBA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5kF5N3rqgKzuujpyIgj4Dq",
+          "title": "Summer of Memories",
+          "artists": [
+            "The National Parks"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0WOV6BjaZ2maR1LKc7SiyB",
+          "title": "Our Last Summer - From 'Mamma Mia!' Original Motion Picture Soundtrack",
+          "artists": [
+            "Colin Firth",
+            "Pierce Brosnan",
+            "Stellan Skarsgård",
+            "Amanda Seyfried",
+            "Meryl Streep"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "17o747C5ZZ3UnAg0zNBjOW",
+          "title": "Fireworks",
+          "artists": [
+            "Mitski"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5NWCVdaHMNSBd5KfzS7bLU",
+          "title": "Summer Nights",
+          "artists": [
+            "Vesper Grid"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Atv0sayukqWWM8vZHfZIB",
+          "title": "Summer Life",
+          "artists": [
+            "Regi",
+            "Jake Reese",
+            "OT"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Summer Memories Sibewest"
+      ],
+      "replay_query": "Summer Memories Sibewest",
+      "hints": [
+        {
+          "title": "Summer Memories",
+          "artists": [
+            "Roman Nagel"
+          ],
+          "id": "0b3j8TPJavyAb3YZEHpZvh",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Summer Memories Sibewest"
+      ],
+      "at": 1797953538,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797957138
   }
 ]
