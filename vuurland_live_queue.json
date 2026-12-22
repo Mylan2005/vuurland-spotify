@@ -131488,12 +131488,6 @@
     "_v34_retry_at": 1796773328
   },
   {
-    "artist": "Michael Kiwanuka",
-    "title": "Lowdown (part i & ii)",
-    "source": "pinguin_indie",
-    "_v116_fifo_seq": 49197
-  },
-  {
     "artist": "Myd",
     "title": "All that Glitters is not Gold ft. Trueno & Channel Tres",
     "source": "radio_phenix",
@@ -287582,12 +287576,6 @@
     "_v116_fifo_seq": 71867
   },
   {
-    "artist": "Ex_Re",
-    "title": "Radio Station",
-    "source": "pinguin_indie",
-    "_v116_fifo_seq": 71868
-  },
-  {
     "artist": "Adam Green",
     "title": "What Makes Him Act So Bad",
     "source": "caprice_indie_folk",
@@ -296418,12 +296406,6 @@
     "_v34_retry_at": 1797916879
   },
   {
-    "artist": "Fontaines D.C",
-    "title": "Where Is Gone feat. Rosalía",
-    "source": "pinguin_indie",
-    "_v116_fifo_seq": 72918
-  },
-  {
     "artist": "Richard Hawley",
     "title": "Who's Gonna Shoe Your Pretty L",
     "source": "eight_radio",
@@ -301599,5 +301581,209 @@
     "title": "Altar",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 73452
+  },
+  {
+    "artist": "Wynona Bleach",
+    "title": "Graves",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 73453
+  },
+  {
+    "artist": "Owen",
+    "title": "Everyone Feels Like You",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 73454
+  },
+  {
+    "artist": "Merchandise",
+    "title": "Little Killer",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 73455
+  },
+  {
+    "artist": "Michael Kiwanuka",
+    "title": "Lowdown (part i & ii)",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 49197,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4SCPAPabWO81xKC8mI72UY",
+          "title": "Lowdown (part i)",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "79ZKsgqYAgn6DCcXaKk6wh",
+          "title": "Lowdown (part ii)",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "0gzP9UNr5OlCZWXhbsUaRs",
+          "title": "Lowdown (part i)",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "7EflhaDgS2X7jhlaWU1xAO",
+          "title": "Lowdown (part ii)",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "1dUC6gy69Feb721CTdLiEO",
+          "title": "Follow Your Dreams",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "2FqRGeSfrg8BvMXsUfhCwJ",
+          "title": "Love In My Heart",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "6fBLdjFcWWvrLu455J6XF5",
+          "title": "Lowdown (part i)",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "0wLidBi3HZJwTxMQr8jSk5",
+          "title": "Sing",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "2SfTdWi4bmurKvg6Dl7r2Y",
+          "title": "Time Machine",
+          "artists": [
+            "Example"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1SfraxV5UokFeNusMDjTG9",
+          "title": "Storm Passes Away - Live At The Royal Albert Hall, London, UK / 2014",
+          "artists": [
+            "Jake Bugg"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Michael Kiwanuka Lowdown"
+      ],
+      "replay_query": "Michael Kiwanuka Lowdown",
+      "hints": [
+        {
+          "title": "Lowdown (part i)",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "id": "4SCPAPabWO81xKC8mI72UY",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Lowdown (part ii)",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "id": "79ZKsgqYAgn6DCcXaKk6wh",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Lowdown (part i)",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "id": "0gzP9UNr5OlCZWXhbsUaRs",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Lowdown (part ii)",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "id": "7EflhaDgS2X7jhlaWU1xAO",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Follow Your Dreams",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "id": "1dUC6gy69Feb721CTdLiEO",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Love In My Heart",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "id": "2FqRGeSfrg8BvMXsUfhCwJ",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Lowdown (part i)",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "id": "6fBLdjFcWWvrLu455J6XF5",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Sing",
+          "artists": [
+            "Michael Kiwanuka"
+          ],
+          "id": "0wLidBi3HZJwTxMQr8jSk5",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Michael Kiwanuka Lowdown"
+      ],
+      "at": 1797958544,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797962144
   }
 ]
