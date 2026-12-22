@@ -14102,12 +14102,6 @@
     "_v116_fifo_seq": 25770
   },
   {
-    "artist": "Kele",
-    "title": "Everything You Wanted (RAC Vocal Remix)",
-    "source": "indie_select",
-    "_v116_fifo_seq": 25773
-  },
-  {
     "artist": "MK.GEE",
     "title": "cz",
     "source": "dark_edge",
@@ -302247,5 +302241,134 @@
     "title": "Vague Rock Song",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 73585
+  },
+  {
+    "artist": "Couples Therapy",
+    "title": "BDIY-033: Kiss",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 73586
+  },
+  {
+    "artist": "Spies",
+    "title": "Moosehead",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 73587
+  },
+  {
+    "artist": "Kele",
+    "title": "Everything You Wanted (RAC Vocal Remix)",
+    "source": "indie_select",
+    "_v116_fifo_seq": 25773,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2IAus8GRfNsyBZNcP2zWGC",
+          "title": "Everything You Wanted",
+          "artists": [
+            "Kele"
+          ],
+          "reason": "version_not_allowed"
+        },
+        {
+          "id": "1wVJJlKqAFr7B63YHlJ7uU",
+          "title": "Everything You Wanted",
+          "artists": [
+            "Kele Okereke"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7zFio8WT0tTBqLs1pXYKqy",
+          "title": "We Hug Now",
+          "artists": [
+            "Sydney Rose"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7nj5fybmwgF34wSvnRXYPE",
+          "title": "Everything For Free",
+          "artists": [
+            "K's Choice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "616ATvSjdoSWGvfMM76Bq6",
+          "title": "For Life",
+          "artists": [
+            "Jorja Smith"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "44FrsRwZEDZHgLbbObA8Z4",
+          "title": "Normalcy",
+          "artists": [
+            "Gigi Perez"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "15vg0v6tZ1y8aZfpdz2KRY",
+          "title": "CONSTANTLY",
+          "artists": [
+            "Tiffany Day",
+            "slayr"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6UCdCOFnahKI4yjILCPn3H",
+          "title": "Gone (Away)",
+          "artists": [
+            "Ryan Harris"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0JXHYz6XBO7E4PepXY67xP",
+          "title": "It Wasn't You",
+          "artists": [
+            "Emmy d'Arc"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5tZUN73fj7rW7gTGRDrJ52",
+          "title": "De Ruis",
+          "artists": [
+            "Bazart"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Everything You Wanted Kele"
+      ],
+      "replay_query": "Everything You Wanted Kele",
+      "hints": [
+        {
+          "title": "Everything You Wanted",
+          "artists": [
+            "Kele"
+          ],
+          "id": "2IAus8GRfNsyBZNcP2zWGC",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Everything You Wanted Kele"
+      ],
+      "at": 1797969104,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797972704
   }
 ]
