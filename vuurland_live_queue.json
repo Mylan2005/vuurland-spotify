@@ -186432,12 +186432,6 @@
     "_v116_fifo_seq": 58230
   },
   {
-    "artist": "haircuts for men",
-    "title": "Kong kiJia",
-    "source": "soma_fluid",
-    "_v116_fifo_seq": 58231
-  },
-  {
     "artist": "Menswear",
     "title": "Every Sounds A Melody",
     "source": "radio_britannia",
@@ -302985,5 +302979,35 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797978001
+  },
+  {
+    "artist": "Tiny Lights",
+    "title": "Pinprick",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 73657
+  },
+  {
+    "artist": "haircuts for men",
+    "title": "Kong kiJia",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 58231,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"haircuts for men\" track:\"Kong kiJia\""
+      ],
+      "replay_query": "artist:\"haircuts for men\" track:\"Kong kiJia\"",
+      "hints": [],
+      "queries": [
+        "artist:\"haircuts for men\" track:\"Kong kiJia\""
+      ],
+      "at": 1797974620,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797978220
   }
 ]
