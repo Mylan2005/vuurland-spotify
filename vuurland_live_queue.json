@@ -283032,30 +283032,6 @@
     "_v116_fifo_seq": 71245
   },
   {
-    "artist": "Climas Interiores",
-    "title": "Ventanas",
-    "source": "kexp_mechanical_breakdown",
-    "_v116_fifo_seq": 70221,
-    "_v264_matcher": {
-      "rejections": [],
-      "strategy": "initial",
-      "request_kind": "search",
-      "v272_queries": [
-        "artist:\"Climas Interiores\" track:\"Ventanas\""
-      ],
-      "replay_query": "artist:\"Climas Interiores\" track:\"Ventanas\"",
-      "hints": [],
-      "queries": [
-        "artist:\"Climas Interiores\" track:\"Ventanas\""
-      ],
-      "at": 1797757328,
-      "reason": "no_results"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797760928
-  },
-  {
     "artist": "Henk Kanning",
     "title": "Snob 20 dec - 10 tot 11 uur",
     "source": "pinguin_indie",
@@ -298009,5 +297985,144 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797917335
+  },
+  {
+    "artist": "Danger Mouse & Black Thought",
+    "title": "Aquamarine (feat. Michael Kiwanuka)",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 72921
+  },
+  {
+    "artist": "Strand Of Oaks",
+    "title": "Easter",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 72922
+  },
+  {
+    "artist": "Climas Interiores",
+    "title": "Ventanas",
+    "source": "kexp_mechanical_breakdown",
+    "_v116_fifo_seq": 70221,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2ogAIUROYUGOhFE73kmF3O",
+          "title": "Mentiras",
+          "artists": [
+            "Presunto Culpable"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "33s2i7K6ql1NWK7TQBDidK",
+          "title": "El Fantasma",
+          "artists": [
+            "Zoraida Santiago"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3N6E8d32Ar5ia6UCkV4CKU",
+          "title": "Mentiras",
+          "artists": [
+            "Presunto Culpable"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "47M3LdylnQTGPLcQ549Mr1",
+          "title": "Ventilatorgeluid om te Slapen",
+          "artists": [
+            "Witte Ruis Voor Diepe Slaap",
+            "Ontspanning",
+            "Slapen",
+            "Slapen & Ontspanning",
+            "Witte Ruis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1jGFJoUojPoPVBxxhH0l2W",
+          "title": "¡¡¡ADVERTENCIA!!!",
+          "artists": [
+            "Mal Androo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2wn5CrQkR0ggV0GIhzIxgC",
+          "title": "Ventilatorgeluid Met Witte Ruis",
+          "artists": [
+            "Witte Ruis Voor Diepe Slaap",
+            "Ontspanning",
+            "Slapen",
+            "Slapen & Ontspanning",
+            "Witte Ruis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7fddwuh55XwrFDcwXLj9VA",
+          "title": "Ontspannend Ventilatorgeluid",
+          "artists": [
+            "Witte Ruis Voor Diepe Slaap",
+            "Ontspanning",
+            "Slapen",
+            "Slapen & Ontspanning",
+            "Witte Ruis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4rh45bY2UfzeaZxY1b05vg",
+          "title": "Kalm Ventilatorgeluid",
+          "artists": [
+            "Witte Ruis Voor Diepe Slaap",
+            "Ontspanning",
+            "Slapen",
+            "Slapen & Ontspanning",
+            "Witte Ruis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0JYfgg9neKBvQNe03jUxyc",
+          "title": "Ventilator Geluid",
+          "artists": [
+            "Witte Ruis Voor Diepe Slaap",
+            "Ontspanning",
+            "Slapen",
+            "Slapen & Ontspanning",
+            "Witte Ruis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4zPEjVaz7qGntxiETBjaAC",
+          "title": "Se fue la luz",
+          "artists": [
+            "Ezequiel Dominguez Montenegro"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Climas Interiores\" track:\"Ventanas\"",
+        "Climas Interiores Ventanas"
+      ],
+      "replay_query": "Climas Interiores Ventanas",
+      "hints": [],
+      "queries": [
+        "artist:\"Climas Interiores\" track:\"Ventanas\"",
+        "Climas Interiores Ventanas"
+      ],
+      "at": 1797913964,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797935564
   }
 ]
