@@ -134418,12 +134418,6 @@
     "_v116_fifo_seq": 49825
   },
   {
-    "artist": "Westwood & Willow",
-    "title": "Colours",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 49826
-  },
-  {
     "artist": "Sound Discard",
     "title": "Steadfast Broadcast",
     "source": "dkfm_shoegaze",
@@ -297629,5 +297623,134 @@
     "title": "Fix You",
     "source": "eight_radio",
     "_v116_fifo_seq": 72893
+  },
+  {
+    "artist": "Relay Tapes",
+    "title": "Double Fantasy",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 72894
+  },
+  {
+    "artist": "Spider Murphy Gang",
+    "title": "Skandal Im Sperbezirk",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 72895
+  },
+  {
+    "artist": "Westwood & Willow",
+    "title": "Colours",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 49826,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7gFKKbCN5NEGEULp0FzI7E",
+          "title": "Weird Colours",
+          "artists": [
+            "Charles Westwood"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0t3A4sYZ7pTMUeX0EGjbZw",
+          "title": "Weird Colours",
+          "artists": [
+            "Charles Westwood"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ci4xJEUVi25Oqyu9fcZyy",
+          "title": "Colours",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6mc2np2lqjptZ7H42MBXA8",
+          "title": "WESTWOOD",
+          "artists": [
+            "Roundabout"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1wSkUh6SQgZ2n457CWE5Rc",
+          "title": "Groovy Jazz Colours",
+          "artists": [
+            "Westwood Joys",
+            "Mila Corbett"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5MBI7vN9FsmzFeDSyDnfmW",
+          "title": "Colors",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5kEeHSGPpaX4A4qhUZjGL1",
+          "title": "West Coast",
+          "artists": [
+            "AT NIGHT"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6cCEmYRUrjcBi7PcnH7vRP",
+          "title": "Brotherhood",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "\"Westwood\" Colours"
+      ],
+      "replay_query": "\"Westwood\" Colours",
+      "hints": [
+        {
+          "title": "Colours",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "id": "2ci4xJEUVi25Oqyu9fcZyy",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Westwood\" Colours"
+      ],
+      "at": 1797911214,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797914814
   }
 ]
