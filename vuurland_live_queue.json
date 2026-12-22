@@ -283871,104 +283871,6 @@
     "_v116_fifo_seq": 71322
   },
   {
-    "artist": "Alan Harman",
-    "title": "Catatonia (demo)",
-    "source": "kexp_mechanical_breakdown",
-    "_v116_fifo_seq": 70229,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "3Q8zz2Q7XAg7niYCazrlY7",
-          "title": "Tinia",
-          "artists": [
-            "Hemelbestormer"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "08twlX0G9SbnMUUcZQ9XOX",
-          "title": "And Now It Shows",
-          "artists": [
-            "Eosine"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2WI7XkOzU1ml6eXavUyUjp",
-          "title": "Overland",
-          "artists": [
-            "Vitja Pauwels",
-            "Early Life Forms"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1cYY4JdIS0Mmx7ea9rjt38",
-          "title": "Kittysuck",
-          "artists": [
-            "Tigerhorse"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5mbbTVHb8grXHGZPJr3raB",
-          "title": "Seven Horses In The Sky",
-          "artists": [
-            "The Pebbles"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2bZCknubVNohPQG2B2YMBk",
-          "title": "Chicago",
-          "artists": [
-            "AT NIGHT"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "39Paf49sqth47VyFiE09my",
-          "title": "Catch It Alive",
-          "artists": [
-            "Marble Sounds"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6JVUDd1x5IuDrfEtbLGmMZ",
-          "title": "Hear Me Talking",
-          "artists": [
-            "Marble Sounds"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5XaqC29qKvsAYEDhKEVUXv",
-          "title": "An Emotional High",
-          "artists": [
-            "Marble Sounds"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "specialized",
-      "request_kind": "search",
-      "v272_queries": [
-        "Alan Harman Catatonia (demo)"
-      ],
-      "replay_query": "Alan Harman Catatonia (demo)",
-      "hints": [],
-      "queries": [
-        "Alan Harman Catatonia (demo)"
-      ],
-      "at": 1797764335,
-      "reason": "neither_identity_found"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797767935
-  },
-  {
     "artist": "Blindead",
     "title": "Dark and Gray",
     "source": "caprice_post_metal",
@@ -298542,5 +298444,43 @@
     "title": "America",
     "source": "laut_fm_prog_fm",
     "_v116_fifo_seq": 72992
+  },
+  {
+    "artist": "Turnover",
+    "title": "Humming",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 72993
+  },
+  {
+    "artist": "Elephant Micah",
+    "title": "Eastern Callers",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 72994
+  },
+  {
+    "artist": "Alan Harman",
+    "title": "Catatonia (demo)",
+    "source": "kexp_mechanical_breakdown",
+    "_v116_fifo_seq": 70229,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Alan Harman Catatonia (demo)",
+        "artist:\"Alan Harman\" track:\"Catatonia (demo)\""
+      ],
+      "replay_query": "artist:\"Alan Harman\" track:\"Catatonia (demo)\"",
+      "hints": [],
+      "queries": [
+        "Alan Harman Catatonia (demo)",
+        "artist:\"Alan Harman\" track:\"Catatonia (demo)\""
+      ],
+      "at": 1797920342,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1797941942
   }
 ]
