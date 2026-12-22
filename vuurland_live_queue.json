@@ -1023,12 +1023,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Cranes",
-    "title": "Danse Des Érinnyes (Dance Of The Furies) / Slide / Starblood (Remix)",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 17323
-  },
-  {
     "artist": "breathless",
     "title": "heartburst",
     "source": "dkfm_classic",
@@ -302896,12 +302890,6 @@
     "_v34_retry_at": 1797979533
   },
   {
-    "artist": "Veldt",
-    "title": "Cccp",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 73670
-  },
-  {
     "artist": "Paolo Nutini",
     "title": "Stranded Words (Interlude)",
     "source": "caprice_indie_folk",
@@ -303468,5 +303456,118 @@
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 17400,
     "_v34_retry_at": 1797985263
+  },
+  {
+    "artist": "White Magic",
+    "title": "Childhood Song",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 73736
+  },
+  {
+    "artist": "Khruangbin",
+    "title": "Christmastime Is Here",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 73737
+  },
+  {
+    "artist": "Los Straitjackets",
+    "title": "Let it Snow",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 73738
+  },
+  {
+    "artist": "Count Basie Orchestra",
+    "title": "Little Drum Boy",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 73739
+  },
+  {
+    "artist": "Cranes",
+    "title": "Danse Des Érinnyes (Dance Of The Furies) / Slide / Starblood (Remix)",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 17323,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5ApkANBh71Odp6uxQ4lQHu",
+          "title": "Star Wash (Kane vs Viper Mix)",
+          "artists": [
+            "Dave Kane"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3QvTH2n20swH60dr6NLPKY",
+          "title": "dance & giggle",
+          "artists": [
+            "sura sol"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "274ieNdqmywNXvrx71SCGE",
+          "title": "Dance Like a Goose",
+          "artists": [
+            "Arno"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5QtENeGhdfTqLv5HdJ6PHd",
+          "title": "Everglades",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Danse Des Érinnyes (Dance Of The Furies) Slide Starblood (Remix) Cranes"
+      ],
+      "replay_query": "Danse Des Érinnyes (Dance Of The Furies) Slide Starblood (Remix) Cranes",
+      "hints": [],
+      "queries": [
+        "Danse Des Érinnyes (Dance Of The Furies) Slide Starblood (Remix) Cranes"
+      ],
+      "at": 1797981878,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797985478
   }
 ]
