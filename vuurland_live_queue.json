@@ -296682,153 +296682,6 @@
     "_v116_fifo_seq": 72832
   },
   {
-    "artist": "สรวง สันติ",
-    "title": "Mai Rak Yar Rak (No Love, Do Not Love/Supernaut)",
-    "source": "kexp_astral_plane",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 72770,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "6s3RWMYfJukoOsPNbCcAX4",
-          "title": "ขึ้นๆลงๆ",
-          "artists": [
-            "สรวง สันติ"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "2WmZg1KQWeOxJ8w7YF5fPr",
-          "title": "Mai Rak Yar Rak",
-          "artists": [
-            "Srueng Santi"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "30kT3igFtqpCtbJ0B9HJF2",
-          "title": "สรวงอะ",
-          "artists": [
-            "สรวง สันติ"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "3OwYJFUzUkhblxQEoyV1h0",
-          "title": "Mai Rak Yar Rak",
-          "artists": [
-            "Srueng Santi"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2g5rL2gHPuzsECO68gNhWg",
-          "title": "900 โรงจำนำ",
-          "artists": [
-            "สรวง สันติ"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "2qrHN1uTrG6anQ32dzbiR8",
-          "title": "บ้าบอพอกัน",
-          "artists": [
-            "สรวง สันติ"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "3qcXoeVThlXdZNdCNC7AA5",
-          "title": "สะระหม่า (โยน) (การต่อสู้กระบี่กระบอง)",
-          "artists": [
-            "สำนักการสังคีตกรมศิลปากร"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5QvVoYnOpENOiQR8pS096X",
-          "title": "Sut Sanaen",
-          "artists": [
-            "Khun Narin"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7gP5OUNspj3IaiGGcGmaLJ",
-          "title": "Suntaraporn Suite",
-          "artists": [
-            "นรอรรถ จันทร์กล่ำ",
-            "วิจิตร์ จิตร์รังสรรค์"
-          ],
-          "reason": "title_identity_threshold"
-        },
-        {
-          "id": "2C5mX2dwrrjlbHhmgjJt8X",
-          "title": "สร้อยแสงแดง",
-          "artists": [
-            "นิก กอไผ่"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "request_kind": "search",
-      "v272_queries": [
-        "สรวง สันติ Mai Rak Yar Rak"
-      ],
-      "replay_query": "สรวง สันติ Mai Rak Yar Rak",
-      "hints": [
-        {
-          "title": "ขึ้นๆลงๆ",
-          "artists": [
-            "สรวง สันติ"
-          ],
-          "id": "6s3RWMYfJukoOsPNbCcAX4",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "สรวงอะ",
-          "artists": [
-            "สรวง สันติ"
-          ],
-          "id": "30kT3igFtqpCtbJ0B9HJF2",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "900 โรงจำนำ",
-          "artists": [
-            "สรวง สันติ"
-          ],
-          "id": "2g5rL2gHPuzsECO68gNhWg",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "บ้าบอพอกัน",
-          "artists": [
-            "สรวง สันติ"
-          ],
-          "id": "2qrHN1uTrG6anQ32dzbiR8",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "สรวง สันติ Mai Rak Yar Rak"
-      ],
-      "at": 1797906149,
-      "reason": "artist_found_title_differs"
-    },
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1797909749
-  },
-  {
     "artist": "Jay Som",
     "title": "Ghost",
     "source": "dkfm_shoegaze",
@@ -297905,5 +297758,29 @@
     "title": "Birthday Wish",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 72911
+  },
+  {
+    "artist": "Divorce",
+    "title": "Chip",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 72912
+  },
+  {
+    "artist": "Ingrina",
+    "title": "Leeway",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 72913
+  },
+  {
+    "artist": "Damien Jurado",
+    "title": "Bad Dreams",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 72914
+  },
+  {
+    "artist": "Simon Says",
+    "title": "The Chosen One",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 72915
   }
 ]
