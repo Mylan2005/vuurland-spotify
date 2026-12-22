@@ -147450,12 +147450,6 @@
     "_v116_fifo_seq": 52687
   },
   {
-    "artist": "Vito",
-    "title": "Rejoice (live radio session)",
-    "source": "laut_fm_prog_fm",
-    "_v116_fifo_seq": 52689
-  },
-  {
     "artist": "Obscure Sphinx",
     "title": "Waiting For The Bodies Down The River Floating",
     "source": "caprice_post_metal",
@@ -300721,5 +300715,136 @@
     "source": "morow_fm",
     "_v116_fifo_seq": 52069,
     "_v34_retry_at": 1797956549
+  },
+  {
+    "artist": "Hope Sandoval & The Warm Inventions",
+    "title": "Into The Trees",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 73376
+  },
+  {
+    "artist": "The The",
+    "title": "Soul Mining",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 73377
+  },
+  {
+    "artist": "Beirut",
+    "title": "So Slowly",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 73378
+  },
+  {
+    "artist": "Rush",
+    "title": "Heart Full Of Soul",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 73379
+  },
+  {
+    "artist": "Vito",
+    "title": "Rejoice (live radio session)",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 52689,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7fJfjy8oXK9f5IGbmmUP3s",
+          "title": "Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0E4rdzKGOOVrk0blU7iDHo",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Umb6gglUjvJJSe1k41SAl",
+          "title": "Victory",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4WrU0C6QR1VX4saHpu3hWB",
+          "title": "Why",
+          "artists": [
+            "Lou Rhodes",
+            "Kiiōtō",
+            "Lamb"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2IeFIyB6fPFsDQ2grhltbK",
+          "title": "Obediently Yours",
+          "artists": [
+            "Logic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6INtt2hLIF5un6q0aI5H23",
+          "title": "Just Desserts",
+          "artists": [
+            "Gallus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6VTQGbtCX7wipaE3SojFhP",
+          "title": "Just Desserts",
+          "artists": [
+            "Gallus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "475c3oV2BhA2IMXyqEaKV1",
+          "title": "Time Machine",
+          "artists": [
+            "Dan Pomfret"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ARJUh9h3Q39HMXCfVGViY",
+          "title": "Time Machine",
+          "artists": [
+            "Dan Pomfret"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Rejoice (live radio session) Vito"
+      ],
+      "replay_query": "Rejoice (live radio session) Vito",
+      "hints": [],
+      "queries": [
+        "Rejoice (live radio session) Vito"
+      ],
+      "at": 1797953243,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797956843
   }
 ]
