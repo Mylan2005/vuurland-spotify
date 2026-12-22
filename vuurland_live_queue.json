@@ -134580,12 +134580,6 @@
     "_v116_fifo_seq": 49868
   },
   {
-    "artist": "Dryft & Tangent",
-    "title": "Dryft and Tangent- Anvicolr",
-    "source": "soma_n5md",
-    "_v116_fifo_seq": 49869
-  },
-  {
     "artist": "Nothing",
     "title": "Famine Asylum",
     "source": "dkfm_shoegaze",
@@ -296622,13 +296616,6 @@
     "_v116_fifo_seq": 72815
   },
   {
-    "artist": "Jason van Wyk",
-    "title": "Shine",
-    "source": "soma_n5md",
-    "_v116_fifo_seq": 49590,
-    "_v34_retry_at": 1797908367
-  },
-  {
     "artist": "Ron Gallo",
     "title": "Young Lady, You're Scaring Me",
     "source": "pinguin_indie",
@@ -297794,5 +297781,137 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797915049
+  },
+  {
+    "artist": "Ashes and Iron",
+    "title": "Not All Dying Words Are True",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 72900
+  },
+  {
+    "artist": "Leddra Chapman",
+    "title": "Promise You",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 72901
+  },
+  {
+    "artist": "Proto-Kaw",
+    "title": "The Vigil",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 72902
+  },
+  {
+    "artist": "Jason van Wyk",
+    "title": "Shine",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 49590,
+    "_v34_retry_at": 1797915274
+  },
+  {
+    "artist": "Dryft & Tangent",
+    "title": "Dryft and Tangent- Anvicolr",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 49869,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0b2rLPEsMlyZ1wIvts59N6",
+          "title": "Paris Is Burning",
+          "artists": [
+            "Tangled Horns",
+            "Tijs Vanneste"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "26KckeLY3z6rCRvDsbVDXh",
+          "title": "Question The Answer",
+          "artists": [
+            "Dijf Sanders"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2WI7XkOzU1ml6eXavUyUjp",
+          "title": "Overland",
+          "artists": [
+            "Vitja Pauwels",
+            "Early Life Forms"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3yMgjtwmyIRQ1zYo7OfCZC",
+          "title": "Drift By",
+          "artists": [
+            "Vitja Pauwels"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0w3gzBJsJVSB46Cu2EKPrU",
+          "title": "Den Tango Van De Congo",
+          "artists": [
+            "Lange Jojo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6dQQjczbnAcSR61puLXlOf",
+          "title": "De gefrusteerde automobilist",
+          "artists": [
+            "Belgian Asociality"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1BHkFpSk7Oc8WoLhg8Cqed",
+          "title": "Fast Enough",
+          "artists": [
+            "Typh Barrow"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2vgDaQkGcK1Cma9pn1BzJi",
+          "title": "Freeway",
+          "artists": [
+            "SwerveLordd"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4U2dSdJfV5It4tchSVym5Y",
+          "title": "Freeway",
+          "artists": [
+            "SwerveLordd"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "\"Dryft\" Dryft and Tangent- Anvicolr"
+      ],
+      "replay_query": "\"Dryft\" Dryft and Tangent- Anvicolr",
+      "hints": [],
+      "queries": [
+        "\"Dryft\" Dryft and Tangent- Anvicolr"
+      ],
+      "at": 1797911680,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797915280
   }
 ]
