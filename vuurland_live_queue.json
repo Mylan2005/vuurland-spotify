@@ -20439,12 +20439,6 @@
     "_v116_fifo_seq": 27855
   },
   {
-    "artist": "Kevin Swain",
-    "title": "Arcade (Original Mix)",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 27859
-  },
-  {
     "artist": "unloved",
     "title": "Damned",
     "source": "ignoreradio_shoegaze",
@@ -301344,5 +301338,134 @@
     "title": "Lazy",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 73421
+  },
+  {
+    "artist": "Stella",
+    "title": "Blue Field",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 73422
+  },
+  {
+    "artist": "Calexico",
+    "title": "Tres Avisos",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 73423
+  },
+  {
+    "artist": "Gimmik",
+    "title": "La Paix",
+    "source": "soma_n5md",
+    "_v116_fifo_seq": 73424
+  },
+  {
+    "artist": "Kevin Swain",
+    "title": "Arcade (Original Mix)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 27859,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "170IT6ii8QOI2Vm2XezjIK",
+          "title": "Goldwave - 24 K",
+          "artists": [
+            "Dave Swayze"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0E4rdzKGOOVrk0blU7iDHo",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Eob4vmlBF2GBk6soMRfOc",
+          "title": "Producelast - Radio Edit",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4HlcgEL4LzAPTULjdotvqJ",
+          "title": "Cactus Rhythm - Mike Ferlin Mix",
+          "artists": [
+            "Plexus",
+            "Mike Ferlin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1v2g5NnEoSl5xUEikhR7Yy",
+          "title": "Trance Dimanche",
+          "artists": [
+            "The Mackenzie",
+            "Marko"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "568sHVfdhdW55FWLBptScf",
+          "title": "Arcadia",
+          "artists": [
+            "D-Block & S-te-Fan",
+            "Phuture Noize"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "15fPf4KMJUsHRxco25C8gv",
+          "title": "Pixel",
+          "artists": [
+            "Vanta"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7acVtJn5MV82V1oPZdra6q",
+          "title": "Criminal Minded (feat. Dae One)",
+          "artists": [
+            "Taje",
+            "Mac Doe",
+            "Batez",
+            "Dae One"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3OsCH5lPjZijKUFuhNKst4",
+          "title": "Cheat Code",
+          "artists": [
+            "VERSEatyle"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Kevin Swain \"Arcade\" original mix"
+      ],
+      "replay_query": "Kevin Swain \"Arcade\" original mix",
+      "hints": [],
+      "queries": [
+        "Kevin Swain \"Arcade\" original mix"
+      ],
+      "at": 1797956197,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797959797
   }
 ]
