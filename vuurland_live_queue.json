@@ -1023,12 +1023,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "Lovesliescrushing",
-    "title": "bones of angels",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 17310
-  },
-  {
     "artist": "Cranes",
     "title": "Danse Des Érinnyes (Dance Of The Furies) / Slide / Starblood (Remix)",
     "source": "dkfm_classic",
@@ -299121,12 +299115,6 @@
     "_v116_fifo_seq": 73256
   },
   {
-    "artist": "Church",
-    "title": "Reptile",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 73257
-  },
-  {
     "artist": "Pothamus",
     "title": "Orath",
     "source": "caprice_post_metal",
@@ -301247,12 +301235,6 @@
     "_v116_fifo_seq": 73472
   },
   {
-    "artist": "The Verve",
-    "title": "Slide Away",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 73473
-  },
-  {
     "artist": "Dry The River",
     "title": "Demons",
     "source": "caprice_indie_folk",
@@ -303009,5 +302991,145 @@
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 17400,
     "_v34_retry_at": 1797979302
+  },
+  {
+    "artist": "Ratboys",
+    "title": "Anj",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 73666
+  },
+  {
+    "artist": "Nataly Dawn",
+    "title": "Araceli",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 73667
+  },
+  {
+    "artist": "Scenic Route to Alaska",
+    "title": "August Already",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 73668
+  },
+  {
+    "artist": "The Last Dinner Party",
+    "title": "Count The Ways",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 73669
+  },
+  {
+    "artist": "Lovesliescrushing",
+    "title": "bones of angels",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 17310,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2xyZFmNckhmPk5grtdH05h",
+          "title": "Bones Of Angels_ A. Bronze Lit Feathers B. Her Tongue Pulled Out",
+          "artists": [
+            "Lovesliescrushing"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "7HWzreiEoo0i4kx8wQK9iC",
+          "title": "Longer",
+          "artists": [
+            "Chalk"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4TWAedX21ggxsFN9wv0Iw9",
+          "title": "Like Lovers Do",
+          "artists": [
+            "The Bony King of Nowhere"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6e1jqEcN60QoUhHewV2oaP",
+          "title": "Angelhead",
+          "artists": [
+            "Gabriel Rios"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4mAeVA6x20oWQwR2FqHfKz",
+          "title": "Angels",
+          "artists": [
+            "Emmy d'Arc"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0ZVO3u5AqUmAWdaxCaNI9Z",
+          "title": "Annabelle Lee",
+          "artists": [
+            "Sarah Jarosz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5pl2Psq35CiUvjFhqHFg82",
+          "title": "Airscape",
+          "artists": [
+            "Robyn Hitchcock & The Egyptians"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4yaKON1eTD49KkW3b1AwPY",
+          "title": "When I Am Queen",
+          "artists": [
+            "Jack Off Jill"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6ibycc4RWGnccrIn9tHuSB",
+          "title": "Seven Sins",
+          "artists": [
+            "Ren"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5jhDNuxsdb5YmRCg3WiFfv",
+          "title": "Angles",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "bones of angels Lovesliescrushing"
+      ],
+      "replay_query": "bones of angels Lovesliescrushing",
+      "hints": [
+        {
+          "title": "Bones Of Angels_ A. Bronze Lit Feathers B. Her Tongue Pulled Out",
+          "artists": [
+            "Lovesliescrushing"
+          ],
+          "id": "2xyZFmNckhmPk5grtdH05h",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "bones of angels Lovesliescrushing"
+      ],
+      "at": 1797975933,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797979533
   }
 ]
