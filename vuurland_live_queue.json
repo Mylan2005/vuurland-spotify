@@ -20499,12 +20499,6 @@
     "_v116_fifo_seq": 27817
   },
   {
-    "artist": "La Roux",
-    "title": "In For The Kill (The Twelves Remix)",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 27818
-  },
-  {
     "artist": "The Besnard Lakes",
     "title": "For Agent 13",
     "source": "ignoreradio_shoegaze",
@@ -298202,5 +298196,135 @@
     "title": "Porch Boogie",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 72940
+  },
+  {
+    "artist": "Fever Cult",
+    "title": "Club Midnight",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 72941
+  },
+  {
+    "artist": "Beyond Tomorrow",
+    "title": "Geometry of Love",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 72942
+  },
+  {
+    "artist": "La Roux",
+    "title": "In For The Kill (The Twelves Remix)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 27818,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2t16D9V5FmmRAJjsSpwvZf",
+          "title": "When I R.I.P. (From \"Euphoria: Season 1\" Soundtrack)",
+          "artists": [
+            "Labrinth"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7u3w4fQhulC1etJbdfmv3Q",
+          "title": "IFTK",
+          "artists": [
+            "Tion Wayne",
+            "La Roux"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "4WEuEfFiczWxblHyuucSBL",
+          "title": "HiiiPower",
+          "artists": [
+            "Kendrick Lamar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "13plQdOoWSSXPRUSZc5FuM",
+          "title": "I Know You Want Me (Calle Ocho)",
+          "artists": [
+            "Pitbull"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "28P5HAF0Kll9Xd9dX4qw7A",
+          "title": "Eye of the Tiger",
+          "artists": [
+            "Survivor"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Ix4uP4yoRo2UY4O0xm5Ez",
+          "title": "Lost in Some Dream",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3LwBBAvEa9qhajKoHlJi4z",
+          "title": "Hell You Call A Dream",
+          "artists": [
+            "The Warning"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6cCEmYRUrjcBi7PcnH7vRP",
+          "title": "Brotherhood",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "La Roux In For The Kill (The Twelves Remix)"
+      ],
+      "replay_query": "La Roux In For The Kill (The Twelves Remix)",
+      "hints": [
+        {
+          "title": "IFTK",
+          "artists": [
+            "Tion Wayne",
+            "La Roux"
+          ],
+          "id": "7u3w4fQhulC1etJbdfmv3Q",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "La Roux In For The Kill (The Twelves Remix)"
+      ],
+      "at": 1797915568,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797919168
   }
 ]
