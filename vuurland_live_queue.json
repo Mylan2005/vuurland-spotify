@@ -299894,14 +299894,6 @@
     "_v116_fifo_seq": 73291
   },
   {
-    "artist": "NOVASTAR",
-    "title": "Can't stand losing you",
-    "source": "vuurland",
-    "_v34_search_variant": 0,
-    "_v270_retry": true,
-    "_v116_fifo_seq": 73292
-  },
-  {
     "artist": "Spunsugar",
     "title": "Run",
     "source": "dkfm_shoegaze",
@@ -300994,5 +300986,233 @@
     "title": "Lazing On A Sunday Afternoon",
     "source": "laut_fm_prog_fm",
     "_v116_fifo_seq": 73388
+  },
+  {
+    "artist": "Rosetta",
+    "title": "Fudo / The Immovable Deity",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 73389
+  },
+  {
+    "artist": "Glen Hansard",
+    "title": "Maybe Not Tonight",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 73390
+  },
+  {
+    "artist": "The Retrospective",
+    "title": "Titel Heaven Is Here",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 73391
+  },
+  {
+    "artist": "Sigur Rós",
+    "title": "Medh blodhnasir",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 73392
+  },
+  {
+    "artist": "Milk & Bone",
+    "title": "Kids",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 73393
+  },
+  {
+    "artist": "Reyz",
+    "title": "HBD",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 73394
+  },
+  {
+    "artist": "NOVASTAR",
+    "title": "Can't stand losing you",
+    "source": "vuurland",
+    "_v34_search_variant": 1,
+    "_v270_retry": true,
+    "_v116_fifo_seq": 73292,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6DjKJgwe9c90Bd2iya0fre",
+          "title": "Can't Stand Losing You",
+          "artists": [
+            "The Police"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1si2IKFJfzPKHyemnRF29V",
+          "title": "Never Back Down",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "4scS449npSaFolwj9b4RJD",
+          "title": "Can't Stand Losing You",
+          "artists": [
+            "The Police"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3RcHbUxNKu2rv1phft6pgw",
+          "title": "Can't Stand To Lose",
+          "artists": [
+            "HAAi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0LrYXbcWsPPHZi6BISNpXJ",
+          "title": "Wrong",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "39DBfWf79CMQqVAIGWKiC3",
+          "title": "Can't Stand Losing You",
+          "artists": [
+            "Le Griser",
+            "Dew"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2YSy87pZp2pWFdNK9kEY9u",
+          "title": "The Best Is Yet to Come",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "0DDdEjY6wjdMikFFq3EPRa",
+          "title": "Can't Stand Losing You",
+          "artists": [
+            "Le Griser",
+            "Dew"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2t7tmRGY5ghhv65YmQcV88",
+          "title": "Can't Stand Losing You",
+          "artists": [
+            "Le Griser",
+            "Dew"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "52yHVtLTxwwAMot7lrMmWT",
+          "title": "Can't Stand Losing You (2003 Remaster)",
+          "artists": [
+            "The Police"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Can't stand losing you NOVASTAR"
+      ],
+      "replay_query": "Can't stand losing you NOVASTAR",
+      "hints": [
+        {
+          "title": "Can't Stand Losing You",
+          "artists": [
+            "The Police"
+          ],
+          "id": "6DjKJgwe9c90Bd2iya0fre",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Never Back Down",
+          "artists": [
+            "Novastar"
+          ],
+          "id": "1si2IKFJfzPKHyemnRF29V",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Can't Stand Losing You",
+          "artists": [
+            "The Police"
+          ],
+          "id": "4scS449npSaFolwj9b4RJD",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Wrong",
+          "artists": [
+            "Novastar"
+          ],
+          "id": "0LrYXbcWsPPHZi6BISNpXJ",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Can't Stand Losing You",
+          "artists": [
+            "Le Griser",
+            "Dew"
+          ],
+          "id": "39DBfWf79CMQqVAIGWKiC3",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "The Best Is Yet to Come",
+          "artists": [
+            "Novastar"
+          ],
+          "id": "2YSy87pZp2pWFdNK9kEY9u",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Can't Stand Losing You",
+          "artists": [
+            "Le Griser",
+            "Dew"
+          ],
+          "id": "0DDdEjY6wjdMikFFq3EPRa",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Can't Stand Losing You",
+          "artists": [
+            "Le Griser",
+            "Dew"
+          ],
+          "id": "2t7tmRGY5ghhv65YmQcV88",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Can't stand losing you NOVASTAR"
+      ],
+      "at": 1797954128,
+      "reason": "artist_found_title_differs"
+    },
+    "_v34_retry_at": 1797957728
   }
 ]
