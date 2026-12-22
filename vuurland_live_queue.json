@@ -187122,12 +187122,6 @@
     "_v116_fifo_seq": 58188
   },
   {
-    "artist": "NxWorries",
-    "title": "Where I Go (Inst)",
-    "source": "soma_fluid",
-    "_v116_fifo_seq": 58189
-  },
-  {
     "artist": "Speech Debelle",
     "title": "I'm With It (Lapalux Remix)",
     "source": "soma_fluid",
@@ -298873,5 +298867,177 @@
     "title": "Backslide",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 73064
+  },
+  {
+    "artist": "The Cure",
+    "title": "Lament",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 73065
+  },
+  {
+    "artist": "Flock Of Dimes",
+    "title": "Go With Good",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 73066
+  },
+  {
+    "artist": "Heathers",
+    "title": "Remember When",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 73067
+  },
+  {
+    "artist": "NxWorries",
+    "title": "Where I Go (Inst)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 58189,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2Un1CELOG7WHLBUd7Yvtlp",
+          "title": "Where I Go (feat. H.E.R.)",
+          "artists": [
+            "NxWorries",
+            "Anderson .Paak",
+            "H.E.R.",
+            "Knxwledge"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "3MlQPB0wJuopo3NTZGlMpI",
+          "title": "Where I Go (feat. H.E.R.)",
+          "artists": [
+            "NxWorries",
+            "Anderson .Paak",
+            "H.E.R.",
+            "Knxwledge"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "13OIGiMH6lIm7FYRKAxCe9",
+          "title": "Where I Go (feat. H.E.R.)",
+          "artists": [
+            "NxWorries",
+            "Anderson .Paak",
+            "H.E.R.",
+            "Knxwledge"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "5fVZC9GiM4e8vu99W0Xf6J",
+          "title": "How to Save a Life",
+          "artists": [
+            "The Fray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1u0l8zWpQeMYStFkc2mLD7",
+          "title": "Everywhere",
+          "artists": [
+            "Michelle Branch"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1D0QeY6vwnZcbiM6iBYYSj",
+          "title": "Love Like Ghosts",
+          "artists": [
+            "Lord Huron"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "19XpFsce28aByvCC4g89tJ",
+          "title": "Too Sweet",
+          "artists": [
+            "Hozier"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0FpeHUUKdNyIgatUbIPGva",
+          "title": "Where The Names Are Real",
+          "artists": [
+            "Warhaus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6lIyJBregsUuWM4JlShWDa",
+          "title": "Knocking At My Door",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Where I Go NxWorries"
+      ],
+      "replay_query": "Where I Go NxWorries",
+      "hints": [
+        {
+          "title": "Where I Go (feat. H.E.R.)",
+          "artists": [
+            "NxWorries",
+            "Anderson .Paak",
+            "H.E.R.",
+            "Knxwledge"
+          ],
+          "id": "2Un1CELOG7WHLBUd7Yvtlp",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Where I Go (feat. H.E.R.)",
+          "artists": [
+            "NxWorries",
+            "Anderson .Paak",
+            "H.E.R.",
+            "Knxwledge"
+          ],
+          "id": "3MlQPB0wJuopo3NTZGlMpI",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Where I Go (feat. H.E.R.)",
+          "artists": [
+            "NxWorries",
+            "Anderson .Paak",
+            "H.E.R.",
+            "Knxwledge"
+          ],
+          "id": "13OIGiMH6lIm7FYRKAxCe9",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Where I Go NxWorries"
+      ],
+      "at": 1797926314,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797929914
   }
 ]
