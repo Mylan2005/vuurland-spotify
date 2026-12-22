@@ -14042,12 +14042,6 @@
     "_v116_fifo_seq": 25718
   },
   {
-    "artist": "Billy Corgan",
-    "title": "Strayz",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 25721
-  },
-  {
     "artist": "SAGE",
     "title": "Last Call Couples",
     "source": "dark_edge",
@@ -298752,13 +298746,6 @@
     "_v116_fifo_seq": 73083
   },
   {
-    "artist": "Toner",
-    "title": "Tar",
-    "source": "ignoreradio_shoegaze",
-    "_v116_fifo_seq": 25450,
-    "_v34_retry_at": 1797931884
-  },
-  {
     "artist": "Houndmouth",
     "title": "Halfway to Hardinsburg",
     "source": "caprice_indie_folk",
@@ -299316,5 +299303,36 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1797937617
+  },
+  {
+    "artist": "Toner",
+    "title": "Tar",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 25450,
+    "_v34_retry_at": 1797937834
+  },
+  {
+    "artist": "Billy Corgan",
+    "title": "Strayz",
+    "source": "ignoreradio_shoegaze",
+    "_v116_fifo_seq": 25721,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Billy Corgan\" track:\"Strayz\""
+      ],
+      "replay_query": "artist:\"Billy Corgan\" track:\"Strayz\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Billy Corgan\" track:\"Strayz\""
+      ],
+      "at": 1797934239,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797937839
   }
 ]
