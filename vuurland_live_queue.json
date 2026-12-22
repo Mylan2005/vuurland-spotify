@@ -116891,12 +116891,6 @@
     "_v116_fifo_seq": 46672
   },
   {
-    "artist": "Analog Heart",
-    "title": "Transformation II",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 46675
-  },
-  {
     "artist": "Cataya",
     "title": "Ausblick",
     "source": "laut_fm_post_rock",
@@ -302950,13 +302944,6 @@
     "_v116_fifo_seq": 73686
   },
   {
-    "artist": "Capulet",
-    "title": "Champ",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 46510,
-    "_v34_retry_at": 1797981071
-  },
-  {
     "artist": "Leftover Cuties",
     "title": "What's the Matter?",
     "source": "caprice_indie_folk",
@@ -303698,5 +303685,147 @@
     "source": "post_rock_nation",
     "_v116_fifo_seq": 69397,
     "_v34_retry_at": 1797986542
+  },
+  {
+    "artist": "Midnight Choir",
+    "title": "Talk To Me",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 73750
+  },
+  {
+    "artist": "Adebisi Shank",
+    "title": "Walking in The Air",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 73751
+  },
+  {
+    "artist": "Capulet",
+    "title": "Champ",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 46510,
+    "_v34_retry_at": 1797986759
+  },
+  {
+    "artist": "Analog Heart",
+    "title": "Transformation II",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 46675,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3HXE3QoAZlfbGF1NqT5KXD",
+          "title": "Transformation One",
+          "artists": [
+            "Analog Heart"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "1B992DuT4QYwqVuEspjpLg",
+          "title": "Analog Heartbeat",
+          "artists": [
+            "ANNĒ"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7zX9PJkUe4KtUHDsK76HQ2",
+          "title": "Analog Heart",
+          "artists": [
+            "Klaas"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3J4dDPCcYlquudSX8fKKa8",
+          "title": "Der Ring des Nibelungen - An Introduction by Deryck Cooke: 1. Of All Great Musical Compositions (Ex.1-4)",
+          "artists": [
+            "Richard Wagner",
+            "Deryck Cooke",
+            "Wiener Philharmoniker",
+            "Sir Georg Solti"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "323Cg8Sc8XZgZKglfkE18c",
+          "title": "Der Ring des Nibelungen - An Introduction by Deryck Cooke: 1. Of All Great Musical Compositions (Ex.1-4)",
+          "artists": [
+            "Richard Wagner",
+            "Deryck Cooke",
+            "Wiener Philharmoniker",
+            "Sir Georg Solti"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2UnKVmw5ewSx2dqaTFUHlA",
+          "title": "Man Or Machine",
+          "artists": [
+            "K-The-I???",
+            "Mestizo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6ZRTIX0wz7sG54uvADT44R",
+          "title": "coil",
+          "artists": [
+            "sui sui duck"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0s4fbn9HLurjuoOkEFFa8m",
+          "title": "Aligning",
+          "artists": [
+            "Analog Drift"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5pyKzBsBGNUUjxubT7SGLN",
+          "title": "Testamentvm Ignium - Caput I: Æther Rex",
+          "artists": [
+            "Vincula Malae Fidei"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "10LXk7jpEdd1myehBmKqJ9",
+          "title": "Teachers Can't Rap",
+          "artists": [
+            "Hip Hop Headucatorz"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Analog Heart Transformation II"
+      ],
+      "replay_query": "Analog Heart Transformation II",
+      "hints": [
+        {
+          "title": "Transformation One",
+          "artists": [
+            "Analog Heart"
+          ],
+          "id": "3HXE3QoAZlfbGF1NqT5KXD",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Analog Heart Transformation II"
+      ],
+      "at": 1797983164,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797986764
   }
 ]
