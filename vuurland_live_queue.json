@@ -1320,12 +1320,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "CHARLES SCHILLINGS & POMPON F.",
-    "title": "No Communication, No Love (Devastating)",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 17713
-  },
-  {
     "artist": "the Chameleons",
     "title": "I'll Remember",
     "source": "dkfm_classic",
@@ -297624,12 +297618,6 @@
     "_v116_fifo_seq": 73236
   },
   {
-    "artist": "LANA DEL REY",
-    "title": "Young & Beautiful",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 73237
-  },
-  {
     "artist": "General Lee",
     "title": "In Reverse",
     "source": "caprice_post_metal",
@@ -304232,12 +304220,6 @@
     "_v116_fifo_seq": 73907
   },
   {
-    "artist": "EVERYTHING BUT THE GIRL",
-    "title": "Missing",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 73909
-  },
-  {
     "artist": "Anadel",
     "title": "August",
     "source": "caprice_indie_folk",
@@ -308185,5 +308167,160 @@
     "title": "The Great Procrastinator",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 74309
+  },
+  {
+    "artist": "Kraftwerk",
+    "title": "Neonlicht",
+    "source": "indie_select",
+    "_v116_fifo_seq": 74310
+  },
+  {
+    "artist": "Parquet Courts",
+    "title": "You've Got Me Wonderin' Now",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 74311
+  },
+  {
+    "artist": "CHARLES SCHILLINGS & POMPON F.",
+    "title": "No Communication, No Love (Devastating)",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 17713,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "205fhkjHbShTjiUBWHVKM5",
+          "title": "No Communication, no Love ( Devastating )",
+          "artists": [
+            "Charles Schillings"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2CcBT9ymXwk7n9G3OorjdE",
+          "title": "No Communication, No Love - Street Corner Symphony Mix",
+          "artists": [
+            "Charles Schillings",
+            "Pompon F",
+            "Hôtel Costes"
+          ],
+          "reason": "collaboration_title_mismatch"
+        },
+        {
+          "id": "5j5KIE4fNNhsAT6AwL6x4A",
+          "title": "No Communication, No Love - Street Corner Symphony Mix",
+          "artists": [
+            "Charles Schillings",
+            "Pompon F"
+          ],
+          "reason": "collaboration_title_mismatch"
+        },
+        {
+          "id": "1ZwkaCihcbGvyQ5SYQprBw",
+          "title": "No communication, no love (devastating)",
+          "artists": [
+            "Charles Schillings",
+            "Hôtel Costes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1VufMLKggxOZdC2muMIoJY",
+          "title": "No communication, no love (devastating)",
+          "artists": [
+            "Charles Schillings"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7EdPWyTm6EtO5httz2Dcoa",
+          "title": "Hollow (feat. Bonn)",
+          "artists": [
+            "MORTEN",
+            "ARTBAT",
+            "Bonn"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Maq9PsaJn1J2VcW3ysSy4",
+          "title": "Calling Earth - Remastered Original Mix",
+          "artists": [
+            "Yves Deruyter"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1eQrL6BxCNYLX3Y61EOJnD",
+          "title": "Where Do We Go from Here?",
+          "artists": [
+            "Jamiroquai"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "\"CHARLES SCHILLINGS\" No Communication, No Love"
+      ],
+      "replay_query": "\"CHARLES SCHILLINGS\" No Communication, No Love",
+      "hints": [
+        {
+          "title": "No Communication, no Love ( Devastating )",
+          "artists": [
+            "Charles Schillings"
+          ],
+          "id": "205fhkjHbShTjiUBWHVKM5",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "No communication, no love (devastating)",
+          "artists": [
+            "Charles Schillings",
+            "Hôtel Costes"
+          ],
+          "id": "1ZwkaCihcbGvyQ5SYQprBw",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "No communication, no love (devastating)",
+          "artists": [
+            "Charles Schillings"
+          ],
+          "id": "1VufMLKggxOZdC2muMIoJY",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"CHARLES SCHILLINGS\" No Communication, No Love"
+      ],
+      "at": 1798036364,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798039964
   }
 ]
