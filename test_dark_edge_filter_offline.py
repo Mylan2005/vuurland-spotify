@@ -19,6 +19,7 @@ allowed = [
     ("Tati Falco", "Selva y mar"),
     ("Sam Smiths", "Different Artist"),
     ("Fat Dog Tribute", "Different Artist"),
+    ("Beastie Boys Tribute", "Synthetic Test Title"),
     ("The Sam Smiths", "Different Artist"),
     ("Coldplay", "A Sky Full of Stars"),
     ("Muse", "Ich liebe dich"),
@@ -44,6 +45,11 @@ blocked = [
     ("Fat Dog", "Shit Love"),
     ("FAT DOG", "Another Song"),
     ("Band feat. Fat Dog", "New Song"),
+    ("Beastie Boys", "Synthetic Test Title"),
+    ("BEASTIE BOYS", "Synthetic Test Title"),
+    ("The Beastie Boys", "Synthetic Test Title"),
+    ("Band feat. Beastie Boys", "Synthetic Test Title"),
+    ("Band & Beastie Boys", "Synthetic Test Title"),
     ("Band feat. Lambrini Girls", "Testlied"),
     ("Muse feat. Avicii", "Supermassive Black Hole"),
     ("Muse (feat. Avicii)", "Supermassive Black Hole"),
@@ -71,6 +77,7 @@ assert DARK_EDGE_BLOCKED_ARTISTS == frozenset({
     "sam smith", "dua lipa", "oakenfold", "paul oakenfold", "kylie minogue",
     "lambrini girls",
     "fat dog",
+    "beastie boys", "the beastie boys",
 })
 assert len(DARK_EDGE_USER_BLOCKED_TRACKS) == 35
 for artist, title in DARK_EDGE_USER_BLOCKED_TRACKS:
@@ -163,5 +170,5 @@ assert 'None if item.get("source") == "dark_edge" else' in sync_text
 assert 'item.get("source") != "dark_edge" and v140_is_unwanted_language_title' in sync_text
 assert 'item.get("source") != "dark_edge" and is_confirmed_german_vocal' in sync_text
 assert "def _duyster_song_allowed(artist, title):" in source
-print("✅ Dark Edge: 35 verboden tracks en 7 artiesten, Chemical Brothers volledig welkom.")
+print("✅ Dark Edge: 35 verboden tracks en expliciete artiestenblokkades, Chemical Brothers volledig welkom.")
 print("✅ Andere bronnen, globale filters, FIFO en Spotify-budget onveranderd.")
