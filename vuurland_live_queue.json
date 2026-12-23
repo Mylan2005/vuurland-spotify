@@ -304949,68 +304949,6 @@
     "_v116_fifo_seq": 73978
   },
   {
-    "artist": "Slowdive",
-    "title": "Avalyn (Live)",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 11134,
-    "_v34_search_variant": 2,
-    "_v34_retry_at": 1798027239,
-    "_v270_retry": true,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "7eA6LDdLF7Tnw8cBDxSu0Y",
-          "title": "Avalyn I",
-          "artists": [
-            "Slowdive"
-          ],
-          "reason": "short_title_threshold"
-        },
-        {
-          "id": "2Ue894AYFKuHXCXbosikTS",
-          "title": "Avalyn II",
-          "artists": [
-            "Slowdive"
-          ],
-          "reason": "short_title_threshold"
-        }
-      ],
-      "strategy": "specialized",
-      "request_kind": "search",
-      "v272_queries": [
-        "artist:\"Slowdive\" track:\"Avalyn\""
-      ],
-      "replay_query": "artist:\"Slowdive\" track:\"Avalyn\"",
-      "hints": [
-        {
-          "title": "Avalyn I",
-          "artists": [
-            "Slowdive"
-          ],
-          "id": "7eA6LDdLF7Tnw8cBDxSu0Y",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "Avalyn II",
-          "artists": [
-            "Slowdive"
-          ],
-          "id": "2Ue894AYFKuHXCXbosikTS",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "artist:\"Slowdive\" track:\"Avalyn\""
-      ],
-      "at": 1798005639,
-      "reason": "artist_found_title_differs"
-    }
-  },
-  {
     "artist": "Gerjan Aufderhaar",
     "title": "Snob 23 dec - 7 tot 8 uur",
     "source": "pinguin_indie",
@@ -307220,12 +307158,6 @@
     "_v34_retry_at": 1798027513
   },
   {
-    "artist": "The Church",
-    "title": "Already Yesterday",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 74176
-  },
-  {
     "artist": "Songs: Ohia",
     "title": "The Ocean's Nerves",
     "source": "caprice_indie_folk",
@@ -307616,12 +307548,6 @@
     "title": "Catch Without Arms",
     "source": "laut_fm_prog_fm",
     "_v116_fifo_seq": 74222
-  },
-  {
-    "artist": "Sinéad O'Connor",
-    "title": "Silent Night (Long Version)",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 74223
   },
   {
     "artist": "Cyndi Lauper, The Hives",
@@ -308171,12 +308097,6 @@
     "_v34_retry_at": 1798038423
   },
   {
-    "artist": "Encarta 98",
-    "title": "destello",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 74296
-  },
-  {
     "artist": "Roxanne De Bastion",
     "title": "Ordinary Love",
     "source": "caprice_indie_folk",
@@ -308253,5 +308173,23 @@
     "title": "Bat Out Of Basildon",
     "source": "morow_fm",
     "_v116_fifo_seq": 74305
+  },
+  {
+    "artist": "William Fitzsimmons",
+    "title": "Where Are You Christmas?",
+    "source": "indie_select",
+    "_v116_fifo_seq": 74306
+  },
+  {
+    "artist": "Lathe",
+    "title": "Heat Wave",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 74307
+  },
+  {
+    "artist": "Ani Difranco",
+    "title": "Shrinking Violet",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 74308
   }
 ]
