@@ -9,6 +9,8 @@ for artist in (
     "BLACKPINK", "BTS", "YOASOBI", "Jay Chou",
     "Lambrini Girls", "LAMBRINI GIRLS", "Band feat. Lambrini Girls",
     "Fat Dog", "FAT DOG", "Band feat. Fat Dog",
+    "Beastie Boys", "BEASTIE BOYS", "The Beastie Boys",
+    "Band feat. Beastie Boys", "Beastie Boys (feat. Guest)",
     "Muse feat. Sam Smith", "Kim Petras (feat. Sam Smith)",
 ):
     assert global_music_reject_reason(artist, "Testlied"), artist
@@ -23,6 +25,7 @@ for artist, title in (
     ("Sam Smiths", "Different Band"),
     ("Lambrini Girls Tribute", "Different Band"),
     ("Fat Dog Tribute", "Different Band"),
+    ("Beastie Boys Tribute", "Synthetic Test Title"),
     ("Fontaines D.C.", "Starburster"),
     ("Massive Attack & Portishead", "Unfinished"),
 ):
@@ -75,6 +78,8 @@ print("✅ Andere bronnen: oude muziekuitsluitingen; Dark Edge alleen bronfilter
 # v313: same targeted taste policy applies to the Dark Edge exception path.
 from dark_edge_filter import dark_edge_reject_reason
 for artist in (
+    "Beastie Boys", "BEASTIE BOYS", "The Beastie Boys",
+    "Band feat. Beastie Boys", "Beastie Boys (feat. Guest)",
     "De La Soul", "DE LA SOUL", "De La Soul feat. Guest",
     "De La Soul (feat. Guest)", "The Vandals", "Vandals",
     "Run-D.M.C.", "Run DMC", "RUN-DMC", "Public Enemy", "N.W.A.", "NWA",
@@ -85,7 +90,7 @@ for artist in (
     "Sampha", "Loyle Carner", "FKA twigs", "Blood Orange", "Mk.gee",
     "Massive Attack", "Portishead", "Amenra", "The Chemical Brothers",
     "Gorillaz feat. De La Soul", "Gorillaz (feat. De La Soul)",
-    "De La Soul Tribute", "Unknown Atmospheric Artist",
+    "De La Soul Tribute", "Beastie Boys Tribute", "Unknown Atmospheric Artist",
 ):
     for reject in (global_music_reject_reason, dark_edge_reject_reason):
         assert reject(artist, "Synthetic Test Title") is None, artist
