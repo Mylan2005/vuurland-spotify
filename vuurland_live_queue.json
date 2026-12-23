@@ -20712,15 +20712,6 @@
     "_v116_fifo_seq": 27983
   },
   {
-    "artist": "Slowdive",
-    "title": "Avalyn (Live)",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 11134,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795139946,
-    "_v270_retry": true
-  },
-  {
     "artist": "JESSIE WARE",
     "title": "Thinking About You",
     "source": "dark_edge",
@@ -305781,5 +305772,67 @@
     "title": "Dreaming",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 73978
+  },
+  {
+    "artist": "Slowdive",
+    "title": "Avalyn (Live)",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 11134,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1798027239,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7eA6LDdLF7Tnw8cBDxSu0Y",
+          "title": "Avalyn I",
+          "artists": [
+            "Slowdive"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "2Ue894AYFKuHXCXbosikTS",
+          "title": "Avalyn II",
+          "artists": [
+            "Slowdive"
+          ],
+          "reason": "short_title_threshold"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Slowdive\" track:\"Avalyn\""
+      ],
+      "replay_query": "artist:\"Slowdive\" track:\"Avalyn\"",
+      "hints": [
+        {
+          "title": "Avalyn I",
+          "artists": [
+            "Slowdive"
+          ],
+          "id": "7eA6LDdLF7Tnw8cBDxSu0Y",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Avalyn II",
+          "artists": [
+            "Slowdive"
+          ],
+          "id": "2Ue894AYFKuHXCXbosikTS",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Slowdive\" track:\"Avalyn\""
+      ],
+      "at": 1798005639,
+      "reason": "artist_found_title_differs"
+    }
   }
 ]
