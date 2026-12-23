@@ -147054,12 +147054,6 @@
     "_v116_fifo_seq": 52778
   },
   {
-    "artist": "Clann Zú",
-    "title": "Five Thousand More",
-    "source": "laut_fm_prog_fm",
-    "_v116_fifo_seq": 52779
-  },
-  {
     "artist": "Middle Kids",
     "title": "R U 4 Me?",
     "source": "indie_x_fm",
@@ -306440,5 +306434,110 @@
     "source": "morow_fm",
     "_v116_fifo_seq": 52069,
     "_v34_retry_at": 1798014277
+  },
+  {
+    "artist": "Clann Zú",
+    "title": "Five Thousand More",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 52779,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1JLTuO2CefNjGVLXjgFN8Y",
+          "title": "Five Thousand Nights",
+          "artists": [
+            "Yodelice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "15L52B7LAuV3EtReOpfcD0",
+          "title": "All That Matters",
+          "artists": [
+            "Blanco White"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4wPOKC4pnGTltiddCq8r6w",
+          "title": "When Johnny Comes Marching Home",
+          "artists": [
+            "38th Army Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1OXGJ7jRok4c3KBnIYkuwH",
+          "title": "Happy Ending",
+          "artists": [
+            "The Strokes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JiFFQbO1DYHV61DqEJkkt",
+          "title": "Loaves",
+          "artists": [
+            "Ivan Castro"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2b5Bwb6oIfhjcANI0HAWDY",
+          "title": "Other Side",
+          "artists": [
+            "Cervantes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5cys4ekUmMylXZJFCJKmkA",
+          "title": "Not My Circus",
+          "artists": [
+            "Henrik Flyman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6f9ExCaDFlgdkmrCfI5xSW",
+          "title": "Odar",
+          "artists": [
+            "Garnett Evey"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7hncKRFr0f1BnR03IvOGH0",
+          "title": "Celsius",
+          "artists": [
+            "Robin Zimmermann"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mf4gJaGjD5VAjOHDOo3mU",
+          "title": "5MoreMinutes",
+          "artists": [
+            "Leon Thomas"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Clann Zú Five Thousand More"
+      ],
+      "replay_query": "Clann Zú Five Thousand More",
+      "hints": [],
+      "queries": [
+        "Clann Zú Five Thousand More"
+      ],
+      "at": 1798010886,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798014486
   }
 ]
