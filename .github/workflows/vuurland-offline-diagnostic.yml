@@ -2,7 +2,7 @@ name: Vuurland offline diagnose
 on:
   push:
     branches: [diagnose-offline-20261224]
-    paths: ['.github/workflows/vuurland-offline-diagnostic.yml']
+    paths: ['.github/workflows/vuurland-offline-diagnostic.yml', '**/*.py', 'scripts/spotify_preflight.sh']
 permissions:
   contents: read
 jobs:
