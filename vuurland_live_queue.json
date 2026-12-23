@@ -2034,12 +2034,6 @@
     "_v116_fifo_seq": 18155
   },
   {
-    "artist": "Syupeo Jenjang",
-    "title": "I Dream, You Shake",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 18156
-  },
-  {
     "artist": "KONGOS",
     "title": "Repeat After Me",
     "source": "dark_edge",
@@ -309559,13 +309553,6 @@
     "_v116_fifo_seq": 74518
   },
   {
-    "artist": "highspire",
-    "title": "joke's on you",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17400,
-    "_v34_retry_at": 1798056248
-  },
-  {
     "artist": "I am Oak",
     "title": "Island",
     "source": "caprice_indie_folk",
@@ -310169,5 +310156,130 @@
     "title": "Alpha Shallows",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 74599
+  },
+  {
+    "artist": "Kurt Vile",
+    "title": "Hunchback",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 74600
+  },
+  {
+    "artist": "The Black Keys",
+    "title": "Same Old Thing",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 74601
+  },
+  {
+    "artist": "highspire",
+    "title": "joke's on you",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17400,
+    "_v34_retry_at": 1798065490
+  },
+  {
+    "artist": "Syupeo Jenjang",
+    "title": "I Dream, You Shake",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 18156,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2SIAABhWXJWDHLfx51VdDc",
+          "title": "On the Outside",
+          "artists": [
+            "Ethan Gruska"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ZJ9NpjYG95TDef8bdD1XG",
+          "title": "Bad Dream",
+          "artists": [
+            "Cannons"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "500Tkm3vJmVtdUwdCVxCTb",
+          "title": "Run-Around",
+          "artists": [
+            "Blues Traveler"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5i0z0BV8gSNMzLJ6Bt3OAt",
+          "title": "Tangled Up in You",
+          "artists": [
+            "The Altons"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2IwbIGkquI55VOzcWUg8fg",
+          "title": "Bad Dream",
+          "artists": [
+            "Cannons"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4AmISPiQJMPLN4KootjCUu",
+          "title": "Can't Shake Her (with Ty Dolla $ign)",
+          "artists": [
+            "Kid Cudi",
+            "Ty Dolla $ign"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6CZvb2G7LM0itj7lPhBuyL",
+          "title": "DREAM - After You intro",
+          "artists": [
+            "Typh Barrow"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ziRyCLMDcQ726jQPAlTJi",
+          "title": "Rise",
+          "artists": [
+            "Typh Barrow"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Syupeo Jenjang I Dream, You Shake"
+      ],
+      "replay_query": "Syupeo Jenjang I Dream, You Shake",
+      "hints": [],
+      "queries": [
+        "Syupeo Jenjang I Dream, You Shake"
+      ],
+      "at": 1798061899,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798065499
   }
 ]
