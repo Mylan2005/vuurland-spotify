@@ -147399,12 +147399,6 @@
     "_v116_fifo_seq": 52886
   },
   {
-    "artist": "Fire",
-    "title": "Father's Name Was Dad",
-    "source": "radio_robotic",
-    "_v116_fifo_seq": 52887
-  },
-  {
     "artist": "Shareef Ali & The Radical Folksonomy",
     "title": "World's Oldest Profession",
     "source": "soma_folkfwd",
@@ -306990,13 +306984,6 @@
     "_v116_fifo_seq": 74146
   },
   {
-    "artist": "King Tuff",
-    "title": "Alone & Stoned",
-    "source": "radio_robotic",
-    "_v116_fifo_seq": 51827,
-    "_v34_retry_at": 1798025139
-  },
-  {
     "artist": "Bright Eyes",
     "title": "Make War",
     "source": "caprice_indie_folk",
@@ -307704,5 +307691,134 @@
     "title": "Deliverance",
     "source": "morow_fm",
     "_v116_fifo_seq": 74209
+  },
+  {
+    "artist": "Wildhoney",
+    "title": "Ceiling Fan",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 74210
+  },
+  {
+    "artist": "Josephine Foster",
+    "title": "Cabin In The Sky",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 74211
+  },
+  {
+    "artist": "King Tuff",
+    "title": "Alone & Stoned",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 51827,
+    "_v34_retry_at": 1798031274
+  },
+  {
+    "artist": "Fire",
+    "title": "Father's Name Was Dad",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 52887,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2LT411lEiNGDJyOZLHL5Ak",
+          "title": "Lisa Sawyer",
+          "artists": [
+            "Leon Bridges"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0i76NkYDrvKJ4DWrGrOnnH",
+          "title": "Waste of Paint",
+          "artists": [
+            "Bright Eyes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6yFCWWW4AnZaLQ4nR7nniL",
+          "title": "Corn on the Curb",
+          "artists": [
+            "Skepta",
+            "Wiley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0FpeHUUKdNyIgatUbIPGva",
+          "title": "Where The Names Are Real",
+          "artists": [
+            "Warhaus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6anbHjGgQbYQH5FbF6bAvR",
+          "title": "Where The Names Are Real",
+          "artists": [
+            "Warhaus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3SGhZ9mc7dbxrPMJEKlOlV",
+          "title": "Diamonds On The Inside",
+          "artists": [
+            "Ben Harper"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2w6xoVr8vUn3j5cI9NusBM",
+          "title": "Medication (ft. Stephen Marley, Wiz Khalifa, Ty Dolla $ign) - Remix",
+          "artists": [
+            "Damian Marley",
+            "Stephen Marley",
+            "Wiz Khalifa",
+            "Ty Dolla $ign"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1MUgIUkMkEzybR9HZnyVmj",
+          "title": "Super Soul Sis",
+          "artists": [
+            "Warren G"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7yzEWknhq97PDrPLyK3XgM",
+          "title": "Father & Friend",
+          "artists": [
+            "Alain Clark",
+            "Dane Clark"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6M90eKi3Y5qNs2UenJ8XbF",
+          "title": "Tower Of Joking",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Father's Name Was Dad Fire"
+      ],
+      "replay_query": "Father's Name Was Dad Fire",
+      "hints": [],
+      "queries": [
+        "Father's Name Was Dad Fire"
+      ],
+      "at": 1798027680,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798031280
   }
 ]
