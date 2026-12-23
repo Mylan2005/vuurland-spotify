@@ -127527,12 +127527,6 @@
     "_v116_fifo_seq": 48387
   },
   {
-    "artist": "Mount Logan",
-    "title": "Shit In --] Shit Out",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48389
-  },
-  {
     "artist": "Postvorta",
     "title": "Placenta",
     "source": "caprice_post_metal",
@@ -305293,13 +305287,6 @@
     "_v116_fifo_seq": 73939
   },
   {
-    "artist": "Year Of No Light",
-    "title": "Saignee/Revelations",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48048,
-    "_v34_retry_at": 1798005020
-  },
-  {
     "artist": "Owen",
     "title": "Too Scared to Move",
     "source": "caprice_indie_folk",
@@ -306171,5 +306158,132 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1798011760
+  },
+  {
+    "artist": "José González",
+    "title": "Leaf Off/The Cave",
+    "source": "mellow_mix",
+    "_v116_fifo_seq": 73997
+  },
+  {
+    "artist": "Caroline Rose",
+    "title": "Cry!",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 73998
+  },
+  {
+    "artist": "Year Of No Light",
+    "title": "Saignee/Revelations",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48048,
+    "_v34_retry_at": 1798011966
+  },
+  {
+    "artist": "Mount Logan",
+    "title": "Shit In --] Shit Out",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48389,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "21tQ61tNj6qbXbDwmSIPt9",
+          "title": "Multiply (feat. Juicy J)",
+          "artists": [
+            "A$AP Rocky",
+            "Juicy J"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2TMqSM6fYyoGrjIxMyZjV3",
+          "title": "Rigor Mortis",
+          "artists": [
+            "Flesh",
+            "Bones"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3VW6HJYa5l0uzGcCRA222P",
+          "title": "Ca$ino",
+          "artists": [
+            "Baby Keem"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "05mDaV9Vb3wrzjF6OPZnhq",
+          "title": "Saint-Tropez",
+          "artists": [
+            "Post Malone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0nzLXQufkRxo1aslz36gJp",
+          "title": "DEAD PRESIDENTS (ALBUM VERSION)",
+          "artists": [
+            "JAŸ-Z"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3qeFjt7ruPxcVOB8DUmGKU",
+          "title": "Topshit",
+          "artists": [
+            "Used",
+            "Acid"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5OOKoZJTjc4rE3YhEJmVnn",
+          "title": "Don’t Chart (From GTAVI: The Album)",
+          "artists": [
+            "Cardi B"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1GtxSwbdZ1cOfYdLXJ77b7",
+          "title": "Chickenpox",
+          "artists": [
+            "Murdy Tha Dog"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Mount Logan Shit In --] Shit Out"
+      ],
+      "replay_query": "Mount Logan Shit In --] Shit Out",
+      "hints": [],
+      "queries": [
+        "Mount Logan Shit In --] Shit Out"
+      ],
+      "at": 1798008371,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798011971
   }
 ]
