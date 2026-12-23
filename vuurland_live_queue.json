@@ -308849,163 +308849,6 @@
     "_v116_fifo_seq": 74411
   },
   {
-    "artist": "DAMIEN RICE & LISA HANNIGAN",
-    "title": "9 crimes",
-    "source": "vuurland",
-    "_v34_search_variant": 1,
-    "_v270_retry": true,
-    "_v116_fifo_seq": 74318,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "5GZEeowhvSieFDiR8fQ2im",
-          "title": "9 Crimes",
-          "artists": [
-            "Damien Rice"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "08YEGpKt2LHJ0URCXKHEie",
-          "title": "9 Crimes",
-          "artists": [
-            "Damien Rice"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3anLOwg6vuuvpVUx4m3QvP",
-          "title": "9 Crimes",
-          "artists": [
-            "Damien Rice"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2fBUoLdRFrMjTLMQdjXRAh",
-          "title": "9 Crimes",
-          "artists": [
-            "Damien Rice"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3EyE5Tanm2uEYsNaW5lvrV",
-          "title": "9 Crimes",
-          "artists": [
-            "Damien Rice"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7aeMoOjk2XxtFopJOSesrO",
-          "title": "Irene",
-          "artists": [
-            "De Mens"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5ZZYRFRyj7sInAqqx7QM3o",
-          "title": "Dag Vreemde Man",
-          "artists": [
-            "Ann Christy"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6DrX8QZPNHqkPGTvpkWPI7",
-          "title": "PRESIDENTZ",
-          "artists": [
-            "Dakota Cook"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1LIHsueuahhzNWb1TRaZQf",
-          "title": "Kulet",
-          "artists": [
-            "Fateeha"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "634uogm3HqSdV793NmrOg5",
-          "title": "808",
-          "artists": [
-            "Slaey Lcetti",
-            "Reckmond"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "request_kind": "search",
-      "v272_queries": [
-        "\"DAMIEN RICE\" 9 crimes"
-      ],
-      "replay_query": "\"DAMIEN RICE\" 9 crimes",
-      "hints": [
-        {
-          "title": "9 Crimes",
-          "artists": [
-            "Damien Rice"
-          ],
-          "id": "5GZEeowhvSieFDiR8fQ2im",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "9 Crimes",
-          "artists": [
-            "Damien Rice"
-          ],
-          "id": "08YEGpKt2LHJ0URCXKHEie",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "9 Crimes",
-          "artists": [
-            "Damien Rice"
-          ],
-          "id": "3anLOwg6vuuvpVUx4m3QvP",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "9 Crimes",
-          "artists": [
-            "Damien Rice"
-          ],
-          "id": "2fBUoLdRFrMjTLMQdjXRAh",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "9 Crimes",
-          "artists": [
-            "Damien Rice"
-          ],
-          "id": "3EyE5Tanm2uEYsNaW5lvrV",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "\"DAMIEN RICE\" 9 crimes"
-      ],
-      "at": 1798043037,
-      "reason": "title_found_credit_differs"
-    },
-    "_v34_retry_at": 1798046637
-  },
-  {
     "artist": "Novo Amor",
     "title": "Guestbook",
     "source": "caprice_indie_folk",
@@ -309685,5 +309528,157 @@
     "title": "Lifespan",
     "source": "eight_radio",
     "_v116_fifo_seq": 74491
+  },
+  {
+    "artist": "Kurt Vile",
+    "title": "Bad Omens",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 74492
+  },
+  {
+    "artist": "Paul Cleary",
+    "title": "The Ghost of Christmas Past",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 74493
+  },
+  {
+    "artist": "Force Of Progress",
+    "title": "Shapeshifter",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 74494
+  },
+  {
+    "artist": "DAMIEN RICE & LISA HANNIGAN",
+    "title": "9 crimes",
+    "source": "vuurland",
+    "_v34_search_variant": 2,
+    "_v270_retry": true,
+    "_v116_fifo_seq": 74318,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5GZEeowhvSieFDiR8fQ2im",
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "08YEGpKt2LHJ0URCXKHEie",
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "23bDlSYFQbJCz6bnQTF7yg",
+          "title": "9 Crimes - Demo",
+          "artists": [
+            "Damien Rice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3EyE5Tanm2uEYsNaW5lvrV",
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0V8uNJjJnRlIXDuj5AWXBy",
+          "title": "9 Crimes - Demo",
+          "artists": [
+            "Damien Rice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2fBUoLdRFrMjTLMQdjXRAh",
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3anLOwg6vuuvpVUx4m3QvP",
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "v293_complete_credit_search",
+      "request_kind": "search",
+      "v272_queries": [
+        "\"DAMIEN RICE\" 9 crimes",
+        "artist:\"DAMIEN RICE\" track:\"9 crimes\""
+      ],
+      "replay_query": "artist:\"DAMIEN RICE\" track:\"9 crimes\"",
+      "hints": [
+        {
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "id": "5GZEeowhvSieFDiR8fQ2im",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "id": "08YEGpKt2LHJ0URCXKHEie",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "id": "3EyE5Tanm2uEYsNaW5lvrV",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "id": "2fBUoLdRFrMjTLMQdjXRAh",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "id": "3anLOwg6vuuvpVUx4m3QvP",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"DAMIEN RICE\" 9 crimes",
+        "artist:\"DAMIEN RICE\" track:\"9 crimes\""
+      ],
+      "at": 1798050991,
+      "reason": "title_found_credit_differs"
+    },
+    "_v34_retry_at": 1798072591
   }
 ]
