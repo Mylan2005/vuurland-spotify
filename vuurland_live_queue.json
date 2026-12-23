@@ -185195,12 +185195,6 @@
     "_v116_fifo_seq": 58304
   },
   {
-    "artist": "VILL[?]INS",
-    "title": "A V A L A N C H E",
-    "source": "soma_fluid",
-    "_v116_fifo_seq": 58306
-  },
-  {
     "artist": "Alex Ebert",
     "title": "Truth",
     "source": "radio_phenix",
@@ -310732,5 +310726,124 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1798072404
+  },
+  {
+    "artist": "Gordon Gano / PJ Harvey",
+    "title": "Hitting the Ground",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 74668
+  },
+  {
+    "artist": "VILL[?]INS",
+    "title": "A V A L A N C H E",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 58306,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6lR00zZDreB1BSd4lqjB3V",
+          "title": "La vita è bella - Main Theme",
+          "artists": [
+            "Christos Thivaios",
+            "The Plucked String Orchestra Of The Municipality Of Patras"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5cetOpX9VVymheemCWKsLG",
+          "title": "Opus X",
+          "artists": [
+            "Zafrir"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Z69GPef2LrSC8wrDSGAoI",
+          "title": "Villains",
+          "artists": [
+            "blackwave."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7hel9XdndCcVhdJVo7NALl",
+          "title": "Bachianas brasileiras No. 5 for Soprano and Cellos, W.389: Aria (Cantilena)",
+          "artists": [
+            "Heitor Villa-Lobos",
+            "Kiri Te Kanawa",
+            "Lynn Harrell",
+            "Instrumentalensemble"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2WI7XkOzU1ml6eXavUyUjp",
+          "title": "Overland",
+          "artists": [
+            "Vitja Pauwels",
+            "Early Life Forms"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "71yL2Aie5MhXkxPZhJB9ef",
+          "title": "Avalanches",
+          "artists": [
+            "Elis Floreen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2IyqHPCjXEzW0xyAxzXkis",
+          "title": "Electricity - Harvey's Nightclub Re-Edit",
+          "artists": [
+            "The Avalanches",
+            "DJ Harvey"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "29QheqlwaGfzHYyqGECXmc",
+          "title": "Le tombeau de Couperin, M. 68a: I. Prélude",
+          "artists": [
+            "Maurice Ravel",
+            "The Cleveland Orchestra",
+            "Pierre Boulez"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4GxmurgJMGLuAltV2Vshef",
+          "title": "sit and listen",
+          "artists": [
+            "L.Dre"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2NgqzKtz4Xrm466OtUQvh4",
+          "title": "As long as the sun lasts",
+          "artists": [
+            "Abel Ghekiere"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "\"VILL[?]INS\" \"A V A L A N C H E\""
+      ],
+      "replay_query": "\"VILL[?]INS\" \"A V A L A N C H E\"",
+      "hints": [],
+      "queries": [
+        "\"VILL[?]INS\" \"A V A L A N C H E\""
+      ],
+      "at": 1798069068,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798072668
   }
 ]
