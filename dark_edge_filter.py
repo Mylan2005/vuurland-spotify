@@ -17,6 +17,8 @@ DARK_EDGE_BLOCKED_ARTISTS = frozenset({
     "lambrini girls",
     # Explicit user preference, 2026-12-05; inherited by all other sources.
     "fat dog",
+    # Expliciete gebruikersuitsluiting, 2026-12-24: alle bronnen.
+    "beastie boys", "the beastie boys",
 })
 
 # v313: owner feedback 2026-12-15. Small, explicit taste exclusions across
