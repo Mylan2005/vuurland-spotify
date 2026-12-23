@@ -138841,12 +138841,6 @@
     "_v116_fifo_seq": 50829
   },
   {
-    "artist": "Girls in Hawaii",
-    "title": "Life Is So F****D Up",
-    "source": "rtbf_jam",
-    "_v116_fifo_seq": 50830
-  },
-  {
     "artist": "Alex Cortiz",
     "title": "Glamourgirl",
     "source": "dj_neihtul",
@@ -303773,13 +303767,6 @@
     "_v116_fifo_seq": 73776
   },
   {
-    "artist": "Kareen Lomax",
-    "title": "Offline",
-    "source": "rtbf_jam",
-    "_v116_fifo_seq": 50271,
-    "_v34_retry_at": 1797989161
-  },
-  {
     "artist": "Jonathan K",
     "title": "Face Down",
     "source": "dkfm_shoegaze",
@@ -304700,5 +304687,174 @@
     "source": "soma_n5md",
     "_v116_fifo_seq": 49590,
     "_v34_retry_at": 1797998070
+  },
+  {
+    "artist": "Helen",
+    "title": "Right Outside",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 73866
+  },
+  {
+    "artist": "Remi Wolf",
+    "title": "I Won’t Cry",
+    "source": "wbru",
+    "_v116_fifo_seq": 73867
+  },
+  {
+    "artist": "Paper Aeroplanes",
+    "title": "Circus",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 73868
+  },
+  {
+    "artist": "Leftover Cuties",
+    "title": "Don't Think Twice, It's All Right",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 73869
+  },
+  {
+    "artist": "First Aid Kit",
+    "title": "New Year's Eve",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 73870
+  },
+  {
+    "artist": "Temic",
+    "title": "Falling Away",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 73871
+  },
+  {
+    "artist": "Kareen Lomax",
+    "title": "Offline",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 50271,
+    "_v34_retry_at": 1797998398
+  },
+  {
+    "artist": "Girls in Hawaii",
+    "title": "Life Is So F****D Up",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 50830,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4ksdTrrabTwvR6ID1xMkJt",
+          "title": "Life Is So Fucked Up",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "58wBa5vtcW1HT5SKVhetsc",
+          "title": "Just Call Me Joe",
+          "artists": [
+            "Sinéad O'Connor"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2c6xRsQBv7pynuhYhWoHxo",
+          "title": "Woman Like Me",
+          "artists": [
+            "Adele"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZQjemjjSjZMJ4Q76vvkKn",
+          "title": "Lift U Up",
+          "artists": [
+            "2 Fabiola"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5Fq5CHM2WbiHQZPR8CrqW9",
+          "title": "Goddess",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "0qtHeS6547rOZcoQ2Nk7mO",
+          "title": "Options",
+          "artists": [
+            "Hippie Sabotage"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4xeMNXaEBLG4hxxNI9Lm8t",
+          "title": "Move In Silence",
+          "artists": [
+            "Phantogram"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2WCbUIIPHbX6t9M0UH0p4S",
+          "title": "Lies",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1RQ50jZIxLYHd09bGo5jWk",
+          "title": "Everytime We Touch - TEKKNO Version",
+          "artists": [
+            "Electric Callboy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2lXFtfxUtX9tMF178neA3b",
+          "title": "Have hope",
+          "artists": [
+            "Dec Knows"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Life Is So F****D Up Girls in"
+      ],
+      "replay_query": "Life Is So F****D Up Girls in",
+      "hints": [
+        {
+          "title": "Life Is So Fucked Up",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "id": "4ksdTrrabTwvR6ID1xMkJt",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Goddess",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "id": "5Fq5CHM2WbiHQZPR8CrqW9",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Life Is So F****D Up Girls in"
+      ],
+      "at": 1797994807,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1797998407
   }
 ]
