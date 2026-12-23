@@ -20616,12 +20616,6 @@
     "_v116_fifo_seq": 27947
   },
   {
-    "artist": "The Bottom Line",
-    "title": "Def Jam Remix Rick Rubin",
-    "source": "indie_select",
-    "_v116_fifo_seq": 27948
-  },
-  {
     "artist": "Kraus",
     "title": "VNC",
     "source": "ignoreradio_shoegaze",
@@ -305021,5 +305015,144 @@
       "at": 1797997162,
       "reason": "no_results"
     }
+  },
+  {
+    "artist": "Romulus Wolf",
+    "title": "Sweet 'Nuff",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 73899
+  },
+  {
+    "artist": "Yes Ma'am",
+    "title": "Mouth",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 73900
+  },
+  {
+    "artist": "Lou Barlow",
+    "title": "Moving",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 73901
+  },
+  {
+    "artist": "The Innocence Mission",
+    "title": "Into Brooklyn, Early in the Mo",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 73902
+  },
+  {
+    "artist": "Fish",
+    "title": "Goldfish & Clowns",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 73903
+  },
+  {
+    "artist": "The Bottom Line",
+    "title": "Def Jam Remix Rick Rubin",
+    "source": "indie_select",
+    "_v116_fifo_seq": 27948,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5mJbSgVBnJ4ayOjFdmyOdl",
+          "title": "City Of Stars",
+          "artists": [
+            "Logic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3WZF00QrzMu6bd6UlxJr2s",
+          "title": "Virtual Zone - Tom Boonen Remix",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0E4rdzKGOOVrk0blU7iDHo",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6AgMzkvClobScVCFOyxGDD",
+          "title": "Kyrie & Luka",
+          "artists": [
+            "Eminem",
+            "2 Chainz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5oN4ZpVAQcXJySdEoy6uIb",
+          "title": "Walk With Me",
+          "artists": [
+            "Joe Budden"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3VSWlU9FKQsqb7ZERRph2o",
+          "title": "Bang Zoom",
+          "artists": [
+            "Method Man",
+            "Eazy Get Rite",
+            "Hanz On",
+            "Streetlife"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4HXNe0emLuIcX64ZfWPOoO",
+          "title": "Sayonara",
+          "artists": [
+            "Logic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "64e3IelQr39evez0mJG7iB",
+          "title": "Everyday",
+          "artists": [
+            "Air Conditioner"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Bottom Line Def Jam Remix Rick Rubin"
+      ],
+      "replay_query": "Bottom Line Def Jam Remix Rick Rubin",
+      "hints": [],
+      "queries": [
+        "Bottom Line Def Jam Remix Rick Rubin"
+      ],
+      "at": 1797997484,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798001084
   }
 ]
