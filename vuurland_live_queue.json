@@ -133719,12 +133719,6 @@
     "_v116_fifo_seq": 49937
   },
   {
-    "artist": "Stephen Steinbrink",
-    "title": "Three Brothers",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 49938
-  },
-  {
     "artist": "The Legendary Pink Dots",
     "title": "Belladonna",
     "source": "big_sonic_heaven",
@@ -307079,5 +307073,124 @@
     "title": "The Slow Crash Landing Man",
     "source": "morow_fm",
     "_v116_fifo_seq": 74132
+  },
+  {
+    "artist": "The Chasing Monster",
+    "title": "The Great Climb",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 74133
+  },
+  {
+    "artist": "Cat Power",
+    "title": "A Pair Of Brown Eyes",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 74134
+  },
+  {
+    "artist": "Stephen Steinbrink",
+    "title": "Three Brothers",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 49938,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1MTXYvJ9TSqg9x6WPCDx2n",
+          "title": "3AM on Glenwood",
+          "artists": [
+            "21 Savage"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2yNPKFyY7FtQDuInpBn8jK",
+          "title": "Lament On General Smedley D. Butler",
+          "artists": [
+            "Stef Kamil Carlens"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5VfNDZtMfc6OB2ovMSHtnx",
+          "title": "3AM on Glenwood",
+          "artists": [
+            "21 Savage"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Zs2z8V54yC8dUSt5ZZs37",
+          "title": "(Life Is A Rock) But The Radio Rolled Me",
+          "artists": [
+            "Tracey Ullman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0QhrOgpF2BaqHOLoLypBku",
+          "title": "Life Is a Rock (But the Radio Rolled Me)",
+          "artists": [
+            "Reunion"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1uyrtAUf9VGaNHivgo5TXZ",
+          "title": "(Life Is A Rock) But The Radio Rolled Me",
+          "artists": [
+            "Tracey Ullman"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7wmEgqbt8g3tZN5dwekJsF",
+          "title": "So Still",
+          "artists": [
+            "Stef Kamil Carlens",
+            "The Poem"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2GQi8uoOFApH0ZSkB9cl9D",
+          "title": "The Old Blue House",
+          "artists": [
+            "Stef Kamil Carlens",
+            "The Poem"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7K5awCWYeNEKha9ew99BYo",
+          "title": "Raise My Voice",
+          "artists": [
+            "Jasper Steverlinck"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5gtdHOzq9uZLvDcfwYo1Qm",
+          "title": "Life Is a Rock (But the Radio Rolled Me)",
+          "artists": [
+            "The Records"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Stephen Steinbrink Three Brothers"
+      ],
+      "replay_query": "Stephen Steinbrink Three Brothers",
+      "hints": [],
+      "queries": [
+        "Stephen Steinbrink Three Brothers"
+      ],
+      "at": 1798020466,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798024066
   }
 ]
