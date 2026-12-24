@@ -22209,15 +22209,6 @@
     "_v116_fifo_seq": 28460
   },
   {
-    "artist": "Medicine",
-    "title": "Time Baby III (feat. Elizabeth Fraser)",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 11487,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795170000,
-    "_v270_retry": true
-  },
-  {
     "artist": "HAERTS",
     "title": "Wings",
     "source": "dj_neihtul",
@@ -331632,5 +331623,69 @@
     "title": "I'll Go With You",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 77890
+  },
+  {
+    "artist": "Raised By Swans",
+    "title": "By An Ion",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 77891
+  },
+  {
+    "artist": "Magazine",
+    "title": "Believe That I Understand",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 77892
+  },
+  {
+    "artist": "Vola",
+    "title": "A Stare Without Eyes",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 77893
+  },
+  {
+    "artist": "Medicine",
+    "title": "Time Baby III (feat. Elizabeth Fraser)",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 11487,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1798143464,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5tujK4iuRbqaDQv94ZRH98",
+          "title": "Time Baby III",
+          "artists": [
+            "Medicine",
+            "Robin Guthrie"
+          ],
+          "reason": "mandatory_guest_missing"
+        }
+      ],
+      "strategy": "planned",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Medicine\" track:\"Time Baby III\""
+      ],
+      "replay_query": "artist:\"Medicine\" track:\"Time Baby III\"",
+      "hints": [
+        {
+          "title": "Time Baby III",
+          "artists": [
+            "Medicine",
+            "Robin Guthrie"
+          ],
+          "id": "5tujK4iuRbqaDQv94ZRH98",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Medicine\" track:\"Time Baby III\""
+      ],
+      "at": 1798121864,
+      "reason": "artist_found_title_differs"
+    }
   }
 ]
