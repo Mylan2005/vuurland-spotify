@@ -39,6 +39,7 @@ import v299_radio_robotic as v299
 import v301_wa3_psyrock as v301
 import v302_kexp_astral_plane as v302
 import v297_miss_recovery as v297
+import v317_amenra_reverse_fallback as v317
 import v305_spotify_quota as v305
 import v273_evidence_learning as v273
 import v274_playlist_source as v274
@@ -3068,6 +3069,17 @@ def find_spotify_track(
     if v276_non_music(None, artist, title):
         return None
 
+    # v317: a named, separately published reverse recording is preferred.
+    # Only the owner-approved Amenra pair may use the final existing retry
+    # to look for the normal Afterlife track. Preserve the radio key.
+    _v317_relevant = v317.relevant(artist, title)
+    _v317_fallback = v317.fallback_title(artist, title, search_variant, matcher_state)
+    if _v317_fallback and (v101_radio_key(artist, _v317_fallback) in V101_EXCLUDED_RADIO_TRACKS
+                            or global_music_reject_reason(artist, _v317_fallback)):
+        _v317_fallback = None
+    if _v317_relevant:
+        title = _v317_fallback or v317.REVERSE
+
     artist, title = v293.verified_metadata(artist, title)
     artist, title = v297.metadata(artist, title)
     artist, title = v297.radio_metadata(artist, title)
@@ -4270,6 +4282,12 @@ def find_spotify_track(
         if _v316_query:
             query = _v316_query
             matcher_state["strategy"] = "v316_remaster_core_search"
+    if _v317_fallback:
+        # Keep the existing single-request budget and explicit full-title
+        # validation. Do not use a locator learned for the reverse track.
+        catalog_id = None
+        query = f'artist:"Amenra" track:"{v317.NORMAL}"'
+        matcher_state["strategy"] = "v317_owner_normal_title_fallback"
     matcher_state["request_kind"] = "locator" if catalog_id else "search"
     if catalog_id:
         print(f"📀 {catalog_reason} cataloguscontrole: {artist} — {title} (geen Search nodig; volledige validatie)")
@@ -4304,6 +4322,9 @@ def find_spotify_track(
         "items",
         []
     )
+
+    if _v317_relevant and not _v317_fallback:
+        v317.observe_primary(matcher_state, search_variant, items)
 
     matcher_state["replay_items"] = v269.snapshot_candidates(items)
     matcher_state["replay_query"] = query
@@ -5366,6 +5387,11 @@ def find_spotify_track(
     candidates = []
 
     for item in items:
+        if _v317_relevant and not v317.exact_candidate(
+                item, v317.NORMAL if _v317_fallback else v317.REVERSE,
+                normal_fallback=bool(_v317_fallback)):
+            v268.reject(matcher_state, item, "amenra_reverse_recording_identity")
+            continue
         if v88_radio_key == ("manassas", "colorado"):
             # Catalogus van Stephen Stills bevat veel Colorado-opnames.
             # RadioBox vraagt de opname uit het album Manassas.
@@ -7079,7 +7105,8 @@ def find_spotify_track(
                 print("🧭 V263: meerdere gelijkwaardige kandidaten; geen willekeurige keuze.")
                 return None
 
-        matcher_state["reason"] = candidates[0][9]
+        matcher_state["reason"] = ("v317_owner_normal_title_fallback" if _v317_fallback
+                                   else candidates[0][9])
         matcher_state["selected"] = next((x for x in items if x.get("uri") == candidates[0][5]), None)
         LAST_SPOTIFY_MATCH_METADATA = (candidates[0][8], candidates[0][7])
         LAST_SPOTIFY_MATCH_ISRC = candidates[0][6]
@@ -10717,9 +10744,11 @@ def sync():
             print("📊 V268 matcher metrics:", json.dumps(v268.report(cache), ensure_ascii=False))
             if uri is not None:
                 selected_track = matcher_state.pop("selected", None)
-                v264.learn_id(cache, artist, title, selected_track)
-                v265.learn_recording(cache, artist, title, selected_track, matcher_state.get("reason"))
-                v273.learn(cache, artist, title, selected_track, matcher_state.get("reason"))
+                # Owner-approved alternate recording is not proof of identity.
+                if matcher_state.get("reason") != "v317_owner_normal_title_fallback":
+                    v264.learn_id(cache, artist, title, selected_track)
+                    v265.learn_recording(cache, artist, title, selected_track, matcher_state.get("reason"))
+                    v273.learn(cache, artist, title, selected_track, matcher_state.get("reason"))
                 item.pop("_v264_matcher", None)
                 print("📊 V264 matcher metrics:", json.dumps(v264.report(cache), ensure_ascii=False))
 

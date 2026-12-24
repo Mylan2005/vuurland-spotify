@@ -15,6 +15,7 @@ from v295_catalog_audit import verified_retry as v295_verified_retry
 from v297_miss_recovery import retry_relevant as v297_retry_relevant, radio_retry_relevant as v304_retry_relevant, encoding_retry_relevant as v306_retry_relevant, release_retry_relevant as v310_retry_relevant, dec15_retry_relevant
 from v293_matcher_recovery import retry_relevant as v293_retry_relevant, original_mix_core
 from v316_remaster import parts as v316_remaster_parts
+from v317_amenra_reverse_fallback import relevant as v317_reverse_relevant
 
 
 from v194_matcher_metadata import canonical_artist, canonical_title
@@ -92,6 +93,7 @@ MATCHER_RETRY_RULES = (
     "v310_release_retrieval",
     "v312_dec15_release_recovery",
     "v316_remaster_recovery",
+    "v317_owner_amenra_reverse_fallback",
 )
 _RULE_HISTORY = "__v203_matcher_upgrade_retried_rules"
 _LAST_RELEASE = "__v203_matcher_upgrade_last_release"
@@ -231,6 +233,8 @@ def applicable_rules(artist, title):
         hits.append("v312_dec15_release_recovery")
     if v316_remaster_parts(title):
         hits.append("v316_remaster_recovery")
+    if v317_reverse_relevant(artist, title):
+        hits.append("v317_owner_amenra_reverse_fallback")
     return tuple(rule for rule in MATCHER_RETRY_RULES if rule in hits)
 
 
