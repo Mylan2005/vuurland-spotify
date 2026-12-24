@@ -4,6 +4,10 @@ on:
     branches: [main]
     paths:
       - 'vuurland_sync.py'
+      - 'dark_edge_filter.py'
+      - 'vuurland_music_policy.py'
+      - 'test_dark_edge_filter_offline.py'
+      - 'scripts/spotify_preflight.sh'
       - 'v194_matcher_metadata.py'
       - 'v200_verified_catalog_titles.py'
       - 'v207_verified_matcher_metadata.py'
