@@ -48,6 +48,9 @@ class Reporting(unittest.TestCase):
         c,_,f,_,_=analyze(["🔎 Spotify zoeken: A - B","📊 v322-search audit matched 1","📊 v322-search fresh error 1"])
         self.assertEqual(f,0)
         self.assertEqual(c["missing_identity"],1)
+    def test_only_actual_search_empty_counts(self):
+        c,_,f,_,_=analyze(["🔎 Spotify zoeken: A - B","📊 v322-search fresh empty 1", "🔎 Spotify zoeken: A - C","📊 v322-search fresh empty 0", "🔎 Spotify zoeken: A - D","📊 v322-search fresh unresolved 1"])
+        self.assertEqual((c["fresh","empty"], c["fresh","unresolved"], c["fresh","no_search"], f), (1,1,1,2))
     def test_multiple_http_calls_count_as_one_attempt(self):
         c,_,f,_,_=analyze(["🔎 Spotify zoeken: A - B","📊 v322-search fresh error 2"])
         self.assertEqual((c["fresh","attempt"], c["fresh","http_requests"], f), (1,2,1))

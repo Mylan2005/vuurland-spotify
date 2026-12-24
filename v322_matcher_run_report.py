@@ -10,7 +10,7 @@ import pathlib
 import re
 import unicodedata
 
-MARKER = re.compile(r"📊 v322-search (fresh|retry|audit) (matched|unresolved|error) ([0-9]+)$")
+MARKER = re.compile(r"📊 v322-search (fresh|retry|audit) (matched|unresolved|empty|error) ([0-9]+)$")
 START = "🔎 Spotify zoeken: "
 # Event counts, not distinct tracks or an exclusive outcome partition.
 EVENTS = (
@@ -80,10 +80,10 @@ def markdown(lines):
     if not c["markers"]:
         return "## Matcher: deze run\n\nGeen nieuwe meetmarkeringen beschikbaar; niets af te leiden uit oude logs.\n"
     rows = ["## Matcher: alleen deze Actions-run", "",
-            "| Zoekgroep | Pogingen met Search | HTTP Searches | Veilige kandidaat | Onopgelost | Zoekfouten | Geen Search (bv. locator/wacht) |",
-            "|---|---:|---:|---:|---:|---:|---:|"]
+            "| Zoekgroep | Pogingen met Search | HTTP Searches | Veilige kandidaat | Onopgelost: geen resultaten | Onopgelost: afwijzing/onbekend | Zoekfouten | Geen Search (bv. locator/wacht) |",
+            "|---|---:|---:|---:|---:|---:|---:|---:|"]
     for key, label in (("fresh","Niet eerder als misser bekend"),("retry","Bekende missers / herpogingen"),("audit","Historische audit")):
-        rows.append(f"| {label} | {c[key,'attempt']} | {c[key,'http_requests']} | {c[key,'matched']} | {c[key,'unresolved']} | {c[key,'error']} | {c[key,'no_search']} |")
+        rows.append(f"| {label} | {c[key,'attempt']} | {c[key,'http_requests']} | {c[key,'matched']} | {c[key,'empty']} | {c[key,'unresolved']} | {c[key,'error']} | {c[key,'no_search']} |")
     rows += ["", f"- Unieke radio-tekstidentiteiten in groep zonder bekende eerdere misser: **{distinct_fresh}**.",
              f"- Unieke retry-identiteiten niet in die groep deze run: **{old}**; in beide groepen: **{same_run}**.",
              f"- Met Search maar zonder toewijsbare radiotekst: **{c['missing_identity']}**.",

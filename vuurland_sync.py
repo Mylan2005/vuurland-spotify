@@ -10117,7 +10117,7 @@ def sync():
             atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
             save_cache(cache)
             return
-        print(f"📊 v322-search audit {'matched' if _audit_uri else 'unresolved'} {(SPOTIFY_SEARCH_HTTP_USED - _v322_audit_http_before)}")
+        print(f"📊 v322-search audit {'matched' if _audit_uri else ('empty' if _audit_state.get('reason') in ('no_results', 'geen_resultaten') else 'unresolved')} {(SPOTIFY_SEARCH_HTTP_USED - _v322_audit_http_before)}")
         v295.finish(_audit_row, _audit_uri, _audit_state)
         if _audit_uri:
             # One locally validated audit result may rejoin its original
@@ -10782,7 +10782,7 @@ def sync():
                 reset_live_sync_after_rate_limit(live_queue_file, cache)
                 raise
 
-            print(f"📊 v322-search {_v322_cohort} {'matched' if uri is not None else 'unresolved'} {(SPOTIFY_SEARCH_HTTP_USED - _v322_http_before)}")
+            print(f"📊 v322-search {_v322_cohort} {'matched' if uri is not None else ('empty' if matcher_state.get('reason') in ('no_results', 'geen_resultaten') else 'unresolved')} {(SPOTIFY_SEARCH_HTTP_USED - _v322_http_before)}")
             searches_used += 1
             v264.metrics(cache, item.get("source", "duyster"),
                          int(item.get("_v34_search_variant", 0) or 0),
