@@ -44,6 +44,10 @@ BRONNEN = {
     'laut_fm_prog_fm': 'laut.fm Prog FM',
     'soma_fluid': 'SomaFM Fluid',
     'kexp_mechanical_breakdown': 'KEXP Mechanical Breakdown',
+    'caprice_dream_pop': 'Radio Caprice - Dream Pop',
+    'caprice_shoegaze': 'Radio Caprice - Shoegazing',
+    'caprice_post_rock': 'Radio Caprice - Post Rock',
+    'caprice_post_punk': 'Radio Caprice - Post Punk',
 }
 SELECTIE = re.compile(r'(?:gezamenlijke FIFO:|bronrotatie:).*?\(bron:\s*([a-z0-9_]+)\)')
 ZOEKBEURT = re.compile(r'v224 Spotify-zoekbeurt:\s*([a-z0-9_]+)')

@@ -45,6 +45,7 @@ import v273_evidence_learning as v273
 import v274_playlist_source as v274
 import v275_post_rock_nation as v275
 import v282_caprice_post_metal as v282
+import v318_caprice_rock_history as v318
 import v287_pinguin_indie as v287
 from v258_matcher_triage import (classify_candidates as v258_classify, early_park_after_weak_results as v258_early_park, record_miss as v258_record_miss)
 from v250_cure_album_version import owner_approved_album_version
@@ -211,7 +212,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown")  # 36 live bronnen; geen artiestenradio of jazz-only bronnen.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown", "caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk")  # 40 live bronnen; geen artiestenradio of jazz-only bronnen.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -1345,7 +1346,8 @@ def v261_station_jingle(artist, title):
 
 def v276_non_music(source, artist, title):
     """Single conservative gate for radio ingestion, FIFO and Spotify matching."""
-    return bool(v261_station_jingle(artist, title) or v263.jingle(artist, title)
+    return bool((source in ("caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk")
+                 and v318.non_music(source, artist, title)) or v261_station_jingle(artist, title) or v263.jingle(artist, title)
                 or v256_non_music_fragment(source, artist, title)
                 or v271.radio_set(title) or v272.non_music(artist, title)
                 or is_interview_fragment(title))
@@ -7817,6 +7819,8 @@ def v96_collect_live_plays(radio_sources, cache, seen, live_queue,
         elif sid == "caprice_indie_folk":
             from v290_caprice_indie_folk import new_arrivals as folk_arrivals
             arrivals = folk_arrivals(source["tracks"], current, cache)
+        elif sid in ("caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk"):
+            arrivals = v318.new_arrivals(sid, source["tracks"], current, cache)
         elif sid == "wa3_psyrock":
             arrivals = v301.new_arrivals(source["tracks"], current, cache)
         elif sid == "kexp_astral_plane":
@@ -8640,6 +8644,10 @@ def sync():
         "laut_fm_prog_fm": ("laut.fm Prog FM", get_laut_fm_prog_fm_tracks, "__last_radio_key_laut_fm_prog_fm"),
         "soma_fluid": ("SomaFM Fluid", get_soma_fluid_tracks, "__last_radio_key_soma_fluid"),
         "kexp_mechanical_breakdown": ("KEXP Mechanical Breakdown", v302.fetch_mechanical_tracks, "__last_radio_key_kexp_mechanical_breakdown"),
+        "caprice_dream_pop": ("Radio Caprice - Dream Pop", lambda: v318.fetch_tracks("caprice_dream_pop"), "__last_radio_key_caprice_dream_pop"),
+        "caprice_shoegaze": ("Radio Caprice - Shoegazing", lambda: v318.fetch_tracks("caprice_shoegaze"), "__last_radio_key_caprice_shoegaze"),
+        "caprice_post_rock": ("Radio Caprice - Post Rock", lambda: v318.fetch_tracks("caprice_post_rock"), "__last_radio_key_caprice_post_rock"),
+        "caprice_post_punk": ("Radio Caprice - Post Punk", lambda: v318.fetch_tracks("caprice_post_punk"), "__last_radio_key_caprice_post_punk"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
     _v311_start = time.monotonic()

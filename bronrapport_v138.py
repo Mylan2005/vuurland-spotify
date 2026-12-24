@@ -41,6 +41,10 @@ ACTIVE_SOURCES = {
  'laut_fm_prog_fm': 'laut.fm Prog FM',
  'soma_fluid': 'SomaFM Fluid',
  'kexp_mechanical_breakdown': 'KEXP Mechanical Breakdown',
+ 'caprice_dream_pop': 'Radio Caprice - Dream Pop',
+ 'caprice_shoegaze': 'Radio Caprice - Shoegazing',
+ 'caprice_post_rock': 'Radio Caprice - Post Rock',
+ 'caprice_post_punk': 'Radio Caprice - Post Punk',
 }
 # Duyster is a separate archive workflow, not a live RadioBox feed.
 ARCHIVE_SOURCES = {
