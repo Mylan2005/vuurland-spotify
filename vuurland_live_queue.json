@@ -132835,12 +132835,6 @@
     "_v116_fifo_seq": 50011
   },
   {
-    "artist": "River City Extension",
-    "title": "Something Salty, Something Sweet",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 50012
-  },
-  {
     "artist": "Stereophonics",
     "title": "C'est La Vie",
     "source": "pinguin_indie",
@@ -343290,5 +343284,116 @@
     "title": "Letter By The Water",
     "source": "soma_digitalis",
     "_v116_fifo_seq": 79658
+  },
+  {
+    "artist": "Sug(r)cane",
+    "title": "Are You Right?",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 79659
+  },
+  {
+    "artist": "River City Extension",
+    "title": "Something Salty, Something Sweet",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 50012,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "21a3BKnKDlbhmMeQ9U3ydh",
+          "title": "Salt",
+          "artists": [
+            "Trixie Whitley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7ds5ZCFvvUOO4LfhjzsgLH",
+          "title": "Somehow",
+          "artists": [
+            "SONS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5zf7geVoGSwR9KawiLoKIy",
+          "title": "Gone Down the River",
+          "artists": [
+            "Fletcher C Johnson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2E4TXKWS23RBEdrJ9DZE8k",
+          "title": "Sweet Instigator",
+          "artists": [
+            "Ozark Henry"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "11Rog2AXemiY23BE8U5syG",
+          "title": "lavender salt",
+          "artists": [
+            "Emma Bale"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2QmU4B8fsyWcTQLVDl06Pk",
+          "title": "Spice - EP Version",
+          "artists": [
+            "Ravyn Lenae"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5D2GRUO3jaowaAgXwlMXMV",
+          "title": "Late To The Fire",
+          "artists": [
+            "Sam Burchfield"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2GHgR2HIPpWgjNTIpSMci6",
+          "title": "Don't Understand the Times",
+          "artists": [
+            "Dogs with Hats"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2d9DgTXpgb5ZKcwx0HoJKT",
+          "title": "Border Therapy",
+          "artists": [
+            "Karter AKA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2qxu9huBpYHm4TyKiRX9OP",
+          "title": "Lock N Key",
+          "artists": [
+            "Anella"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Something Salty, Something Sweet River City"
+      ],
+      "replay_query": "Something Salty, Something Sweet River City",
+      "hints": [],
+      "queries": [
+        "Something Salty, Something Sweet River City"
+      ],
+      "at": 1798149166,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798152766
   }
 ]
