@@ -309985,12 +309985,6 @@
     "_v116_fifo_seq": 74851
   },
   {
-    "artist": "Angel'in Heavy Syrup",
-    "title": "Why Don't You Take A Sight-seeing Bus With Me?",
-    "source": "caprice_psychedelic_rock",
-    "_v116_fifo_seq": 74853
-  },
-  {
     "artist": "Eliza",
     "title": "LAVA TREACLE",
     "source": "black_corvette",
@@ -345153,5 +345147,106 @@
     "title": "Astoria",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 79844
+  },
+  {
+    "artist": "Sarah Bethe Nelson",
+    "title": "Five Lovin' Days",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 79845
+  },
+  {
+    "artist": "Fascinating Earthbound Objects",
+    "title": "Break Free From the Atmosphere",
+    "source": "soma_digitalis",
+    "_v116_fifo_seq": 79846
+  },
+  {
+    "artist": "Angel'in Heavy Syrup",
+    "title": "Why Don't You Take A Sight-seeing Bus With Me?",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 74853,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6e1jqEcN60QoUhHewV2oaP",
+          "title": "Angelhead",
+          "artists": [
+            "Gabriel Rios"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4mAeVA6x20oWQwR2FqHfKz",
+          "title": "Angels",
+          "artists": [
+            "Emmy d'Arc"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5jhDNuxsdb5YmRCg3WiFfv",
+          "title": "Angles",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "62LgYx2uTnrpHzudCQX4xW",
+          "title": "Angel Face",
+          "artists": [
+            "Oscar and the Wolf"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "005k50cKNdWjOitdP6Y6jz",
+          "title": "Angel Face",
+          "artists": [
+            "Oscar and the Wolf"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5daBKr5JI9XMUTr9EYV0kU",
+          "title": "Angels Never Die",
+          "artists": [
+            "Lemon Straw"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Why Don't You Take A Sight-seeing Bus With Me? Angel'in Heavy"
+      ],
+      "replay_query": "Why Don't You Take A Sight-seeing Bus With Me? Angel'in Heavy",
+      "hints": [],
+      "queries": [
+        "Why Don't You Take A Sight-seeing Bus With Me? Angel'in Heavy"
+      ],
+      "at": 1798152024,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798155624
   }
 ]
