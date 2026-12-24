@@ -310717,12 +310717,6 @@
     "_v116_fifo_seq": 74836
   },
   {
-    "artist": "Db's",
-    "title": "Black And White [2024 Remaster",
-    "source": "soma_indiepop",
-    "_v116_fifo_seq": 74837
-  },
-  {
     "artist": "Orwells",
     "title": "Hippie Soldier",
     "source": "soma_indiepop",
@@ -334365,5 +334359,123 @@
     "title": "Migration",
     "source": "caprice_post_metal",
     "_v116_fifo_seq": 78311
+  },
+  {
+    "artist": "Grand Archives",
+    "title": "Louis Riel",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 78312
+  },
+  {
+    "artist": "Talk In Tongues",
+    "title": "Something Always Changes",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 78313
+  },
+  {
+    "artist": "Db's",
+    "title": "Black And White [2024 Remaster",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 74837,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "62tIlw0rjDgU0r7N1eVMXI",
+          "title": "black white",
+          "artists": [
+            "origins"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GoSY8YB2lA41C3aBFsG5x",
+          "title": "Black Video",
+          "artists": [
+            "SX"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5iGxi0OHsCzvvpM8VD227K",
+          "title": "Never Alone, Always Together",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Z69GPef2LrSC8wrDSGAoI",
+          "title": "Villains",
+          "artists": [
+            "blackwave."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2tkiTmZ2KFlr0likpfd9nI",
+          "title": "Follow GOD !",
+          "artists": [
+            "Mboy",
+            "DREEZ"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2jwP64pzEVBxDfLlISgPxV",
+          "title": "Blocked",
+          "artists": [
+            "Lil Boujee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4lhLx8WASozbTsy9v2Nfny",
+          "title": "Carz",
+          "artists": [
+            "Sir Mix-A-Lot"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3T1Wi7TBm94vlofE6yA9Ei",
+          "title": "Trash Panda. .",
+          "artists": [
+            "Cexyandiknowit"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3C9QBwo1WF6XJeUNTdG781",
+          "title": "Level Up",
+          "artists": [
+            "Lil Boujee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5dFrSSSAYcCfraWCtA2Drr",
+          "title": "Heavy Like Ground/Part of the Ground - Live at Dattera",
+          "artists": [
+            "Bravo Papa"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Black And White [2024 Remaster Db's"
+      ],
+      "replay_query": "Black And White [2024 Remaster Db's",
+      "hints": [],
+      "queries": [
+        "Black And White [2024 Remaster Db's"
+      ],
+      "at": 1798128222,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798131822
   }
 ]
