@@ -309949,12 +309949,6 @@
     "_v116_fifo_seq": 74815
   },
   {
-    "artist": "Heavy Hawaii",
-    "title": "Better Early Version",
-    "source": "caprice_chillwave",
-    "_v116_fifo_seq": 74825
-  },
-  {
     "artist": "Pretty Girls Make Graves",
     "title": "The New Romance",
     "source": "caprice_indie_rock",
@@ -344639,5 +344633,127 @@
     "title": "Never Tell Me The Odds",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 79797
+  },
+  {
+    "artist": "The Associates",
+    "title": "Fever",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 79798
+  },
+  {
+    "artist": "Heavy Hawaii",
+    "title": "Better Early Version",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 74825,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6IYpxrQfPz9uBoYGSHhGE7",
+          "title": "Better (Early Version)",
+          "artists": [
+            "Heavy Hawaii"
+          ],
+          "reason": "named_version_identity"
+        },
+        {
+          "id": "7kgJYw0D1wagiWV2rcWIhr",
+          "title": "Better Ways",
+          "artists": [
+            "Alice Mae"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7dJ612pagpwUUdyUeynQ2P",
+          "title": "Better Version",
+          "artists": [
+            "FLETCHER"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4iXFACwlxiSUOLaKt6FtG0",
+          "title": "Better Ways",
+          "artists": [
+            "Alice Mae"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5UBQcaD69Ek9V7yPzvJAyj",
+          "title": "Guess who´s back - All lined up - LongPlay",
+          "artists": [
+            "Pepe TanpaNama"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4z2LbmFWK4wVqQDzxpapb7",
+          "title": "Snow Face",
+          "artists": [
+            "Mike Viola"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3o4rFszz6sGzNS9ZBOLtTJ",
+          "title": "The Alice's Restaurant Multi-Colored Rainbow Roach Affair",
+          "artists": [
+            "Arlo Guthrie"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4obW3UzX1gNBJX8Cpuj0Nl",
+          "title": "What Are People For?",
+          "artists": [
+            "Speedy Justice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4mIthykNNKtM3A4GJPZ3sw",
+          "title": "What Are People For?",
+          "artists": [
+            "Speedy Justice"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Heavy Hawaii Better Early Version"
+      ],
+      "replay_query": "Heavy Hawaii Better Early Version",
+      "hints": [
+        {
+          "title": "Better (Early Version)",
+          "artists": [
+            "Heavy Hawaii"
+          ],
+          "id": "6IYpxrQfPz9uBoYGSHhGE7",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Heavy Hawaii Better Early Version"
+      ],
+      "at": 1798151274,
+      "reason": "identity_found_other_guard"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798154874
   }
 ]
