@@ -138011,12 +138011,6 @@
     "_v116_fifo_seq": 51002
   },
   {
-    "artist": "Totally Enormous Extinct Dinosaurs",
-    "title": "Blood In The Snow",
-    "source": "rtbf_jam",
-    "_v116_fifo_seq": 51004
-  },
-  {
     "artist": "Leap",
     "title": "Show Me The Way You Love",
     "source": "radio_britannia",
@@ -329616,13 +329610,6 @@
     "_v116_fifo_seq": 77653
   },
   {
-    "artist": "Kareen Lomax",
-    "title": "Offline",
-    "source": "rtbf_jam",
-    "_v116_fifo_seq": 50271,
-    "_v34_retry_at": 1798121715
-  },
-  {
     "artist": "UNKLE",
     "title": "Ablivion",
     "source": "radio_robotic",
@@ -332642,5 +332629,157 @@
     "title": "Heaven",
     "source": "black_corvette",
     "_v116_fifo_seq": 78072
+  },
+  {
+    "artist": "Whitelands feat. Dottie",
+    "title": "Tell Me About It",
+    "source": "dkfm_edge",
+    "_v34_search_variant": 0,
+    "_v270_retry": true,
+    "_v116_fifo_seq": 78073
+  },
+  {
+    "artist": "Kareen Lomax",
+    "title": "Offline",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 50271,
+    "_v34_retry_at": 1798128332
+  },
+  {
+    "artist": "Totally Enormous Extinct Dinosaurs",
+    "title": "Blood In The Snow",
+    "source": "rtbf_jam",
+    "_v116_fifo_seq": 51004,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5yiEvFextSviCStbutB8UI",
+          "title": "Blood In The Snow",
+          "artists": [
+            "TEED"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "49vNlVxrCBf5WwUCDySVuN",
+          "title": "Blood In The Snow - Tibi Dabo Remix",
+          "artists": [
+            "TEED",
+            "Tibi Dabo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ag3U12m7371oXpvc5kpZc",
+          "title": "Blood in the Snow",
+          "artists": [
+            "TEED"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5nZNyklqjlGFc1NY6VWWsO",
+          "title": "Blood in the Snow",
+          "artists": [
+            "TEED"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "37kbYkuuT3zrFNoEXUdtDS",
+          "title": "Wounded Soldier",
+          "artists": [
+            "Interpol"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6ZjxHkvvY7aPvOok9IEtFA",
+          "title": "Clara",
+          "artists": [
+            "Scott Walker"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0jv5VgdENAPV7lHtBlsaXE",
+          "title": "Blood of the Fang",
+          "artists": [
+            "clipping."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0xOdbTidrGK6PT9kBHdoY0",
+          "title": "Tin (The Manhole)",
+          "artists": [
+            "Everything Everything"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6cCEmYRUrjcBi7PcnH7vRP",
+          "title": "Brotherhood",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ETvqF6fCwAcGjI7OEZlRh",
+          "title": "Brotherhood",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Blood In The Snow Totally Enormous"
+      ],
+      "replay_query": "Blood In The Snow Totally Enormous",
+      "hints": [
+        {
+          "title": "Blood In The Snow",
+          "artists": [
+            "TEED"
+          ],
+          "id": "5yiEvFextSviCStbutB8UI",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Blood in the Snow",
+          "artists": [
+            "TEED"
+          ],
+          "id": "2ag3U12m7371oXpvc5kpZc",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Blood in the Snow",
+          "artists": [
+            "TEED"
+          ],
+          "id": "5nZNyklqjlGFc1NY6VWWsO",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Blood In The Snow Totally Enormous"
+      ],
+      "at": 1798124737,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798128337
   }
 ]
