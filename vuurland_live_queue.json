@@ -310678,12 +310678,6 @@
     "_v116_fifo_seq": 74782
   },
   {
-    "artist": "Pete Kuzma featuring Bilal",
-    "title": "High & Dry (Radio Edit)",
-    "source": "soma_lush",
-    "_v116_fifo_seq": 74787
-  },
-  {
     "artist": "Celestial Bums",
     "title": "The Letters",
     "source": "soma_indiepop",
@@ -331413,5 +331407,134 @@
     "title": "Think Aboutcha",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 77871
+  },
+  {
+    "artist": "The Wooden Sky",
+    "title": "I'm Your Man",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 77872
+  },
+  {
+    "artist": "Sweet Smell Of Shining",
+    "title": "The Most Striking Step",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 77873
+  },
+  {
+    "artist": "Pete Kuzma featuring Bilal",
+    "title": "High & Dry (Radio Edit)",
+    "source": "soma_lush",
+    "_v116_fifo_seq": 74787,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1H3KHy2gKWiFQOPIKiPu8X",
+          "title": "High & Dry (Remaster)",
+          "artists": [
+            "Pete Kuzma"
+          ],
+          "reason": "version_fallback_identity"
+        },
+        {
+          "id": "29mtMupE3qrkjtnkWaqjdd",
+          "title": "High on a Wire",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4HlcgEL4LzAPTULjdotvqJ",
+          "title": "Cactus Rhythm - Mike Ferlin Mix",
+          "artists": [
+            "Plexus",
+            "Mike Ferlin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Eob4vmlBF2GBk6soMRfOc",
+          "title": "Producelast - Radio Edit",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "49nkSqM70kMPYVJJII3Ghr",
+          "title": "High Noon",
+          "artists": [
+            "Kruder & Dorfmeister"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2LG0Ow4YPJM14THNlz58GZ",
+          "title": "High Wire",
+          "artists": [
+            "Trixie Whitley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "68ZIkMzA5L8ws1SuEIiyHH",
+          "title": "Paranoid in Moscow - Torpedo Mix",
+          "artists": [
+            "Pat Krimson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2VCgXl6dU4VEDrDjoKWTlp",
+          "title": "On and On",
+          "artists": [
+            "X-Session"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "67Jnpu4SRmnoVfT3nceVXm",
+          "title": "Las Casitas del Barrio Alto",
+          "artists": [
+            "Victor Jara"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Pete Kuzma \"High & Dry\" radio edit"
+      ],
+      "replay_query": "Pete Kuzma \"High & Dry\" radio edit",
+      "hints": [
+        {
+          "title": "High & Dry - Remastered",
+          "artists": [
+            "Pete Kuzma"
+          ],
+          "id": "1H3KHy2gKWiFQOPIKiPu8X",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Pete Kuzma \"High & Dry\" radio edit"
+      ],
+      "at": 1798121576,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798125176
   }
 ]
