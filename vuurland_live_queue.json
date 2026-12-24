@@ -314151,12 +314151,6 @@
     "_v116_fifo_seq": 75380
   },
   {
-    "artist": "The Free Design",
-    "title": "Shepards and Wisemen",
-    "source": "kexp_astral_plane",
-    "_v116_fifo_seq": 75381
-  },
-  {
     "artist": "Rotary Connection",
     "title": "Peace at Last",
     "source": "kexp_astral_plane",
@@ -338677,5 +338671,135 @@
     "title": "Nuit Fantome",
     "source": "caprice_indie_rock",
     "_v116_fifo_seq": 78980
+  },
+  {
+    "artist": "Chairlift",
+    "title": "Unfinished Business",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 78981
+  },
+  {
+    "artist": "XX Teens",
+    "title": "For Brian Haw",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 78982
+  },
+  {
+    "artist": "Andrew Plummer",
+    "title": "Lost Property",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 78983
+  },
+  {
+    "artist": "Man or Astro-man?",
+    "title": "D:contamination",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 78984
+  },
+  {
+    "artist": "The Free Design",
+    "title": "Shepards and Wisemen",
+    "source": "kexp_astral_plane",
+    "_v116_fifo_seq": 75381,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7Juq8RQj5P0cexLR6NsFOk",
+          "title": "Wisemen - Live in Ireland",
+          "artists": [
+            "James Blunt"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6MFWhzNSsLdW3WtsuBZsOg",
+          "title": "She's Gone",
+          "artists": [
+            "Bob Marley & The Wailers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2zLFYo8xrEBwCHAmTLeUuY",
+          "title": "A Design for Life",
+          "artists": [
+            "Manic Street Preachers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "13otWLjL9pyDbK4u2435PZ",
+          "title": "She's Gone",
+          "artists": [
+            "Bob Marley & The Wailers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5JKaqtnEhwIbbHPC2GrVKD",
+          "title": "(Not A) Housewife",
+          "artists": [
+            "Glints",
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6t7DnGhWIYG7yd9fXCn1Rm",
+          "title": "Housewife",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0OHZwPWgJBh8H1t77f8FBr",
+          "title": "Einstein Brain",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0tWNYqXo4CsE13esyIpPm5",
+          "title": "The Untrained Eye",
+          "artists": [
+            "Cherch"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5tXI6Yv1fsvarCXGN4QgDc",
+          "title": "T.Swizzle",
+          "artists": [
+            "Kirious"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Free Design Shepards and Wisemen"
+      ],
+      "replay_query": "Free Design Shepards and Wisemen",
+      "hints": [],
+      "queries": [
+        "Free Design Shepards and Wisemen"
+      ],
+      "at": 1798138601,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798142201
   }
 ]
