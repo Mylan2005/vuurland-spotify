@@ -7561,6 +7561,121 @@ def normalize_radio_artists(artist_text):
     ]
 
 
+class V323PlaylistKeys(set):
+    """Ephemeral, exact candidate index. Never saved to disk or used as new matching rules."""
+
+    def __init__(self, values=()):
+        super().__init__(values)
+        self._v323_index = None
+
+    def _index(self):
+        if self._v323_index is None:
+            artists, exact, first, member, titles = {}, {}, {}, {}, {}
+            for key in self:
+                if "|||" not in key:
+                    continue
+                artist, title = key.split("|||", 1)
+                artists.setdefault(artist, []).append(key)
+                titles.setdefault(title, []).append(key)
+            for artist in artists:
+                exact.setdefault(normalize_match(artist), set()).add(artist)
+                parts = v71_credit_parts(artist)
+                if parts:
+                    first.setdefault(parts[0], set()).add(artist)
+                    for part in set(parts):
+                        member.setdefault(part, set()).add(artist)
+            self._v323_index = artists, exact, first, member, titles
+        return self._v323_index
+
+    def artist_candidates(self, requested):
+        artists, exact, first, member, _ = self._index()
+        matched = set()
+        for value in requested:
+            matched.update(exact.get(normalize_match(value), ()))
+            parts = v71_credit_parts(value)
+            if len(parts) == 1:
+                matched.update(first.get(parts[0], ()))
+            elif len(parts) > 1:
+                # The original rule requires the full requested collaboration
+                # to be a subset of the saved credit (not a fuzzy match).
+                buckets = [member.get(part, set()) for part in set(parts)]
+                matched.update(set.intersection(*buckets))
+        return (key for artist in matched for key in artists[artist])
+
+    def title_candidates(self, title):
+        return self._index()[4].get(title, ())
+
+    # All mutating set operations invalidate the ephemeral index. The
+    # historical set remains the single source of truth.
+    def add(self, value):
+        self._v323_index = None
+        return super().add(value)
+
+    def update(self, *values):
+        self._v323_index = None
+        return super().update(*values)
+
+    def discard(self, value):
+        self._v323_index = None
+        return super().discard(value)
+
+    def remove(self, value):
+        self._v323_index = None
+        return super().remove(value)
+
+    def pop(self):
+        self._v323_index = None
+        return super().pop()
+
+    def clear(self):
+        self._v323_index = None
+        return super().clear()
+
+    def difference_update(self, *values):
+        self._v323_index = None
+        return super().difference_update(*values)
+
+    def intersection_update(self, *values):
+        self._v323_index = None
+        return super().intersection_update(*values)
+
+    def symmetric_difference_update(self, value):
+        self._v323_index = None
+        return super().symmetric_difference_update(value)
+
+    def __ior__(self, value):
+        self._v323_index = None
+        return super().__ior__(value)
+
+    def __iand__(self, value):
+        self._v323_index = None
+        return super().__iand__(value)
+
+    def __isub__(self, value):
+        self._v323_index = None
+        return super().__isub__(value)
+
+    def __ixor__(self, value):
+        self._v323_index = None
+        return super().__ixor__(value)
+
+
+def v323_readonly_matcher():
+    """Reuse an index within a helper whose playlist set is read-only."""
+    previous = None
+    indexed = None
+
+    def matches(artist, title, keys):
+        nonlocal previous, indexed
+        if isinstance(keys, V323PlaylistKeys):
+            return radio_matches_playlist(artist, title, keys)
+        if keys is not previous:
+            previous = keys
+            indexed = V323PlaylistKeys(keys)
+        return radio_matches_playlist(artist, title, indexed)
+    return matches
+
+
 def radio_matches_playlist(
     artist_text,
     title,
@@ -7659,14 +7774,18 @@ def radio_matches_playlist(
     # v71: deel dezelfde lied-identiteit over gewone, live-, remaster-
     # en mixversies. Een Spotify-song met een andere ISRC is geen reden
     # om hetzelfde lied opnieuw toe te voegen.
-    for key in playlist_keys:
+    candidate_lookup = getattr(playlist_keys, "artist_candidates", None)
+    candidates = (candidate_lookup([*radio_artists, artist_text])
+                  if candidate_lookup else playlist_keys)
+    for key in candidates:
         if '|||' not in key:
             continue
         saved_artist, saved_title = key.split('|||', 1)
-        if v71_same_song_title(playlist_match_title, saved_title, artist_text) and (
-            any(v71_same_artist_credit(a, saved_artist) for a in radio_artists)
-            or v71_same_artist_credit(artist_text, saved_artist)
-        ):
+        # Re-evaluate the exact legacy predicates; only enumeration is faster.
+        # The cheap artist check comes before the version-aware title check.
+        if (any(v71_same_artist_credit(a, saved_artist) for a in radio_artists)
+                or v71_same_artist_credit(artist_text, saved_artist)) and (
+                v71_same_song_title(playlist_match_title, saved_title, artist_text)):
             return True
 
     # Elke afzonderlijke artiest controleren.
@@ -7678,7 +7797,8 @@ def radio_matches_playlist(
         # Ook schrijfwijzen met/zonder spaties.
         compact_key = compact_artist(artist)
 
-        for playlist_key in playlist_keys:
+        title_lookup = getattr(playlist_keys, "title_candidates", None)
+        for playlist_key in (title_lookup(title_key) if title_lookup else playlist_keys):
 
             if "|||" not in playlist_key:
                 continue
@@ -7810,11 +7930,11 @@ def v47_collect_radio_history(radio_sources, cache, seen, live_queue, matching_v
 # v96: Detecteer nieuwe uitzendingen via de VORIGE RadioBox-meting,
 # niet via het levenslange ontdekkingsgeheugen van v47.
 def v96_collect_live_plays(radio_sources, cache, seen, live_queue,
-                           matching_version=35):
+                           matching_version=35, playlist_keys_factory=set):
     snapshots = cache.setdefault("__v96_radio_snapshots", {})
     snapshot_times = cache.setdefault("__v174_radio_snapshot_times", {})
     scan_complete = cache.get("__v159_rebuild_scanned") == "vuurland-live-only-rescan-v172-2026-10-29"
-    playlist_keys = set(cache.get("__playlist_keys", [])) if scan_complete else set()
+    playlist_keys = playlist_keys_factory(cache.get("__playlist_keys", [])) if scan_complete else playlist_keys_factory()
     known_queue = {_v47_key(x.get("artist", ""), x.get("title", ""))
                    for x in live_queue if isinstance(x, dict)}
     discovered = cache.setdefault("__v47_radio_discovered", {})
@@ -9131,7 +9251,8 @@ def sync():
             cache[source["cache_key"]] = _v47_key(artist, title)
 
     added_to_live_queue = v96_collect_live_plays(
-        radio_sources, cache, seen, live_queue, MATCHING_RULES_VERSION)
+        radio_sources, cache, seen, live_queue, MATCHING_RULES_VERSION,
+        playlist_keys_factory=V323PlaylistKeys)
     if added_to_live_queue:
         print(f"🆕 {added_to_live_queue} beschikbare RadioBox-titels in wachtrij.")
     else:
@@ -9154,7 +9275,7 @@ def sync():
         cache, live_queue, seen,
         active_sources=RADIO_SOURCE_ORDER,
         make_key=_v47_key,
-        in_playlist=radio_matches_playlist,
+        in_playlist=v323_readonly_matcher(),
         eligible=_v194_eligible,
     )
 
@@ -9163,7 +9284,7 @@ def sync():
     # Only existing failed queue items are unlocked; never invent radio plays.
     if not cache.get("__lorelei_salone_alias_retry"):
         _v279_refreshed = 0
-        _v279_playlist = set(cache.get("__playlist_keys", []) or [])
+        _v279_playlist = V323PlaylistKeys(cache.get("__playlist_keys", []) or [])
         for _v279_item in live_queue:
             if not isinstance(_v279_item, dict) or v274.direct_uri(_v279_item):
                 continue
@@ -9208,7 +9329,7 @@ def sync():
         cache, live_queue, seen,
         active_sources=RADIO_SOURCE_ORDER,
         make_key=_v47_key,
-        in_playlist=radio_matches_playlist,
+        in_playlist=v323_readonly_matcher(),
         eligible=_v194_eligible,
     )
 
@@ -9233,7 +9354,7 @@ def sync():
             "expliciet uitgesloten opname",
         )
 
-    duyster_added = v274.enqueue_recent(cache, live_queue, seen, data_dir=DATA_DIR, key_func=_v47_key, allowed=_duyster_song_allowed, in_playlist=radio_matches_playlist)
+    duyster_added = v274.enqueue_recent(cache, live_queue, seen, data_dir=DATA_DIR, key_func=_v47_key, allowed=_duyster_song_allowed, in_playlist=v323_readonly_matcher())
     if duyster_added:
         print("🎵 Duyster-archief toegevoegd aan de gewone Spotify-FIFO.")
     # Bewaar archiefcursor en FIFO vóór elke Spotify-cooldown/early return.
@@ -9247,7 +9368,7 @@ def sync():
         discovered_vuurland = set(cache.get("__v47_radio_discovered", {}).get("vuurland", []))
         queued_now = {_v47_key(x.get("artist", ""), x.get("title", ""))
                       for x in live_queue if isinstance(x, dict)}
-        existing_keys = set(cache.get("__playlist_keys", []))
+        existing_keys = V323PlaylistKeys(cache.get("__playlist_keys", []))
         existing_uris = set(cache.get("__playlist_uris", []))
         for artist, title in (("Noah Kahan", "Porch Light"),
                               ("AURORA", "The Flood")):
@@ -9452,7 +9573,7 @@ def sync():
     # SPOTIFY PLAYLIST CACHE
     # ---------------------------------
 
-    playlist_keys = set(
+    playlist_keys = V323PlaylistKeys(
         cache.get("__playlist_keys", [])
     )
 
@@ -9668,13 +9789,13 @@ def sync():
         )
 
         if active_volume_number <= 1:
-            playlist_keys = set()
+            playlist_keys = V323PlaylistKeys()
             playlist_uris = set()
             playlist_isrcs = set()
         else:
             # Gesloten volumes blijven in de globale dedupe-cache.
             # Alleen het actieve volume wordt opnieuw gescand.
-            playlist_keys = set(cache.get("__playlist_keys", []))
+            playlist_keys = V323PlaylistKeys(cache.get("__playlist_keys", []))
             playlist_uris = set(cache.get("__playlist_uris", []))
             playlist_isrcs = set(cache.get("__playlist_isrcs", []))
 
@@ -9698,7 +9819,7 @@ def sync():
                 "uri_isrc": spotify_uri_isrc,
                 "isrc_entries": {},
             }
-        playlist_keys = set(stage["keys"])
+        playlist_keys = V323PlaylistKeys(stage["keys"])
         playlist_uris = set(stage["uris"])
         playlist_isrcs = set(stage["isrcs"])
         spotify_uri_isrc = dict(stage["uri_isrc"])
@@ -9976,7 +10097,7 @@ def sync():
         else:
             # De officiële dedupe-cache blijft leidend tijdens het scannen.
             # Stagegegevens mogen geen onvolledige playlist voorstellen.
-            playlist_keys = set(cache.get("__playlist_keys", []))
+            playlist_keys = V323PlaylistKeys(cache.get("__playlist_keys", []))
             playlist_uris = set(cache.get("__playlist_uris", []))
             playlist_isrcs = set(cache.get("__playlist_isrcs", []))
             spotify_uri_isrc = dict(cache.get("__spotify_uri_isrc", {}))
@@ -10124,7 +10245,7 @@ def sync():
             # station FIFO now. No direct URI addition or extra API request.
             v203_release_matcher_upgrade(
                 cache, live_queue, seen, active_sources=RADIO_SOURCE_ORDER,
-                make_key=_v47_key, in_playlist=radio_matches_playlist,
+                make_key=_v47_key, in_playlist=v323_readonly_matcher(),
                 eligible=_v194_eligible, verified_key=_audit_key)
         atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
         save_cache(cache)
@@ -11224,6 +11345,9 @@ def sync():
         print(f"⏱️ v311: geen toevoeging in dit slot; zoekbeurten {searches_used}, "
               f"overgeslagen bronnen {len(exhausted_sources)}, radio {_v311_radio_seconds:.1f}s, "
               f"totale verwerking {time.monotonic()-_v311_start:.1f}s.")
+    else:
+        print(f"⏱️ v311: toevoeging voltooid; radio {_v311_radio_seconds:.1f}s, "
+              f"totale verwerking {time.monotonic()-_v311_start:.1f}s (v323).")
 
 
 # =========================
