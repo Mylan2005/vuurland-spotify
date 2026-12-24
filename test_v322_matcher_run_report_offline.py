@@ -24,6 +24,9 @@ class Reporting(unittest.TestCase):
             "⏭️ Stationjingle geblokkeerd: Fictief",
             "⏭️ Zelfde Spotify-opname staat al in playlist: Fictief",
             "⏳ Alternatieve Spotify-zoekpoging wacht tot later.",
+            "📊 v150 SPOTIFY-BUDGET: slot geopend.",
+            "🌱 v146 RADIO-ONLY: volgend slot over 120s.",
+            "geen van de kaarten is geldig",
             "✅ Toegevoegd: Music - Stationjingle geblokkeerd:",
         ]
         c,e,f,o,b=analyze(lines)
@@ -33,6 +36,8 @@ class Reporting(unittest.TestCase):
         assert c["fresh","no_search"] == 2 and c["missing_identity"] == 1
         assert c["fresh","error_before_search"] == 1
         assert e["excluded"] == e["duplicate"] == e["wait"] == 1
+        assert e["budget_notice"] == 2
+        assert c["fresh","http_requests"] == 3
         output=markdown(lines)
         for identity in ("Artist A","Artist B","Secret","Fictief","Locator"):
             self.assertNotIn(identity,output)
@@ -43,6 +48,9 @@ class Reporting(unittest.TestCase):
         c,_,f,_,_=analyze(["🔎 Spotify zoeken: A - B","📊 v322-search audit matched 1","📊 v322-search fresh error 1"])
         self.assertEqual(f,0)
         self.assertEqual(c["missing_identity"],1)
+    def test_multiple_http_calls_count_as_one_attempt(self):
+        c,_,f,_,_=analyze(["🔎 Spotify zoeken: A - B","📊 v322-search fresh error 2"])
+        self.assertEqual((c["fresh","attempt"], c["fresh","http_requests"], f), (1,2,1))
 
 if __name__ == "__main__":
     unittest.main()
