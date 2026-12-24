@@ -333,6 +333,9 @@ jobs:
       - name: Maak matcher-rapport (offline)
         if: always()
         run: python3 v64_matcher_report.py vuurland_matcher_sync.log
+      - name: Matcher-resultaten per nieuwe en oude zoekgroep
+        if: always()
+        run: python3 v322_matcher_run_report.py vuurland_matcher_sync.log >> "$GITHUB_STEP_SUMMARY"
       - name: Downloadbaar matcher-rapport
         if: always()
         uses: actions/upload-artifact@v4
