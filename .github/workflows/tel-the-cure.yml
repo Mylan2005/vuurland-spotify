@@ -1,0 +1,44 @@
+name: The Cure - eenmalige wachtrijtelling
+on:
+  push:
+    branches:
+      - diagnose-the-cure-queue-20261224
+    paths:
+      - '.github/workflows/tel-the-cure.yml'
+permissions:
+  contents: read
+jobs:
+  count:
+    name: Tel uitsluitend The Cure
+    runs-on: ubuntu-latest
+    outputs:
+      count: ${{ steps.count.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: vuurland_live_queue.json
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+          fetch-depth: 1
+      - id: count
+        name: Bereken alleen het aantal
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os
+          with open('vuurland_live_queue.json', encoding='utf-8') as f:
+              queue = json.load(f)
+          if not isinstance(queue, list):
+              raise SystemExit('Onverwacht wachtrijformaat')
+          count = sum(1 for item in queue if isinstance(item, dict)
+                      and ' '.join(str(item.get('artist', '')).casefold().split()) == 'the cure')
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
+              f.write(f'count={count}\n')
+          PY
+  report:
+    needs: count
+    name: "The Cure - ${{ needs.count.outputs.count }} nummers in wachtrij"
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Telling voltooid'
