@@ -10107,14 +10107,17 @@ def sync():
             save_cache(cache)
             return
         _audit_state = dict(_audit_row.get("state", {}))
+        _v322_audit_http_before = SPOTIFY_SEARCH_HTTP_USED
         try:
             _audit_uri = v295.lookup(_audit_row, _audit_state, find_spotify_track)
         except (RuntimeError, NameError) as _audit_error:
             # A transport/rate/scope error is NOT evidence that a song is absent.
+            print(f"📊 v322-search audit error {int(SPOTIFY_SEARCH_HTTP_USED > _v322_audit_http_before)}")
             print(f"⚠️ v295 cataloguscontrole uitgesteld: {_audit_error}")
             atomic_save_json(live_queue_file, live_queue, indent=2, ensure_ascii=False)
             save_cache(cache)
             return
+        print(f"📊 v322-search audit {'matched' if _audit_uri else 'unresolved'} {int(SPOTIFY_SEARCH_HTTP_USED > _v322_audit_http_before)}")
         v295.finish(_audit_row, _audit_uri, _audit_state)
         if _audit_uri:
             # One locally validated audit result may rejoin its original
@@ -10734,6 +10737,8 @@ def sync():
             save_cache(cache)
             print(f"🎯 v224 Spotify-zoekbeurt: {selected_source}")
 
+            _v322_cohort = "retry" if v270.historical_miss(item, cache, _v47_key) else "fresh"
+            _v322_http_before = SPOTIFY_SEARCH_HTTP_USED
             try:
 
                 matcher_state = item.setdefault("_v264_matcher", {})
@@ -10745,6 +10750,7 @@ def sync():
                 )
 
             except NameError as error:
+                print(f"📊 v322-search {_v322_cohort} error {int(SPOTIFY_SEARCH_HTTP_USED > _v322_http_before)}")
                 # A matcher scope/name bug must not mark a track as missing.
                 # Preserve the queue item and defer this search, not Spotify writes.
                 import traceback
@@ -10760,6 +10766,7 @@ def sync():
                 continue
 
             except RuntimeError as error:
+                print(f"📊 v322-search {_v322_cohort} error {int(SPOTIFY_SEARCH_HTTP_USED > _v322_http_before)}")
                 if v255_search_server_failure(error):
                     # v255: keep track and version identity. No false "miss",
                     # no global Spotify 5xx timer, and no immediate retry.
@@ -10775,6 +10782,7 @@ def sync():
                 reset_live_sync_after_rate_limit(live_queue_file, cache)
                 raise
 
+            print(f"📊 v322-search {_v322_cohort} {'matched' if uri is not None else 'unresolved'} {int(SPOTIFY_SEARCH_HTTP_USED > _v322_http_before)}")
             searches_used += 1
             v264.metrics(cache, item.get("source", "duyster"),
                          int(item.get("_v34_search_variant", 0) or 0),

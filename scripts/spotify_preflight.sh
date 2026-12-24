@@ -138,3 +138,5 @@ python3 -m unittest -v test_v316_remaster_audit_offline.py
 # v317: explicit owner-approved reverse-title fallback; no extra request.
 python3 test_v317_amenra_reverse_fallback_offline.py
 python3 test_v318_caprice_rock_history_offline.py
+
+python3 -m unittest -v test_v322_matcher_run_report_offline.py
