@@ -310219,12 +310219,6 @@
     "_v116_fifo_seq": 74793
   },
   {
-    "artist": "Pivot",
-    "title": "Didn't I Furious",
-    "source": "caprice_math_rock",
-    "_v116_fifo_seq": 74805
-  },
-  {
     "artist": "Junior's Eyes",
     "title": "Imagination",
     "source": "caprice_psychedelic_rock",
@@ -339699,5 +339693,147 @@
     "title": "Blacker Than Blue",
     "source": "caprice_darkwave",
     "_v116_fifo_seq": 79092
+  },
+  {
+    "artist": "Palm Haze",
+    "title": "Wildflower",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 79093
+  },
+  {
+    "artist": "Bayonne",
+    "title": "Ogygen (Radio Edit)",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 79094
+  },
+  {
+    "artist": "Pivot",
+    "title": "Didn't I Furious",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 74805,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3athjRhbjZxoEpV2Fp1Mcp",
+          "title": "Didn't I Furious",
+          "artists": [
+            "PVT"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "110KtJQCgB5u0dvXt8PZyn",
+          "title": "Didn't I Furious",
+          "artists": [
+            "PVT"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0ZnzNmUyFkMTZRXxVb4rk0",
+          "title": "Angels and Angles",
+          "artists": [
+            "Late Night Alumni"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "17mXHt73LCLF252X533SEK",
+          "title": "Adrenaline!",
+          "artists": [
+            "The Roots",
+            "Dice Raw",
+            "Beanie Sigel"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1yBdZjiYNjwcov16Z7nGud",
+          "title": "Adrenaline!",
+          "artists": [
+            "The Roots",
+            "Dice Raw",
+            "Beanie Sigel"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3mTBcwM1BTiF6HR7D0SIcH",
+          "title": "PROM/KING",
+          "artists": [
+            "Saba"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2gfssLSjUEqJnrGyHMWemS",
+          "title": "Feel Alive (feat. Lil Tracy)",
+          "artists": [
+            "Brennan Savage"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ZSNhavgktBnpw28SPEy9b",
+          "title": "you did not sign up for this",
+          "artists": [
+            "Judith"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Didn't I Furious Pivot"
+      ],
+      "replay_query": "Didn't I Furious Pivot",
+      "hints": [
+        {
+          "title": "Didn't I Furious",
+          "artists": [
+            "PVT"
+          ],
+          "id": "3athjRhbjZxoEpV2Fp1Mcp",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Didn't I Furious",
+          "artists": [
+            "PVT"
+          ],
+          "id": "110KtJQCgB5u0dvXt8PZyn",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Didn't I Furious Pivot"
+      ],
+      "at": 1798140314,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798143914
   }
 ]
