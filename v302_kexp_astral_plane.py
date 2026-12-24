@@ -136,3 +136,24 @@ def mechanical_arrivals(tracks,current,cache):
         cache[MECHANICAL_STATE]=max(row[0] for row in rows)
         return []
     return cursor_arrivals(tracks,current,cache,state=MECHANICAL_STATE)
+
+PACIFIC_STATE="__v320_kexp_pacific_notions_cursor_ns"
+
+def read_pacific(now, fetch=fetch_json):
+    # Official programme 24, Sunday 06:00–09:00 Seattle time.
+    return read_episode(now, fetch, program=24, program_name="Pacific Notions",
+                        weekday=6, hour=6, duration=3)
+
+def fetch_pacific_tracks():
+    return _fetch_cached(read_pacific, "vuurland_kexp_pacific_notions.json",
+                         "KEXP Pacific Notions")
+
+def pacific_arrivals(tracks,current,cache):
+    # Establish a live baseline, without importing an earlier episode.
+    rows=getattr(tracks,"rows",[])
+    if not rows or len(rows)!=len(current):
+        return []
+    if PACIFIC_STATE not in cache:
+        cache[PACIFIC_STATE]=max(row[0] for row in rows)
+        return []
+    return cursor_arrivals(tracks,current,cache,state=PACIFIC_STATE)
