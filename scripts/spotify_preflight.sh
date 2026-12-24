@@ -134,3 +134,6 @@ python3 -m unittest -v test_v315_radio_spelling_offline.py
 
 # v316: pure mastering variants and bounded historical miss recovery.
 python3 -m unittest -v test_v316_remaster_audit_offline.py
+
+# v317: explicit owner-approved reverse-title fallback; no extra request.
+python3 test_v317_amenra_reverse_fallback_offline.py
