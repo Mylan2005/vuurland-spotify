@@ -310678,12 +310678,6 @@
     "_v116_fifo_seq": 74782
   },
   {
-    "artist": "Anois",
-    "title": "#3",
-    "source": "soma_digitalis",
-    "_v116_fifo_seq": 74786
-  },
-  {
     "artist": "Pete Kuzma featuring Bilal",
     "title": "High & Dry (Radio Edit)",
     "source": "soma_lush",
@@ -331276,5 +331270,70 @@
     "title": "Elephant (Todd Rundgren Remix)",
     "source": "caprice_psychedelic_rock",
     "_v116_fifo_seq": 77857
+  },
+  {
+    "artist": "Danger Mouse & Sparklehorse",
+    "title": "Everytime I'm With You (feat. Jason Lytle)",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 77858
+  },
+  {
+    "artist": "Anois",
+    "title": "#3",
+    "source": "soma_digitalis",
+    "_v116_fifo_seq": 74786,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "72a0wMR4OqHACQEViL7spu",
+          "title": "memories of you",
+          "artists": [
+            "Anoice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7cFtwSeel7L79hfWKQOn9c",
+          "title": "[Untitled] 3",
+          "artists": [
+            "Anoice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6RnQBwLqStrHBJ5Lg1Xrwb",
+          "title": "at 3 o'clock (feat. Anoice) [Concert in Tokyo 2022]",
+          "artists": [
+            "Yuki Murata",
+            "Anoice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "333rvlNkTFxkQWhImpngvl",
+          "title": "day3 (feat. Anoice)",
+          "artists": [
+            "Takahiro Kido",
+            "Anoice"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Anois\" track:\"3\""
+      ],
+      "replay_query": "artist:\"Anois\" track:\"3\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Anois\" track:\"3\""
+      ],
+      "at": 1798121287,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798124887
   }
 ]
