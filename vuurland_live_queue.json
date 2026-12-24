@@ -23643,15 +23643,6 @@
     "_v116_fifo_seq": 28824
   },
   {
-    "artist": "Secret Shine",
-    "title": "Each Time",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 11673,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1795191598,
-    "_v270_retry": true
-  },
-  {
     "artist": "SPOON",
     "title": "Wild",
     "source": "dark_edge",
@@ -334187,12 +334178,6 @@
     "_v116_fifo_seq": 78286
   },
   {
-    "artist": "Rosie Thomas",
-    "title": "Christmas Don't Be Late (Alvin and the Chipmunks cover)",
-    "source": "big_sonic_heaven",
-    "_v116_fifo_seq": 78287
-  },
-  {
     "artist": "A Sunny Day In Glasgow",
     "title": "Wake Up Pretty",
     "source": "caprice_shoegaze",
@@ -334525,5 +334510,129 @@
     "title": "Collider",
     "source": "caprice_indie_electronic",
     "_v116_fifo_seq": 78321
+  },
+  {
+    "artist": "Sufjan Stevens",
+    "title": "The Incarnation",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 78322
+  },
+  {
+    "artist": "Secret Shine",
+    "title": "Each Time",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 11673,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1798149967,
+    "_v270_retry": true,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5f32woQd5AwVc6iKeSPCcP",
+          "title": "Each Time",
+          "artists": [
+            "Tamino"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1LbuBcnY57NRCCVhAqTfDe",
+          "title": "Time",
+          "artists": [
+            "A Brand"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2cFGv8v5DcbJXHEdzouFne",
+          "title": "Remember Me (Lullaby)",
+          "artists": [
+            "Gael Garcia Bernal",
+            "Gabriella Flores",
+            "Libertad García Fonzi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6FpRnpIHBwgL85VI8zV2YL",
+          "title": "Taking Pictures Of You",
+          "artists": [
+            "The Kooks"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7CrTxQI4tDUqNODxzvhvmm",
+          "title": "Without You",
+          "artists": [
+            "K3VIN_G"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6ZiXmL9uuXnsC9Z4KuGVqu",
+          "title": "Mystery in Motion",
+          "artists": [
+            "TERA KIRA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5qzeBDWpk0JsH2RLNaWqGT",
+          "title": "Up and Down the River",
+          "artists": [
+            "Milton"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2wSCk4bAdByY1M0ykxrrbe",
+          "title": "Wednesday Afternoon",
+          "artists": [
+            "Olegun Gobs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "492x16qajj0hNzTaJ6xl1F",
+          "title": "Falsetto Skyline Ride",
+          "artists": [
+            "Rise & Groove"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "planned",
+      "request_kind": "search",
+      "v272_queries": [
+        "Secret Shine Each Time"
+      ],
+      "replay_query": "Secret Shine Each Time",
+      "hints": [
+        {
+          "title": "Each Time",
+          "artists": [
+            "Tamino"
+          ],
+          "id": "5f32woQd5AwVc6iKeSPCcP",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Secret Shine Each Time"
+      ],
+      "at": 1798128367,
+      "reason": "title_found_credit_differs"
+    }
   }
 ]
