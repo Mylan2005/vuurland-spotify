@@ -310279,12 +310279,6 @@
     "_v116_fifo_seq": 74827
   },
   {
-    "artist": "Chandeen",
-    "title": "Silent Gods Part 1",
-    "source": "caprice_darkwave",
-    "_v116_fifo_seq": 74830
-  },
-  {
     "artist": "Chon",
     "title": "Gift",
     "source": "caprice_math_rock",
@@ -339563,5 +339557,129 @@
     "title": "Slide",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 79087
+  },
+  {
+    "artist": "Ginge",
+    "title": "Taste It",
+    "source": "black_corvette",
+    "_v116_fifo_seq": 79088
+  },
+  {
+    "artist": "Elli Ingram",
+    "title": "Poetic Justice (Retrial)",
+    "source": "black_corvette",
+    "_v116_fifo_seq": 79089
+  },
+  {
+    "artist": "Chandeen",
+    "title": "Silent Gods Part 1",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 74830,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "75V6YU9zuNVudHDW8d5VWT",
+          "title": "Silent Days - Demo",
+          "artists": [
+            "The Bony King of Nowhere"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3zpezmSJvzTSVSIMWvjKWC",
+          "title": "Silent Days",
+          "artists": [
+            "The Bony King of Nowhere"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3vjekGT6077ebeX3eFLjyz",
+          "title": "The Silent Sky",
+          "artists": [
+            "Mauro Pawlowski"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "45tLPPqcCh6anh0CjfYWEc",
+          "title": "Silently Hurting Me",
+          "artists": [
+            "Iskander Moon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1GjERMUI5qnn7pTS5o0T9R",
+          "title": "Phantom",
+          "artists": [
+            "Temple of Asteria"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0AocSFxPQW2Ft4g51ahEOd",
+          "title": "Never Say Never (feat. Choosey)",
+          "artists": [
+            "Maker",
+            "Choosey"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Ha051gExdJ10MacAxRc3V",
+          "title": "Christmas Symbols",
+          "artists": [
+            "Nigel Gascon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4hsncV3bzuB83dBJcnSCBl",
+          "title": "Straight Out the Gate",
+          "artists": [
+            "Tech N9ne",
+            "Krizz Kaliko",
+            "Serj Tankian"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5HqsMvGUAJVoZb8KhnVvCm",
+          "title": "Byron G",
+          "artists": [
+            "Step Brothers",
+            "The Alchemist",
+            "Evidence",
+            "Domo Genesis",
+            "The Whooliganz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6mEPidijErvAVcX65poYFb",
+          "title": "Left Too Soon",
+          "artists": [
+            "Velvet Cash"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Silent Gods Part 1 Chandeen"
+      ],
+      "replay_query": "Silent Gods Part 1 Chandeen",
+      "hints": [],
+      "queries": [
+        "Silent Gods Part 1 Chandeen"
+      ],
+      "at": 1798140192,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798143792
   }
 ]
