@@ -116415,12 +116415,6 @@
     "_v116_fifo_seq": 46745
   },
   {
-    "artist": "Condre Scr",
-    "title": "The Excellent Cook",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 46746
-  },
-  {
     "artist": "Driven by Clockwork",
     "title": "Hidden Scars",
     "source": "dkfm_shoegaze",
@@ -335055,13 +335049,6 @@
     "_v116_fifo_seq": 78450
   },
   {
-    "artist": "Capulet",
-    "title": "Champ",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 46510,
-    "_v34_retry_at": 1798133993
-  },
-  {
     "artist": "Jane Weaver",
     "title": "The Revolution Of Super Visions",
     "source": "caprice_indie_folk",
@@ -338026,5 +338013,141 @@
     "title": "This Again",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 78882
+  },
+  {
+    "artist": "Capulet",
+    "title": "Champ",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 46510,
+    "_v34_retry_at": 1798140613
+  },
+  {
+    "artist": "Condre Scr",
+    "title": "The Excellent Cook",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 46746,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0kJOLDO4Y0KRJzjEu7ZIyS",
+          "title": "The Wanderer",
+          "artists": [
+            "Condor Gruppe"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2XBIauoQUfeMlsmhulGxLw",
+          "title": "Cloud 9",
+          "artists": [
+            "Sylvie Kreusch"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "71BlEH4UzwQ2RBYrpKv4HJ",
+          "title": "⁠⁠Q&A with Myself",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4bkBnZ7QIrMdfF8YqLqIyK",
+          "title": "Eye of the Spider",
+          "artists": [
+            "Emno",
+            "The Dady Xaos",
+            "The First Draft",
+            "Zarqnon the Embarrassed",
+            "Llort Jr"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4izR6mPIvdwnxAU5ZJvVFK",
+          "title": "Cooking With Uncle Carl",
+          "artists": [
+            "Xander Seddon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6zleVLEm4Ph9Y9StQEsiuW",
+          "title": "Eye of the Spider",
+          "artists": [
+            "Emno",
+            "The Dady Xaos",
+            "The First Draft",
+            "Zarqnon the Embarrassed",
+            "Llort Jr"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1abIXj7OgFxB8atUXwNE7J",
+          "title": "Eye of the Spider",
+          "artists": [
+            "Emno",
+            "The Dady Xaos",
+            "The First Draft",
+            "Zarqnon the Embarrassed",
+            "Llort Jr"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "25cIBnuqJUBuEE5nzt4wYx",
+          "title": "Eye of the Spider",
+          "artists": [
+            "Emno",
+            "The Dady Xaos",
+            "The First Draft",
+            "Zarqnon the Embarrassed",
+            "Llort Jr"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2WXtkXYmPDZk3YTgvUa2tc",
+          "title": "Eye of the Spider",
+          "artists": [
+            "Emno",
+            "The Dady Xaos",
+            "The First Draft",
+            "Zarqnon the Embarrassed",
+            "Llort Jr"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1srNeqRrrmWFfDfekDXHhX",
+          "title": "Eye of the Spider",
+          "artists": [
+            "Emno",
+            "The Dady Xaos",
+            "The First Draft",
+            "Zarqnon the Embarrassed",
+            "Llort Jr"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Condre Scr The Excellent Cook"
+      ],
+      "replay_query": "Condre Scr The Excellent Cook",
+      "hints": [],
+      "queries": [
+        "Condre Scr The Excellent Cook"
+      ],
+      "at": 1798137019,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798140619
   }
 ]
