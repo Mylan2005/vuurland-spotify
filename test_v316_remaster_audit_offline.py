@@ -36,6 +36,26 @@ class Remaster(unittest.TestCase):
         self.assertTrue(remaster.query("Example Band", "Luminous Valley - 2011 Remaster",
                                        legacy, 1).endswith("2011 remaster"))
         self.assertIsNone(remaster.query("Example Band","Luminous Valley - 2011 Remaster",state,3))
+    def test_only_real_searches_count_even_after_a_locator(self):
+        title = "Luminous Valley - 2011 Remastered Version"
+        mastering = 'artist:"Example Band" track:"Luminous Valley" 2011 remaster'
+        core = 'artist:"Example Band" track:"Luminous Valley"'
+        loose = '"Luminous Valley" "Example Band"'
+        # Candidate diagnostics can record a proposed query for a locator,
+        # although no Search used that q value.
+        locator_state = {"queries": [mastering], "request_kind": "locator"}
+        self.assertEqual(remaster.query("Example Band", title, locator_state, 1),
+                         mastering)
+        # Actual history outranks both phantom and truncated diagnostic history.
+        state = {"queries": [mastering], "v272_queries": [core]}
+        self.assertEqual(remaster.query("Example Band", title, state, 1), mastering)
+        state["v272_queries"].append(mastering)
+        self.assertEqual(remaster.query("Example Band", title, state, 2), loose)
+        state["v272_queries"].append(loose)
+        self.assertIsNone(remaster.query("Example Band", title, state, 2))
+        self.assertEqual(remaster.query("Example Band", title,
+                                       {"v272_queries": []}, 1), mastering)
+
     def test_mocked_production_matcher(self):
         # Use the actual matching function; candidate objects are fictitious.
         with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,{"VUURLAND_DATA_DIR":tmp,"SPOTIFY_CLIENT_ID":"offline"}):
@@ -80,6 +100,18 @@ class Remaster(unittest.TestCase):
             self.assertEqual(len(set(actual)), 3)
             self.assertEqual(state["v272_queries"], actual)
             self.assertTrue(actual[0].endswith("2011 remaster"))
+            # Simulate a previous locator that recorded the proposed mastering
+            # in diagnostic history, but did not call Search.
+            state = {"queries": [actual[0]], "request_kind": "locator",
+                     "v272_queries": []}
+            with patch.object(sync,"spotify_request",return_value={"tracks":{"items":[]}}) as req, \
+                    patch.object(sync,"load_cache",return_value={}), redirect_stdout(StringIO()):
+                self.assertIsNone(sync.find_spotify_track(
+                    "Fictional Example Band", "Luminous Valley - 2011 Remastered Version",
+                    search_variant=1, matcher_state=state))
+            req.assert_called_once()
+            self.assertEqual(req.call_args.kwargs["params"]["q"], actual[0])
+            self.assertEqual(state["v272_queries"], [actual[0]])
 
     def test_retry_registration(self):
         from v203_matcher_upgrade_requeue import applicable_rules
