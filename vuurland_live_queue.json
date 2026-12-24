@@ -310459,12 +310459,6 @@
     "_v116_fifo_seq": 74744
   },
   {
-    "artist": "Sherwood",
-    "title": "The Bright Lights",
-    "source": "caprice_indie_rock",
-    "_v116_fifo_seq": 74754
-  },
-  {
     "artist": "Saschienne",
     "title": "Kompakt, Unknown (Dixon Mix), Dixon Mix",
     "source": "dj_neihtul",
@@ -333674,5 +333668,126 @@
     "title": "In Lightning",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 78212
+  },
+  {
+    "artist": "Astronoid",
+    "title": "Lightspeed",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 78213
+  },
+  {
+    "artist": "Wintersleep",
+    "title": "Someone, Somewhere",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 78214
+  },
+  {
+    "artist": "Sherwood",
+    "title": "The Bright Lights",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 74754,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1Bc56dnKGtOyA2kXbKl61Z",
+          "title": "Bright Lights",
+          "artists": [
+            "Mooneye",
+            "Meskerem Mees"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2EWpa5XnAuSn0sIkSSIhYk",
+          "title": "Wish I Knew You",
+          "artists": [
+            "The Revivalists"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1DdlPvE1hGbhI4NFH5Szod",
+          "title": "When the Lights Go Down on the Broken Hearted",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "64SIlhd3BaHCCMSfajXG7l",
+          "title": "Grace",
+          "artists": [
+            "Jeff Buckley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2KqzoO46gwMLOb5YXSlxqs",
+          "title": "One Way",
+          "artists": [
+            "Levellers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5DiXcVovI0FcY2s0icWWUu",
+          "title": "Mr. Jones",
+          "artists": [
+            "Counting Crows"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2awNGIJHodfLZSClB3PYhz",
+          "title": "coney island (feat. The National)",
+          "artists": [
+            "Taylor Swift",
+            "The National"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1FJOSimO5hdf1TigRDwCPU",
+          "title": "Brightness - Junk Project Extended Mix",
+          "artists": [
+            "Aquaplex",
+            "Junk Project"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "30SlwqnBspg84q310LJPYw",
+          "title": "Brightness - Junk Project Mix, Edit",
+          "artists": [
+            "Aquaplex",
+            "Junk Project"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7d0VYHsLGjonizpQboVOL2",
+          "title": "Leave A Light On",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "The Bright Lights Sherwood"
+      ],
+      "replay_query": "The Bright Lights Sherwood",
+      "hints": [],
+      "queries": [
+        "The Bright Lights Sherwood"
+      ],
+      "at": 1798126774,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798130374
   }
 ]
