@@ -6,7 +6,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from html.parser import HTMLParser
-from urllib.error import URLError
+from urllib.error import URLError, HTTPError
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 
 BASE = "https://radcap.ru/playback-history/"
@@ -112,19 +112,38 @@ class _NoRedirect(HTTPRedirectHandler):
         return None
 
 
+def _read_history_body(path):
+    # The official site currently redirects its HTTPS history pages to the
+    # identical HTTP URL. Only allow that exact public metadata endpoint.
+    # No authentication, cookies, stream URLs, or arbitrary redirects.
+    https_url = BASE + path
+    http_url = "http://radcap.ru/playback-history/" + path
+    opener = build_opener(_NoRedirect())
+    headers = {"Accept": "text/html", "User-Agent": "VuurlandRadioMetadata/1.0"}
+    try:
+        response = opener.open(Request(https_url, headers=headers), timeout=8)
+    except HTTPError as error:
+        allowed = error.code in (301, 302, 307, 308) and error.headers.get("Location") == http_url
+        error.close()
+        if not allowed:
+            raise
+        response = opener.open(Request(http_url, headers=headers), timeout=8)
+    with response:
+        if response.headers.get_content_type() != "text/html":
+            return None
+        return response.read(MAX_BYTES + 1)
+
+
 def fetch_history(sid):
     name, path, _ = STATIONS[sid]
     print(f"📻 {name} wordt gecontroleerd...")
     try:
-        req = Request(BASE + path, headers={"Accept": "text/html",
-            "User-Agent": "VuurlandRadioMetadata/1.0"})
-        with build_opener(_NoRedirect()).open(req, timeout=8) as response:
-            if response.headers.get_content_type() != "text/html":
-                return Plays()
-            body = response.read(MAX_BYTES + 1)
+        body = _read_history_body(path)
+        if body is None:
+            return Plays()
         if len(body) > MAX_BYTES:
             return Plays()
-        tracks = parse_html(body.decode("utf-8-sig"), sid)
+        tracks = parse_html(body.decode("utf-8-sig", errors="replace"), sid)
         print(f"📻 {name}: {len(tracks)} geldige metadata-plays.")
         return tracks
     except (URLError, OSError, UnicodeError, ValueError) as error:

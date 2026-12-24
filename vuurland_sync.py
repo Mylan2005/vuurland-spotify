@@ -212,7 +212,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown", "caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock")  # 48 live bronnen; geen artiestenradio of jazz-only bronnen.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown", "caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock", "black_corvette", "soma_digitalis", "kexp_pacific_notions", "soma_lush", "soma_indiepop")  # 53 live bronnen; geen artiestenradio of jazz-only bronnen.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -1666,6 +1666,14 @@ def get_soma_n5md_tracks():
 def get_caprice_indie_folk_tracks():
     from v290_caprice_indie_folk import fetch_tracks
     return fetch_tracks()
+
+
+def get_black_corvette_tracks():
+    return get_radiobox_tracks("https://onlineradiobox.com/fr/blackcorvette/playlist/?lang=en", "Black Corvette")
+
+
+def get_soma_indiepop_tracks():
+    return get_somafm_tracks("indiepop", "SomaFM Indie Pop Rocks!")
 
 
 def get_soma_lush_tracks():
@@ -7827,6 +7835,8 @@ def v96_collect_live_plays(radio_sources, cache, seen, live_queue,
             arrivals = v302.new_arrivals(source["tracks"], current, cache)
         elif sid == "kexp_mechanical_breakdown":
             arrivals = v302.mechanical_arrivals(source["tracks"], current, cache)
+        elif sid == "kexp_pacific_notions":
+            arrivals = v302.pacific_arrivals(source["tracks"], current, cache)
         elif sid == "pinguin_indie":
             arrivals = v287.new_arrivals(current, old, snapshot_times.get(sid), source.get("polled_at", time.time()))
         elif not isinstance(old, list):
@@ -8656,6 +8666,11 @@ def sync():
         "caprice_math_rock": ("Radio Caprice - Math Rock", lambda: v318.fetch_tracks("caprice_math_rock"), "__last_radio_key_caprice_math_rock"),
         "caprice_psychedelic_rock": ("Radio Caprice - Psychedelic Rock", lambda: v318.fetch_tracks("caprice_psychedelic_rock"), "__last_radio_key_caprice_psychedelic_rock"),
         "caprice_space_rock": ("Radio Caprice - Space Rock", lambda: v318.fetch_tracks("caprice_space_rock"), "__last_radio_key_caprice_space_rock"),
+        "black_corvette": ("Black Corvette", get_black_corvette_tracks, "__last_radio_key_black_corvette"),
+        "soma_digitalis": ("SomaFM Digitalis", get_soma_digitalis_tracks, "__last_radio_key_soma_digitalis"),
+        "kexp_pacific_notions": ("KEXP Pacific Notions", v302.fetch_pacific_tracks, "__last_radio_key_kexp_pacific_notions"),
+        "soma_lush": ("SomaFM Lush", get_soma_lush_tracks, "__last_radio_key_soma_lush"),
+        "soma_indiepop": ("SomaFM Indie Pop Rocks!", get_soma_indiepop_tracks, "__last_radio_key_soma_indiepop"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
     _v311_start = time.monotonic()

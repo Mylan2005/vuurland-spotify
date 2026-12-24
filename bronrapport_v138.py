@@ -53,6 +53,11 @@ ACTIVE_SOURCES = {
  'caprice_math_rock': 'Radio Caprice - Math Rock',
  'caprice_psychedelic_rock': 'Radio Caprice - Psychedelic Rock',
  'caprice_space_rock': 'Radio Caprice - Space Rock',
+ 'black_corvette': 'Black Corvette',
+ 'soma_digitalis': 'SomaFM Digitalis',
+ 'kexp_pacific_notions': 'KEXP Pacific Notions',
+ 'soma_lush': 'SomaFM Lush',
+ 'soma_indiepop': 'SomaFM Indie Pop Rocks!',
 }
 # Duyster is a separate archive workflow, not a live RadioBox feed.
 ARCHIVE_SOURCES = {
