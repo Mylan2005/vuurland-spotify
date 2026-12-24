@@ -332438,14 +332438,6 @@
     "_v116_fifo_seq": 78072
   },
   {
-    "artist": "Whitelands feat. Dottie",
-    "title": "Tell Me About It",
-    "source": "dkfm_edge",
-    "_v34_search_variant": 0,
-    "_v270_retry": true,
-    "_v116_fifo_seq": 78073
-  },
-  {
     "artist": "Kareen Lomax",
     "title": "Offline",
     "source": "rtbf_jam",
@@ -334872,5 +334864,177 @@
     "title": "Hello; Thomy!",
     "source": "caprice_math_rock",
     "_v116_fifo_seq": 78354
+  },
+  {
+    "artist": "Hey Hey My My",
+    "title": "Poison",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 78355
+  },
+  {
+    "artist": "School Of Seven Bells",
+    "title": "White Elephant Coat [Early Demo Version]",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 78356
+  },
+  {
+    "artist": "Southern Shores",
+    "title": "Marazul",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 78357
+  },
+  {
+    "artist": "Joachim Witt",
+    "title": "Hundert Leiber",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 78358
+  },
+  {
+    "artist": "Vanilla Fudge",
+    "title": "Movin' On",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 78359
+  },
+  {
+    "artist": "Elli Ingram",
+    "title": "Stone Cold",
+    "source": "black_corvette",
+    "_v116_fifo_seq": 78360
+  },
+  {
+    "artist": "Yumi Zouma",
+    "title": "A Memory",
+    "source": "soma_lush",
+    "_v116_fifo_seq": 78361
+  },
+  {
+    "artist": "Whitelands feat. Dottie",
+    "title": "Tell Me About It",
+    "source": "dkfm_edge",
+    "_v34_search_variant": 1,
+    "_v270_retry": true,
+    "_v116_fifo_seq": 78073,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5zVv6skD3mjBQNHVfEhsg7",
+          "title": "Tell Me About It",
+          "artists": [
+            "Whitelands",
+            "deary"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "5irRRSv7l717x7zYzdGtMt",
+          "title": "Tell Me About It",
+          "artists": [
+            "Whitelands",
+            "deary"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "004G3nON9ejsOF4Fnb5eX3",
+          "title": "Everything On Fire",
+          "artists": [
+            "Maia Toakley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6M5moMxk4EmYc61DpmpWe5",
+          "title": "Tell Me What It Takes",
+          "artists": [
+            "Soulsister"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3pD0f7hSJg2XdQ6udw5Tey",
+          "title": "What Goes Around.../...Comes Around (Interlude)",
+          "artists": [
+            "Justin Timberlake"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0R03f3Axt495bkgGhivLEe",
+          "title": "What Goes Around...Comes Around - Radio Edit",
+          "artists": [
+            "Justin Timberlake"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "029NqmIySn1kOY305AAhxT",
+          "title": "Sledgehammer",
+          "artists": [
+            "Peter Gabriel"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0IVAlb0cFCH1cQ974iR1TU",
+          "title": "Ms. Fat Booty",
+          "artists": [
+            "Mos Def"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6t7DnGhWIYG7yd9fXCn1Rm",
+          "title": "Housewife",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Tell Me About It Whitelands"
+      ],
+      "replay_query": "Tell Me About It Whitelands",
+      "hints": [
+        {
+          "title": "Tell Me About It",
+          "artists": [
+            "Whitelands",
+            "deary"
+          ],
+          "id": "5zVv6skD3mjBQNHVfEhsg7",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Tell Me About It",
+          "artists": [
+            "Whitelands",
+            "deary"
+          ],
+          "id": "5irRRSv7l717x7zYzdGtMt",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Tell Me About It Whitelands"
+      ],
+      "at": 1798128945,
+      "reason": "title_found_credit_differs"
+    },
+    "_v34_retry_at": 1798132545
   }
 ]
