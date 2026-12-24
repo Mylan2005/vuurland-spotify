@@ -310219,12 +310219,6 @@
     "_v116_fifo_seq": 74793
   },
   {
-    "artist": "Lasership Stereo",
-    "title": "Dominican Mistress",
-    "source": "caprice_chillwave",
-    "_v116_fifo_seq": 74800
-  },
-  {
     "artist": "Moon Taxi",
     "title": "Red Hot Lights",
     "source": "caprice_indie_rock",
@@ -339333,12 +339327,6 @@
     "_v116_fifo_seq": 79060
   },
   {
-    "artist": "Illuminate",
-    "title": "Du Bist Alles",
-    "source": "caprice_darkwave",
-    "_v116_fifo_seq": 79061
-  },
-  {
     "artist": "Eden's Children",
     "title": "Sure Looks Real",
     "source": "caprice_psychedelic_rock",
@@ -339349,5 +339337,99 @@
     "title": "Sommer",
     "source": "soma_digitalis",
     "_v116_fifo_seq": 79063
+  },
+  {
+    "artist": "Lasership Stereo",
+    "title": "Dominican Mistress",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 74800,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2TMqSM6fYyoGrjIxMyZjV3",
+          "title": "Rigor Mortis",
+          "artists": [
+            "Flesh",
+            "Bones"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4yrvKtlfz4L4iI4Zto8wA9",
+          "title": "Come Home",
+          "artists": [
+            "Dominik Scherrer",
+            "Amatorski"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7EDdbji4yhjygCL48H5nD4",
+          "title": "On and On",
+          "artists": [
+            "X-Session"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1s2xf09pW5vkDPSYYe6zYE",
+          "title": "Ready To Play",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7zznphrRfCUOlBw9Fm4FB3",
+          "title": "The Test Of Time",
+          "artists": [
+            "The Dinky Toys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Lasership Stereo Dominican Mistress"
+      ],
+      "replay_query": "Lasership Stereo Dominican Mistress",
+      "hints": [],
+      "queries": [
+        "Lasership Stereo Dominican Mistress"
+      ],
+      "at": 1798139826,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798143426
   }
 ]
