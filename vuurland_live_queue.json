@@ -309949,12 +309949,6 @@
     "_v116_fifo_seq": 74815
   },
   {
-    "artist": "Pretty Girls Make Graves",
-    "title": "The New Romance",
-    "source": "caprice_indie_rock",
-    "_v116_fifo_seq": 74827
-  },
-  {
     "artist": "The Bob Lazar Story",
     "title": "Ambient Pedals",
     "source": "caprice_math_rock",
@@ -344797,5 +344791,175 @@
     "title": "If You Can't Be Happy",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 79805
+  },
+  {
+    "artist": "? ? Corp.",
+    "title": "Showroom",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 79806
+  },
+  {
+    "artist": "Sherwood",
+    "title": "Maybe This Time",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 79807
+  },
+  {
+    "artist": "Grapefruit",
+    "title": "This Little Man",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 79808
+  },
+  {
+    "artist": "Eternal Tapestry",
+    "title": "I.S.F.S. - Dawn in 2 Dimensions - Quantum Leap",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 79809
+  },
+  {
+    "artist": "Pretty Girls Make Graves",
+    "title": "The New Romance",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 74827,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2x7xvB8b5y7kjdtFlW1tmY",
+          "title": "Something Bigger, Something Brighter",
+          "artists": [
+            "Pretty Girls Make Graves"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "2rzUDKfQhdx4V18orfSTXu",
+          "title": "Something Bigger, Something Brighter",
+          "artists": [
+            "Pretty Girls Make Graves"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "7rAEaHwRBUIbWrAC0ZD3oX",
+          "title": "This Is Our Emergency",
+          "artists": [
+            "Pretty Girls Make Graves"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "4KaiSLOGjVwVT9LjaTnQEj",
+          "title": "The Teeth Collector",
+          "artists": [
+            "Pretty Girls Make Graves"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "2uXlHCUbq9OMUwx3hrk06o",
+          "title": "Riptide",
+          "artists": [
+            "Vance Joy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JB2y8CUFdwFgas8MlRkn2",
+          "title": "Pretty Girl",
+          "artists": [
+            "Zita Swoon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2YuxWQB7k9WGVzuGSfLF5M",
+          "title": "Riptide",
+          "artists": [
+            "Vance Joy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "61kIT2m5scXZtJVk0yNwAl",
+          "title": "Riptide",
+          "artists": [
+            "Vance Joy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5Fq5CHM2WbiHQZPR8CrqW9",
+          "title": "Goddess",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4QOTEORrJJgFQukxX4sL8S",
+          "title": "Riptide",
+          "artists": [
+            "Vance Joy"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "The New Romance Pretty Girls"
+      ],
+      "replay_query": "The New Romance Pretty Girls",
+      "hints": [
+        {
+          "title": "Something Bigger, Something Brighter",
+          "artists": [
+            "Pretty Girls Make Graves"
+          ],
+          "id": "2x7xvB8b5y7kjdtFlW1tmY",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Something Bigger, Something Brighter",
+          "artists": [
+            "Pretty Girls Make Graves"
+          ],
+          "id": "2rzUDKfQhdx4V18orfSTXu",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "This Is Our Emergency",
+          "artists": [
+            "Pretty Girls Make Graves"
+          ],
+          "id": "7rAEaHwRBUIbWrAC0ZD3oX",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "The Teeth Collector",
+          "artists": [
+            "Pretty Girls Make Graves"
+          ],
+          "id": "4KaiSLOGjVwVT9LjaTnQEj",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "The New Romance Pretty Girls"
+      ],
+      "at": 1798151396,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798154996
   }
 ]
