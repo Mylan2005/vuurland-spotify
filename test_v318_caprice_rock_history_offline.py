@@ -70,6 +70,28 @@ class HistoryTests(unittest.TestCase):
         self.assertFalse(global_music_reject_reason("TTNG", "Synthetic Test"))
         self.assertFalse(global_music_reject_reason("Amenra", "Synthetic Test"))
 
+    def test_slow_consumer_and_restart(self):
+        import tempfile
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as root, patch.dict(cap.os.environ, {cap.SPOOL_ENV: root}):
+            state = {}
+            def consume():
+                t = cap.fetch_tracks(SID)
+                return cap.new_arrivals(SID, t, current(t), state, now=200)
+            def capture(n):
+                t = cap.Plays([(f"01:00:{i:02}", "Artist", str(i)) for i in range(n, n-20, -1)])
+                cap.record_observation(SID, cap.journal_path(root, SID), t, now_ns=(100+n)*10**9)
+            capture(20)
+            self.assertEqual([x[-1] for x in consume()], ["20"])
+            for i in range(21, 50):
+                capture(i)
+            self.assertEqual([x[-1] for x in reversed(consume())], list(map(str, range(21,50))))
+            self.assertEqual(consume(), [])
+            cap.journal_path(root, SID).unlink()
+            capture(51)
+            self.assertEqual([x[-1] for x in consume()], ["51", "50"])
+            self.assertEqual(consume(), [])
+
     def test_wiring(self):
         text = Path(__file__).with_name("vuurland_sync.py").read_text(encoding="utf-8")
         tree = ast.parse(text)

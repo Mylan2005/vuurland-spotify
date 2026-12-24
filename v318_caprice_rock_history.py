@@ -1,6 +1,10 @@
 """Radio Caprice's own public HTML playback history; no stream or Spotify access."""
+import json
+import os
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 from html.parser import HTMLParser
 from urllib.error import URLError
 from urllib.request import Request, build_opener, HTTPRedirectHandler
@@ -22,6 +26,8 @@ STATIONS = {
 }
 MAX_BYTES = 128 * 1024
 MAX_OVERLAP_AGE = 12 * 3600
+SPOOL_ENV = "VUURLAND_CAPRICE_HISTORY_SPOOL_DIR"
+POLL_SECONDS = 60
 
 
 class Plays(list):
@@ -106,7 +112,7 @@ class _NoRedirect(HTTPRedirectHandler):
         return None
 
 
-def fetch_tracks(sid):
+def fetch_history(sid):
     name, path, _ = STATIONS[sid]
     print(f"📻 {name} wordt gecontroleerd...")
     try:
@@ -126,12 +132,162 @@ def fetch_tracks(sid):
         return Plays()
 
 
+
+class JournalPlays(Plays):
+    """Newest-first recorded plays with a monotonically increasing capture ID."""
+    def __init__(self, records=()):
+        records = sorted(records, key=lambda row: row[0], reverse=True)
+        self.records = records
+        self.event_ids = [record[0] for record in records]
+        self.initial = [record[4] for record in records]
+        super().__init__((clock, a, t) for _, clock, a, t, _ in records)
+
+
+def journal_path(root, sid):
+    if sid not in STATIONS:
+        raise ValueError("Unknown station")
+    return Path(root) / (sid + ".jsonl")
+
+
+def load_journal(path):
+    records = {}
+    try:
+        with Path(path).open(encoding="utf-8", errors="replace") as handle:
+            for line in handle:
+                try:
+                    record = json.loads(line)
+                    ident, clock, artist, title, initial = record
+                    if (type(ident) is int and ident > 0
+                            and isinstance(clock, str)
+                            and re.fullmatch(r"(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d", clock)
+                            and isinstance(artist, str) and 0 < len(artist) <= 150
+                            and isinstance(title, str) and 0 < len(title) <= 300
+                            and type(initial) is bool):
+                        records[ident] = tuple(record)
+                except (ValueError, TypeError):
+                    continue
+    except OSError:
+        pass
+    return JournalPlays(records.values())
+
+
+def record_observation(sid, path, tracks, *, now_ns=None):
+    """Record all newly observed plays, even while the Spotify round is busy.
+
+    On startup retain one labelled history snapshot, not an unconditional
+    backfill: ingestion uses a previous exact-play anchor if available.
+    Thereafter append only newer plays, in chronological order.
+    """
+    rows = getattr(tracks, "rows", [])
+    if not rows:
+        return 0
+    now_ns = time.time_ns() if now_ns is None else now_ns
+    old = load_journal(path)
+    initial = not old.records
+    if initial:
+        arrivals = rows
+    else:
+        try:
+            boundary = rows.index(old.rows[0])
+            arrivals = rows[:boundary]
+        except ValueError:
+            print(f"⚠️ {STATIONS[sid][0]}: historie-anker verdwenen; alleen huidige play als nieuwe nulmeting.", flush=True)
+            arrivals = rows[:1]
+    if not arrivals:
+        return 0
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    last_id = old.event_ids[0] if old.event_ids else 0
+    ident = max(now_ns, last_id + 1)
+    # Write complete JSON lines. If an abrupt stop left a partial final line,
+    # separate it so the next valid observation remains readable.
+    with path.open("ab+") as handle:
+        handle.seek(0, os.SEEK_END)
+        if handle.tell():
+            handle.seek(-1, os.SEEK_END)
+            if handle.read(1) != b"\n":
+                handle.write(b"\n")
+        for clock, artist, title in reversed(arrivals):
+            record = [ident, clock, artist, title, initial]
+            handle.write((json.dumps(record, ensure_ascii=False) + "\n").encode("utf-8"))
+            ident += 1
+        handle.flush()
+        os.fsync(handle.fileno())
+    return len(arrivals)
+
+
+def fetch_tracks(sid):
+    """The sync reads its local spool; direct history only for an older runner."""
+    root = os.environ.get(SPOOL_ENV)
+    if not root:
+        return fetch_history(sid)
+    name = STATIONS[sid][0]
+    print(f"📻 {name} wordt gecontroleerd...")
+    tracks = load_journal(journal_path(root, sid))
+    print(f"📻 {name}: {len(tracks)} metadata-plays in lokale recorder.")
+    return tracks
+
+
+def _journal_arrivals(sid, tracks, current, cache, now):
+    ids = tracks.event_ids
+    if len(ids) != len(current):
+        return []
+    key = "__v318_history_cursor_" + sid
+    journal_key = "__v319_history_journal_cursor_" + sid
+    saved = cache.get(key)
+    last = cache.get(journal_key, 0)
+    if type(last) is not int:
+        last = 0
+    indexes = [i for i, ident in enumerate(ids) if ident > last]
+    initial_indexes = [i for i in indexes if tracks.initial[i]]
+    if initial_indexes:
+        # Startup snapshot: resume at the previous exact radio-play anchor
+        # only when fresh. Otherwise accept the current song, not 20 old ones.
+        boundary = None
+        if (isinstance(saved, dict) and isinstance(saved.get("at"), (int, float))
+                and 0 <= now - saved["at"] <= MAX_OVERLAP_AGE):
+            boundary = next((i for i in initial_indexes
+                             if list(tracks.rows[i]) == saved.get("anchor")), None)
+        if boundary is None:
+            allowed_initial = {initial_indexes[0]}
+        else:
+            allowed_initial = {i for i in initial_indexes if i < boundary}
+        indexes = [i for i in indexes if not tracks.initial[i] or i in allowed_initial]
+    cache[journal_key] = max(last, ids[0])
+    cache[key] = {"anchor": list(tracks.rows[0]), "at": ids[0] / 1e9}
+    return [current[i] for i in indexes]
+
+
+def monitor(root, *, interval=POLL_SECONDS):
+    """One bounded background process; never open audio or call Spotify."""
+    root = Path(root)
+    root.mkdir(parents=True, exist_ok=True)
+
+    def capture(sid):
+        try:
+            count = record_observation(sid, journal_path(root, sid), fetch_history(sid))
+            if count:
+                print(f"📻 {STATIONS[sid][0]}: {count} metadata-observaties lokaal vastgelegd.", flush=True)
+        except (OSError, ValueError) as error:
+            print(f"⚠️ {STATIONS[sid][0]}: recorderfout ({type(error).__name__}); volgende meting blijft actief.", flush=True)
+
+    # Spread work across at most three requests; failures cannot stop other
+    # stations, and the next scan never depends on Spotify or GitHub.
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        while True:
+            started = time.monotonic()
+            list(pool.map(capture, STATIONS))
+            time.sleep(max(5, interval - (time.monotonic() - started)))
+
+
 def new_arrivals(sid, tracks, current, cache, *, now=None):
     """Only capture current play on activation; recover later plays by exact anchor."""
     rows = getattr(tracks, "rows", [])
     if not rows or len(rows) != len(current):
         return []
     now = time.time() if now is None else now
+    if isinstance(tracks, JournalPlays):
+        return _journal_arrivals(sid, tracks, current, cache, now)
     key = "__v318_history_cursor_" + sid
     saved = cache.get(key)
     anchors = [list(row) for row in rows]
@@ -159,3 +315,10 @@ def non_music(sid, artist, title):
                   "advertising", "station id", "commercial break"}
             or a == STATIONS[sid][0].casefold()
             or t in {"station id", "advertisement", "commercial break"})
+
+
+if __name__ == "__main__":
+    import sys
+    if len(sys.argv) != 2:
+        raise SystemExit("usage: v318_caprice_rock_history.py SPOOL_DIRECTORY")
+    monitor(sys.argv[1])
