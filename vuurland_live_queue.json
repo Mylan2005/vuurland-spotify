@@ -310087,12 +310087,6 @@
     "_v116_fifo_seq": 74821
   },
   {
-    "artist": "Emiliana Torrini",
-    "title": "Premiere Lovin'",
-    "source": "caprice_trip_hop",
-    "_v116_fifo_seq": 74823
-  },
-  {
     "artist": "H1987",
     "title": "FREAK",
     "source": "caprice_chillwave",
@@ -341842,5 +341836,78 @@
     "title": "Im Away",
     "source": "soma_lush",
     "_v116_fifo_seq": 79431
+  },
+  {
+    "artist": "Emiliana Torrini",
+    "title": "Premiere Lovin'",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 74823,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2XBIauoQUfeMlsmhulGxLw",
+          "title": "Cloud 9",
+          "artists": [
+            "Sylvie Kreusch"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "08twlX0G9SbnMUUcZQ9XOX",
+          "title": "And Now It Shows",
+          "artists": [
+            "Eosine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0tBCXy5gMtKgAmcbb1LtFf",
+          "title": "Lieve Jacoba",
+          "artists": [
+            "Kris de Bruyne"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2PBllOlSOyNvssXArTeWUn",
+          "title": "Tiritomba",
+          "artists": [
+            "Helmut Lotti"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Emiliana Torrini Premiere Lovin'"
+      ],
+      "replay_query": "Emiliana Torrini Premiere Lovin'",
+      "hints": [],
+      "queries": [
+        "Emiliana Torrini Premiere Lovin'"
+      ],
+      "at": 1798145308,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798148908
   }
 ]
