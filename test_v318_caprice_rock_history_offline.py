@@ -104,5 +104,73 @@ class HistoryTests(unittest.TestCase):
         self.assertIn('v318.new_arrivals(sid, source["tracks"], current, cache)', text)
         self.assertIn('v318.non_music(source, artist, title)', text)
 
+    def test_exact_caprice_redirect_only(self):
+        from unittest.mock import patch, Mock
+        from urllib.error import HTTPError
+        from email.message import Message
+        path = cap.STATIONS[SID][1]
+        url = "http://radcap.ru/playback-history/" + path
+        headers = Message()
+        headers["Location"] = url
+        error = HTTPError(cap.BASE + path, 301, "Moved", headers, None)
+        response = Mock()
+        response.__enter__ = Mock(return_value=response)
+        response.__exit__ = Mock(return_value=False)
+        response.headers = Message()
+        response.headers["Content-Type"] = "text/html"
+        response.read.return_value = b"synthetic"
+        opener = Mock()
+        opener.open.side_effect = [error, response]
+        with patch.object(cap, "build_opener", return_value=opener):
+            self.assertEqual(cap._read_history_body(path), b"synthetic")
+        self.assertEqual(opener.open.call_args_list[1].args[0].full_url, url)
+        headers.replace_header("Location", "http://example.invalid/metadata")
+        opener.reset_mock()
+        opener.open.side_effect = HTTPError(cap.BASE+path, 301, "Moved", headers, None)
+        with patch.object(cap, "build_opener", return_value=opener):
+            with self.assertRaises(HTTPError):
+                cap._read_history_body(path)
+        self.assertEqual(opener.open.call_count, 1)
+
+    def test_five_new_sources_wired(self):
+        text = Path(__file__).with_name("vuurland_sync.py").read_text(encoding="utf-8")
+        tree = ast.parse(text)
+        order = next(ast.literal_eval(n.value) for n in tree.body if isinstance(n, ast.Assign)
+                     and any(isinstance(t, ast.Name) and t.id == "RADIO_SOURCE_ORDER" for t in n.targets))
+        self.assertEqual(len(order), 53)
+        for sid in ("black_corvette", "soma_digitalis", "kexp_pacific_notions",
+                    "soma_lush", "soma_indiepop"):
+            self.assertIn(sid, order)
+            self.assertIn(f'"{sid}": (', text)
+            self.assertIn(f'"__last_radio_key_{sid}"', text)
+        self.assertIn('v302.pacific_arrivals(source["tracks"], current, cache)', text)
+
+    def test_pacific_show_identity_and_cursor(self):
+        from datetime import datetime, timezone
+        import v302_kexp_astral_plane as kexp
+        now = datetime(2026, 12, 20, 17, tzinfo=timezone.utc)
+        def fetch(path, params):
+            if path == "shows/":
+                return {"results": [
+                    {"program":24, "program_name":"Pacific Notions", "id":101,
+                     "start_time":"2026-12-20T14:00:00Z"},
+                    {"program":99, "program_name":"Pacific Notions", "id":999,
+                     "start_time":"2026-12-20T14:05:00Z"}]}
+            return {"results": [
+                {"show":101,"play_type":"trackplay","artist":"Synthetic A","song":"Track A",
+                 "airdate":"2026-12-20T14:10:00Z"},
+                {"show":999,"play_type":"trackplay","artist":"Wrong Show","song":"Track",
+                 "airdate":"2026-12-20T14:15:00Z"},
+                {"show":101,"play_type":"airbreak","artist":"Announcement","song":"Talk",
+                 "airdate":"2026-12-20T14:20:00Z"}]}
+        tracks = kexp.Plays(kexp.read_pacific(now, fetch))
+        self.assertEqual(list(tracks), [("Synthetic A", "Track A")])
+        state = {}
+        self.assertEqual(kexp.pacific_arrivals(tracks, current(tracks), state), [])
+        new = kexp.Plays([(tracks.rows[0][0]+1, "Synthetic B", "Track B")] + tracks.rows)
+        self.assertEqual(kexp.pacific_arrivals(new, current(new), state), current(new)[:1])
+        self.assertEqual(kexp.pacific_arrivals(new, current(new), state), [])
+        self.assertNotIn(kexp.STATE, state)
+
 if __name__ == "__main__":
     unittest.main()
