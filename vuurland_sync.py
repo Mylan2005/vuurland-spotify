@@ -952,10 +952,13 @@ PENDING_LIBRARY_LIKE_RETRY_SECONDS = 3600
 
 
 def _get_playlist_total(playlist_id):
+    # Read only authoritative item capacity, not any track metadata.
+    # A cached full-volume response must not conceal manual removals.
     data = spotify_request(
         "GET",
         f"/playlists/{playlist_id}/items",
-        params={"limit": 1, "offset": 0},
+        params={"limit": 1, "offset": 0, "fields": "total"},
+        headers={"Cache-Control": "no-cache"},
     )
     total = data.get("total") if isinstance(data, dict) else None
     if type(total) is not int or total < 0:
@@ -1103,6 +1106,7 @@ def get_active_volume_playlist(cache):
     if not isinstance(checks, dict):
         checks = {}
     older = {}
+    refreshed = False
     for number in range(1, frontier):
         key = str(number)
         pid = volume_playlists[key]
@@ -1111,13 +1115,20 @@ def get_active_volume_playlist(cache):
             row = {}
         stamp = row.get("checked_at")
         count = row.get("count")
-        valid = (row.get("playlist_id") == pid and type(count) is int
+        # v321: invalidate only the old capacity observations once after
+        # deploying the count-only read. Preserve inventory and every queue.
+        valid = (row.get("count_read_version") == 321
+                 and row.get("playlist_id") == pid and type(count) is int
                  and count >= 0 and type(stamp) in (int, float)
                  and 0 <= now - stamp < 3600)
         if not valid:
             count = _get_playlist_total(pid)
-            row = {"playlist_id": pid, "count": count, "checked_at": now}
+            row = {"playlist_id": pid, "count": count, "checked_at": time.time(),
+                   "count_read_version": 321}
             checks[key] = row
+            refreshed = True
+            # Only aggregate capacity, no track contents, playlist ID or token.
+            print(f"v321: Volume {number} capaciteit gecontroleerd: {count}/{VOLUME_LIMIT}.")
         elif (cached_playlist_id == pid and type(cached_count) is int
               and cached_count >= 0):
             # A local append, exact capacity check, or previous 502 recovery
@@ -1173,6 +1184,8 @@ def get_active_volume_playlist(cache):
         if volume_number < frontier:
             print(f"v314: Volume {volume_number} aanvullen ({cached_count}/{VOLUME_LIMIT}).")
 
+    if refreshed or cached_playlist_id != playlist_id:
+        print(f"v321: Schrijfbestemming Volume {volume_number}.")
     cache["__vuurland_volume_playlists"] = volume_playlists
     cache["__vuurland_active_volume"] = volume_number
     cache["__vuurland_active_playlist_id"] = playlist_id

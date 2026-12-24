@@ -178,3 +178,68 @@ add_scope = {"is_blocked_german_spotify_uri":lambda _:False,
              "load_cache":lambda:pending, "spotify_request":unexpected_request}
 exec(compile(ast.Module(body=[add_fn],type_ignores=[]),"<add>", "exec"),add_scope)
 assert add_scope["add_tracks"]("new",["spotify:track:synthetic"]) is None
+
+
+# v321: a persisted pre-upgrade full count must not hide an owner's gaps,
+# even if the cached observation is less than an hour old. After renewal,
+# the exact reported 9998 / 9998 scenario fills Vol 2 then Vol 3 then Vol 4.
+scope["PLAYLIST_ID"] = ids["1"]
+scope["_get_playlist_total"] = counted
+totals.update({ids["1"]:10000, ids["2"]:9998, ids["3"]:9998, ids["4"]:2100})
+reads.clear()
+cache = {
+    "__vuurland_volume_playlists":dict(ids),
+    "__vuurland_active_volume":4,
+    "__vuurland_active_playlist_id":ids["4"],
+    "__vuurland_active_playlist_count":2100,
+    "__v314_refill_counts":{str(n):{"playlist_id":ids[str(n)],"count":10000,
+                                    "checked_at":299999} for n in (1,2,3)},
+    "__playlist_keys":["historical-deleted"],
+    "__playlist_uris":["historical-uri"],
+    "__playlist_isrcs":["historical-code"],
+    "__v227_last_source_turn":"synthetic-source",
+}
+with patch("time.time",return_value=300000):
+    for expected in [2,2,3,3,4]:
+        pid, number, count = choose(cache)
+        assert number == expected, (number,expected)
+        if number != 4:
+            totals[pid] += 1
+            cache["__vuurland_active_playlist_count"] = totals[pid]
+    assert reads == [ids["1"],ids["2"],ids["3"],ids["4"]]
+    reads.clear()
+    assert choose(dict(cache))==(ids["4"],4,2100)
+    assert not reads  # no recurring extra API calls on restart
+assert cache["__playlist_keys"]==["historical-deleted"]
+assert cache["__playlist_uris"]==["historical-uri"]
+assert cache["__playlist_isrcs"]==["historical-code"]
+assert cache["__v227_last_source_turn"]=="synthetic-source"
+
+# A full authoritative capacity can never be treated as a vacant slot.
+totals.update({ids["2"]:10000,ids["3"]:10000})
+with patch("time.time",return_value=303601):
+    assert choose(cache)==(ids["4"],4,2100)
+calls=[]
+def count_only(*args, **kwargs):
+    calls.append((args,kwargs))
+    return {"total":9998}
+total_scope["spotify_request"]=count_only
+assert total_scope["_get_playlist_total"]("synthetic")==9998
+assert len(calls)==1
+assert calls[0][1]["params"]=={"limit":1,"offset":0,"fields":"total"}
+assert calls[0][1]["headers"]=={"Cache-Control":"no-cache"}
+print("v321: 9998 + 9998, one-time count renewal, no extra Search or state reset.")
+
+# Diagnostic remains visible in the music-only runner without leaking other
+# technical lines (synthetic text only).
+import io
+import tempfile
+from live_music_stream import stream
+with tempfile.TemporaryDirectory() as root:
+    visible=[]
+    stream(io.StringIO("v321: Volume 2 capaciteit gecontroleerd: 9998/10000.\n"
+                       "v321: Schrijfbestemming Volume 2.\n"
+                       "v321: unrelated technical content\n"),
+           Path(root)/"synthetic.log",emit=lambda line,**kwargs:visible.append(line))
+    assert visible==["v321: Volume 2 capaciteit gecontroleerd: 9998/10000.",
+                     "v321: Schrijfbestemming Volume 2."]
