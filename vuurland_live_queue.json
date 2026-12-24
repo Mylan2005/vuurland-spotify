@@ -310606,12 +310606,6 @@
     "_v116_fifo_seq": 74853
   },
   {
-    "artist": "Man or Astro-man?",
-    "title": "Tolerance in a Transitory Universe",
-    "source": "caprice_space_rock",
-    "_v116_fifo_seq": 74854
-  },
-  {
     "artist": "Hawkwind",
     "title": "Angels Of Death",
     "source": "caprice_space_rock",
@@ -337156,5 +337150,118 @@
     "title": "So Bad",
     "source": "caprice_indie_electronic",
     "_v116_fifo_seq": 78730
+  },
+  {
+    "artist": "Fruit Bats",
+    "title": "Perhaps We're A Storm",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 78731
+  },
+  {
+    "artist": "Man or Astro-man?",
+    "title": "Tolerance in a Transitory Universe",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 74854,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4X1odWLrLSSahaK6Hi15AA",
+          "title": "Oh Boy",
+          "artists": [
+            "Cam'ron",
+            "Juelz Santana"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1dcWqLulb0EnQW3HyC8RFc",
+          "title": "The Seize",
+          "artists": [
+            "Jordan Rakei"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qBBVOyaaJEjBw2RT0r5oZ",
+          "title": "The Dirty Delight - Live",
+          "artists": [
+            "Native Echo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1s5P8x1fIxNYvFyysfPz2W",
+          "title": "Jimmy Bell",
+          "artists": [
+            "Mike Doughty"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3QViLDVD3nmzbg8tBbLX0R",
+          "title": "Buddha's Tears",
+          "artists": [
+            "Andy Ashley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6FSfKDj6xMdvoHzmkKNNQx",
+          "title": "SPIDER-MAN SUPERMAN",
+          "artists": [
+            "PARTYNEXTDOOR",
+            "Drake"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0epb2W1hbXVqZm4tOGXSll",
+          "title": "Man In The Crowd",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Tolerance in a Transitory Universe Man or"
+      ],
+      "replay_query": "Tolerance in a Transitory Universe Man or",
+      "hints": [],
+      "queries": [
+        "Tolerance in a Transitory Universe Man or"
+      ],
+      "at": 1798134609,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798138209
   }
 ]
