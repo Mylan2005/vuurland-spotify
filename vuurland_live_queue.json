@@ -145158,12 +145158,6 @@
     "_v116_fifo_seq": 52782
   },
   {
-    "artist": "The Lost Brothers",
-    "title": "Christmas In The Heart",
-    "source": "eight_radio",
-    "_v116_fifo_seq": 52784
-  },
-  {
     "artist": "WYYM",
     "title": "Тошно",
     "source": "dkfm_shoegaze",
@@ -333773,12 +333767,6 @@
     "_v116_fifo_seq": 78349
   },
   {
-    "artist": "Pearl Jam",
-    "title": "Even Flow",
-    "source": "eight_radio",
-    "_v116_fifo_seq": 78350
-  },
-  {
     "artist": "Propaganda",
     "title": "Duel (Blank & Jones So80S Reconstruction)",
     "source": "indie_select",
@@ -343589,12 +343577,6 @@
     "_v34_retry_at": 1798153371
   },
   {
-    "artist": "Precocious Neophyte",
-    "title": "감기약 Panpyrin",
-    "source": "dkfm_edge",
-    "_v116_fifo_seq": 79696
-  },
-  {
     "artist": "Benjamin Booker",
     "title": "Violent Shiver",
     "source": "pinguin_indie",
@@ -343641,5 +343623,192 @@
     "title": "The Long Way Round",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 79704
+  },
+  {
+    "artist": "Sun Kil Moon",
+    "title": "Garden of Lavender",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 79705
+  },
+  {
+    "artist": "Amber Smith",
+    "title": "Hello Sun",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 79706
+  },
+  {
+    "artist": "Midnight Faces",
+    "title": "All Around You",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 79707
+  },
+  {
+    "artist": "H1987",
+    "title": "OLD FRIEND",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 79708
+  },
+  {
+    "artist": "Retribution Gospel Choir",
+    "title": "Take Your Time",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 79709
+  },
+  {
+    "artist": "The Lost Brothers",
+    "title": "Christmas In The Heart",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 52784,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "59gqZo5ceZ2oUn2Dom0hKy",
+          "title": "Keep Christmas in the Heart",
+          "artists": [
+            "The Lost Brothers"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "4TqCnGdpyMCGgQB0cggyQ9",
+          "title": "Little Angel",
+          "artists": [
+            "The Lost Brothers"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "3BfBIyxkRXnRWYJozZmgmy",
+          "title": "Seven Days Before Christmas",
+          "artists": [
+            "The Lost Brothers"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "0d4gVP5wj6UPi3qVasu0Ea",
+          "title": "Here Comes the Snow",
+          "artists": [
+            "The Lost Brothers"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "6ZLGZWonp0s0BKGego3hZ1",
+          "title": "Moon River",
+          "artists": [
+            "The Lost Brothers"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "7tlbZCr7a3BLXCSlwvWMCA",
+          "title": "The Love I Lost",
+          "artists": [
+            "Fried By Fluoride"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3yl2nZ7PzggmJ0QOqA8OZT",
+          "title": "Sunburned in London",
+          "artists": [
+            "Rolling Blackouts Coastal Fever"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3LoIBdxoJR1P61Gxytw1Mg",
+          "title": "Oops!... I Did It Again",
+          "artists": [
+            "Postmodern Jukebox",
+            "Haley Reinhart"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1YE5Dq75KB4cYdj4A0CxKI",
+          "title": "Memorial",
+          "artists": [
+            "Reb Fountain"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Ix4uP4yoRo2UY4O0xm5Ez",
+          "title": "Lost in Some Dream",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Lost Brothers Christmas In The Heart"
+      ],
+      "replay_query": "Lost Brothers Christmas In The Heart",
+      "hints": [
+        {
+          "title": "Keep Christmas in the Heart",
+          "artists": [
+            "The Lost Brothers"
+          ],
+          "id": "59gqZo5ceZ2oUn2Dom0hKy",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Little Angel",
+          "artists": [
+            "The Lost Brothers"
+          ],
+          "id": "4TqCnGdpyMCGgQB0cggyQ9",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Seven Days Before Christmas",
+          "artists": [
+            "The Lost Brothers"
+          ],
+          "id": "3BfBIyxkRXnRWYJozZmgmy",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Here Comes the Snow",
+          "artists": [
+            "The Lost Brothers"
+          ],
+          "id": "0d4gVP5wj6UPi3qVasu0Ea",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Moon River",
+          "artists": [
+            "The Lost Brothers"
+          ],
+          "id": "6ZLGZWonp0s0BKGego3hZ1",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Lost Brothers Christmas In The Heart"
+      ],
+      "at": 1798149893,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798153493
   }
 ]
