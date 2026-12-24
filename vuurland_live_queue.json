@@ -334563,136 +334563,6 @@
     "_v116_fifo_seq": 78361
   },
   {
-    "artist": "Whitelands feat. Dottie",
-    "title": "Tell Me About It",
-    "source": "dkfm_edge",
-    "_v34_search_variant": 1,
-    "_v270_retry": true,
-    "_v116_fifo_seq": 78073,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "5zVv6skD3mjBQNHVfEhsg7",
-          "title": "Tell Me About It",
-          "artists": [
-            "Whitelands",
-            "deary"
-          ],
-          "reason": "guest_credit_mismatch"
-        },
-        {
-          "id": "5irRRSv7l717x7zYzdGtMt",
-          "title": "Tell Me About It",
-          "artists": [
-            "Whitelands",
-            "deary"
-          ],
-          "reason": "guest_credit_mismatch"
-        },
-        {
-          "id": "004G3nON9ejsOF4Fnb5eX3",
-          "title": "Everything On Fire",
-          "artists": [
-            "Maia Toakley"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6M5moMxk4EmYc61DpmpWe5",
-          "title": "Tell Me What It Takes",
-          "artists": [
-            "Soulsister"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3pD0f7hSJg2XdQ6udw5Tey",
-          "title": "What Goes Around.../...Comes Around (Interlude)",
-          "artists": [
-            "Justin Timberlake"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0R03f3Axt495bkgGhivLEe",
-          "title": "What Goes Around...Comes Around - Radio Edit",
-          "artists": [
-            "Justin Timberlake"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "029NqmIySn1kOY305AAhxT",
-          "title": "Sledgehammer",
-          "artists": [
-            "Peter Gabriel"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0IVAlb0cFCH1cQ974iR1TU",
-          "title": "Ms. Fat Booty",
-          "artists": [
-            "Mos Def"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6t7DnGhWIYG7yd9fXCn1Rm",
-          "title": "Housewife",
-          "artists": [
-            "Daan"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "22czgsXJkPnGzkJMXQyMFX",
-          "title": "Remember?",
-          "artists": [
-            "ise"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "request_kind": "search",
-      "v272_queries": [
-        "Tell Me About It Whitelands"
-      ],
-      "replay_query": "Tell Me About It Whitelands",
-      "hints": [
-        {
-          "title": "Tell Me About It",
-          "artists": [
-            "Whitelands",
-            "deary"
-          ],
-          "id": "5zVv6skD3mjBQNHVfEhsg7",
-          "artist_hit": true,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "Tell Me About It",
-          "artists": [
-            "Whitelands",
-            "deary"
-          ],
-          "id": "5irRRSv7l717x7zYzdGtMt",
-          "artist_hit": true,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Tell Me About It Whitelands"
-      ],
-      "at": 1798128945,
-      "reason": "title_found_credit_differs"
-    },
-    "_v34_retry_at": 1798132545
-  },
-  {
     "artist": "The Dismemberment Plan",
     "title": "Ellen And Ben",
     "source": "caprice_post_punk",
@@ -337604,12 +337474,6 @@
     "_v116_fifo_seq": 78791
   },
   {
-    "artist": "スーパーカー",
-    "title": "U",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 78792
-  },
-  {
     "artist": "Angel Olsen",
     "title": "Big Time",
     "source": "caprice_indie_folk",
@@ -337662,5 +337526,97 @@
     "title": "The Devil & Mister Jones",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 78801
+  },
+  {
+    "artist": "Drom",
+    "title": "Bratr A Smrt",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 78802
+  },
+  {
+    "artist": "Envy",
+    "title": "Isolation of a light source",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 78803
+  },
+  {
+    "artist": "Asheni",
+    "title": "Sweet Symphony",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 78804
+  },
+  {
+    "artist": "Donna De Lory",
+    "title": "Thy Will Be Done",
+    "source": "soma_lush",
+    "_v116_fifo_seq": 78805
+  },
+  {
+    "artist": "Whitelands feat. Dottie",
+    "title": "Tell Me About It",
+    "source": "dkfm_edge",
+    "_v34_search_variant": 2,
+    "_v270_retry": true,
+    "_v116_fifo_seq": 78073,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5zVv6skD3mjBQNHVfEhsg7",
+          "title": "Tell Me About It",
+          "artists": [
+            "Whitelands",
+            "deary"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "5irRRSv7l717x7zYzdGtMt",
+          "title": "Tell Me About It",
+          "artists": [
+            "Whitelands",
+            "deary"
+          ],
+          "reason": "guest_credit_mismatch"
+        }
+      ],
+      "strategy": "planned",
+      "request_kind": "search",
+      "v272_queries": [
+        "Tell Me About It Whitelands",
+        "artist:\"Whitelands\" track:\"Tell Me About It\""
+      ],
+      "replay_query": "artist:\"Whitelands\" track:\"Tell Me About It\"",
+      "hints": [
+        {
+          "title": "Tell Me About It",
+          "artists": [
+            "Whitelands",
+            "deary"
+          ],
+          "id": "5zVv6skD3mjBQNHVfEhsg7",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Tell Me About It",
+          "artists": [
+            "Whitelands",
+            "deary"
+          ],
+          "id": "5irRRSv7l717x7zYzdGtMt",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Tell Me About It Whitelands",
+        "artist:\"Whitelands\" track:\"Tell Me About It\""
+      ],
+      "at": 1798135651,
+      "reason": "title_found_credit_differs"
+    },
+    "_v34_retry_at": 1798157251
   }
 ]
