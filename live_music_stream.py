@@ -117,6 +117,9 @@ def stream(instream, logfile, emit=print):
                 emit(music, flush=True)
                 source = None
                 search_source = None
+            elif re.fullmatch(r'v321: (?:Volume [1-9][0-9]* capaciteit gecontroleerd: [0-9]+/10000|Schrijfbestemming Volume [1-9][0-9]*)\.', line):
+                # Owner-visible aggregate capacity diagnostics only.
+                emit(line, flush=True)
             elif line.startswith(('🛑', '❌', '⏱️ v311:')):
                 # Belangrijke foutmeldingen toch live zichtbaar maken.
                 emit(line, flush=True)
