@@ -311340,12 +311340,6 @@
     "_v116_fifo_seq": 74722
   },
   {
-    "artist": "The Walkabouts",
-    "title": "Solex In A Slipshold Style",
-    "source": "caprice_indie_rock",
-    "_v116_fifo_seq": 74723
-  },
-  {
     "artist": "Dolorean",
     "title": "You Don't Want to Know",
     "source": "caprice_indie_rock",
@@ -314679,5 +314673,144 @@
     "title": "Dying In May",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 75213
+  },
+  {
+    "artist": "Sungaze",
+    "title": "Strength in Softness",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 75214
+  },
+  {
+    "artist": "The Boo Radleys",
+    "title": "Everything Is Sorrow",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 75215
+  },
+  {
+    "artist": "Siouxsie and the Banshees",
+    "title": "Mirage",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 75216
+  },
+  {
+    "artist": "Purple Penguin",
+    "title": "Indoctrination",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 75217
+  },
+  {
+    "artist": "??????",
+    "title": "??????????",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 75218
+  },
+  {
+    "artist": "The Joy Formidable",
+    "title": "The Everchanging Spectrum of a Lie",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 75219
+  },
+  {
+    "artist": "Datarock",
+    "title": "In The Red",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 75220
+  },
+  {
+    "artist": "Soulwax",
+    "title": "Flat Cold Medina",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 75221
+  },
+  {
+    "artist": "Dargaard",
+    "title": "Underworld Domain",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 75222
+  },
+  {
+    "artist": "Shora",
+    "title": "Klarheit",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 75223
+  },
+  {
+    "artist": "Zoe",
+    "title": "Corazon Atomico",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 75224
+  },
+  {
+    "artist": "Shamall",
+    "title": "Tai Gin Seng",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 75225
+  },
+  {
+    "artist": "Jeff Bernat",
+    "title": "First Class",
+    "source": "black_corvette",
+    "_v116_fifo_seq": 75226
+  },
+  {
+    "artist": "Natalie Walker",
+    "title": "Against The Wall",
+    "source": "soma_lush",
+    "_v116_fifo_seq": 75227
+  },
+  {
+    "artist": "Sacred Paws",
+    "title": "Brush Your Hair",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 75228
+  },
+  {
+    "artist": "The Walkabouts",
+    "title": "Solex In A Slipshold Style",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 74723,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6xFOVPFGkbR8Ld7xiKHnx8",
+          "title": "Flex Shame",
+          "artists": [
+            "Orren Alden"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1W2HsUe6fRhWo7tysUUeuo",
+          "title": "The Still Waters Glow",
+          "artists": [
+            "Salone Thik"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4WpzCWzBc3HrKZOzSVC8e1",
+          "title": "Explore Shipwrecks",
+          "artists": [
+            "Ases Trane"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Solex In A Slipshold Style Walkabouts"
+      ],
+      "replay_query": "Solex In A Slipshold Style Walkabouts",
+      "hints": [],
+      "queries": [
+        "Solex In A Slipshold Style Walkabouts"
+      ],
+      "at": 1798081213,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798084813
   }
 ]
