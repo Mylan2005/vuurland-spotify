@@ -55,9 +55,15 @@ def query(artist,title,state,attempt):
     options = [mastering_query, core_query, f'"{t}" "{a}"'] if year else [
         core_query, mastering_query, f'"{t}" "{a}"',
     ]
-    seen = {_key(q) for q in state.get("queries",[])}
-    # Older audit entries sometimes lack query history; still diversify by attempt.
-    if not seen and attempt:
+    # v272_queries is the final Search-only history. v264's shorter
+    # queries list also records the proposed query during a /tracks locator
+    # request, so treating it as executed can skip the requested mastering.
+    actual_known = "v272_queries" in state or state.get("request_kind") == "locator"
+    history = state.get("v272_queries", []) if actual_known else state.get("queries", [])
+    seen = {_key(q) for q in history}
+    # For older retry entries lacking execution history, preserve the
+    # existing diversification. A known locator did not spend a Search.
+    if not actual_known and not seen and attempt:
         options = options[min(attempt,2):]+options[:min(attempt,2)]
     return next((q for q in options if _key(q) not in seen),None)
 
