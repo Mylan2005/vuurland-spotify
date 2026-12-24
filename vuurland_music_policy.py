@@ -52,6 +52,7 @@ GLOBAL_LEGACY_BLOCKED_ARTISTS = frozenset({
     "cro-mags", "discharge", "the exploited", "gbh", "negative approach",
     "germs", "fear", "poison idea", "the casualties", "sick of it all",
     "hatebreed", "converge", "terror", "knocked loose", "earth crisis",
+    "every time i die",  # confirmed metalcore/heavy hardcore; seen on Math Rock
     "napalm death", "cannibal corpse", "slayer", "death", "obituary",
     "deicide", "morbid angel", "carcass", "mayhem", "darkthrone",
     "immortal", "emperor", "behemoth", "meshuggah", "lamb of god",

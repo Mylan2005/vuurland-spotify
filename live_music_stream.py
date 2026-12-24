@@ -48,6 +48,14 @@ BRONNEN = {
     'caprice_shoegaze': 'Radio Caprice - Shoegazing',
     'caprice_post_rock': 'Radio Caprice - Post Rock',
     'caprice_post_punk': 'Radio Caprice - Post Punk',
+    'caprice_trip_hop': 'Radio Caprice - Trip-Hop',
+    'caprice_chillwave': 'Radio Caprice - Chillwave / Vaporwave',
+    'caprice_indie_rock': 'Radio Caprice - Indie Rock',
+    'caprice_indie_electronic': 'Radio Caprice - Indie Electronic',
+    'caprice_darkwave': 'Radio Caprice - Dark Wave',
+    'caprice_math_rock': 'Radio Caprice - Math Rock',
+    'caprice_psychedelic_rock': 'Radio Caprice - Psychedelic Rock',
+    'caprice_space_rock': 'Radio Caprice - Space Rock',
 }
 SELECTIE = re.compile(r'(?:gezamenlijke FIFO:|bronrotatie:).*?\(bron:\s*([a-z0-9_]+)\)')
 ZOEKBEURT = re.compile(r'v224 Spotify-zoekbeurt:\s*([a-z0-9_]+)')

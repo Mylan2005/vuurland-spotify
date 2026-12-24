@@ -54,6 +54,22 @@ class HistoryTests(unittest.TestCase):
         self.assertFalse(cap.non_music(SID, "Example Band", "Radio Song"))
         self.assertFalse(cap.non_music("other_station", "Radio Caprice", "Jingle"))
 
+    def test_all_station_identity_and_cursor_isolation(self):
+        state = {}
+        self.assertEqual(len(cap.STATIONS), 12)
+        for sid, (_, _, label) in cap.STATIONS.items():
+            tracks = cap.parse_html(page([("10:00:01", "Synthetic Artist - Track")], label), sid)
+            self.assertEqual(len(tracks), 1)
+            self.assertEqual(cap.new_arrivals(sid, tracks, current(tracks), state, now=1), current(tracks))
+            self.assertEqual(cap.new_arrivals(sid, tracks, current(tracks), state, now=2), [])
+        self.assertEqual(len(state), 12)
+
+    def test_observed_heavy_artist_policy(self):
+        from vuurland_music_policy import global_music_reject_reason
+        self.assertTrue(global_music_reject_reason("Every Time I Die", "Synthetic Test"))
+        self.assertFalse(global_music_reject_reason("TTNG", "Synthetic Test"))
+        self.assertFalse(global_music_reject_reason("Amenra", "Synthetic Test"))
+
     def test_wiring(self):
         text = Path(__file__).with_name("vuurland_sync.py").read_text(encoding="utf-8")
         tree = ast.parse(text)

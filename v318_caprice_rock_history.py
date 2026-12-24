@@ -11,6 +11,14 @@ STATIONS = {
     "caprice_shoegaze": ("Radio Caprice - Shoegazing", "4/shoegaze-ph.php", "SHOEGAZING"),
     "caprice_post_rock": ("Radio Caprice - Post Rock", "3/postrock-ph.php", "POST ROCK"),
     "caprice_post_punk": ("Radio Caprice - Post Punk", "2/postpunk-ph.php", "POST-PUNK / NO WAVE"),
+    "caprice_trip_hop": ("Radio Caprice - Trip-Hop", "3/triphop-ph.php", "TRIP-HOP"),
+    "caprice_chillwave": ("Radio Caprice - Chillwave / Vaporwave", "4/chillwave-ph.php", "CHILLWAVE / HYPNAGOGIC POP / GLO-FI / DREAM BEAT / VAPORWAVE"),
+    "caprice_indie_rock": ("Radio Caprice - Indie Rock", "2/indierock-ph.php", "INDIE ROCK"),
+    "caprice_indie_electronic": ("Radio Caprice - Indie Electronic", "4/indieelectronic-ph.php", "INDIE ELECTRONIC / NEW RAVE"),
+    "caprice_darkwave": ("Radio Caprice - Dark Wave", "3/darkwave-ph.php", "DARK WAVE"),
+    "caprice_math_rock": ("Radio Caprice - Math Rock", "2/mathrock-ph.php", "MATH ROCK"),
+    "caprice_psychedelic_rock": ("Radio Caprice - Psychedelic Rock", "4/psychedelicrock-ph.php", "PSYCHEDELIC ROCK"),
+    "caprice_space_rock": ("Radio Caprice - Space Rock", "4/spacerock-ph.php", "SPACE ROCK"),
 }
 MAX_BYTES = 128 * 1024
 MAX_OVERLAP_AGE = 12 * 3600
