@@ -310669,12 +310669,6 @@
     "_v116_fifo_seq": 74935
   },
   {
-    "artist": "Catherine Wheel",
-    "title": "(Untitled)",
-    "source": "caprice_shoegaze",
-    "_v116_fifo_seq": 74936
-  },
-  {
     "artist": "Burrrn",
     "title": "I Don't Wanna Think",
     "source": "caprice_shoegaze",
@@ -341630,5 +341624,73 @@
     "title": "Twilight Lullaby",
     "source": "soma_digitalis",
     "_v116_fifo_seq": 79403
+  },
+  {
+    "artist": "Juliana Hatfield",
+    "title": "Long Slow Nervous Breakdown",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 79404
+  },
+  {
+    "artist": "Catherine Wheel",
+    "title": "(Untitled)",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 74936,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "05HNHiC4STQ8wz5zAOFjWq",
+          "title": "Untitled Outro",
+          "artists": [
+            "Catherine Wheel"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3i4wPBftLVq24v9rY3IdMr",
+          "title": "Untitled Intro",
+          "artists": [
+            "Catherine Wheel"
+          ],
+          "reason": "short_title_threshold"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Catherine Wheel\" track:\"(Untitled)\""
+      ],
+      "replay_query": "artist:\"Catherine Wheel\" track:\"(Untitled)\"",
+      "hints": [
+        {
+          "title": "Untitled Outro",
+          "artists": [
+            "Catherine Wheel"
+          ],
+          "id": "05HNHiC4STQ8wz5zAOFjWq",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Untitled Intro",
+          "artists": [
+            "Catherine Wheel"
+          ],
+          "id": "3i4wPBftLVq24v9rY3IdMr",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Catherine Wheel\" track:\"(Untitled)\""
+      ],
+      "at": 1798144946,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798148546
   }
 ]
