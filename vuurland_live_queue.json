@@ -309466,12 +309466,6 @@
     "_v116_fifo_seq": 74885
   },
   {
-    "artist": "B.A.L.L.",
-    "title": "The French",
-    "source": "caprice_indie_rock",
-    "_v116_fifo_seq": 74893
-  },
-  {
     "artist": "The Comas",
     "title": "The Science of Your Mind",
     "source": "caprice_indie_rock",
@@ -343993,12 +343987,6 @@
     "_v116_fifo_seq": 79849
   },
   {
-    "artist": "White Lies",
-    "title": "Big Tv",
-    "source": "caprice_indie_rock",
-    "_v116_fifo_seq": 79850
-  },
-  {
     "artist": "The Tors Of Dartmoor",
     "title": "Waiting For The Sun",
     "source": "caprice_darkwave",
@@ -354257,5 +354245,129 @@
     "title": "Havana Syndrome",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 81313
+  },
+  {
+    "artist": "Anna Ternheim",
+    "title": "Just As Friends",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 81314
+  },
+  {
+    "artist": "William Fitzsimmons",
+    "title": "Fade And Then Return",
+    "source": "soma_digitalis",
+    "_v116_fifo_seq": 81315
+  },
+  {
+    "artist": "B.A.L.L.",
+    "title": "The French",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 74893,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1Apr0ZQevjzuVxGxF2aAva",
+          "title": "The French Song",
+          "artists": [
+            "Bob & Lucille"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3yybCXSZJVICeSKfztQzd6",
+          "title": "The French Song",
+          "artists": [
+            "Bob & Lucille",
+            "The Canadian Sweethearts"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2P9qb1CirIlEqnd2sgIjE0",
+          "title": "The French Doll: Do It again!",
+          "artists": [
+            "George Gershwin",
+            "Marilyn Monroe",
+            "Earle Hagen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1z5sDnLq7dvBsvyQTQiRm1",
+          "title": "The French Girl - Take 2",
+          "artists": [
+            "Bob Dylan",
+            "The Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "646JVhzLEvq7IF4pUwRj21",
+          "title": "The French Lieutenant's Woman Concert Suite -",
+          "artists": [
+            "Carl Davis",
+            "Royal Philharmonic Orchestra"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1KhLFhkM4LPemLIkJ3RRBs",
+          "title": "The Rest Is Silence...",
+          "artists": [
+            "Hangman's Chair"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2W3m8O2cWIRRLmv5tskxcP",
+          "title": "Main Title Theme (From \"The French Lieutenant's Woman\")",
+          "artists": [
+            "Royal Liverpool Philharmonic Orchestra",
+            "Carl Davis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1kXaM6LOqzIkUlxGORbAy5",
+          "title": "TAKE MY HAND",
+          "artists": [
+            "Skip the Use"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3RmrFKGBOMOkqe4TAuJrrE",
+          "title": "The French Girl - Take 1",
+          "artists": [
+            "Bob Dylan",
+            "The Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4X9IBwnP5PPLGM1iUATF5t",
+          "title": "night at the bar",
+          "artists": [
+            "Love Seats"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"B.A.L.L.\" track:\"The French\""
+      ],
+      "replay_query": "artist:\"B.A.L.L.\" track:\"The French\"",
+      "hints": [],
+      "queries": [
+        "artist:\"B.A.L.L.\" track:\"The French\""
+      ],
+      "at": 1798175367,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798178967
   }
 ]
