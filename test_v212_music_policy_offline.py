@@ -118,3 +118,26 @@ for artist,title in (
     for reject in (global_music_reject_reason,dark_edge_reject_reason):
         assert reject(artist,title),(artist,title)
 print("Drake exact R&B track preference; other artists and Drake guest credits preserved.")
+
+# Dec 25: atmospheric Travis Scott and Don Toliver only, no blanket
+# trap expansion and no unrelated artist or featured-artist block.
+for artist,title in (
+    ("Travis Scott","ASTROTHUNDER"),("Travis Scott","SKELETONS"),
+    ("Travis Scott","STOP TRYING TO BE GOD"),
+    ("Travis Scott (feat. Don Toliver)","WHAT TO DO?"),
+    ("Don Toliver","Swangin’ on Westheimer"),
+    ("Don Toliver","Euphoria (feat. Travis Scott & Kaash Paige)"),
+    ("Don Toliver","Drugs N Hella Melodies (feat. Kali Uchis)"),
+    ("Don Toliver","No Idea"),("SZA feat. Travis Scott","Synthetic Title"),
+    ("Travis Scott Tribute","Synthetic Title"),
+):
+    for reject in (global_music_reject_reason,dark_edge_reject_reason):
+        assert reject(artist,title) is None,(artist,title)
+for artist,title in (
+    ("Travis Scott","MELTDOWN"),("Travis Scott","ASTROTHUNDER (Live)"),
+    ("Don Toliver","Unknown Track"),("Don Toliver","No Idea (Remix)"),
+    ("Don Toliver","Euphoria feat. Guest Live"),
+):
+    for reject in (global_music_reject_reason,dark_edge_reject_reason):
+        assert reject(artist,title),(artist,title)
+print("Selective atmospheric artist tracks only; unrelated artist/guest credits unaffected.")

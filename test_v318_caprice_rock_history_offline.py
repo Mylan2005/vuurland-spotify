@@ -256,6 +256,16 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+7],tuple(names))
         self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),129)
         self.assertEqual(len(set(live.RADIO_SOURCE_ORDER)),len(live.RADIO_SOURCE_ORDER))
+        new={"urban_hit_love":"Urban Hit Love (selectie)","laut_fm_don_toliver_radio":"laut.fm Don Toliver Radio"}
+        tail=live.RADIO_SOURCE_ORDER.index("laut_fm_led_zeppelin_radio")+1
+        self.assertEqual(live.RADIO_SOURCE_ORDER[tail:tail+2],tuple(new))
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),131)
+        for sid,name in new.items():
+            self.assertEqual(ACTIVE_SOURCES[sid],name)
+            self.assertEqual(BRONNEN[sid],name)
+            self.assertEqual(SOURCE_NAMES[sid],name)
+        with patch.object(live,"get_radiobox_tracks",return_value=[("Don Toliver","Euphoria"),("Travis Scott","MELTDOWN"),("Unknown Artist","Other")]):
+            self.assertEqual(live.get_v326_radiobox_tracks("urban_hit_love","Urban Hit Love","https://example.test"),[("Don Toliver","Euphoria")])
         self.assertNotIn("radio_paradise_rock",live.RADIO_SOURCE_ORDER)
         self.assertNotIn("radio_paradise_main",live.RADIO_SOURCE_ORDER)
         self.assertEqual(live.FIFO_SOURCE_ORDER,live.RADIO_SOURCE_ORDER+("duyster",))
@@ -280,6 +290,11 @@ class HistoryTests(unittest.TestCase):
         self.assertTrue(live.v326_music_scope("loudrift","NewDad"))
         self.assertTrue(live.v326_music_scope("loudrift","Bleech 9:3"))
         self.assertTrue(live.v326_music_scope("rb_modern","Drake","Marvins Room"))
+        self.assertTrue(live.v326_music_scope("urban_hit_love","Don Toliver","Euphoria"))
+        self.assertTrue(live.v326_music_scope("laut_fm_don_toliver_radio","Travis Scott","SKELETONS"))
+        self.assertFalse(live.v326_music_scope("urban_hit_love","Travis Scott","MELTDOWN"))
+        self.assertFalse(live.v326_music_scope("laut_fm_don_toliver_radio","Generic Trap Artist","Synthetic Song"))
+        self.assertTrue(live.v326_music_scope("urban_hit_love","6LACK","Synthetic Song"))
         self.assertTrue(live.v326_music_scope("rb_modern","Drake feat. SZA","Slime You Out"))
         self.assertFalse(live.v326_music_scope("rb_modern","Drake","God's Plan"))
         self.assertFalse(live.v326_music_scope("rb_modern","Frank Ocean Tribute"))

@@ -143,6 +143,40 @@ def drake_rnb_track_allowed(artist,title):
     return _song_key(raw) in _DRAKE_RNB_TRACKS
 
 
+# Owner-approved atmospheric side of these two artists, not a way to
+# enable the whole trap catalog. Exact title identities only.
+_MELODIC_TRAVIS = frozenset({
+    "astrothunder", "skeletons", "stop trying to be god", "coffee bean",
+    "rip screw", "drugs you should try it", "impossible", "what to do",
+    "parasail", "telekinesis",
+})
+_MELODIC_DON = frozenset({
+    "swangin on westheimer", "euphoria", "no idea", "drugs n hella melodies",
+    "drugs and hella melodies", "you", "company", "company pt 2",
+    "company pt 3", "xscape",
+})
+
+def melodic_primary_credit(artist):
+    a=_key(artist)
+    for name in ("travis scott","don toliver"):
+        if a==name or re.match(
+                r"^"+re.escape(name)+r"(?:\s*(?:&|,|/)\s*|\s+(?:and|x|feat\.?|ft\.?|featuring|with)\s+|\s*\(\s*(?:feat\.?|ft\.?)\s+).+",a):
+            return name
+    return None
+
+def melodic_track_allowed(artist,title):
+    primary=melodic_primary_credit(artist)
+    if not primary:
+        return False
+    raw=_key(title)
+    if re.search(r"\b(?:live|remix|mix|demo|acoustic|instrumental|edit|version)\b",raw):
+        return False
+    raw=re.sub(r"\s*\(\s*(?:feat\.?|ft\.?|featuring)\s+[^()]+\)\s*$","",raw)
+    raw=re.sub(r"\s+(?:feat\.?|ft\.?|featuring)\s+[^()]+$","",raw)
+    raw=raw.replace("’","").replace("'","").replace("&"," and ")
+    return _song_key(raw) in (_MELODIC_TRAVIS if primary=="travis scott" else _MELODIC_DON)
+
+
 DARK_EDGE_USER_BLOCKED_KEYS = frozenset(
     (_song_key(artist), _song_key(title))
     for artist, title in DARK_EDGE_USER_BLOCKED_TRACKS
@@ -178,6 +212,8 @@ def dark_edge_reject_reason(artist, title):
     )[0].strip()
     if drake_primary_credit(artist) and not drake_rnb_track_allowed(artist,title):
         return "gebruikersvoorkeur: Drake alleen geselecteerde R&B-opnames"
+    if melodic_primary_credit(artist) and not melodic_track_allowed(artist,title):
+        return "gebruikersvoorkeur: Travis Scott/Don Toliver alleen geselecteerde sfeervolle opnames"
     if _song_key(primary) in TASTE_CORE_EXCLUDED_PRIMARY:
         return "geblokkeerde dance-/EDM-, punk-/metalartiest of persoonlijke uitzondering"
     if _is_user_blocked_track(artist, title):

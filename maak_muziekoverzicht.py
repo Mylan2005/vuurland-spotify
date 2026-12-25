@@ -45,6 +45,8 @@ SOURCE_NAMES = {
     'laut_fm_daniel_caesar_radio': 'laut.fm Daniel Caesar Radio',
     'laut_fm_pink_floyd_radio': 'laut.fm Pink Floyd Radio',
     'laut_fm_led_zeppelin_radio': 'laut.fm Led Zeppelin Radio',
+    'urban_hit_love': 'Urban Hit Love (selectie)',
+    'laut_fm_don_toliver_radio': 'laut.fm Don Toliver Radio',
     'laut_fm_beach_house_radio': 'laut.fm Beach House Radio',
     'laut_fm_slowdive_radio': 'laut.fm Slowdive Radio',
     'laut_fm_cocteau_twins_radio': 'laut.fm Cocteau Twins Radio',
