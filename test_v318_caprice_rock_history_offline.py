@@ -211,5 +211,28 @@ class HistoryTests(unittest.TestCase):
         with patch.object(live.requests, "get", return_value=r), patch.object(live.time, "time", return_value=now+8000):
             self.assertEqual(live.get_dirty_radio_tracks(), [])
 
+    def test_curated_music_sources(self):
+        import os
+        os.environ.setdefault("SPOTIFY_CLIENT_ID", "offline-test-no-spotify")
+        import vuurland_sync as live
+        from bronrapport_v138 import ACTIVE_SOURCES
+        from live_music_stream import BRONNEN
+        from maak_muziekoverzicht import SOURCE_NAMES
+        from unittest.mock import patch
+        names = {"soma_beatblender": "SomaFM Beat Blender", "george_chillsville": "George FM Chillsville", "radio_nova_porto": "Radio Nova Porto"}
+        self.assertEqual(live.RADIO_SOURCE_ORDER[-3:], tuple(names))
+        self.assertEqual(live.FIFO_SOURCE_ORDER, live.RADIO_SOURCE_ORDER + ("duyster",))
+        for sid, name in names.items():
+            self.assertEqual(ACTIVE_SOURCES[sid], name)
+            self.assertEqual(BRONNEN[sid], name)
+            self.assertEqual(SOURCE_NAMES[sid], name)
+        with patch.object(live, "get_somafm_tracks", return_value=[("Synthetic Artist", "Track A")]) as getter:
+            self.assertEqual(live.get_soma_beatblender_tracks(), [("Synthetic Artist", "Track A")])
+            getter.assert_called_once_with("beatblender", "SomaFM Beat Blender")
+        with patch.object(live, "get_radiobox_tracks", return_value=[("Synthetic Artist", "Track A"), ("GFM SWP: Chillsville Music Plus", "Station ID")]):
+            self.assertEqual(live.get_george_chillsville_tracks(), [("Synthetic Artist", "Track A")])
+        with patch.object(live, "get_radiobox_tracks", return_value=[("Synthetic Artist", "Track B"), ("Facebook: radionovaporto", "Promo")]):
+            self.assertEqual(live.get_radio_nova_porto_tracks(), [("Synthetic Artist", "Track B")])
+
 if __name__ == "__main__":
     unittest.main()
