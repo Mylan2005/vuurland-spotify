@@ -212,7 +212,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown", "caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock", "black_corvette", "soma_digitalis", "kexp_pacific_notions", "soma_lush", "soma_indiepop", "laut_fm_diiv", "laut_fm_beach_house_radio", "laut_fm_slowdive_radio", "laut_fm_cocteau_twins_radio", "laut_fm_current_joys_radio", "laut_fm_mazzy_star_radio", "laut_fm_cigarettes_after_sex_radio", "laut_fm_m83_radio", "laut_fm_beabadoobee_radio", "laut_fm_alex_g_radio", "laut_fm_mac_demarco_radio", "laut_fm_editors_radio", "laut_fm_interpol_radio", "laut_fm_fontaines_d_c_radio", "laut_fm_placebo_radio", "laut_fm_joy_division_radio", "laut_fm_new_order_radio", "laut_fm_nothing_but_thieves_radio", "laut_fm_depeche_mode_radio", "laut_fm_black_country_new_road_radio", "laut_fm_bon_iver_radio", "laut_fm_big_thief_radio", "laut_fm_phoebe_bridgers_radio", "laut_fm_boygenius_radio", "laut_fm_sufjan_stevens_radio", "laut_fm_elliott_smith_radio", "laut_fm_jeff_buckley_radio", "laut_fm_mitski_radio", "laut_fm_hozier_radio", "laut_fm_michael_kiwanuka_radio", "laut_fm_massive_attack_radio", "laut_fm_portishead_radio", "laut_fm_blood_orange_radio", "laut_fm_boards_of_canada_radio", "laut_fm_alt_j_radio", "laut_fm_clairo_radio", "laut_fm_mgmt_radio", "laut_fm_popklub", "laut_fm_a_passing_feeling", "laut_fm_indieandmore", "laut_fm_schallgrenzen", "laut_fm_radioaktiv", "laut_fm_herzrasenfm", "laut_fm_the_cure_radio", "laut_fm_radiohead_radio", "laut_fm_my_bloody_valentine_radio", "laut_fm_the_smiths_radio", "laut_fm_death_cab_for_cutie_radio", "laut_fm_tame_impala_radio", "laut_fm_indie_experience", "laut_fm_a_motionradio", "laut_fm_the_clash_of_music", "laut_fm_schneeweissfm", "rosa_scotia_radio", "laut_fm_rockthefolk", "oui_fm_acoustic")  # 109 live bronnen; drie extra Ben Howard-bronnen.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown", "caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock", "black_corvette", "soma_digitalis", "kexp_pacific_notions", "soma_lush", "soma_indiepop", "laut_fm_diiv", "laut_fm_beach_house_radio", "laut_fm_slowdive_radio", "laut_fm_cocteau_twins_radio", "laut_fm_current_joys_radio", "laut_fm_mazzy_star_radio", "laut_fm_cigarettes_after_sex_radio", "laut_fm_m83_radio", "laut_fm_beabadoobee_radio", "laut_fm_alex_g_radio", "laut_fm_mac_demarco_radio", "laut_fm_editors_radio", "laut_fm_interpol_radio", "laut_fm_fontaines_d_c_radio", "laut_fm_placebo_radio", "laut_fm_joy_division_radio", "laut_fm_new_order_radio", "laut_fm_nothing_but_thieves_radio", "laut_fm_depeche_mode_radio", "laut_fm_black_country_new_road_radio", "laut_fm_bon_iver_radio", "laut_fm_big_thief_radio", "laut_fm_phoebe_bridgers_radio", "laut_fm_boygenius_radio", "laut_fm_sufjan_stevens_radio", "laut_fm_elliott_smith_radio", "laut_fm_jeff_buckley_radio", "laut_fm_mitski_radio", "laut_fm_hozier_radio", "laut_fm_michael_kiwanuka_radio", "laut_fm_massive_attack_radio", "laut_fm_portishead_radio", "laut_fm_blood_orange_radio", "laut_fm_boards_of_canada_radio", "laut_fm_alt_j_radio", "laut_fm_clairo_radio", "laut_fm_mgmt_radio", "laut_fm_popklub", "laut_fm_a_passing_feeling", "laut_fm_indieandmore", "laut_fm_schallgrenzen", "laut_fm_radioaktiv", "laut_fm_herzrasenfm", "laut_fm_the_cure_radio", "laut_fm_radiohead_radio", "laut_fm_my_bloody_valentine_radio", "laut_fm_the_smiths_radio", "laut_fm_death_cab_for_cutie_radio", "laut_fm_tame_impala_radio", "laut_fm_indie_experience", "laut_fm_a_motionradio", "laut_fm_the_clash_of_music", "laut_fm_schneeweissfm", "rosa_scotia_radio", "laut_fm_rockthefolk", "oui_fm_acoustic", "flux_elektro", "flux_finest", "onefm_underground", "laut_fm_royalfm", "laut_fm_1000_e", "laut_fm_zoo", "laut_fm_alternative_radio", "laut_fm_boombarradio", "fip_electro", "dirty_radio")  # 119 live bronnen; 10 elektronische uitbreidingen, bestaande volgorde behouden.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -1766,6 +1766,80 @@ def get_radio_phenix_tracks():
     return [(a, t) for a, t in get_radiobox_tracks(
         "https://onlineradiobox.com/fr/phenix927/playlist/?lang=en", "Radio Phenix"
     ) if not v276_non_music("radio_phenix", a, t)]
+
+
+def get_electronic_radiobox_tracks(source, name, url):
+    """Radio history only; exclude explicit station identifiers and nonmusic."""
+    station_labels = {name.casefold(), "fluxfm - elektroflux", "fluxfm - fluxfinest",
+                      "fluxfm - finest", "1.fm - gorilla fm radio", "1fm30"}
+    return [(a, t) for a, t in get_radiobox_tracks(url, name, station_labels)
+            if a.strip().casefold() not in station_labels
+            and t.strip().casefold() not in station_labels
+            and not v276_non_music(source, a, t)]
+
+
+def get_fip_electro_tracks():
+    """Only explicit timestamped artist/title rows, never stale history."""
+    from datetime import datetime, timezone
+    try:
+        response = requests.get("https://fulldial.com/fip-electro-fr/playlist/",
+                                timeout=(4, 8), headers={"User-Agent": "Mozilla/5.0"})
+        response.raise_for_status()
+        soup = BeautifulSoup(response.text, "html.parser")
+        rows = []
+        for row in soup.select('section[aria-labelledby="h-history"] li.lr[data-at]'):
+            artist, title, stamp = row.select_one("span.la"), row.select_one("span.lt"), row.select_one("time[datetime]")
+            if not (artist and title and stamp):
+                continue
+            a, t = artist.get_text(" ", strip=True), title.get_text(" ", strip=True)
+            if not a or not t or len(a) > 150 or len(t) > 300 or t.casefold() == "le direct":
+                continue
+            try:
+                at = datetime.fromisoformat(stamp["datetime"].replace("Z", "+00:00")).timestamp()
+            except (ValueError, KeyError, TypeError):
+                continue
+            if at > time.time() + 60 or v276_non_music("fip_electro", a, t):
+                continue
+            rows.append((at, a, t))
+        rows.sort(reverse=True)
+        if not rows or time.time() - rows[0][0] > 7200:
+            return []
+        return [(a, t) for _, a, t in rows]
+    except (requests.RequestException, ValueError):
+        return []
+
+
+def get_dirty_radio_tracks():
+    """Read the explicit Ch1 history metadata; no stream or embedded media."""
+    try:
+        response = requests.get("https://liveradiouk.com/57842-dirtyradio.html",
+                                timeout=(4, 8), headers={"User-Agent": "Mozilla/5.0"})
+        response.raise_for_status()
+        soup = BeautifulSoup(response.text, "html.parser")
+        rows = []
+        for row in soup.select("#playlistSection #playlistTracks button.ef-item"):
+            artist, title, stamp = row.select_one(".ef-artist"), row.select_one(".ef-song"), row.select_one(".ef-time[data-ts]")
+            if not (artist and title and stamp):
+                continue
+            a, t = artist.get_text(" ", strip=True), title.get_text(" ", strip=True)
+            if not a or not t or len(a) > 150 or len(t) > 300:
+                continue
+            # The feed occasionally truncates a featured credit; never guess.
+            if t.count("(") != t.count(")") or t.count("[") != t.count("]") or t.endswith(("…", "...")):
+                continue
+            try:
+                at = int(stamp["data-ts"])
+            except (ValueError, KeyError, TypeError):
+                continue
+            if at <= 0 or at > time.time() + 60 or v276_non_music("dirty_radio", a, t):
+                continue
+            rows.append((at, a, t))
+        rows.sort(reverse=True)
+        if not rows or time.time() - rows[0][0] > 7200:
+            return []
+        return [(a, t) for _, a, t in rows]
+    except (requests.RequestException, ValueError):
+        return []
 
 
 def get_flux_lounge_tracks():
@@ -8886,6 +8960,16 @@ def sync():
         "kexp_pacific_notions": ("KEXP Pacific Notions", v302.fetch_pacific_tracks, "__last_radio_key_kexp_pacific_notions"),
         "soma_lush": ("SomaFM Lush", get_soma_lush_tracks, "__last_radio_key_soma_lush"),
         "soma_indiepop": ("SomaFM Indie Pop Rocks!", get_soma_indiepop_tracks, "__last_radio_key_soma_indiepop"),
+        "flux_elektro": ("FluxFM ElektroFlux", lambda: get_electronic_radiobox_tracks("flux_elektro", "FluxFM ElektroFlux", "https://onlineradiobox.com/de/fluxelektroflux/playlist/?lang=en"), "__last_radio_key_flux_elektro"),
+        "flux_finest": ("FluxFM Finest", lambda: get_electronic_radiobox_tracks("flux_finest", "FluxFM Finest", "https://onlineradiobox.com/de/fluxkompensator/playlist/?lang=en"), "__last_radio_key_flux_finest"),
+        "onefm_underground": ("1.FM Underground", lambda: get_electronic_radiobox_tracks("onefm_underground", "1.FM Underground", "https://onlineradiobox.com/ch/1fmgorillafmradio/playlist/?lang=en"), "__last_radio_key_onefm_underground"),
+        "laut_fm_royalfm": ("laut.fm Royal FM", lambda: get_laut_fm_station_tracks("royalfm", "laut.fm Royal FM"), "__last_radio_key_laut_fm_royalfm"),
+        "laut_fm_1000_e": ("laut.fm 1000 E", lambda: get_laut_fm_station_tracks("1000e", "laut.fm 1000 E"), "__last_radio_key_laut_fm_1000_e"),
+        "laut_fm_zoo": ("laut.fm Zoo", lambda: get_laut_fm_station_tracks("zoo", "laut.fm Zoo"), "__last_radio_key_laut_fm_zoo"),
+        "laut_fm_alternative_radio": ("laut.fm Alternative Radio", lambda: get_laut_fm_station_tracks("alternative-radio", "laut.fm Alternative Radio"), "__last_radio_key_laut_fm_alternative_radio"),
+        "laut_fm_boombarradio": ("laut.fm Boombar Radio", lambda: get_laut_fm_station_tracks("boombarradio", "laut.fm Boombar Radio"), "__last_radio_key_laut_fm_boombarradio"),
+        "fip_electro": ("FIP Electro", get_fip_electro_tracks, "__last_radio_key_fip_electro"),
+        "dirty_radio": ("Dirty Radio", get_dirty_radio_tracks, "__last_radio_key_dirty_radio"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
     _v311_start = time.monotonic()

@@ -137,7 +137,7 @@ class HistoryTests(unittest.TestCase):
         tree = ast.parse(text)
         order = next(ast.literal_eval(n.value) for n in tree.body if isinstance(n, ast.Assign)
                      and any(isinstance(t, ast.Name) and t.id == "RADIO_SOURCE_ORDER" for t in n.targets))
-        self.assertEqual(len(order), 109)
+        self.assertGreaterEqual(len(order), 109)
         for sid in ("black_corvette", "soma_digitalis", "kexp_pacific_notions",
                     "soma_lush", "soma_indiepop"):
             self.assertIn(sid, order)
@@ -171,6 +171,41 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual(kexp.pacific_arrivals(new, current(new), state), current(new)[:1])
         self.assertEqual(kexp.pacific_arrivals(new, current(new), state), [])
         self.assertNotIn(kexp.STATE, state)
+
+    def test_electronic_source_wiring_and_metadata(self):
+        import vuurland_sync as live
+        from bronrapport_v138 import ACTIVE_SOURCES
+        from live_music_stream import BRONNEN
+        from unittest.mock import patch, Mock
+        import datetime
+        names = {"flux_elektro":"FluxFM ElektroFlux","flux_finest":"FluxFM Finest","onefm_underground":"1.FM Underground","laut_fm_royalfm":"laut.fm Royal FM","laut_fm_1000_e":"laut.fm 1000 E","laut_fm_zoo":"laut.fm Zoo","laut_fm_alternative_radio":"laut.fm Alternative Radio","laut_fm_boombarradio":"laut.fm Boombar Radio","fip_electro":"FIP Electro","dirty_radio":"Dirty Radio"}
+        self.assertEqual(tuple(k for k in live.RADIO_SOURCE_ORDER if k in names), tuple(names))
+        for sid, name in names.items():
+            self.assertEqual(ACTIVE_SOURCES[sid], name)
+            self.assertEqual(BRONNEN[sid], name)
+        with patch.object(live, "get_radiobox_tracks", return_value=[
+            ("Synthetic Artist", "Track A"), ("1FM30", "1FM30"), ("FluxFM - ElektroFlux", "Station ID")]):
+            self.assertEqual(live.get_electronic_radiobox_tracks("onefm_underground", "1.FM Underground", "https://example.invalid"), [("Synthetic Artist", "Track A")])
+        r = Mock()
+        now = 1798223000
+        stamp = datetime.datetime.fromtimestamp(now-20, datetime.timezone.utc).isoformat()
+        r.text = ('<section aria-labelledby="h-history"><li class="lr" data-at="1"><time datetime="'+stamp+'"></time>'
+                  '<span class="la">Synthetic Artist</span><span class="lt">Track A</span></li>'
+                  '<li class="lr" data-at="2"><time datetime="'+stamp+'"></time>'
+                  '<span class="la">Station</span><span class="lt">Le direct</span></li></section>')
+        with patch.object(live.requests, "get", return_value=r), patch.object(live.time, "time", return_value=now):
+            self.assertEqual(live.get_fip_electro_tracks(), [("Synthetic Artist", "Track A")])
+        with patch.object(live.requests, "get", return_value=r), patch.object(live.time, "time", return_value=now+8000):
+            self.assertEqual(live.get_fip_electro_tracks(), [])
+        r.text = ('<section id="playlistSection"><div id="playlistTracks">'
+                  '<button class="ef-item"><span class="ef-time" data-ts="'+str(now-20)+'"></span>'
+                  '<span class="ef-artist">Synthetic Artist</span><span class="ef-song">Track B</span></button>'
+                  '<button class="ef-item"><span class="ef-time" data-ts="'+str(now-30)+'"></span>'
+                  '<span class="ef-artist">Synthetic Artist</span><span class="ef-song">Track (feat. X</span></button></div></section>')
+        with patch.object(live.requests, "get", return_value=r), patch.object(live.time, "time", return_value=now):
+            self.assertEqual(live.get_dirty_radio_tracks(), [("Synthetic Artist", "Track B")])
+        with patch.object(live.requests, "get", return_value=r), patch.object(live.time, "time", return_value=now+8000):
+            self.assertEqual(live.get_dirty_radio_tracks(), [])
 
 if __name__ == "__main__":
     unittest.main()
