@@ -6281,6 +6281,17 @@ def find_spotify_track(
         )
 
         spotify_version = spotify_candidate_version(item)
+        # Exact independently documented December 25 studio/combined releases.
+        # These corrections retrieve the whole requested recording; never let
+        # the ordinary-version soft fallback substitute a live/demo/remix or
+        # one half of a compound title. Other recordings retain their existing
+        # version preferences.
+        if v297.dec25_retry_relevant(artist, title) and (
+                spotify_version not in (None, "ordinary", "remaster", "original version",
+                                        "album version", "single version", "bonus track")
+                or title_compact(title_base(title)) != title_compact(spotify_title_base)):
+            v268.reject(matcher_state, item, "reviewed_release_recording_identity")
+            continue
         _v316_remaster_tier = None
         if v316.parts(title):
             _v316_remaster_tier = v316.preference(
