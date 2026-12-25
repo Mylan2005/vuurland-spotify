@@ -406,6 +406,18 @@ class HistoryTests(unittest.TestCase):
         self.assertTrue(live.v276_non_music("radio_80s80s_darkwave","80s80s DARK WAVE","Station ID"))
         with patch.object(live,"get_radiobox_tracks",return_value=[("Unfamiliar Darkwave Artist","Synthetic Song"),("80s80s DARK WAVE","Station ID")]):
             self.assertEqual(live.get_v326_radiobox_tracks("radio_80s80s_darkwave","80s80s Dark Wave","https://example.test"),[("Unfamiliar Darkwave Artist","Synthetic Song")])
+        artist_radios = {"laut_fm_feist_radio":("laut.fm Feist Radio","feist-radio"), "laut_fm_faye_webster_radio":("laut.fm Faye Webster Radio","faye-webster-radio"), "laut_fm_neutral_milk_hotel_radio":("laut.fm Neutral Milk Hotel Radio","neutral-milk-hotel-radio"), "laut_fm_moby_radio":("laut.fm Moby Radio","moby-radio"), "laut_fm_brent_faiyaz_radio":("laut.fm Brent Faiyaz Radio","brent-faiyaz-radio"), "laut_fm_partynextdoor_radio":("laut.fm PARTYNEXTDOOR Radio","partynextdoor-radio")}
+        start=live.RADIO_SOURCE_ORDER.index("radio_80s80s_darkwave")+1
+        self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+6],tuple(artist_radios))
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),179)
+        for sid,(name,slug) in artist_radios.items():
+            self.assertEqual(ACTIVE_SOURCES[sid],name)
+            self.assertEqual(BRONNEN[sid],name)
+            self.assertEqual(SOURCE_NAMES[sid],name)
+            self.assertNotIn(sid,live._V326_SCOPE)
+            with patch.object(live,"get_laut_fm_station_tracks",return_value=[("Unfamiliar Artist","Synthetic Song"),(name,"Station ID"),("laut.fm","Nachrichten & Wetter")]) as getter:
+                self.assertEqual(live.get_v326_laut_tracks(sid,name,slug),[("Unfamiliar Artist","Synthetic Song")])
+                getter.assert_called_once_with(slug,name)
         removed_dance=("radio_iro_dance","bbc_radio1_dance","dance_department_538","radio_indiexl","laut_fm_sludge_427")
         for sid in removed_dance:
             self.assertNotIn(sid,live.RADIO_SOURCE_ORDER)
