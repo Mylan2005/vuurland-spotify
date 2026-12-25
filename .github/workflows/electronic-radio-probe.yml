@@ -21,13 +21,13 @@ jobs:
           '1fm':'https://onlineradiobox.com/ch/1fmgorillafmradio/playlist/?lang=en',
           'dirty':'https://liveradiouk.com/57842-dirtyradio.html',
           'fip':'https://fulldial.com/fip-electro-fr/playlist/',
-          **{s:'https://api.laut.fm/station/'+s+'/last_songs' for s in ['royalfm','1000-e','zoo','alternative-radio','boombarradio']}
+          **{s:'https://api.laut.fm/station/'+s+'/last_songs' for s in ['royalfm','1000-e','1000_e','zoo','alternative-radio','boombarradio']}
           }
           def probe(item):
               name,url=item
               try:
                   r=requests.get(url,timeout=(6,15),headers={'User-Agent':'Mozilla/5.0','Accept':'application/json, text/html'})
-                  result=[f'{name}: HTTP {r.status_code}']
+                  result=[f'{name}: HTTP {r.status_code}; type={r.headers.get("content-type")}; len={len(r.content)}; sample={r.text[:500]}']
                   if 'api.laut.fm' in url:
                       data=r.json()
                       result.append(f'list={isinstance(data,list)}, entries={len(data)}')
