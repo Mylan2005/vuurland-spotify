@@ -34,7 +34,12 @@ jobs:
                       if isinstance(data,list) and data: result.append(str(list(data[0].keys())))
                   else:
                       soup=BeautifulSoup(r.text,'html.parser')
-                      if 'onlineradiobox' in url:
+                      result.append(f'tr={len(soup.find_all("tr"))}; li={len(soup.find_all("li"))}; title={soup.title}')
+                  for el in soup.find_all(['tr','li'])[:12]: result.append(str(el)[:500])
+                  for el in soup.find_all(['h1','h2','h3']):
+                      if any(w in el.get_text(' ',strip=True).lower() for w in ['played','playlist','diffusé']):
+                          result.append(str(el.parent)[:3000])
+                  if 'onlineradiobox' in url:
                           result.append(f'timed rows={sum(bool(__import__("re").search(r"\\b\\d{1,2}:\\d{2}\\b",x.get_text(" ",strip=True))) for x in soup.find_all(["tr","li"]))}')
                       else:
                           result.append('candidate DOM (radio page):')
