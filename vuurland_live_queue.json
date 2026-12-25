@@ -310271,12 +310271,6 @@
     "_v116_fifo_seq": 75003
   },
   {
-    "artist": "Northern Picture Library",
-    "title": "Catholic Easter Colours",
-    "source": "caprice_shoegaze",
-    "_v116_fifo_seq": 75004
-  },
-  {
     "artist": "Rocket Miner",
     "title": "Ember",
     "source": "caprice_post_rock",
@@ -351434,5 +351428,110 @@
     "title": "The Look Of Love",
     "source": "soma_lush",
     "_v116_fifo_seq": 80873
+  },
+  {
+    "artist": "Northern Picture Library",
+    "title": "Catholic Easter Colours",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 75004,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2ci4xJEUVi25Oqyu9fcZyy",
+          "title": "Colours",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7DwqzWCSdLEYvzqU30Pd4L",
+          "title": "Please",
+          "artists": [
+            "U2"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5MBI7vN9FsmzFeDSyDnfmW",
+          "title": "Colors",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Mcgg7Or9VHtQ42SaKcBqi",
+          "title": "Carve",
+          "artists": [
+            "Tu-kay & Ryan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5HneJTrWfSGoIsFXoS1OVe",
+          "title": "Carve",
+          "artists": [
+            "Tu-kay & Ryan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3TjL8va6CX3tMDNELwE13P",
+          "title": "Northern Lights",
+          "artists": [
+            "StarBean"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ETvqF6fCwAcGjI7OEZlRh",
+          "title": "Brotherhood",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6cCEmYRUrjcBi7PcnH7vRP",
+          "title": "Brotherhood",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5OPnj44socUdMbKWE8YznV",
+          "title": "A Reflection of You in Me",
+          "artists": [
+            "Paolo Albertazzi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7sb5LMXYdJnWPN0fQPSSVo",
+          "title": "Please (Karaoke Version) - Originally Performed By U2",
+          "artists": [
+            "Toby Adkins"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Catholic Easter Colours Northern Picture"
+      ],
+      "replay_query": "Catholic Easter Colours Northern Picture",
+      "hints": [],
+      "queries": [
+        "Catholic Easter Colours Northern Picture"
+      ],
+      "at": 1798168586,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798172186
   }
 ]
