@@ -220,7 +220,7 @@ class HistoryTests(unittest.TestCase):
         from maak_muziekoverzicht import SOURCE_NAMES
         from unittest.mock import patch
         names = {"soma_beatblender": "SomaFM Beat Blender", "george_chillsville": "George FM Chillsville", "radio_nova_porto": "Radio Nova Porto"}
-        self.assertEqual(live.RADIO_SOURCE_ORDER[-3:], tuple(names))
+        self.assertEqual(tuple(k for k in live.RADIO_SOURCE_ORDER if k in names), tuple(names))
         self.assertEqual(live.FIFO_SOURCE_ORDER, live.RADIO_SOURCE_ORDER + ("duyster",))
         for sid, name in names.items():
             self.assertEqual(ACTIVE_SOURCES[sid], name)
@@ -233,6 +233,62 @@ class HistoryTests(unittest.TestCase):
             self.assertEqual(live.get_george_chillsville_tracks(), [("Synthetic Artist", "Track A")])
         with patch.object(live, "get_radiobox_tracks", return_value=[("Synthetic Artist", "Track B"), ("Facebook: radionovaporto", "Promo")]):
             self.assertEqual(live.get_radio_nova_porto_tracks(), [("Synthetic Artist", "Track B")])
+
+    def test_new_indie_rnb_and_classic_rock_sources(self):
+        import os
+        os.environ.setdefault("SPOTIFY_CLIENT_ID","offline-test-no-spotify")
+        import vuurland_sync as live
+        from bronrapport_v138 import ACTIVE_SOURCES
+        from live_music_stream import BRONNEN
+        from maak_muziekoverzicht import SOURCE_NAMES
+        from v227_strict_source_turns import next_source_turn
+        from unittest.mock import patch
+        names = {
+          "loudrift": "Loudrift",
+          "rb_modern": "R&B Modern",
+          "laut_fm_sza_radio": "laut.fm SZA Radio",
+          "laut_fm_mac_miller_radio": "laut.fm Mac Miller Radio",
+          "laut_fm_daniel_caesar_radio": "laut.fm Daniel Caesar Radio",
+          "laut_fm_pink_floyd_radio": "laut.fm Pink Floyd Radio",
+          "laut_fm_led_zeppelin_radio": "laut.fm Led Zeppelin Radio"
+        }
+        start=live.RADIO_SOURCE_ORDER.index("radio_nova_porto")+1
+        self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+7],tuple(names))
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),129)
+        self.assertEqual(len(set(live.RADIO_SOURCE_ORDER)),len(live.RADIO_SOURCE_ORDER))
+        self.assertNotIn("radio_paradise_rock",live.RADIO_SOURCE_ORDER)
+        self.assertNotIn("radio_paradise_main",live.RADIO_SOURCE_ORDER)
+        self.assertEqual(live.FIFO_SOURCE_ORDER,live.RADIO_SOURCE_ORDER+("duyster",))
+        for sid,name in names.items():
+            self.assertEqual(ACTIVE_SOURCES[sid],name)
+            self.assertEqual(BRONNEN[sid],name)
+            self.assertEqual(SOURCE_NAMES[sid],name)
+        with patch.object(live,"get_radiobox_tracks",return_value=[("SZA","Synthetic Title"),("Generic Pop Artist","Other"),("R&B Modern","Station ID")]) as getter:
+            self.assertEqual(live.get_v326_radiobox_tracks("rb_modern","R&B Modern","https://example.test",title_first=True),[("SZA","Synthetic Title")])
+            getter.assert_called_once_with("https://example.test","R&B Modern",{"r&b modern"},title_first=True)
+        with patch.object(live,"get_radiobox_tracks",return_value=[("Sam Fender","Synthetic Song"),("Unknown Artist","Other"),("News Loudrift Radio","We don't do background music")]):
+            self.assertEqual(live.get_v326_radiobox_tracks("loudrift","Loudrift","https://example.test"),[("Sam Fender","Synthetic Song")])
+        with patch.object(live,"get_laut_fm_station_tracks",return_value=[("Pink Floyd","Synthetic Title"),("Black Sabbath","Other"),("laut.fm","Nachrichten & Wetter"),("Pink Floyd Radio","Station ID")]) as getter:
+            self.assertEqual(live.get_v326_laut_tracks("laut_fm_pink_floyd_radio","laut.fm Pink Floyd Radio","pink-floyd-radio"),[("Pink Floyd","Synthetic Title")])
+            getter.assert_called_once_with("pink-floyd-radio","laut.fm Pink Floyd Radio")
+        self.assertTrue(live.v326_music_scope("loudrift","Placebo"))
+        self.assertFalse(live.v326_music_scope("loudrift","Random Artist"))
+        self.assertTrue(live.v326_music_scope("laut_fm_mac_miller_radio","Mac Miller feat. Example Guest"))
+        self.assertTrue(live.v326_music_scope("rb_modern","Frank Ocean"))
+        self.assertFalse(live.v326_music_scope("rb_modern","Frank Ocean Tribute"))
+        self.assertFalse(live.v326_music_scope("laut_fm_led_zeppelin_radio","Black Sabbath"))
+        self.assertTrue(live.v326_music_scope("laut_fm_led_zeppelin_radio","Led Zeppelin"))
+        self.assertTrue(live.v326_music_scope("existing_other_station","Unknown Artist"))
+        order=live.FIFO_SOURCE_ORDER
+        queue=[{"source":source,"ready":i%3!=0} for i,source in enumerate(order) if i%5!=0]
+        expected=[row["source"] for row in queue if row["ready"]]
+        last=None
+        actual=[]
+        for _ in expected:
+            last,count=next_source_turn(queue,order,last,lambda row:row["ready"])
+            self.assertEqual(count,1)
+            actual.append(last)
+        self.assertEqual(actual,expected)
 
 if __name__ == "__main__":
     unittest.main()
