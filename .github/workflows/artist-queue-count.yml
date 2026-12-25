@@ -1,0 +1,38 @@
+name: Queue artist count (read-only)
+on:
+  push:
+    branches: [diagnostic/artist-queue-count-dec25]
+    paths: ['.github/workflows/artist-queue-count.yml']
+permissions:
+  contents: read
+  statuses: write
+jobs:
+  count:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Count requested artist credits without exporting queue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          from collections import Counter
+          with open('vuurland_live_queue.json', encoding='utf-8') as f:
+              queue=json.load(f)
+          assert isinstance(queue,list)
+          patterns={'underworld':r'(?<!\w)underworld(?!\w)', 'fred-again':r'(?<!\w)fred\s+again(?!\w)'}
+          for label,pat in patterns.items():
+              exact=total=0
+              for item in queue:
+                  if not isinstance(item,dict): continue
+                  artist=str(item.get('artist') or '').strip().casefold()
+                  if re.search(pat,artist):
+                      total+=1
+                      exact+=bool(re.fullmatch(pat+r'[.\s]*',artist))
+              subprocess.run(['gh','api','--method','POST',f'repos/{os.environ["GITHUB_REPOSITORY"]}/statuses/{os.environ["GITHUB_SHA"]}', '-f','state=success','-f','context=queue-aggregate/'+label,'-f',f'description=exact={exact}; including collaborations={total}'],check=True,stdout=subprocess.DEVNULL)
+          PY
