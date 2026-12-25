@@ -278,7 +278,7 @@ class HistoryTests(unittest.TestCase):
             self.assertEqual(live.get_v326_laut_tracks("laut_fm_phantogram_radio","laut.fm Phantogram Radio","phantogram-radio"),[("New Dream Pop Artist","Synthetic Song")])
             getter.assert_called_once_with("phantogram-radio","laut.fm Phantogram Radio")
         self.assertEqual(live.v326_source_hygiene("soma_groove_salad","SomaFM Groove Salad",[("New Ambient Artist","Synthetic Track"),("Break / Station ID","Promotion")]),[("New Ambient Artist","Synthetic Track")])
-        discovery={"dreamscape_radio":"Dreamscape Radio","soma_cliqhop":"SomaFM cliqhop idm","soma_poptron":"SomaFM PopTron","laut_fm_planet80s":"laut.fm Planet 80s","laut_fm_popadelica":"laut.fm Popadelica"}
+        discovery={"dreamscape_radio":"Dreamscape Radio","soma_cliqhop":"SomaFM cliqhop idm","soma_poptron":"SomaFM PopTron","laut_fm_planet80s":"laut.fm Planet 80s","laut_fm_077radio":"laut.fm 077 Radio"}
         start=live.RADIO_SOURCE_ORDER.index("soma_groove_salad")+1
         self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+5],tuple(discovery))
         self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),139)
@@ -292,6 +292,7 @@ class HistoryTests(unittest.TestCase):
         with patch.object(live,"get_laut_fm_station_tracks",return_value=[("New Wave Artist","Synthetic Song"),("laut.fm","News")]) as getter:
             self.assertEqual(live.get_v326_laut_tracks("laut_fm_planet80s","laut.fm Planet 80s","planet80s"),[("New Wave Artist","Synthetic Song")])
             getter.assert_called_once_with("planet80s","laut.fm Planet 80s")
+        self.assertEqual(live.v326_source_hygiene("laut_fm_077radio","laut.fm 077 Radio",[("077Radio","Your Alternative"),("New Indie Artist","Synthetic Song")]),[("New Indie Artist","Synthetic Song")])
         self.assertNotIn("radio_paradise_rock",live.RADIO_SOURCE_ORDER)
         self.assertNotIn("radio_paradise_main",live.RADIO_SOURCE_ORDER)
         self.assertEqual(live.FIFO_SOURCE_ORDER,live.RADIO_SOURCE_ORDER+("duyster",))
