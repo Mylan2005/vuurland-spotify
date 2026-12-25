@@ -39,5 +39,70 @@ class AuditTests(unittest.TestCase):
         item["is_playable"]=False
         self.assertIsNone(v.album_query(c,"Artist","Track",{},2))
 
+    def test_continuous_backoff_and_no_stale_rows(self):
+        key=lambda a,t:a+"|"+t
+        miss={"artist":"Fictional Band","title":"A Long Trail Under Stars","source":"station"}
+        k=key(miss["artist"],miss["title"])
+        cache={"__v51_radio_unmatched":{k:miss}}
+        ledger=v.register(cache,[],key)
+        row=ledger["rows"][k]
+        self.assertEqual(v.reopen_observed(ledger,cache,[],key,lambda *_:True,now=1),0)
+        for t in (10,20,30):
+            v.finish(row,None,{"reason":"no_results"},now=t)
+        due=30+v.RECHECK_SECONDS
+        self.assertEqual(row["next_review_at"],due)
+        self.assertEqual(v.reopen_observed(ledger,cache,[],key,lambda *_:True,now=due-1),0)
+        self.assertEqual(v.reopen_observed(ledger,cache,[],key,lambda *_:True,now=due),1)
+        self.assertEqual(row["attempts"],0)
+        self.assertEqual(row["review_cycle"],1)
+        for t in (due+1,due+2,due+3):
+            v.finish(row,None,{},now=t)
+        self.assertEqual(row["next_review_at"],due+3+2*v.RECHECK_SECONDS)
+        self.assertEqual(cache["__v51_radio_unmatched"],{k:miss})
+        cache["__v51_radio_unmatched"].clear()
+        v.register(cache,[],key)
+        self.assertFalse(row["observed"])
+        self.assertIsNone(v.choose(ledger))
+
+    def test_followup_lane_is_not_starved(self):
+        ledger={"slots":0,"rows":{}}
+        older={"title":"Older","status":"pending","attempts":1,"last_checked_at":1}
+        ledger["rows"]["older"]=older
+        selected=[]
+        for slot in range(v.EVERY*3):
+            ledger["rows"]["new"+str(slot)]={"title":"New","status":"pending","attempts":0}
+            item=v.choose(ledger)
+            if item:
+                selected.append(item[0])
+                v.finish(item[1],None,{},now=100+slot)
+        self.assertEqual(len(selected),3)
+        self.assertEqual(selected[-1],"older")
+
+    def test_audit_search_only_rescue_and_minimal_state(self):
+        title="A Long Trail Under Stars"
+        state={"v295_continuous_audit":True,"v272_queries":[]}
+        self.assertEqual(v.album_query({},"Fictional Band",title,state,2),'track:"A Long Trail Under Stars"')
+        self.assertIsNone(v.album_query({},"Fictional Band",title,{},2))
+        self.assertIsNone(v.album_query({},"Fictional Band",title+" (Live)",state,2))
+        state["v272_queries"].append('track:"A Long Trail Under Stars"')
+        self.assertIsNone(v.album_query({},"Fictional Band",title,state,2))
+        row={"attempts":0,"status":"pending","archived":True}
+        v.finish(row,"spotify:track:synthetic",{"selected":{"name":"Synthetic"},"replay_items":[{"id":"test"}]},now=10)
+        self.assertEqual(row["status"],"safe_match")
+        for field in ("uri","album","catalog_title","catalog_artists","candidates"):
+            self.assertNotIn(field,row)
+
+    def test_recovered_then_reparked(self):
+        key=lambda a,t:a+"|"+t
+        item={"artist":"Band","title":"Test","source":"station","failed_at":11}
+        cache={"__v51_radio_unmatched":{"Band|Test":item}}
+        ledger=v.register(cache,[],key)
+        row=ledger["rows"]["Band|Test"]
+        v.finish(row,"spotify:track:synthetic",{},now=10)
+        row["recovery_consumed_at"]=10
+        self.assertEqual(v.reopen_observed(ledger,cache,[],key,lambda *_:True,now=11),0)
+        self.assertEqual(v.reopen_observed(ledger,cache,[],key,lambda *_:True,now=10+v.RECHECK_SECONDS),1)
+        self.assertEqual(row["status"],"pending")
+
 if __name__=="__main__":
     unittest.main()
