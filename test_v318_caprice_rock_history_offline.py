@@ -320,10 +320,10 @@ class HistoryTests(unittest.TestCase):
             self.assertEqual(live.get_v326_radiobox_tracks("sunshine_peaceful_beats","Sunshine Live - Peaceful Beats","https://example.test"),[("RÜFÜS DU SOL","Synthetic Song"),("Unknown Melodic Artist","Synthetic Song")])
         self.assertEqual(live.v326_source_hygiene("egofm_flash","egoFM FLASH",[("Overmono","Synthetic Song"),("New Electronic Artist","Synthetic Song")]),[("Overmono","Synthetic Song"),("New Electronic Artist","Synthetic Song")])
         self.assertEqual(live.v326_source_hygiene("neo_soul_cafe","Neo Soul Cafe",[("Loyle Carner","Synthetic Song"),("New Soul Artist","Synthetic Song")]),[("Loyle Carner","Synthetic Song"),("New Soul Artist","Synthetic Song")])
-        festival={"radio_indiexl":"IndieXL","laut_fm_bristol_sound":"laut.fm The Bristol Sound Webradio","laut_fm_trip_hop":"laut.fm Trip Hop","laut_fm_downtempo":"laut.fm Downtempo","laut_fm_tallest_man_on_earth":"laut.fm Tallest Man On Earth Radio"}
+        festival={"laut_fm_bristol_sound":"laut.fm The Bristol Sound Webradio","laut_fm_trip_hop":"laut.fm Trip Hop","laut_fm_downtempo":"laut.fm Downtempo","laut_fm_tallest_man_on_earth":"laut.fm Tallest Man On Earth Radio"}
         start=live.RADIO_SOURCE_ORDER.index("ella_jazz_hop")+1
-        self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+5],tuple(festival))
-        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),160)
+        self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+4],tuple(festival))
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),159)
         for sid,name in festival.items():
             self.assertEqual(ACTIVE_SOURCES[sid],name)
             self.assertEqual(BRONNEN[sid],name)
@@ -358,7 +358,7 @@ class HistoryTests(unittest.TestCase):
         with patch.object(live,"get_laut_fm_station_tracks",return_value=[("Iron & Wine","Synthetic Song"),("Unknown Folk Artist","Synthetic Song"),("laut.fm","News")]) as getter:
             self.assertEqual(live.get_v326_laut_tracks("laut_fm_tallest_man_on_earth","laut.fm Tallest Man On Earth Radio","tallest-man-on-earth-radio"),[("Iron & Wine","Synthetic Song"),("Unknown Folk Artist","Synthetic Song")])
             getter.assert_called_once_with("tallest-man-on-earth-radio","laut.fm Tallest Man On Earth Radio")
-        removed_dance=("radio_iro_dance","bbc_radio1_dance","dance_department_538")
+        removed_dance=("radio_iro_dance","bbc_radio1_dance","dance_department_538","radio_indiexl")
         for sid in removed_dance:
             self.assertNotIn(sid,live.RADIO_SOURCE_ORDER)
             self.assertNotIn(sid,ACTIVE_SOURCES)
