@@ -309319,12 +309319,6 @@
     "_v116_fifo_seq": 74885
   },
   {
-    "artist": "The Comas",
-    "title": "The Science of Your Mind",
-    "source": "caprice_indie_rock",
-    "_v116_fifo_seq": 74894
-  },
-  {
     "artist": "Ventura",
     "title": "Le Petit Chaperon Beige",
     "source": "caprice_math_rock",
@@ -357237,5 +357231,141 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1798185257
+  },
+  {
+    "artist": "An April March",
+    "title": "Stains",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 81698
+  },
+  {
+    "artist": "Flying Saucer Attack",
+    "title": "Islands",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 81699
+  },
+  {
+    "artist": "we.own.the.sky",
+    "title": "A Stain Of Ink - Part II",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 81700
+  },
+  {
+    "artist": "Flea",
+    "title": "A Little Bit of Sanity",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 81701
+  },
+  {
+    "artist": "Nox Arcana",
+    "title": "The Siege",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 81702
+  },
+  {
+    "artist": "The Comas",
+    "title": "The Science of Your Mind",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 74894,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6bavRPbVF9voNZ4r6hTgVO",
+          "title": "Toxic",
+          "artists": [
+            "Chris Lake",
+            "Ragie Ban"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5y1FCAhYarSCNO9I9hS82M",
+          "title": "Slow Animals",
+          "artists": [
+            "The Strokes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "62zuXt6X5B6YQOBNFV2eXG",
+          "title": "The Thin Ice",
+          "artists": [
+            "Pink Floyd"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "65UMaLPwHDzffYVTb7QyUz",
+          "title": "kumbaya",
+          "artists": [
+            "kid apollo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3qoftcUZaUOncvIYjFSPdE",
+          "title": "Bejeweled",
+          "artists": [
+            "Taylor Swift"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1MnehU6nVJJt6OVem0pvUm",
+          "title": "Harder To Pretend",
+          "artists": [
+            "Loathe"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7DMU42WuSuC4nPspSJwW8v",
+          "title": "Scared of Yourself",
+          "artists": [
+            "Zornik"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0OHZwPWgJBh8H1t77f8FBr",
+          "title": "Einstein Brain",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7zmXOkHrbbTtPb8OLamdnC",
+          "title": "Thinking About All The Time",
+          "artists": [
+            "Zita Swoon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4girKxOMabh25t9lLfu9CU",
+          "title": "Schone Schijn",
+          "artists": [
+            "Kommil Foo"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "The Science of Your Mind Comas"
+      ],
+      "replay_query": "The Science of Your Mind Comas",
+      "hints": [],
+      "queries": [
+        "The Science of Your Mind Comas"
+      ],
+      "at": 1798181797,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798185397
   }
 ]
