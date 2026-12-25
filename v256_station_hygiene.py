@@ -21,6 +21,16 @@ def non_music_fragment(source, artist, title):
         return True
     if re.fullmatch(station_labels, a) and re.fullmatch(r"(?:station[ -]*)?(?:jingles?|idents?|ids?|promos?|sweepers?)[ _-]*\d*[ _-]*", t):
         return True
+    # IndieXL's published playlists also list complete radio programmes under
+    # their presenters, which are not individual tracks. The same guard runs
+    # for incoming rows, the queue and pre-match checks.
+    if source == "radio_indiexl":
+        if a in {"indiexl", "het radionieuws", "durf te ontdekken, luister indiexl"} or t == "durf te ontdekken, luister indiexl":
+            return True
+        if a == "peter dekkers" and re.fullmatch(r"indee2000\s*[ab]?", t):
+            return True
+        if a in {"rene paymans", "rené paymans"} and t in {"de platenkast", "de platenkast live"}:
+            return True
     # Explicit non-music credits from the newly enabled laut.fm stations.
     if source in {"laut_fm_a_motionradio", "laut_fm_the_clash_of_music", "laut_fm_schneeweissfm"}:
         if re.search(r"\(radio\s+jingle\)\s*$", t):
