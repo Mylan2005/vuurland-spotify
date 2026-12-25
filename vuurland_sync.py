@@ -212,7 +212,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown", "caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock", "black_corvette", "soma_digitalis", "kexp_pacific_notions", "soma_lush", "soma_indiepop", "laut_fm_diiv", "laut_fm_beach_house_radio", "laut_fm_slowdive_radio", "laut_fm_cocteau_twins_radio", "laut_fm_current_joys_radio", "laut_fm_mazzy_star_radio", "laut_fm_cigarettes_after_sex_radio", "laut_fm_m83_radio", "laut_fm_beabadoobee_radio", "laut_fm_alex_g_radio", "laut_fm_mac_demarco_radio", "laut_fm_editors_radio", "laut_fm_interpol_radio", "laut_fm_fontaines_d_c_radio", "laut_fm_placebo_radio", "laut_fm_joy_division_radio", "laut_fm_new_order_radio", "laut_fm_nothing_but_thieves_radio", "laut_fm_depeche_mode_radio", "laut_fm_black_country_new_road_radio", "laut_fm_bon_iver_radio", "laut_fm_big_thief_radio", "laut_fm_phoebe_bridgers_radio", "laut_fm_boygenius_radio", "laut_fm_sufjan_stevens_radio", "laut_fm_elliott_smith_radio", "laut_fm_jeff_buckley_radio", "laut_fm_mitski_radio", "laut_fm_hozier_radio", "laut_fm_michael_kiwanuka_radio", "laut_fm_massive_attack_radio", "laut_fm_portishead_radio", "laut_fm_blood_orange_radio", "laut_fm_boards_of_canada_radio", "laut_fm_alt_j_radio", "laut_fm_clairo_radio", "laut_fm_mgmt_radio", "laut_fm_popklub", "laut_fm_a_passing_feeling", "laut_fm_indieandmore", "laut_fm_schallgrenzen", "laut_fm_radioaktiv", "laut_fm_herzrasenfm", "laut_fm_the_cure_radio", "laut_fm_radiohead_radio", "laut_fm_my_bloody_valentine_radio", "laut_fm_the_smiths_radio", "laut_fm_death_cab_for_cutie_radio", "laut_fm_tame_impala_radio", "laut_fm_indie_experience", "laut_fm_a_motionradio", "laut_fm_the_clash_of_music", "laut_fm_schneeweissfm", "rosa_scotia_radio", "laut_fm_rockthefolk", "oui_fm_acoustic", "flux_elektro", "flux_finest", "onefm_underground", "laut_fm_royalfm", "laut_fm_1000_e", "laut_fm_zoo", "laut_fm_alternative_radio", "laut_fm_boombarradio", "fip_electro", "dirty_radio", "soma_beatblender", "george_chillsville", "radio_nova_porto", "loudrift", "rb_modern", "laut_fm_sza_radio", "laut_fm_mac_miller_radio", "laut_fm_daniel_caesar_radio", "laut_fm_pink_floyd_radio", "laut_fm_led_zeppelin_radio", "urban_hit_love", "laut_fm_don_toliver_radio", "laut_fm_phantogram_radio", "laut_fm_trentemoller_radio", "soma_groove_salad", "dreamscape_radio", "soma_cliqhop", "soma_poptron", "laut_fm_planet80s", "laut_fm_077radio", "soma_underground80s", "soma_groove_salad_classic", "soma_space_station", "soma_deep_space_one", "caprice_britpop", "caprice_new_wave", "caprice_chamber_pop", "caprice_idm_ambient", "caprice_downtempo", "caprice_art_rock", "caprice_gothic_rock", "caprice_synthpop", "radio_iro_dance", "bbc_radio1_dance", "dance_department_538")  # 154 live bronnen; nieuwe bronnen achteraan, bestaande volgorde behouden.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown", "caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock", "black_corvette", "soma_digitalis", "kexp_pacific_notions", "soma_lush", "soma_indiepop", "laut_fm_diiv", "laut_fm_beach_house_radio", "laut_fm_slowdive_radio", "laut_fm_cocteau_twins_radio", "laut_fm_current_joys_radio", "laut_fm_mazzy_star_radio", "laut_fm_cigarettes_after_sex_radio", "laut_fm_m83_radio", "laut_fm_beabadoobee_radio", "laut_fm_alex_g_radio", "laut_fm_mac_demarco_radio", "laut_fm_editors_radio", "laut_fm_interpol_radio", "laut_fm_fontaines_d_c_radio", "laut_fm_placebo_radio", "laut_fm_joy_division_radio", "laut_fm_new_order_radio", "laut_fm_nothing_but_thieves_radio", "laut_fm_depeche_mode_radio", "laut_fm_black_country_new_road_radio", "laut_fm_bon_iver_radio", "laut_fm_big_thief_radio", "laut_fm_phoebe_bridgers_radio", "laut_fm_boygenius_radio", "laut_fm_sufjan_stevens_radio", "laut_fm_elliott_smith_radio", "laut_fm_jeff_buckley_radio", "laut_fm_mitski_radio", "laut_fm_hozier_radio", "laut_fm_michael_kiwanuka_radio", "laut_fm_massive_attack_radio", "laut_fm_portishead_radio", "laut_fm_blood_orange_radio", "laut_fm_boards_of_canada_radio", "laut_fm_alt_j_radio", "laut_fm_clairo_radio", "laut_fm_mgmt_radio", "laut_fm_popklub", "laut_fm_a_passing_feeling", "laut_fm_indieandmore", "laut_fm_schallgrenzen", "laut_fm_radioaktiv", "laut_fm_herzrasenfm", "laut_fm_the_cure_radio", "laut_fm_radiohead_radio", "laut_fm_my_bloody_valentine_radio", "laut_fm_the_smiths_radio", "laut_fm_death_cab_for_cutie_radio", "laut_fm_tame_impala_radio", "laut_fm_indie_experience", "laut_fm_a_motionradio", "laut_fm_the_clash_of_music", "laut_fm_schneeweissfm", "rosa_scotia_radio", "laut_fm_rockthefolk", "oui_fm_acoustic", "flux_elektro", "flux_finest", "onefm_underground", "laut_fm_royalfm", "laut_fm_1000_e", "laut_fm_zoo", "laut_fm_alternative_radio", "laut_fm_boombarradio", "fip_electro", "dirty_radio", "soma_beatblender", "george_chillsville", "radio_nova_porto", "loudrift", "rb_modern", "laut_fm_sza_radio", "laut_fm_mac_miller_radio", "laut_fm_daniel_caesar_radio", "laut_fm_pink_floyd_radio", "laut_fm_led_zeppelin_radio", "urban_hit_love", "laut_fm_don_toliver_radio", "laut_fm_phantogram_radio", "laut_fm_trentemoller_radio", "soma_groove_salad", "dreamscape_radio", "soma_cliqhop", "soma_poptron", "laut_fm_planet80s", "laut_fm_077radio", "soma_underground80s", "soma_groove_salad_classic", "soma_space_station", "soma_deep_space_one", "caprice_britpop", "caprice_new_wave", "caprice_chamber_pop", "caprice_idm_ambient", "caprice_downtempo", "caprice_art_rock", "caprice_gothic_rock", "caprice_synthpop")  # 151 live bronnen; nieuwe bronnen achteraan, bestaande volgorde behouden.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -1781,32 +1781,7 @@ _V326_INDIE_ROCK = frozenset({
     "the killers", "lcd soundsystem", "future islands", "the big moon",
     "alvvays", "wolf parade", "the radio dept.", "metric",
 })
-# Only for the new broad club/dance channels; existing discovery sources stay open.
-_V326_UNDERGROUND_DANCE = frozenset({
-    "kettama", "prospa", "fred again..", "fred again.", "fred again",
-    "underworld", "bicep", "overmono", "barry can't swim", "barry cant swim",
-    "jamie xx", "four tet", "caribou", "bonobo", "floating points",
-    "disclosure", "dj koze", "joy anonymous", "dj seinfeld", "dusky",
-    "logic1000", "logic 1000", "tsha", "salute", "mall grab",
-    "ross from friends", "o'flynn", "oflynn", "x club.", "x club",
-    "effy", "haai", "laurence guy", "daniel avery", "orbital",
-    "the chemical brothers", "chemical brothers", "the blaze", "romy", "jon hopkins",
-    "jacques greene", "tourist", "george fitzgerald", "swimming paul", "interplanetary criminal",
-    "silva bumpa", "dj heartstring", "dj heartstring.", "sammy virji", "dj boring",
-    "marlon hoffstadt", "anish kumar", "elkka", "jasper tygner", "dj adhd",
-    "peggy gou", "soulwax", "2manydjs", "moderat", "maribou state",
-    "kelly lee owens", "bambounou", "lone", "skee mask", "the blessed madonna",
-    "koreless", "rüfüs du sol", "rufus du sol", "moby", "dj falcon",
-    "alan braxe", "fred falke", "daft punk", "basement jaxx", "groove armada",
-    "dj shadow", "leftfield", "faithless", "the prodigy", "nicolas jaar",
-    "against all logic", "the avalanches", "justice", "boys noize", "boston bun",
-    "kettama & prospa", "prospa & kettama", "cloonee & prospa", "prospa & cloonee", "kettama & x club.",
-    "x club. & kettama", "kettama & x club", "x club & kettama", "kettama and prospa", "prospa and kettama",
-})
 _V326_SCOPE = {
-    "radio_iro_dance": _V326_UNDERGROUND_DANCE,
-    "bbc_radio1_dance": _V326_UNDERGROUND_DANCE,
-    "dance_department_538": _V326_UNDERGROUND_DANCE,
     "loudrift": _V326_INDIE_ROCK,
     "rb_modern": _V326_ALT_SOUL,
     "laut_fm_sza_radio": _V326_ALT_SOUL,
@@ -1829,15 +1804,6 @@ def v326_music_scope(source, artist, title=""):
     name = " ".join(str(artist).casefold().split())
     # Exact full artist or an explicit guest-credit separator; not contains.
     primary = re.split(r"\s+(?:feat\.?|ft\.?|featuring|with)\s+|\s*\(\s*(?:feat\.?|ft\.?)\s+", name, maxsplit=1, flags=re.I)[0].strip()
-    if scope is _V326_UNDERGROUND_DANCE:
-        if name in scope or primary in scope:
-            return True
-        # Exact collaborators only, not substrings or a general EDM/techno whitelist.
-        parts = re.split(r"\s*(?:,|;|&)\s*|\s+(?:x|and)\s+", primary)
-        parts = [part.strip() for part in parts]
-        if len(parts) < 2:
-            return False
-        return all(part in scope for part in parts) or " & ".join(parts) in scope
     return name in scope or primary in scope
 
 
@@ -9185,9 +9151,6 @@ def sync():
         "caprice_art_rock": ("Radio Caprice - Art Rock", lambda: v318.fetch_tracks("caprice_art_rock"), "__last_radio_key_caprice_art_rock"),
         "caprice_gothic_rock": ("Radio Caprice - Gothic Rock", lambda: v318.fetch_tracks("caprice_gothic_rock"), "__last_radio_key_caprice_gothic_rock"),
         "caprice_synthpop": ("Radio Caprice - Synthpop", lambda: v318.fetch_tracks("caprice_synthpop"), "__last_radio_key_caprice_synthpop"),
-        "radio_iro_dance": ("Radio I.R.O. (dance-selectie)", lambda: get_v326_radiobox_tracks("radio_iro_dance", "Radio I.R.O. (dance-selectie)", "https://onlineradiobox.com/be/iro/playlist/?lang=en"), "__last_radio_key_radio_iro_dance"),
-        "bbc_radio1_dance": ("BBC Radio 1 Dance (selectie)", lambda: get_v326_radiobox_tracks("bbc_radio1_dance", "BBC Radio 1 Dance (selectie)", "https://onlineradiobox.com/uk/bbcdance/playlist/?lang=en"), "__last_radio_key_bbc_radio1_dance"),
-        "dance_department_538": ("538 Dance Department (selectie)", lambda: get_v326_radiobox_tracks("dance_department_538", "538 Dance Department (selectie)", "https://onlineradiobox.com/nl/538dancedepart/playlist/?lang=en"), "__last_radio_key_dance_department_538"),
         "duyster": ("Duyster archief", lambda: [], "__last_radio_key_duyster"),
     }
     _v311_start = time.monotonic()

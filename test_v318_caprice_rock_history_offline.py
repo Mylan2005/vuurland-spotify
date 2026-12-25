@@ -307,18 +307,13 @@ class HistoryTests(unittest.TestCase):
                 self.assertFalse(live.v276_non_music(sid,"New Discovery Artist","Synthetic Song"))
             else:
                 self.assertEqual(live.v326_source_hygiene(sid,name,[("Break / Station ID","Promotion"),("New Discovery Artist","Synthetic Song")]),[("New Discovery Artist","Synthetic Song")])
-        dance={"radio_iro_dance":"Radio I.R.O. (dance-selectie)","bbc_radio1_dance":"BBC Radio 1 Dance (selectie)","dance_department_538":"538 Dance Department (selectie)"}
-        start=live.RADIO_SOURCE_ORDER.index("caprice_synthpop")+1
-        self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+3],tuple(dance))
-        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),154)
-        for sid,name in dance.items():
-            self.assertEqual(ACTIVE_SOURCES[sid],name)
-            self.assertEqual(BRONNEN[sid],name)
-            self.assertEqual(SOURCE_NAMES[sid],name)
-            good=[("KETTAMA & Prospa","Synthetic Track"),("Cloonee, Prospa","Synthetic Collaboration"),("Overmono FT John Joseph Holt","Synthetic Song"),("Fred again..","Synthetic Song"),("X CLUB. & KETTAMA","Synthetic Rave")]
-            bad=[("Generic EDM DJ","Other"),("Fake KETTAMA Tribute","Cover"),("Armin van Buuren","Synthetic Song"),("KETTAMA & Generic EDM DJ","Synthetic Song"),("Radio I.R.O.","Nationaal Nieuws")]
-            self.assertEqual(live.v326_source_hygiene(sid,name,good+bad),good)
-        self.assertTrue(live.v326_music_scope("soma_poptron","New Indie Artist","Synthetic Song"))
+        removed_dance=("radio_iro_dance","bbc_radio1_dance","dance_department_538")
+        for sid in removed_dance:
+            self.assertNotIn(sid,live.RADIO_SOURCE_ORDER)
+            self.assertNotIn(sid,ACTIVE_SOURCES)
+            self.assertNotIn(sid,BRONNEN)
+            self.assertNotIn(sid,SOURCE_NAMES)
+        self.assertEqual(next_source_turn([{"source": sid, "ready": True} for sid in removed_dance], live.FIFO_SOURCE_ORDER, None, lambda item: item["ready"]), (None, 0))
         self.assertNotIn("radio_paradise_rock",live.RADIO_SOURCE_ORDER)
         self.assertNotIn("radio_paradise_main",live.RADIO_SOURCE_ORDER)
         self.assertEqual(live.FIFO_SOURCE_ORDER,live.RADIO_SOURCE_ORDER+("duyster",))
