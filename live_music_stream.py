@@ -104,9 +104,6 @@ def stream(instream, logfile, emit=print):
                 label = BRONNEN.get(failed_source, failed_source or 'Bron onbekend')
                 song = line.split(GEEN_MATCH, 1)[1].strip()
                 if song:
-                    if ' - ' in song:
-                        artist, title = song.split(' - ', 1)
-                        song = f'{artist} — {title}'
                     emit(f'⚠️ {stamp} | {label} | Geen betrouwbare Spotify-match: {song}', flush=True)
                 search_source = None
             music = format_music(line, add_source or source or search_source)
