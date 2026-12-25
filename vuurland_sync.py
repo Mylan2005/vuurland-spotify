@@ -14,7 +14,7 @@ import webbrowser
 
 import requests
 from bs4 import BeautifulSoup
-from dark_edge_filter import dark_edge_reject_reason
+from dark_edge_filter import dark_edge_reject_reason, drake_primary_credit, drake_rnb_track_allowed
 from vuurland_music_policy import global_music_reject_reason
 from v256_station_hygiene import non_music_fragment as v256_non_music_fragment, britannia_heavy_caution as v256_britannia_heavy_caution
 from v214_processed_history import preserve_processed_playlist_history
@@ -1747,7 +1747,7 @@ _V326_ALT_SOUL = frozenset({
     "brent faiyaz", "jorja smith", "steve lacy", "the internet", "kali uchis",
     "kaytranada", "ravyn lenae", "tinashe", "solange", "h.e.r.", "giveon",
     "miguel", "amber mark", "mahalia", "foushee", "fousheé",
-    "childish gambino", "tyler, the creator", "anderson .paak", "little simz",
+    "childish gambino", "tyler, the creator", "tyler the creator", "anderson .paak", "little simz",
     "james blake", "moses sumney", "sault", "dominic fike", "rex orange county",
     "smino", "saba", "isaiah rashad", "noname", "earl sweatshirt",
     "thundercat", "masego", "ari lennox", "kehlani",
@@ -1769,7 +1769,7 @@ _V326_INDIE_ROCK = frozenset({
     "interpol", "white lies", "wolf alice", "radiohead", "the war on drugs",
     "slowdive", "the haunted youth", "nothing but thieves", "the xx", "the cure",
     "sufjan stevens", "band of horses", "nick cave & the bad seeds", "nick cave",
-    "ben howard", "the national", "diiv", "newdad", "the smiths",
+    "ben howard", "the national", "diiv", "newdad", "bleech 9:3", "bleech 9 3", "the smiths",
     "cocteau twins", "beach house", "nation of language", "the jesus and mary chain",
     "cigarettes after sex", "m83", "phoenix", "the strokes", "the last dinner party",
     "inhaler", "the murder capital", "the slow show", "bdrmm", "dry cleaning",
@@ -1791,10 +1791,12 @@ _V326_SCOPE = {
     "laut_fm_led_zeppelin_radio": _V326_OLDER_ROCK,
 }
 
-def v326_music_scope(source, artist):
+def v326_music_scope(source, artist, title=""):
     scope = _V326_SCOPE.get(source)
     if scope is None:
         return True
+    if scope is _V326_ALT_SOUL and drake_primary_credit(artist):
+        return drake_rnb_track_allowed(artist,title)
     name = " ".join(str(artist).casefold().split())
     # Exact full artist or an explicit guest-credit separator; not contains.
     primary = re.split(r"\s+(?:feat\.?|ft\.?|featuring|with)\s+|\s*\(\s*(?:feat\.?|ft\.?)\s+", name, maxsplit=1, flags=re.I)[0].strip()
@@ -1816,7 +1818,7 @@ def v326_source_hygiene(source, name, tracks):
                 or a in {"laut.fm nachrichten", "laut.fm wetter"}
                 or t in {"laut.fm nachrichten", "laut.fm wetter"}):
             continue
-        if v326_music_scope(source, artist) and not v276_non_music(source, artist, title):
+        if v326_music_scope(source, artist, title) and not v276_non_music(source, artist, title):
             result.append((artist, title))
     return result
 
