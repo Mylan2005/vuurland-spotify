@@ -14,6 +14,8 @@ jobs:
         with:
           ref: main
           fetch-depth: 1
+      - name: Fetch prior saved checkpoint for aggregate comparison
+        run: git fetch --depth=1 origin 91814123b4e80f9a15f5abab6ed73184e3ea41db
       - name: Save aggregate operational health only
         env:
           GH_TOKEN: ${{ github.token }}
@@ -33,6 +35,13 @@ jobs:
           def publish(context, description):
               subprocess.run(['gh','api','--method','POST',f'repos/{os.environ["GITHUB_REPOSITORY"]}/statuses/{os.environ["GITHUB_SHA"]}', '-f','state=success','-f','context='+context,'-f','description='+description[:140]],check=True,stdout=subprocess.DEVNULL)
           hold = quota.blocked(cache)
+          incident = cache.get(quota.KEY) or {}
+          def stamp(value):
+              return time.strftime('%Y-%m-%d %H:%M UTC',time.gmtime(float(value or 0))) if value else 'unknown'
+          if hold:
+              publish('sync-health/quota-timing',f'hold_since={stamp(incident.get("at"))}; earliest_review={stamp(incident.get("not_before"))}; owner_release_required=True')
+          prior = json.loads(subprocess.check_output(['git','show','91814123b4e80f9a15f5abab6ed73184e3ea41db:.vuurland_spotify_cache.json']))
+          publish('sync-health/checkpoint-comparison',f'prior_indexed={len(prior.get("__playlist_uris",[]))}; current_indexed={len(cache.get("__playlist_uris",[]))}; prior_count={prior.get("__vuurland_active_playlist_count",0)}; current_count={cache.get("__vuurland_active_playlist_count",0)}')
           publish('sync-health/pause',f'quota_hold={hold}; api_wait_s={wait("__spotify_api_blocked_until")}; server_wait_s={wait("__spotify_server_error_until")}; search_wait_s={wait("__spotify_search_blocked_until")}')
           publish('sync-health/queue',f'queued={len(queue)}; active_sources={len({x.get("source") for x in queue if isinstance(x,dict)})}; slot_wait_s={wait("__v150_next_spotify_round_at")}')
           publish('sync-health/write',f'active_volume={cache.get("__vuurland_active_volume",0)}; registered_count={cache.get("__vuurland_active_playlist_count",0)}; indexed={len(cache.get("__playlist_uris",[]))}')
