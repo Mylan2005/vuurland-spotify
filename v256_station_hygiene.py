@@ -21,6 +21,12 @@ def non_music_fragment(source, artist, title):
         return True
     if re.fullmatch(station_labels, a) and re.fullmatch(r"(?:station[ -]*)?(?:jingles?|idents?|ids?|promos?|sweepers?)[ _-]*\d*[ _-]*", t):
         return True
+    # Exact station metadata in the public playlists; no genre/artist policy.
+    if source in {"radio_art_ambient", "radio_art_ambient_piano"}:
+        if a == "radio art" or (a == "download our free" and t == "mobile application"):
+            return True
+    if source == "nicecream_green" and a in {"nicecream.fm", "nicecream fm", "nicecream"}:
+        return True
     # IndieXL's published playlists also list complete radio programmes under
     # their presenters, which are not individual tracks. The same guard runs
     # for incoming rows, the queue and pre-match checks.
