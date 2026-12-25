@@ -71,7 +71,6 @@ SOURCE_NAMES = {
     'sunshine_peaceful_beats': 'Sunshine Live - Peaceful Beats',
     'neo_soul_cafe': 'Neo Soul Cafe',
     'ella_jazz_hop': 'Ella Radio - Jazz Hop',
-    'radio_indiexl': 'IndieXL',
     'laut_fm_bristol_sound': 'laut.fm The Bristol Sound Webradio',
     'laut_fm_trip_hop': 'laut.fm Trip Hop',
     'laut_fm_downtempo': 'laut.fm Downtempo',
