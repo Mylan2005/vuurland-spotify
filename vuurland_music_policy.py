@@ -7,7 +7,7 @@ alternatieve artiesten blijven toegelaten.
 import re
 import unicodedata
 
-from dark_edge_filter import dark_edge_reject_reason
+from dark_edge_filter import dark_edge_reject_reason, reviewed_alternative_primary
 
 # v218: de historische bronoeverstijgende blokkades los van Dark Edge bewaren.
 # Dark Edge mag onbekende artiesten toelaten zonder andere bronnen te wijzigen.
@@ -124,7 +124,10 @@ def global_music_reject_reason(artist, title):
     chosen_reason = dark_edge_reject_reason(artist, title)
     if chosen_reason is not None:
         return chosen_reason
-    if name in GLOBAL_EXCLUDED_ARTISTS:
+    # The shared gate above already rejects all non-reviewed titles and
+    # invalid collaborator credits of these selected artists.
+    reviewed = reviewed_alternative_primary(artist)
+    if name in GLOBAL_EXCLUDED_ARTISTS and name != reviewed:
         return "expliciet uitgesloten pop-/dance-/andere artiest"
     # Gastartiesten: alleen expliciete 'feat', 'ft', 'featuring', 'with'.
     # Splits geen bestaande bandnamen met '&' of gewone woorden.
@@ -133,6 +136,8 @@ def global_music_reject_reason(artist, title):
         re.sub(r"\(\s*(?=(?:feat\.?|ft\.?|featuring|with)\s+)", " ", name),
         flags=re.IGNORECASE,
     )
-    if any(part.strip(" ()[]") in GLOBAL_EXCLUDED_ARTISTS for part in credits):
+    if any(part.strip(" ()[]") in GLOBAL_EXCLUDED_ARTISTS
+           and not (i == 0 and part.strip(" ()[]") == reviewed)
+           for i, part in enumerate(credits)):
         return "expliciet uitgesloten gastartiest"
     return None
