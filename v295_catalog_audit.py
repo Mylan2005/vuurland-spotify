@@ -108,12 +108,14 @@ def choose(ledger, allowed=None):
     # every round neither first evaluations nor follow-up strategies starve.
     # Fall back to the other lane if preferred rows are unavailable.
     from v316_remaster import parts
+    from v297_miss_recovery import dec25_retry_relevant
     def continuation(row):
         return bool(row.get("attempts") or row.get("last_checked_at"))
     prefer_continuation = (ledger["slots"] // EVERY) % 3 == 0
     pending.sort(key=lambda kv: (continuation(kv[1]) != prefer_continuation,
                                 float(kv[1].get("last_checked_at",0) or 0),
                                 int(kv[1].get("attempts",0) or 0),
+                                not dec25_retry_relevant(kv[1].get("artist",""),kv[1].get("title","")),
                                 not bool(parts(kv[1].get("title",""))),
                                 float(kv[1].get("failed_at",0) or 0),kv[0]))
     return next((kv for kv in pending if allowed is None or allowed(*kv)),None)

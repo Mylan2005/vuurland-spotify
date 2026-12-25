@@ -12,7 +12,7 @@ from v268_matcher_observability import observed_retry_relevant
 from v263_matcher_core import identity
 from v271_general_metadata import short_feature
 from v295_catalog_audit import AUDIT as V295_AUDIT, verified_retry as v295_verified_retry
-from v297_miss_recovery import retry_relevant as v297_retry_relevant, radio_retry_relevant as v304_retry_relevant, encoding_retry_relevant as v306_retry_relevant, release_retry_relevant as v310_retry_relevant, dec15_retry_relevant
+from v297_miss_recovery import retry_relevant as v297_retry_relevant, radio_retry_relevant as v304_retry_relevant, encoding_retry_relevant as v306_retry_relevant, release_retry_relevant as v310_retry_relevant, dec15_retry_relevant, dec25_retry_relevant
 from v293_matcher_recovery import retry_relevant as v293_retry_relevant, original_mix_core
 from v316_remaster import parts as v316_remaster_parts
 from v317_amenra_reverse_fallback import relevant as v317_reverse_relevant
@@ -92,6 +92,7 @@ MATCHER_RETRY_RULES = (
     "v306_encoding_retrieval",
     "v310_release_retrieval",
     "v312_dec15_release_recovery",
+    "v324_dec25_release_recovery",
     "v316_remaster_recovery",
     "v317_owner_amenra_reverse_fallback",
 )
@@ -231,6 +232,8 @@ def applicable_rules(artist, title):
         hits.append("v310_release_retrieval")
     if dec15_retry_relevant(artist,title):
         hits.append("v312_dec15_release_recovery")
+    if dec25_retry_relevant(artist,title):
+        hits.append("v324_dec25_release_recovery")
     if v316_remaster_parts(title):
         hits.append("v316_remaster_recovery")
     if v317_reverse_relevant(artist, title):
@@ -300,7 +303,8 @@ def release_for_matcher_upgrades(
                 or "dec8_exact_catalog_recovery" in applicable_rules(original.get("artist"), original.get("title"))
                 or "dec8_evening_verified_release" in applicable_rules(original.get("artist"), original.get("title"))
                 or "v283_verified_dec7_metadata" in applicable_rules(original.get("artist"), original.get("title"))
-                or dec15_retry_relevant(original.get("artist"), original.get("title")))):
+                or dec15_retry_relevant(original.get("artist"), original.get("title"))
+                or dec25_retry_relevant(original.get("artist"), original.get("title")))):
             reported_keys.append(candidate_key)
         else:
             other_keys.append(candidate_key)

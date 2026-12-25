@@ -227,6 +227,49 @@ def dec15_retry_relevant(artist,title):
     k=(str(artist).strip().casefold(),str(title).strip().casefold())
     return k in _DEC15 or k in _DEC15_HINTS or k == _DEC15_MANU
 
+# Dec 25 owner-reported radio misses, corroborated by independent releases.
+# Artist Bandcamp: crawlacrossthesky.bandcamp.com/album/the-void-alone
+# Killing Joke: Virgin/PIAS Wilful Days compilation, label release tracklist.
+# Hawkwind: MusicBrainz Spacebrock (Hawk Records HAWKVP18CD).
+# Lisa Papineau: lisapapineau.bandcamp.com/album/night-moves
+# Swervedriver: swervedriver.com (October 2026), A&M Mezcal Head.
+# Mandrake Memorial: Poppy PYS-40002 debut; AllMusic track list.
+# Exact radio corrections, not artist-wide aliases or recording-ID claims.
+_DEC25_CORRECTIONS={
+    ("crawl across the sky","breathless iii: prosopon"):("Crawl Across the Sky","Breathless III: Prosópon"),
+    ("killing joke","bonus: wilful days"):("Killing Joke","Wilful Days"),
+    ("hawkwind (dave brock)","earth breath"):("Hawkwind","Earth Breath"),
+    ("swervedriver","never lose that feeling / never learn"):("Swervedriver","Never Lose That Feeling/Never Learn"),
+}
+_DEC25_ALBUMS={
+    ("crawl across the sky","breathless iii: prosópon"):"The Void Alone",
+    ("killing joke","wilful days"):"Wilful Days",
+    ("mandrake memorial","house of mirrors"):"Mandrake Memorial",
+    ("the mandrake memorial","house of mirrors"):"The Mandrake Memorial",
+    ("hawkwind","earth breath"):"Spacebrock",
+    ("lisa papineau","call me frenchy"):"Night Moves",
+    ("swervedriver","never lose that feeling/never learn"):"Mezcal Head",
+}
+def dec25_retry_relevant(artist,title):
+    key=(str(artist).strip().casefold(),str(title).strip().casefold())
+    return key in _DEC25_CORRECTIONS or key in _DEC25_ALBUMS
+
+def bonus_track_query_title(title):
+    # Explicit feed annotation is retrieval-only except for independently
+    # documented exact corrections above. A real song titled Bonus is intact.
+    m=re.fullmatch(r"(?:bonus(?: track)?):\s+(.+)",str(title).strip(),re.I)
+    return m[1].strip() if m and len(identity(m[1]))>=6 and not _EDITION.search(m[1]) else None
+
+def slash_query_title(title):
+    t=str(title).strip()
+    if t.count("/") != 1 or _EDITION.search(t):
+        return None
+    left,right=(part.strip() for part in t.split("/",1))
+    if min(len(identity(left)),len(identity(right)))<6:
+        return None
+    # Both segments remain present; never reduce a medley to a single song.
+    return left+"/"+right if t!=left+"/"+right else left+" / "+right
+
 _RELEASE_HINTS={
     # December 2026 releases, independently verified via label/artist listings.
     ("this is the kit","lamp post"):"Lamp Post",
@@ -247,6 +290,7 @@ def release_metadata(artist,title):
     # Lavender Buds is released under El Michels Affair alone; the label
     # confirms Clairo's vocal performance on this exact recording.
     a,t=_DEC15.get((a.casefold(),t.casefold()),(a,t))
+    a,t=_DEC25_CORRECTIONS.get((a.casefold(),t.casefold()),(a,t))
     # Duyster 838's "Punish It" is the likely misprint of the 2 Dec 2026
     # single "Punish II", not the original 2024 "Punish".
     if (a.casefold(),t.casefold())==("ethel cain","punish it"):
@@ -298,10 +342,21 @@ def release_query(artist,title,state,attempt,protected=False):
     def q(v): return '"'+str(v).replace('"',' ').strip()+'"'
     options=[]
     key=(a.casefold(),t.casefold())
-    album=_DEC15_HINTS.get(key) or _RELEASE_HINTS.get(key)
+    album=_DEC25_ALBUMS.get(key) or _DEC15_HINTS.get(key) or _RELEASE_HINTS.get(key)
     if album:
         options.append(f'artist:{q(a.split(" feat. ")[0])} album:{q(album)} track:{q(t)}')
     # Album queries are retrieval hints, never a waiver of version gates.
+    if key in _DEC25_ALBUMS:
+        if key in {("mandrake memorial","house of mirrors"),("the mandrake memorial","house of mirrors")}:
+            other = "The Mandrake Memorial" if a.casefold()=="mandrake memorial" else "Mandrake Memorial"
+            options.append(f'artist:{q(other)} track:{q(t)}')
+        if key == ("killing joke","wilful days"):
+            options.append(f'artist:{q(a)} track:{q(t)} album:{q("Fire Dances")}')
+        options.extend([f'artist:{q(a)} track:{q(t)}',f'{q(a)} {q(t)}'])
+    if not protected:
+        for alternative in (bonus_track_query_title(t),slash_query_title(t)):
+            if alternative:
+                options.extend([f'artist:{q(a)} track:{q(alternative)}',f'{q(a)} {q(alternative)}'])
     if key in _DEC15_HINTS:
         primary=a.split(" & ")[0]
         if primary != a:
@@ -345,7 +400,7 @@ def release_query(artist,title,state,attempt,protected=False):
             options.extend([f'artist:{q(main)} track:{q(core)} {q(label)}',
                             f'{q(main)} {q(core)} {label}',
                             f'artist:{q(main)} track:{q(core)}'])
-    seen={" ".join(str(x).casefold().split()) for x in state.get("queries",[])}
+    seen={" ".join(str(x).casefold().split()) for x in state.get("v272_queries",state.get("queries",[]))}
     return next((x for x in options if " ".join(x.casefold().split()) not in seen),None)
 
 def release_retry_relevant(artist,title):
