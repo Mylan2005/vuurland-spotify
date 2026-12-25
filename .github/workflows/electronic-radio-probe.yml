@@ -21,7 +21,7 @@ jobs:
           '1fm':'https://onlineradiobox.com/ch/1fmgorillafmradio/playlist/?lang=en',
           'dirty':'https://liveradiouk.com/57842-dirtyradio.html',
           'fip':'https://fulldial.com/fip-electro-fr/playlist/',
-          '1000-e':'https://api.laut.fm/station/1000-e'}
+          '1000-e':'https://api.laut.fm/station/1000e/last_songs'}
           def probe(item):
               name,url=item
               try:
@@ -38,7 +38,7 @@ jobs:
                           for el in soup.find_all(['h1','h2','h3']):
                               if any(w in el.get_text(' ',strip=True).lower() for w in ['played','playlist','diffusé']):
                                   out.append(str(el.parent)[:3500])
-                                  if name=='dirty': out.append(str(el.parent.parent)[:7000])
+                                  if name=='dirty': out.append(str(el.parent.parent.parent)[:14000])
                           for el in soup.find_all(['time']):
                               out.append(str(el.parent)[:1200])
                               if len(out)>10: break
