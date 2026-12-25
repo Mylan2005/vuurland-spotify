@@ -84,7 +84,7 @@ BRONNEN = {
     'caprice_art_rock': 'Radio Caprice - Art Rock',
     'caprice_gothic_rock': 'Radio Caprice - Gothic Rock',
     'caprice_synthpop': 'Radio Caprice - Synthpop',
-    'nicecream_red': 'Nicecream.fm RED',
+    'egofm_flash': 'egoFM FLASH',
     'sunshine_peaceful_beats': 'Sunshine Live - Peaceful Beats',
     'neo_soul_cafe': 'Neo Soul Cafe',
     'ella_jazz_hop': 'Ella Radio - Jazz Hop',
