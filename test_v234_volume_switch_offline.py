@@ -254,6 +254,6 @@ with tempfile.TemporaryDirectory() as root:
     log = Path(root)/"synthetic.log"
     stream(io.StringIO(raw), log, emit=lambda line,**kwargs:visible.append(line))
     assert len(visible)==2, visible
-    assert re.fullmatch(r"⚠️ \d{2}:\d{2} \| DKFM Edge \| Geen betrouwbare Spotify-match: Fictief — Onbekend",visible[0])
+    assert re.fullmatch(r"⚠️ \d{2}:\d{2} \| DKFM Edge \| Geen betrouwbare Spotify-match: Fictief - Onbekend",visible[0])
     assert re.fullmatch(r"✅ \d{2}:\d{2} \| Morow FM \| Synthetic — Track",visible[1])
     assert log.read_text(encoding="utf-8")==raw
