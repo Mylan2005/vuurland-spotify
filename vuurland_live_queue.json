@@ -309571,12 +309571,6 @@
     "_v116_fifo_seq": 74863
   },
   {
-    "artist": "Elite Gymnastics",
-    "title": "Minneapolis Belongs To You 3 (Remix By LOL Boys)",
-    "source": "caprice_chillwave",
-    "_v116_fifo_seq": 74868
-  },
-  {
     "artist": "Northside",
     "title": "Take 5",
     "source": "caprice_indie_rock",
@@ -351761,5 +351755,101 @@
     "title": "Dinosaur",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 80914
+  },
+  {
+    "artist": "JoBoxers",
+    "title": "Curious George",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 80915
+  },
+  {
+    "artist": "Sopor Aeternus & The Ensemble Of Shadows",
+    "title": "We Have A Dog To Exercise",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 80916
+  },
+  {
+    "artist": "Elite Gymnastics",
+    "title": "Minneapolis Belongs To You 3 (Remix By LOL Boys)",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 74868,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "34i7lG52SpV4dGFj2A0OzW",
+          "title": "Monotone - Club Mix",
+          "artists": [
+            "Monotone",
+            "L.A. Work"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5bJfvowz08nohhXR51BfhI",
+          "title": "Monotone - Original Mix",
+          "artists": [
+            "Monotone",
+            "L.A. Work"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0EDLD4xiqVPL3aGtLN648q",
+          "title": "Candyman",
+          "artists": [
+            "Da Boy Tommy",
+            "Da Rick"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZQjemjjSjZMJ4Q76vvkKn",
+          "title": "Lift U Up",
+          "artists": [
+            "2 Fabiola"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "38EF15ajV6kBnibewIMtfc",
+          "title": "Celebrate",
+          "artists": [
+            "Coely"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Elite Gymnastics Minneapolis Belongs To You 3 (Remix By LOL Boys)"
+      ],
+      "replay_query": "Elite Gymnastics Minneapolis Belongs To You 3 (Remix By LOL Boys)",
+      "hints": [],
+      "queries": [
+        "Elite Gymnastics Minneapolis Belongs To You 3 (Remix By LOL Boys)"
+      ],
+      "at": 1798169225,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798172825
   }
 ]
