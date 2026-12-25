@@ -8,7 +8,7 @@ assignment = next(node for node in tree.body if isinstance(node, ast.Assign)
                   and any(isinstance(t, ast.Name) and t.id == "RADIO_SOURCE_ORDER"
                           for t in node.targets))
 sources = ast.literal_eval(assignment.value)
-assert len(sources) == 103
+assert len(sources) == 106
 assert sources[8:10] == ("dkfm_shoegaze", "dkfm_classic")
 assert sources[10:36] == ("egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown")
 assert sources[36:48] == ("caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock")
@@ -34,7 +34,7 @@ assert 'FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)' in src
 assert "SPOTIFY_SEARCH_HTTP_LIMIT = 1" in src
 assert "max_additions_per_round = 1" in sync
 assert 'if item.get("source") == "dark_edge" and not dark_edge_track_allowed(artist, title):' in sync
-print("✅ 103 bronnen, DKFM-feeds en egoFM actief; veilige nulmeting, Duyster en Spotify-limieten behouden.")
+print("✅ 106 bronnen, DKFM-feeds en egoFM actief; veilige nulmeting, Duyster en Spotify-limieten behouden.")
 
 # DIIV Radio: official last_songs API, safe parsing and failure isolation.
 import requests
@@ -60,9 +60,12 @@ print("DIIV Radio: official history and safe polling OK")
 assert len(set(sources)) == len(sources)
 from v285_lautfm_audit import ACTIVE, TRIAL
 restored = ("laut_fm_diiv",) + tuple("laut_fm_" + slug.replace("-", "_") for slug in ACTIVE)
-assert sources[53:] == restored
+assert sources[53:103] == restored
+extras = (("laut_fm_a_motionradio","a-motionradio","laut.fm A Motion Radio"),("laut_fm_the_clash_of_music","the_clash_of_music","laut.fm The Clash of Music"),("laut_fm_schneeweissfm","schneeweissfm","laut.fm Schneeweiss FM"))
+extra_ids = tuple(row[0] for row in extras)
+assert sources[103:] == extra_ids
 assert len(restored) == 50
-assert [sid for sid in sources if sid.startswith("laut_fm_")] == ["laut_fm_post_rock", "laut_fm_prog_fm", *restored]
+assert [sid for sid in sources if sid.startswith("laut_fm_")] == ["laut_fm_post_rock", "laut_fm_prog_fm", *restored, *extra_ids]
 assert sync.FIFO_SOURCE_ORDER == sources + ("duyster",)
 # Owner requested restoration of all 50 former active feeds.
 assert all(sid in sync.FIFO_SOURCE_ORDER for sid in restored)
@@ -82,7 +85,17 @@ from v227_strict_source_turns import next_source_turn
 from bronrapport_v138 import ACTIVE_SOURCES
 from live_music_stream import BRONNEN
 from maak_muziekoverzicht import SOURCE_NAMES
-assert all(ACTIVE_SOURCES[sid] == BRONNEN[sid] == SOURCE_NAMES[sid] for sid in restored)
+assert all(ACTIVE_SOURCES[sid] == BRONNEN[sid] == SOURCE_NAMES[sid] for sid in restored + extra_ids)
+for sid, slug, name in extras:
+    assert f'"{sid}": ("{name}", lambda: get_laut_fm_station_tracks("{slug}", "{name}")' in sync_body
+    with patch.object(sync.requests, 'get', return_value=response) as get:
+        assert sync.get_laut_fm_station_tracks(slug, name) == [("DIIV", "Doused"), ("Wild Nothing", "Paradise")]
+        assert get.call_args.args[0] == f"https://api.laut.fm/station/{slug}/last_songs"
+from v256_station_hygiene import non_music_fragment
+assert non_music_fragment('laut_fm_the_clash_of_music', 'Synthetic artist', 'Synthetic song (Radio Jingle)')
+assert not non_music_fragment('laut_fm_the_clash_of_music', 'Synthetic artist', 'Synthetic song')
+assert not non_music_fragment('morow_fm', 'Synthetic artist', 'Radio song (Studio Version)')
+assert non_music_fragment('laut_fm_a_motionradio', 'laut.fm', 'Nachrichten & Wetter')
 queue = [{"source": sid, "ready": True} for sid in sync.FIFO_SOURCE_ORDER]
 queue.extend({"source": restored[0], "ready": True} for _ in range(50))
 cursor = None
@@ -96,7 +109,7 @@ for item in queue:
     if item["source"] == restored[1]:
         item["ready"] = False
 assert next_source_turn(queue, sync.FIFO_SOURCE_ORDER, sources[52], lambda item: item["ready"])[0] == restored[2]
-print("103 live bronnen + Duyster; 50 herstelde laut.fm-zenders, eerlijke beurtrol en bestaande filters.")
+print("106 live bronnen + Duyster; 50 herstelde en 3 nieuwe laut.fm-zenders; eerlijke beurtrol behouden.")
 
 # v287: exact Indie mount, DST-safe Friday exclusion, no old metal replay.
 from datetime import datetime
