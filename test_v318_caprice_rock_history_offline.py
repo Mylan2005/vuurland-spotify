@@ -331,6 +331,30 @@ class HistoryTests(unittest.TestCase):
             self.assertEqual(live.v326_source_hygiene(sid,name,[("New Discovery Artist","Synthetic Song"),(name,"Station ID")]),[("New Discovery Artist","Synthetic Song")])
         with patch.object(live,"get_radiobox_tracks",return_value=[("Keo","Synthetic Track (2026)"),("Gurriers","Synthetic Track (Live) (2026)"),("Within Temptation","Synthetic Track (2026)"),("Het Radionieuws","Nieuws"),("IndieXL","Station ID")]):
             self.assertEqual(live.get_v326_radiobox_tracks("radio_indiexl","IndieXL","https://example.test"),[("Keo","Synthetic Track"),("Gurriers","Synthetic Track (Live)")])
+        # Reproduce the normal RadioBox artist - title (year) rows using
+        # synthetic song metadata and observed broadcast labels only.
+        from types import SimpleNamespace
+        indiexl_html = "<table>" + "".join(
+            f"<tr><td>12:{i:02d}</td><td>{entry}</td></tr>"
+            for i, entry in enumerate((
+                "Synthetic Artist - Example Song (1991)",
+                "Synthetic Artist - Example Song (12 inch Extended Mix) (1981)",
+                "Synthetic Artist - Example Song (2011 Remaster)",
+                "IndieXL - Station ID", "Het Radionieuws - Nieuws",
+                "Durf te ontdekken, luister IndieXL",
+                "Peter Dekkers - Indee2000A", "Peter Dekkers - Indee2000B",
+                "Rene Paymans - De Platenkast Live", "rec 20260615-162123",
+                "Synthetic Artist - Radio Song (2026)",
+            ))) + "</table>"
+        with patch.object(live,"v145_fetch_radiobox_response",return_value=SimpleNamespace(text=indiexl_html)):
+            self.assertEqual(live.get_v326_radiobox_tracks("radio_indiexl","IndieXL","https://example.test"),[
+                ("Synthetic Artist","Example Song"),("Synthetic Artist","Example Song (12 inch Extended Mix)"),
+                ("Synthetic Artist","Example Song (2011 Remaster)"),("Synthetic Artist","Radio Song"),
+            ])
+        for a,t in (("Peter Dekkers","Indee2000A"),("René Paymans","De Platenkast Live"),("Het Radionieuws","Nieuws")):
+            self.assertTrue(live.v276_non_music("radio_indiexl",a,t))
+        self.assertFalse(live.v256_non_music_fragment("other_station","Peter Dekkers","Indee2000A"))
+        self.assertFalse(live.v276_non_music("radio_indiexl","Synthetic Artist","Indee2000B"))
         with patch.object(live,"get_laut_fm_station_tracks",return_value=[("Iron & Wine","Synthetic Song"),("Unknown Folk Artist","Synthetic Song"),("laut.fm","News")]) as getter:
             self.assertEqual(live.get_v326_laut_tracks("laut_fm_tallest_man_on_earth","laut.fm Tallest Man On Earth Radio","tallest-man-on-earth-radio"),[("Iron & Wine","Synthetic Song"),("Unknown Folk Artist","Synthetic Song")])
             getter.assert_called_once_with("tallest-man-on-earth-radio","laut.fm Tallest Man On Earth Radio")
