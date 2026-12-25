@@ -20442,12 +20442,6 @@
     "_v116_fifo_seq": 28085
   },
   {
-    "artist": "Terry Lee Brown Junior",
-    "title": "Chatterbox (Atmospheric Dub)",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 28086
-  },
-  {
     "artist": "Gilah",
     "title": "Better Young",
     "source": "ignoreradio_shoegaze",
@@ -348030,5 +348024,134 @@
     "title": "Don't Fret",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 80330
+  },
+  {
+    "artist": "Amenra",
+    "title": "Children Of The Eye",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 80331
+  },
+  {
+    "artist": "The Fall",
+    "title": "Tempo House",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 80332
+  },
+  {
+    "artist": "Ecodalia",
+    "title": "?Por Que No Puedes Creer En Mi?",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 80333
+  },
+  {
+    "artist": "Maximillian",
+    "title": "The Road Rat",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 80334
+  },
+  {
+    "artist": "Terry Lee Brown Junior",
+    "title": "Chatterbox (Atmospheric Dub)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 28086,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4Q9c9DyKERQRkt6nZWpeAC",
+          "title": "Chatterbox",
+          "artists": [
+            "Terry Lee Brown, Jr."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6c6HODk1hbdGtFzKGzZw2P",
+          "title": "Chatterbox",
+          "artists": [
+            "Terry Lee Brown, Jr."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZrlvMBoUs1QOOjITdnBtJ",
+          "title": "Chatterbox",
+          "artists": [
+            "Terry Lee Brown, Jr."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2u6UjyooiHNI48ig0JzhRS",
+          "title": "Chatterbox - Basic Version",
+          "artists": [
+            "Terry Lee Brown, Jr."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1LfTvT9JPYuuZanwxLtZCr",
+          "title": "Murder Most Foul",
+          "artists": [
+            "Bob Dylan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4tkMwxliBXRusiNjwHFpd1",
+          "title": "Stronger",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3RiIMu2VD4FXb6fHP1aF8k",
+          "title": "Attack of the Name Game",
+          "artists": [
+            "Stacy Lattisaw"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "70sbU9z49EZUQR947nzmjS",
+          "title": "Artwork Of Youth - Live at Swansea Arena",
+          "artists": [
+            "Trampolene"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6iaGFcHmAP21mEPm39LZLV",
+          "title": "Ant Rap",
+          "artists": [
+            "Adam & The Ants"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Chatterbox Terry Lee"
+      ],
+      "replay_query": "Chatterbox Terry Lee",
+      "hints": [],
+      "queries": [
+        "Chatterbox Terry Lee"
+      ],
+      "at": 1798159797,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798163397
   }
 ]
