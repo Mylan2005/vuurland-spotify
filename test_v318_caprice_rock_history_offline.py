@@ -137,7 +137,7 @@ class HistoryTests(unittest.TestCase):
         tree = ast.parse(text)
         order = next(ast.literal_eval(n.value) for n in tree.body if isinstance(n, ast.Assign)
                      and any(isinstance(t, ast.Name) and t.id == "RADIO_SOURCE_ORDER" for t in n.targets))
-        self.assertEqual(len(order), 53)
+        self.assertEqual(len(order), 103)
         for sid in ("black_corvette", "soma_digitalis", "kexp_pacific_notions",
                     "soma_lush", "soma_indiepop"):
             self.assertIn(sid, order)
