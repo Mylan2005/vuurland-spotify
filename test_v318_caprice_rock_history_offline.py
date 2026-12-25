@@ -358,20 +358,16 @@ class HistoryTests(unittest.TestCase):
         with patch.object(live,"get_laut_fm_station_tracks",return_value=[("Iron & Wine","Synthetic Song"),("Unknown Folk Artist","Synthetic Song"),("laut.fm","News")]) as getter:
             self.assertEqual(live.get_v326_laut_tracks("laut_fm_tallest_man_on_earth","laut.fm Tallest Man On Earth Radio","tallest-man-on-earth-radio"),[("Iron & Wine","Synthetic Song"),("Unknown Folk Artist","Synthetic Song")])
             getter.assert_called_once_with("tallest-man-on-earth-radio","laut.fm Tallest Man On Earth Radio")
-        heavy_sources={"laut_fm_tool_radio":"laut.fm Tool Radio","laut_fm_a_perfect_circle_radio":"laut.fm A Perfect Circle Radio","laut_fm_puscifer_radio":"laut.fm Puscifer Radio","laut_fm_stone_prog":"laut.fm Stone Prog","laut_fm_sludge_427":"laut.fm Sludge 427"}
+        heavy_sources={"laut_fm_tool_radio":"laut.fm Tool Radio","laut_fm_a_perfect_circle_radio":"laut.fm A Perfect Circle Radio","laut_fm_puscifer_radio":"laut.fm Puscifer Radio","laut_fm_stone_prog":"laut.fm Stone Prog"}
         start=live.RADIO_SOURCE_ORDER.index("laut_fm_tallest_man_on_earth")+1
-        self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+5],tuple(heavy_sources))
-        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),164)
+        self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+4],tuple(heavy_sources))
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),163)
         for sid,name in heavy_sources.items():
             self.assertEqual(ACTIVE_SOURCES[sid],name)
             self.assertEqual(BRONNEN[sid],name)
             self.assertEqual(SOURCE_NAMES[sid],name)
-            if sid != "laut_fm_sludge_427":
-                self.assertEqual(live.v326_source_hygiene(sid,name,[("Tool","Synthetic Song"),("Unknown Prog Artist","Synthetic Song"),(name,"Station ID")]),[("Tool","Synthetic Song"),("Unknown Prog Artist","Synthetic Song")])
-        with patch.object(live,"get_laut_fm_station_tracks",return_value=[("Amenra","Synthetic Song"),("Psychonaut","Synthetic Song"),("STAKE","Synthetic Song"),("Primitive Man","Synthetic Song"),("Blut Aus Nord","Synthetic Song"),("Dyscordia","Synthetic Song"),("Brutus","Synthetic Song"),("Sludge-427","Programme")]) as getter:
-            self.assertEqual(live.get_v326_laut_tracks("laut_fm_sludge_427","laut.fm Sludge 427","sludge-427"),[("Amenra","Synthetic Song"),("Psychonaut","Synthetic Song"),("STAKE","Synthetic Song")])
-            getter.assert_called_once_with("sludge-427","laut.fm Sludge 427")
-        removed_dance=("radio_iro_dance","bbc_radio1_dance","dance_department_538","radio_indiexl")
+            self.assertEqual(live.v326_source_hygiene(sid,name,[("Tool","Synthetic Song"),("Unknown Prog Artist","Synthetic Song"),(name,"Station ID")]),[("Tool","Synthetic Song"),("Unknown Prog Artist","Synthetic Song")])
+        removed_dance=("radio_iro_dance","bbc_radio1_dance","dance_department_538","radio_indiexl","laut_fm_sludge_427")
         for sid in removed_dance:
             self.assertNotIn(sid,live.RADIO_SOURCE_ORDER)
             self.assertNotIn(sid,ACTIVE_SOURCES)

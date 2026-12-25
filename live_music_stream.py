@@ -96,7 +96,6 @@ BRONNEN = {
     'laut_fm_a_perfect_circle_radio': 'laut.fm A Perfect Circle Radio',
     'laut_fm_puscifer_radio': 'laut.fm Puscifer Radio',
     'laut_fm_stone_prog': 'laut.fm Stone Prog',
-    'laut_fm_sludge_427': 'laut.fm Sludge 427',
     'laut_fm_beach_house_radio': 'laut.fm Beach House Radio',
     'laut_fm_slowdive_radio': 'laut.fm Slowdive Radio',
     'laut_fm_cocteau_twins_radio': 'laut.fm Cocteau Twins Radio',
