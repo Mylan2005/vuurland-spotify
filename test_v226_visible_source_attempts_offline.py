@@ -1,4 +1,4 @@
-"""Offline regression: display only additions, misses, and errors, retain all technical logs."""
+"""Offline regression: display only additions and misses, retain technical logs."""
 import io
 import tempfile
 from pathlib import Path
@@ -51,4 +51,5 @@ with tempfile.TemporaryDirectory() as folder:
     output=[]
     log=Path(folder)/"timing.log"
     stream(io.StringIO("⏱️ v311: geen toevoeging in dit slot\n⏩ v311: bron A naar B\n"),log,emit=lambda line,**kwargs:output.append(line))
-    assert output == ["⏱️ v311: geen toevoeging in dit slot"]
+    assert output == []
+    assert log.read_text(encoding="utf-8") == "⏱️ v311: geen toevoeging in dit slot\n⏩ v311: bron A naar B\n"
