@@ -309388,12 +309388,6 @@
     "_v116_fifo_seq": 74991
   },
   {
-    "artist": "Profondo Delle Tenebre",
-    "title": "The Return of the Living Shread",
-    "source": "caprice_darkwave",
-    "_v116_fifo_seq": 74992
-  },
-  {
     "artist": "Father Figure",
     "title": "Schizophrenzy",
     "source": "caprice_math_rock",
@@ -359896,5 +359890,130 @@
     "title": "Gravitas",
     "source": "soma_digitalis",
     "_v116_fifo_seq": 82117
+  },
+  {
+    "artist": "Blindead",
+    "title": "After 38 Weeks",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 82118
+  },
+  {
+    "artist": "Profondo Delle Tenebre",
+    "title": "The Return of the Living Shread",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 74992,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5u22kFDmdnaUzwwwYWUsC7",
+          "title": "The Reeling",
+          "artists": [
+            "Compact Disk Dummies"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4OCBvfPCJPfv5mEw7HWZtc",
+          "title": "The Master Has Come Back",
+          "artists": [
+            "Damian Marley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2TMqSM6fYyoGrjIxMyZjV3",
+          "title": "Rigor Mortis",
+          "artists": [
+            "Flesh",
+            "Bones"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2A6s2EU02dPg2QQiS4yDJD",
+          "title": "Bring It On",
+          "artists": [
+            "Geto Boys",
+            "Big Mello",
+            "5th Ward Boyz",
+            "Ganksta Nip",
+            "Seagram",
+            "Too Much Trouble",
+            "Odd Squad"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hZnp7n8WI3UnnURw1i1DF",
+          "title": "Medicine Man",
+          "artists": [
+            "Dr. Dre",
+            "Eminem",
+            "Candice Pillay",
+            "Anderson .Paak"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0VpG5ZUxpJFrw6uY3knzj0",
+          "title": "War Squids",
+          "artists": [
+            "Slugdge"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6C7S3LAPokFppY2ttt6VSi",
+          "title": "Healing",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2BGWBlIaJfU2TSeXRF8TAr",
+          "title": "Mode",
+          "artists": [
+            "PRhyme",
+            "Logic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7jodnfNxbLDjL5jw18rgiy",
+          "title": "Mode II (feat. Logic)",
+          "artists": [
+            "PRhyme",
+            "L",
+            "OG",
+            "I-C"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "The Return of the Living Shread Profondo Delle"
+      ],
+      "replay_query": "The Return of the Living Shread Profondo Delle",
+      "hints": [],
+      "queries": [
+        "The Return of the Living Shread Profondo Delle"
+      ],
+      "at": 1798188737,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798192337
   }
 ]
