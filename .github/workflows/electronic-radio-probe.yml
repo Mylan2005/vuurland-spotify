@@ -38,6 +38,7 @@ jobs:
                           for el in soup.find_all(['h1','h2','h3']):
                               if any(w in el.get_text(' ',strip=True).lower() for w in ['played','playlist','diffusé']):
                                   out.append(str(el.parent)[:3500])
+                                  if name=='dirty': out.append(str(el.parent.parent)[:7000])
                           for el in soup.find_all(['time']):
                               out.append(str(el.parent)[:1200])
                               if len(out)>10: break
