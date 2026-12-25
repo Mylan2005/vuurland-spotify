@@ -11,7 +11,7 @@ from v265_credit_search import retry_relevant as v265_retry_relevant
 from v268_matcher_observability import observed_retry_relevant
 from v263_matcher_core import identity
 from v271_general_metadata import short_feature
-from v295_catalog_audit import verified_retry as v295_verified_retry
+from v295_catalog_audit import AUDIT as V295_AUDIT, verified_retry as v295_verified_retry
 from v297_miss_recovery import retry_relevant as v297_retry_relevant, radio_retry_relevant as v304_retry_relevant, encoding_retry_relevant as v306_retry_relevant, release_retry_relevant as v310_retry_relevant, dec15_retry_relevant
 from v293_matcher_recovery import retry_relevant as v293_retry_relevant, original_mix_core
 from v316_remaster import parts as v316_remaster_parts
@@ -314,7 +314,13 @@ def release_for_matcher_upgrades(
         if make_key(artist, title) != key:
             continue  # never use corrupt/historical mismatched identities
         rules = applicable_rules(artist, title)
-        if v295_verified_retry(cache,key):
+        verified = v295_verified_retry(cache,key)
+        audit_row = cache.get(V295_AUDIT,{}).get("rows",{}).get(key,{}) if verified else {}
+        verification_time = audit_row.get("last_checked_at",0)
+        # One recovery per successful audit generation, not one forever
+        # and not repeatedly in each sync round.
+        new_verification = verified and audit_row.get("recovery_consumed_at") != verification_time
+        if new_verification:
             rules += ("v295_live_audit_confirmed",)
         replay = cache.get("__v268_replay", {})
         evidence = replay.get(identity(artist)+"|"+identity(title), {}) if isinstance(replay, dict) else {}
@@ -323,13 +329,16 @@ def release_for_matcher_upgrades(
         previously = retry_history.get(key, [])
         if not isinstance(previously, list):
             continue
-        new_rules = [rule for rule in rules if rule not in previously]
+        new_rules = [rule for rule in rules if rule not in previously
+                     or (rule == "v295_live_audit_confirmed" and new_verification)]
         # v242 user report is source-specific, not a cross-station guess.
         if not reported_v242_for_safe_retry(artist, title, entry.get("source")):
             new_rules = [rule for rule in new_rules if rule != "v242_reported_source_retry"]
         if not new_rules:
             continue
         source = entry.get("source")
+        if not source and entry is duyster.get(key):
+            source = "duyster"  # legacy archive stores no redundant source field
         # For Duyster we ONLY trust its explicit archive miss register.
         if source == "duyster":
             if key not in duyster:
@@ -352,9 +361,15 @@ def release_for_matcher_upgrades(
             # Make no mutation to its sequence, retry or cooldown metadata.
             retry_history[key] = sorted(set(previously) | set(new_rules))
             cache[_RULE_HISTORY] = retry_history
+            if new_verification:
+                audit_row["recovery_consumed_at"] = verification_time
             continue
 
-        if source != "duyster" and len(live_queue) >= RADIO_RETRY_MAX_TOTAL_QUEUE:
+        # A proven audit result may rejoin the ordinary FIFO even when the
+        # general speculative retry cap is reached. Only one such item in
+        # this invocation; never direct-add or expand the API slot budget.
+        if (source != "duyster" and len(live_queue) >= RADIO_RETRY_MAX_TOTAL_QUEUE
+                and not new_verification):
             continue
         if appended >= max_per_round:
             break
@@ -378,6 +393,8 @@ def release_for_matcher_upgrades(
 
         retry_history[key] = sorted(set(previously) | set(new_rules))
         cache[_RULE_HISTORY] = retry_history
+        if new_verification:
+            audit_row["recovery_consumed_at"] = verification_time
         if verified_key is None:
             cache[_LAST_RELEASE] = now
         appended += 1
