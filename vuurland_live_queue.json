@@ -132654,12 +132654,6 @@
     "_v116_fifo_seq": 50027
   },
   {
-    "artist": "Sonya Cotton",
-    "title": "Regrets",
-    "source": "soma_folkfwd",
-    "_v116_fifo_seq": 50028
-  },
-  {
     "artist": "June Marieezy",
     "title": "If You Wanna",
     "source": "flux_lounge",
@@ -353393,5 +353387,29 @@
     "title": "Nothing To Lose",
     "source": "soma_lush",
     "_v116_fifo_seq": 81161
+  },
+  {
+    "artist": "Sonya Cotton",
+    "title": "Regrets",
+    "source": "soma_folkfwd",
+    "_v116_fifo_seq": 50028,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Sonya Cotton\" track:\"Regrets\""
+      ],
+      "replay_query": "artist:\"Sonya Cotton\" track:\"Regrets\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Sonya Cotton\" track:\"Regrets\""
+      ],
+      "at": 1798173073,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798176673
   }
 ]
