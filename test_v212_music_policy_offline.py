@@ -141,3 +141,45 @@ for artist,title in (
     for reject in (global_music_reject_reason,dark_edge_reject_reason):
         assert reject(artist,title),(artist,title)
 print("Selective atmospheric artist tracks only; unrelated artist/guest credits unaffected.")
+
+
+# Dec 25: selective reconsideration, exact identities only. Amenra, Tool and
+# the broader atmospheric post-metal scene do not require exceptions.
+for artist, title in (
+    ("Blink-182", "Adam's Song"), ("Blink 182", "I Miss You"),
+    ("blink-182", "Adam’s Song (2011 Remastered Version)"),
+    ("Blink-182 feat. Robert Smith", "All of This"),
+    ("Turnstile & Blood Orange", "Alien Love Call"),
+    ("Turnstile", "ALIEN LOVE CALL (feat. Blood Orange)"),
+    ("Turnstile", "Underwater Boi"), ("Turnstile", "Seein' Stars"),
+    ("Green Day", "Boulevard of Broken Dreams"), ("Green Day", "Good Riddance (Time of Your Life)"),
+    ("The Clash", "The Guns of Brixton"), ("Linkin Park", "My December"),
+    ("Disclosure feat. London Grammar", "Help Me Lose My Mind"),
+    ("Disclosure, AlunaGeorge", "White Noise"),
+    ("Disclosure", "Magnets (feat. Lorde)"), ("SPRINTS", "Literary Mind"),
+    ("A Place to Bury Strangers", "Keep Slipping Away"),
+    ("Amenra", "Synthetic Atmospheric Track"), ("Tool", "Synthetic Progressive Track"),
+    ("Cult of Luna", "Synthetic Atmospheric Track"), ("Russian Circles", "Synthetic Atmospheric Track"),
+    ("ISIS", "Synthetic Atmospheric Track"), ("Pelican", "Synthetic Atmospheric Track"),
+    ("Unknown Post-Metal Artist", "Synthetic Track"),
+):
+    for reject in (global_music_reject_reason, dark_edge_reject_reason):
+        assert reject(artist, title) is None, (artist, title, reject(artist, title))
+for artist, title in (
+    ("Blink-182", "Unreviewed Track"), ("Turnstile", "Unreviewed Track"),
+    ("Turnstile", "Alien Love Call (Live)"), ("Turnstile", "Alien Love Call (Other Remix)"),
+    ("Turnstile & Slayer", "Alien Love Call"), ("Turnstile feat. Slayer", "Alien Love Call"),
+    ("Turnstile", "Alien Love Call (feat. Slayer)"), ("Disclosure feat. Sam Smith", "Latch"),
+    ("Disclosure feat. Eliza Doolittle", "You & Me (Flume remix)"),
+    ("Disclosure", "Help Me Lose My Mind (Live)"), ("SPRINTS", "Unreviewed Track"),
+    ("A Place to Bury Strangers", "Unreviewed Track"),
+    ("Green Day", "Boulevard of Broken Dreams (Demo)"),
+    ("Linkin Park", "Unreviewed Track"), ("The Clash", "Unreviewed Track"),
+    ("Other Band feat. Disclosure", "Magnets"),
+    ("Lambrini Girls", "Synthetic Track"), ("Fat Dog", "Synthetic Track"),
+):
+    for reject in (global_music_reject_reason, dark_edge_reject_reason):
+        assert reject(artist, title), (artist, title)
+for artist in ("Metallica", "Cannibal Corpse", "Slayer", "Napalm Death", "Rammstein", "Lorna Shore"):
+    assert global_music_reject_reason(artist, "Synthetic Track"), artist
+print("Selective alternative recordings; post-metal discovery intact, personal exclusions preserved.")
