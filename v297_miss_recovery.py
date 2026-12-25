@@ -240,6 +240,13 @@ _DEC25_CORRECTIONS={
     ("killing joke","bonus: wilful days"):("Killing Joke","Wilful Days"),
     ("hawkwind (dave brock)","earth breath"):("Hawkwind","Earth Breath"),
     ("swervedriver","never lose that feeling / never learn"):("Swervedriver","Never Lose That Feeling/Never Learn"),
+    # Artist Bandcamp: vicchesnutt.bandcamp.com/album/at-the-cut
+    ("vic chesnutt","said the gramophone's best of 2009, flirted with you all my life"):("Vic Chesnutt","Flirted With You All My Life"),
+    ("vic chesnutt","said the gramophone’s best of 2009, flirted with you all my life"):("Vic Chesnutt","Flirted With You All My Life"),
+    # Takk track 9 is Andvari (6:40); Gong Endir is its documented alternate
+    # name, not track 8 Gong. Artist: sigurros.com/music/takk/
+    ("sigur ros","gong endir"):("Sigur Rós","Andvari"),
+    ("sigur rós","gong endir"):("Sigur Rós","Andvari"),
 }
 _DEC25_ALBUMS={
     ("crawl across the sky","breathless iii: prosópon"):"The Void Alone",
@@ -249,10 +256,44 @@ _DEC25_ALBUMS={
     ("hawkwind","earth breath"):"Spacebrock",
     ("lisa papineau","call me frenchy"):"Night Moves",
     ("swervedriver","never lose that feeling/never learn"):"Mezcal Head",
+    ("vic chesnutt","flirted with you all my life"):"At The Cut",
+    ("sigur rós","andvari"):"Takk...",
+    ("sigur ros","andvari"):"Takk...",
 }
-def dec25_retry_relevant(artist,title):
+# Distinct edited/remixed versions reported later that evening. Independent
+# metadata confirms the version labels, but not current Spotify availability.
+# NME 2009-09-17 (Papillon named remix); ORB / ByteFM 2019 (Timebends edit).
+_DEC25_VERSION_HINTS = {
+    ("editors","papillonlamourlamorgueremix"): ("Papillon","Papillon","L'Amour La Morgue Remix"),
+    ("deerhunter","timebendsedit"): ("Timebends","Timebends","Edit"),
+    ("deerhunter","timebendsradioedit"): ("Timebends","Timebends","Radio Edit"),
+}
+
+def reviewed_version_key(artist,title):
+    return identity(artist), identity(title)
+
+def dec25_studio_retry_relevant(artist,title):
     key=(str(artist).strip().casefold(),str(title).strip().casefold())
     return key in _DEC25_CORRECTIONS or key in _DEC25_ALBUMS
+
+def dec25_retry_relevant(artist,title):
+    return dec25_studio_retry_relevant(artist,title) or reviewed_version_key(artist,title) in _DEC25_VERSION_HINTS
+
+def reviewed_version_matches(artist,title,candidate):
+    key=reviewed_version_key(artist,title)
+    if key not in _DEC25_VERSION_HINTS:
+        return True
+    # Exact title plus named mix/edit; no ordinary, other remix or live fallback.
+    got=identity(candidate)
+    if key[0]=="deerhunter":
+        return got in {"timebendsedit","timebendsradioedit"}
+    return got==key[1]
+
+def blog_prefix_query_title(title):
+    # A blog/list prefix is only a retrieval alternative in the general case.
+    # Acceptance aliases are independently vetted, artist-specific entries above.
+    m=re.fullmatch(r".{3,45}['’]s\s+Best of\s+(?:19|20)\d{2},\s+(.+)",str(title).strip(),re.I)
+    return m[1].strip() if m and len(identity(m[1]))>=8 and not _EDITION.search(m[1]) else None
 
 def bonus_track_query_title(title):
     # Explicit feed annotation is retrieval-only except for independently
@@ -342,7 +383,8 @@ def release_query(artist,title,state,attempt,protected=False):
     def q(v): return '"'+str(v).replace('"',' ').strip()+'"'
     options=[]
     key=(a.casefold(),t.casefold())
-    album=_DEC25_ALBUMS.get(key) or _DEC15_HINTS.get(key) or _RELEASE_HINTS.get(key)
+    reviewed_version=_DEC25_VERSION_HINTS.get(reviewed_version_key(a,t))
+    album=_DEC25_ALBUMS.get(key) or _DEC15_HINTS.get(key) or _RELEASE_HINTS.get(key) or (reviewed_version[0] if reviewed_version else None)
     if album:
         options.append(f'artist:{q(a.split(" feat. ")[0])} album:{q(album)} track:{q(t)}')
     # Album queries are retrieval hints, never a waiver of version gates.
@@ -353,8 +395,16 @@ def release_query(artist,title,state,attempt,protected=False):
         if key == ("killing joke","wilful days"):
             options.append(f'artist:{q(a)} track:{q(t)} album:{q("Fire Dances")}')
         options.extend([f'artist:{q(a)} track:{q(t)}',f'{q(a)} {q(t)}'])
+    if reviewed_version:
+        _,core,version=reviewed_version
+        options.extend([f'artist:{q(a)} track:{q(core)} {q(version)}',
+                        f'{q(a)} {q(core)} {q(version)}',
+                        f'artist:{q(a)} track:{q(core+" - "+version)}'])
+        if a.casefold()=="deerhunter":
+            options.extend([f'artist:{q(a)} track:{q(core)} {q("Radio Edit")}',
+                            f'{q(a)} {q(core)} {q("Edit")}'])
     if not protected:
-        for alternative in (bonus_track_query_title(t),slash_query_title(t)):
+        for alternative in (bonus_track_query_title(t),slash_query_title(t),blog_prefix_query_title(t)):
             if alternative:
                 options.extend([f'artist:{q(a)} track:{q(alternative)}',f'{q(a)} {q(alternative)}'])
     if key in _DEC15_HINTS:
@@ -395,7 +445,7 @@ def release_query(artist,title,state,attempt,protected=False):
     if m:
         label=next((x for x in m.groups()[1:] if x is not None),"").strip()
         core=m[1].strip()
-        if re.fullmatch(r"(?:radio edit|single edit|original mix|extended mix|(?:19|20)\d{2} demo)",label,re.I) and len(identity(core))>=4 and not _EDITION.search(core):
+        if re.fullmatch(r"(?:edit|radio edit|single edit|original mix|extended mix|(?:19|20)\d{2} demo)",label,re.I) and len(identity(core))>=4 and not _EDITION.search(core):
             main=a.split(" feat. ")[0]
             options.extend([f'artist:{q(main)} track:{q(core)} {q(label)}',
                             f'{q(main)} {q(core)} {label}',
