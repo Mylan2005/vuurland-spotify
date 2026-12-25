@@ -13,7 +13,7 @@ jobs:
       - run: pip install requests beautifulsoup4
       - run: |
           python - <<'PY'
-          import requests, concurrent.futures
+          import requests, concurrent.futures, re
           from bs4 import BeautifulSoup
           urls={
           'flux_elektro':'https://onlineradiobox.com/de/fluxelektroflux/playlist/?lang=en',
@@ -21,34 +21,27 @@ jobs:
           '1fm':'https://onlineradiobox.com/ch/1fmgorillafmradio/playlist/?lang=en',
           'dirty':'https://liveradiouk.com/57842-dirtyradio.html',
           'fip':'https://fulldial.com/fip-electro-fr/playlist/',
-          **{s:'https://api.laut.fm/station/'+s+'/last_songs' for s in ['royalfm','1000-e','1000_e','zoo','alternative-radio','boombarradio']}
-          }
+          '1000-e':'https://api.laut.fm/station/1000-e'}
           def probe(item):
               name,url=item
               try:
-                  r=requests.get(url,timeout=(6,15),headers={'User-Agent':'Mozilla/5.0','Accept':'application/json, text/html'})
-                  result=[f'{name}: HTTP {r.status_code}; type={r.headers.get("content-type")}; len={len(r.content)}; sample={r.text[:500]}']
+                  r=requests.get(url,timeout=(6,15),headers={'User-Agent':'Mozilla/5.0'})
+                  out=[f'{name}: HTTP {r.status_code}']
                   if 'api.laut.fm' in url:
-                      data=r.json()
-                      result.append(f'list={isinstance(data,list)}, entries={len(data)}')
-                      if isinstance(data,list) and data: result.append(str(list(data[0].keys())))
+                      out.append(r.text[:1000])
                   else:
                       soup=BeautifulSoup(r.text,'html.parser')
-                      result.append(f'tr={len(soup.find_all("tr"))}; li={len(soup.find_all("li"))}; title={soup.title}')
-                  for el in soup.find_all(['tr','li'])[:12]: result.append(str(el)[:500])
-                  for el in soup.find_all(['h1','h2','h3']):
-                      if any(w in el.get_text(' ',strip=True).lower() for w in ['played','playlist','diffusé']):
-                          result.append(str(el.parent)[:3000])
-                  if 'onlineradiobox' in url:
-                          result.append(f'timed rows={sum(bool(__import__("re").search(r"\\b\\d{1,2}:\\d{2}\\b",x.get_text(" ",strip=True))) for x in soup.find_all(["tr","li"]))}')
-                      else:
-                          result.append('candidate DOM (radio page):')
-                          for el in soup.find_all(['li','tr','article','div']):
-                              c=' '.join(el.get('class',[]))
-                              if ('track' in c or 'song' in c or 'playlist' in c or 'history' in c) and len(el.get_text(" ",strip=True))<250 and len(el.get_text(" ",strip=True))>6:
-                                  result.append(str(el)[:700])
-                                  if len(result)>12: break
-                  return '\n'.join(result)
+                      rows=[x for x in soup.find_all(['tr','li']) if re.search(r'\b\d{1,2}:\d{2}\b', x.get_text(' ',strip=True))]
+                      out.append(f'timed rows {len(rows)}; tr {len(soup.find_all("tr"))}; li {len(soup.find_all("li"))}')
+                      for el in rows[:3]: out.append(str(el)[:1200])
+                      if name in ('dirty','fip'):
+                          for el in soup.find_all(['h1','h2','h3']):
+                              if any(w in el.get_text(' ',strip=True).lower() for w in ['played','playlist','diffusé']):
+                                  out.append(str(el.parent)[:3500])
+                          for el in soup.find_all(['time']):
+                              out.append(str(el.parent)[:1200])
+                              if len(out)>10: break
+                  return '\n'.join(out)
               except Exception as e: return f'{name}: {type(e).__name__}'
           with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
               for result in pool.map(probe,urls.items()): print(result)
