@@ -212,7 +212,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown", "caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock", "black_corvette", "soma_digitalis", "kexp_pacific_notions", "soma_lush", "soma_indiepop", "laut_fm_diiv", "laut_fm_beach_house_radio", "laut_fm_slowdive_radio", "laut_fm_cocteau_twins_radio", "laut_fm_current_joys_radio", "laut_fm_mazzy_star_radio", "laut_fm_cigarettes_after_sex_radio", "laut_fm_m83_radio", "laut_fm_beabadoobee_radio", "laut_fm_alex_g_radio", "laut_fm_mac_demarco_radio", "laut_fm_editors_radio", "laut_fm_interpol_radio", "laut_fm_fontaines_d_c_radio", "laut_fm_placebo_radio", "laut_fm_joy_division_radio", "laut_fm_new_order_radio", "laut_fm_nothing_but_thieves_radio", "laut_fm_depeche_mode_radio", "laut_fm_black_country_new_road_radio", "laut_fm_bon_iver_radio", "laut_fm_big_thief_radio", "laut_fm_phoebe_bridgers_radio", "laut_fm_boygenius_radio", "laut_fm_sufjan_stevens_radio", "laut_fm_elliott_smith_radio", "laut_fm_jeff_buckley_radio", "laut_fm_mitski_radio", "laut_fm_hozier_radio", "laut_fm_michael_kiwanuka_radio", "laut_fm_massive_attack_radio", "laut_fm_portishead_radio", "laut_fm_blood_orange_radio", "laut_fm_boards_of_canada_radio", "laut_fm_alt_j_radio", "laut_fm_clairo_radio", "laut_fm_mgmt_radio", "laut_fm_popklub", "laut_fm_a_passing_feeling", "laut_fm_indieandmore", "laut_fm_schallgrenzen", "laut_fm_radioaktiv", "laut_fm_herzrasenfm", "laut_fm_the_cure_radio", "laut_fm_radiohead_radio", "laut_fm_my_bloody_valentine_radio", "laut_fm_the_smiths_radio", "laut_fm_death_cab_for_cutie_radio", "laut_fm_tame_impala_radio", "laut_fm_indie_experience", "laut_fm_a_motionradio", "laut_fm_the_clash_of_music", "laut_fm_schneeweissfm")  # 106 live bronnen; drie nieuwe zorgvuldig geselecteerde laut.fm-zenders.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown", "caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock", "black_corvette", "soma_digitalis", "kexp_pacific_notions", "soma_lush", "soma_indiepop", "laut_fm_diiv", "laut_fm_beach_house_radio", "laut_fm_slowdive_radio", "laut_fm_cocteau_twins_radio", "laut_fm_current_joys_radio", "laut_fm_mazzy_star_radio", "laut_fm_cigarettes_after_sex_radio", "laut_fm_m83_radio", "laut_fm_beabadoobee_radio", "laut_fm_alex_g_radio", "laut_fm_mac_demarco_radio", "laut_fm_editors_radio", "laut_fm_interpol_radio", "laut_fm_fontaines_d_c_radio", "laut_fm_placebo_radio", "laut_fm_joy_division_radio", "laut_fm_new_order_radio", "laut_fm_nothing_but_thieves_radio", "laut_fm_depeche_mode_radio", "laut_fm_black_country_new_road_radio", "laut_fm_bon_iver_radio", "laut_fm_big_thief_radio", "laut_fm_phoebe_bridgers_radio", "laut_fm_boygenius_radio", "laut_fm_sufjan_stevens_radio", "laut_fm_elliott_smith_radio", "laut_fm_jeff_buckley_radio", "laut_fm_mitski_radio", "laut_fm_hozier_radio", "laut_fm_michael_kiwanuka_radio", "laut_fm_massive_attack_radio", "laut_fm_portishead_radio", "laut_fm_blood_orange_radio", "laut_fm_boards_of_canada_radio", "laut_fm_alt_j_radio", "laut_fm_clairo_radio", "laut_fm_mgmt_radio", "laut_fm_popklub", "laut_fm_a_passing_feeling", "laut_fm_indieandmore", "laut_fm_schallgrenzen", "laut_fm_radioaktiv", "laut_fm_herzrasenfm", "laut_fm_the_cure_radio", "laut_fm_radiohead_radio", "laut_fm_my_bloody_valentine_radio", "laut_fm_the_smiths_radio", "laut_fm_death_cab_for_cutie_radio", "laut_fm_tame_impala_radio", "laut_fm_indie_experience", "laut_fm_a_motionradio", "laut_fm_the_clash_of_music", "laut_fm_schneeweissfm", "rosa_scotia_radio", "laut_fm_rockthefolk", "oui_fm_acoustic")  # 109 live bronnen; drie extra Ben Howard-bronnen.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -1415,6 +1415,8 @@ def get_radiobox_tracks(
     source_url,
     source_name,
     program_labels=None,
+    *,
+    title_first=False,
 ):
     print(
         f"📻 {source_name} wordt gecontroleerd..."
@@ -1549,6 +1551,16 @@ def get_radiobox_tracks(
     while i < len(rows):
         row = rows[i]
         entry = row["entry"]
+
+        # OUI FM Acoustic's station metadata is TITLE - ARTIST, including
+        # spaced dashes inside performance titles. Split at the final dash.
+        # Fail closed for any ambiguous split-row layout on this source.
+        if title_first:
+            reverse_match = re.match(r"^(.+)\s+-\s+(.+)$", entry)
+            if reverse_match:
+                add_track(reverse_match.group(2), reverse_match.group(1))
+            i += 1
+            continue
 
         # Normaal formaat:
         # ARTIST - TITLE
@@ -8838,6 +8850,9 @@ def sync():
         "laut_fm_a_motionradio": ("laut.fm A Motion Radio", lambda: get_laut_fm_station_tracks("a-motionradio", "laut.fm A Motion Radio"), "__last_radio_key_laut_fm_a_motionradio"),
         "laut_fm_the_clash_of_music": ("laut.fm The Clash of Music", lambda: get_laut_fm_station_tracks("the_clash_of_music", "laut.fm The Clash of Music"), "__last_radio_key_laut_fm_the_clash_of_music"),
         "laut_fm_schneeweissfm": ("laut.fm Schneeweiss FM", lambda: get_laut_fm_station_tracks("schneeweissfm", "laut.fm Schneeweiss FM"), "__last_radio_key_laut_fm_schneeweissfm"),
+        "rosa_scotia_radio": ("Rosa Scotia Radio", lambda: get_radiobox_tracks("https://onlineradiobox.com/us/rosascotia/playlist/?lang=en", "Rosa Scotia Radio"), "__last_radio_key_rosa_scotia_radio"),
+        "laut_fm_rockthefolk": ("laut.fm Rock The Folk", lambda: get_radiobox_tracks("https://onlineradiobox.com/de/rockthefolk/playlist/?lang=en", "laut.fm Rock The Folk"), "__last_radio_key_laut_fm_rockthefolk"),
+        "oui_fm_acoustic": ("OUI FM Acoustic", lambda: get_radiobox_tracks("https://onlineradiobox.com/fr/ouifmacoustic/playlist/?lang=en", "OUI FM Acoustic", title_first=True), "__last_radio_key_oui_fm_acoustic"),
         "caprice_post_metal": ("Radio Caprice - Post Metal", v282.fetch_tracks, "__last_radio_key_caprice_post_metal"),
         "pinguin_indie": ("Pinguin Indie", v287.fetch_tracks, "__last_radio_key_pinguin_indie"),
         "radio_phenix": ("Radio Phenix", get_radio_phenix_tracks, "__last_radio_key_radio_phenix"),
