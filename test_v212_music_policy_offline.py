@@ -95,3 +95,26 @@ for artist in (
     for reject in (global_music_reject_reason, dark_edge_reject_reason):
         assert reject(artist, "Synthetic Test Title") is None, artist
 print("v313: targeted primary-artist exclusions, open discovery and cross-genre collaborations preserved.")
+
+# Dec 25: the owner likes Drake's R&B, not all Drake rap. Apply the
+# same exact primary-credit policy in Dark Edge and other sources.
+for artist,title in (
+    ("Drake","Marvins Room"),("Drake","Marvin's Room"),
+    ("Drake","Jungle"),("Drake (feat. Majid Jordan)","Hold On, We're Going Home"),
+    ("Drake, SZA","Slime You Out (feat. SZA)"),
+    ("Drake","Fire & Desire"),("Drake","Bahamas Promises"),
+    ("SZA feat. Drake","Synthetic Title"),("Drake Bell","Synthetic Title"),
+    ("Tyler, The Creator","Synthetic Title"),("Loyle Carner","Synthetic Title"),
+    ("NewDad","Synthetic Title"),("Bleech 9:3","Synthetic Title"),
+):
+    for reject in (global_music_reject_reason,dark_edge_reject_reason):
+        assert reject(artist,title) is None,(artist,title)
+for artist,title in (
+    ("Drake","God's Plan"),("Drake & 21 Savage","Rich Flex"),
+    ("Drake feat. SZA","Slime You Out (Live)"),
+    ("Drake","Slime You Out feat. SZA Live"),
+    ("Drake","Unknown Track"),("Drake","Jungle Remix"),
+):
+    for reject in (global_music_reject_reason,dark_edge_reject_reason):
+        assert reject(artist,title),(artist,title)
+print("Drake exact R&B track preference; other artists and Drake guest credits preserved.")
