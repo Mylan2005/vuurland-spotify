@@ -5,6 +5,7 @@ on:
 permissions:
   contents: read
   statuses: write
+  actions: read
 jobs:
   health:
     runs-on: ubuntu-24.04
@@ -16,6 +17,10 @@ jobs:
           fetch-depth: 1
       - name: Fetch prior saved checkpoint for aggregate comparison
         run: git fetch --depth=1 origin 91814123b4e80f9a15f5abab6ed73184e3ea41db
+      - name: Download earlier technical artifact locally on runner
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download 51732272788 --repo "$GITHUB_REPOSITORY" --name vuurland-technische-details --dir "$RUNNER_TEMP/health-input"
       - name: Save aggregate operational health only
         env:
           GH_TOKEN: ${{ github.token }}
@@ -34,6 +39,18 @@ jobs:
               return max(0, int(float(cache.get(k, 0) or 0) - now))
           def publish(context, description):
               subprocess.run(['gh','api','--method','POST',f'repos/{os.environ["GITHUB_REPOSITORY"]}/statuses/{os.environ["GITHUB_SHA"]}', '-f','state=success','-f','context='+context,'-f','description='+description[:140]],check=True,stdout=subprocess.DEVNULL)
+          import re, pathlib
+          calls = Counter()
+          additions = 0
+          quota_errors = 0
+          for file in pathlib.Path(os.environ['RUNNER_TEMP'], 'health-input').glob('*.log'):
+              with file.open(encoding='utf-8', errors='replace') as handle:
+                  for ln in handle:
+                      m = re.search(r'v146 API-call: (GET|POST|PUT|DELETE) (search|playlist|library|other)', ln)
+                      if m: calls[' '.join(m.groups())] += 1
+                      if ln.strip().startswith('✅ Toegevoegd:'): additions += 1
+                      if 'Spotify Personal-quota uitgeput;' in ln: quota_errors += 1
+          publish('sync-health/call-counts',f'GET_search={calls["GET search"]}; GET_playlist={calls["GET playlist"]}; POST_playlist={calls["POST playlist"]}; other={sum(calls.values())-calls["GET search"]-calls["GET playlist"]-calls["POST playlist"]}; additions={additions}')
           hold = quota.blocked(cache)
           incident = cache.get(quota.KEY) or {}
           def stamp(value):
