@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Toon alleen Spotify-toevoegingen, gemiste matches en belangrijke fouten live.
+"""Toon uitsluitend bevestigde toevoegingen en gemiste matches live.
 
 Alle originele uitvoer wordt gelijktijdig opgeslagen voor diagnose.
 Deze code verandert nooit Spotify, de FIFO of JSON-state.
@@ -64,6 +64,7 @@ BRONNEN = {
 }
 SELECTIE = re.compile(r'(?:gezamenlijke FIFO:|bronrotatie:).*?\(bron:\s*([a-z0-9_]+)\)')
 ZOEKBEURT = re.compile(r'v224 Spotify-zoekbeurt:\s*([a-z0-9_]+)')
+TOEVOEGBEURT = re.compile(r'v224 Spotify-toevoegbeurt:\s*([a-z0-9_]+)')
 GEEN_MATCH = 'Geen betrouwbare Spotify-match gevonden:'
 
 
@@ -81,48 +82,39 @@ def format_music(raw, source, clock=None):
 
 
 def stream(instream, logfile, emit=print):
-    source = None
-    search_source = None
-    show_error_detail = False
+    source = search_source = add_source = None
     with open(logfile, 'a', encoding='utf-8', buffering=1) as handle:
         for text in instream:
             handle.write(text)
             line = text.strip()
-            if show_error_detail:
-                # De sync print de echte uitzondering op de regel na deze kop.
-                # Toon uitsluitend die regel, zonder alle diagnose-uitvoer te tonen.
-                if line:
-                    emit(f"❌ Oorzaak: {line}", flush=True)
-                    show_error_detail = False
-                    continue
-            if line == '❌ Er ging iets mis:':
-                show_error_detail = True
+            if line == "VUURLAND → SPOTIFY" or line.startswith("📊 v146: Spotify-slot gestart"):
+                source = search_source = add_source = None
             selected = SELECTIE.search(line)
             if selected:
                 source = selected.group(1)
-            # Houd zoekbeurten uitsluitend in het volledige technische log.
-            # Bewaar wel de bron voor een eventuele zichtbare ⚠️-melding.
             turn = ZOEKBEURT.search(line)
             if turn:
                 search_source = turn.group(1)
-            if GEEN_MATCH in line:
+            turn = TOEVOEGBEURT.search(line)
+            if turn:
+                add_source = turn.group(1)
+            if line.startswith(('⚠️ ' + GEEN_MATCH, GEEN_MATCH)):
                 failed_source = search_source or source
                 stamp = datetime.now(ZoneInfo('Europe/Brussels')).strftime('%H:%M')
                 label = BRONNEN.get(failed_source, failed_source or 'Bron onbekend')
                 song = line.split(GEEN_MATCH, 1)[1].strip()
-                emit(f'⚠️ {stamp} | {label} | Geen betrouwbare Spotify-match: {song}', flush=True)
+                if song:
+                    if ' - ' in song:
+                        artist, title = song.split(' - ', 1)
+                        song = f'{artist} — {title}'
+                    emit(f'⚠️ {stamp} | {label} | Geen betrouwbare Spotify-match: {song}', flush=True)
                 search_source = None
-            music = format_music(line, source)
+            music = format_music(line, add_source or source or search_source)
             if music:
                 emit(music, flush=True)
-                source = None
-                search_source = None
-            elif re.fullmatch(r'v321: (?:Volume [1-9][0-9]* capaciteit gecontroleerd: [0-9]+/10000|Schrijfbestemming Volume [1-9][0-9]*)\.', line):
-                # Owner-visible aggregate capacity diagnostics only.
-                emit(line, flush=True)
-            elif line.startswith(('🛑', '❌', '⏱️ v311:')):
-                # Belangrijke foutmeldingen toch live zichtbaar maken.
-                emit(line, flush=True)
+                source = search_source = add_source = None
+            # All other diagnostics (including errors, capacity, budget, and
+            # timing) remain in the existing technical log, not the live list.
 
 
 def main():
