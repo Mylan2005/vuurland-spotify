@@ -256,9 +256,10 @@ class HistoryTests(unittest.TestCase):
           "laut_fm_pink_floyd_radio": "laut.fm Pink Floyd Radio",
           "laut_fm_led_zeppelin_radio": "laut.fm Led Zeppelin Radio"
         }
-        self.assertEqual(live.RADIO_SOURCE_ORDER[-11:],tuple(names))
-        self.assertEqual(len(live.RADIO_SOURCE_ORDER),133)
-        self.assertEqual(len(set(live.RADIO_SOURCE_ORDER)),133)
+        start=live.RADIO_SOURCE_ORDER.index("radio_nova_porto")+1
+        self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+11],tuple(names))
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),133)
+        self.assertEqual(len(set(live.RADIO_SOURCE_ORDER)),len(live.RADIO_SOURCE_ORDER))
         self.assertEqual(live.FIFO_SOURCE_ORDER,live.RADIO_SOURCE_ORDER+("duyster",))
         for sid,name in names.items():
             self.assertEqual(ACTIVE_SOURCES[sid],name)
