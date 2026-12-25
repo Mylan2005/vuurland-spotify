@@ -56,13 +56,13 @@ class HistoryTests(unittest.TestCase):
 
     def test_all_station_identity_and_cursor_isolation(self):
         state = {}
-        self.assertEqual(len(cap.STATIONS), 12)
+        self.assertGreaterEqual(len(cap.STATIONS), 20)
         for sid, (_, _, label) in cap.STATIONS.items():
             tracks = cap.parse_html(page([("10:00:01", "Synthetic Artist - Track")], label), sid)
             self.assertEqual(len(tracks), 1)
             self.assertEqual(cap.new_arrivals(sid, tracks, current(tracks), state, now=1), current(tracks))
             self.assertEqual(cap.new_arrivals(sid, tracks, current(tracks), state, now=2), [])
-        self.assertEqual(len(state), 12)
+        self.assertEqual(len(state), len(cap.STATIONS))
 
     def test_observed_heavy_artist_policy(self):
         from vuurland_music_policy import global_music_reject_reason
@@ -293,6 +293,20 @@ class HistoryTests(unittest.TestCase):
             self.assertEqual(live.get_v326_laut_tracks("laut_fm_planet80s","laut.fm Planet 80s","planet80s"),[("New Wave Artist","Synthetic Song")])
             getter.assert_called_once_with("planet80s","laut.fm Planet 80s")
         self.assertEqual(live.v326_source_hygiene("laut_fm_077radio","laut.fm 077 Radio",[("077Radio","Your Alternative"),("New Indie Artist","Synthetic Song")]),[("New Indie Artist","Synthetic Song")])
+        extra_genres={"soma_underground80s":"SomaFM Underground 80s","soma_groove_salad_classic":"SomaFM Groove Salad Classic","soma_space_station":"SomaFM Space Station Soma","soma_deep_space_one":"SomaFM Deep Space One","caprice_britpop":"Radio Caprice - Britpop","caprice_new_wave":"Radio Caprice - New Wave / Cold Wave","caprice_chamber_pop":"Radio Caprice - Chamber Pop","caprice_idm_ambient":"Radio Caprice - IDM Ambient","caprice_downtempo":"Radio Caprice - Downtempo","caprice_art_rock":"Radio Caprice - Art Rock","caprice_gothic_rock":"Radio Caprice - Gothic Rock","caprice_synthpop":"Radio Caprice - Synthpop"}
+        start=live.RADIO_SOURCE_ORDER.index("laut_fm_077radio")+1
+        self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+12],tuple(extra_genres))
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),151)
+        for sid,name in extra_genres.items():
+            self.assertEqual(ACTIVE_SOURCES[sid],name)
+            self.assertEqual(BRONNEN[sid],name)
+            self.assertEqual(SOURCE_NAMES[sid],name)
+            if sid in cap.STATIONS:
+                self.assertEqual(cap.STATIONS[sid][0],name)
+                self.assertTrue(live.v276_non_music(sid,"Radio Caprice","Station ID"))
+                self.assertFalse(live.v276_non_music(sid,"New Discovery Artist","Synthetic Song"))
+            else:
+                self.assertEqual(live.v326_source_hygiene(sid,name,[("Break / Station ID","Promotion"),("New Discovery Artist","Synthetic Song")]),[("New Discovery Artist","Synthetic Song")])
         self.assertNotIn("radio_paradise_rock",live.RADIO_SOURCE_ORDER)
         self.assertNotIn("radio_paradise_main",live.RADIO_SOURCE_ORDER)
         self.assertEqual(live.FIFO_SOURCE_ORDER,live.RADIO_SOURCE_ORDER+("duyster",))

@@ -23,6 +23,14 @@ STATIONS = {
     "caprice_math_rock": ("Radio Caprice - Math Rock", "2/mathrock-ph.php", "MATH ROCK"),
     "caprice_psychedelic_rock": ("Radio Caprice - Psychedelic Rock", "4/psychedelicrock-ph.php", "PSYCHEDELIC ROCK"),
     "caprice_space_rock": ("Radio Caprice - Space Rock", "4/spacerock-ph.php", "SPACE ROCK"),
+    "caprice_britpop": ("Radio Caprice - Britpop", "2/britpop-ph.php", "BRITPOP"),
+    "caprice_new_wave": ("Radio Caprice - New Wave / Cold Wave", "2/newwave-ph.php", "NEW WAVE / COLD WAVE"),
+    "caprice_chamber_pop": ("Radio Caprice - Chamber Pop", "3/chamberpop-ph.php", "CHAMBER / BAROQUE / POP / ROCK"),
+    "caprice_idm_ambient": ("Radio Caprice - IDM Ambient", "5/idmambient-ph.php", "IDM AMBIENT"),
+    "caprice_downtempo": ("Radio Caprice - Downtempo", "1/downtempo-ph.php", "DOWNTEMPO / DOWNBEAT"),
+    "caprice_art_rock": ("Radio Caprice - Art Rock", "2/artrock-ph.php", "ART ROCK"),
+    "caprice_gothic_rock": ("Radio Caprice - Gothic Rock", "3/gothicrock-ph.php", "GOTHIC ROCK"),
+    "caprice_synthpop": ("Radio Caprice - Synthpop", "1/synthpop-ph.php", "SYNTHPOP / ELECTROPOP / TECHNOPOP"),
 }
 MAX_BYTES = 128 * 1024
 MAX_OVERLAP_AGE = 12 * 3600
