@@ -230,16 +230,30 @@ assert calls[0][1]["params"]=={"limit":1,"offset":0,"fields":"total"}
 assert calls[0][1]["headers"]=={"Cache-Control":"no-cache"}
 print("v321: 9998 + 9998, one-time count renewal, no extra Search or state reset.")
 
-# Diagnostic remains visible in the music-only runner without leaking other
-# technical lines (synthetic text only).
+# The owner wants just music outcome rows; technical diagnostics are retained.
 import io
+import re
 import tempfile
 from live_music_stream import stream
 with tempfile.TemporaryDirectory() as root:
     visible=[]
-    stream(io.StringIO("v321: Volume 2 capaciteit gecontroleerd: 9998/10000.\n"
-                       "v321: Schrijfbestemming Volume 2.\n"
-                       "v321: unrelated technical content\n"),
-           Path(root)/"synthetic.log",emit=lambda line,**kwargs:visible.append(line))
-    assert visible==["v321: Volume 2 capaciteit gecontroleerd: 9998/10000.",
-                     "v321: Schrijfbestemming Volume 2."]
+    raw = (
+        "VUURLAND → SPOTIFY\n"
+        "v321: Volume 2 capaciteit gecontroleerd: 9998/10000.\n"
+        "v321: Schrijfbestemming Volume 2.\n"
+        "🎯 v224 Spotify-zoekbeurt: dkfm_edge\n"
+        "⚠️ Geen betrouwbare Spotify-match gevonden: Fictief - Onbekend\n"
+        "⏱️ v311: geen toevoeging in dit slot; zoekbeurten 1\n"
+        "VUURLAND → SPOTIFY\n"
+        "🎯 v224 Spotify-toevoegbeurt: morow_fm\n"
+        "✅ Toegevoegd: Synthetic - Track\n"
+        "⏱️ v311: toevoeging voltooid; radio 3.2s\n"
+        "❌ Synthetic diagnostic\n"
+        "v321: unrelated technical content\n"
+    )
+    log = Path(root)/"synthetic.log"
+    stream(io.StringIO(raw), log, emit=lambda line,**kwargs:visible.append(line))
+    assert len(visible)==2, visible
+    assert re.fullmatch(r"⚠️ \d{2}:\d{2} \| DKFM Edge \| Geen betrouwbare Spotify-match: Fictief - Onbekend",visible[0])
+    assert re.fullmatch(r"✅ \d{2}:\d{2} \| Morow FM \| Synthetic — Track",visible[1])
+    assert log.read_text(encoding="utf-8")==raw
