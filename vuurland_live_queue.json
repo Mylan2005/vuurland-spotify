@@ -309526,12 +309526,6 @@
     "_v116_fifo_seq": 74917
   },
   {
-    "artist": "Joshua",
-    "title": "If He Came To Your House",
-    "source": "caprice_psychedelic_rock",
-    "_v116_fifo_seq": 74923
-  },
-  {
     "artist": "Jeremy Passion",
     "title": "Nothing",
     "source": "black_corvette",
@@ -354539,12 +354533,6 @@
     "_v116_fifo_seq": 81346
   },
   {
-    "artist": "kinoue64",
-    "title": "君の事情",
-    "source": "dkfm_edge",
-    "_v116_fifo_seq": 81347
-  },
-  {
     "artist": "Blackbird Blackbird",
     "title": "Summer's Almost Here",
     "source": "caprice_chillwave",
@@ -354561,5 +354549,133 @@
     "title": "Spiral Stairs Or Escalators",
     "source": "soma_lush",
     "_v116_fifo_seq": 81350
+  },
+  {
+    "artist": "Sea Exchange",
+    "title": "Amarind Sashes",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 81352
+  },
+  {
+    "artist": "Stillife",
+    "title": "When Light Go off..",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 81353
+  },
+  {
+    "artist": "F/i",
+    "title": "Just to Get us Off",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 81354
+  },
+  {
+    "artist": "Joshua",
+    "title": "If He Came To Your House",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 74923,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5N0xu1I6jPK7IB2DalY2LF",
+          "title": "If Jesus Came to Your House",
+          "artists": [
+            "Porter Wagoner"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HJTp4SpxhP4HTPNWEQrLQ",
+          "title": "If Jesus Came To Your House",
+          "artists": [
+            "Venita, Adele & Rodney"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "06XXmv2WPGB8N5qa3qjA6I",
+          "title": "Furniture Man",
+          "artists": [
+            "Jake Xerxes Fussell"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Rlnk2pMCO400eCzTAz8z0",
+          "title": "Joshua Giraffe",
+          "artists": [
+            "Raffi"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "13dsZ0d4yOcjHDbM36VqEd",
+          "title": "What Would You Do",
+          "artists": [
+            "Norma Jean",
+            "Curly Harris",
+            "The Wagonmasters"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6lmMjq57ysbPyknJZjKuWI",
+          "title": "Houston Old Head",
+          "artists": [
+            "A$AP Rocky"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1s2xf09pW5vkDPSYYe6zYE",
+          "title": "Ready To Play",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3F9vo4ueI8V0fIy1rLmY5m",
+          "title": "Funeral",
+          "artists": [
+            "The Buttress"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4UnB5kkfchrN7TdYl9uHe8",
+          "title": "It's Over",
+          "artists": [
+            "Caves"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "If He Came To Your House Joshua"
+      ],
+      "replay_query": "If He Came To Your House Joshua",
+      "hints": [],
+      "queries": [
+        "If He Came To Your House Joshua"
+      ],
+      "at": 1798175859,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798179459
   }
 ]
