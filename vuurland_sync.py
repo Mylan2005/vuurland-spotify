@@ -6405,11 +6405,14 @@ def find_spotify_track(
         # the ordinary-version soft fallback substitute a live/demo/remix or
         # one half of a compound title. Other recordings retain their existing
         # version preferences.
-        if v297.dec25_retry_relevant(artist, title) and (
+        if v297.dec25_studio_retry_relevant(artist, title) and (
                 spotify_version not in (None, "ordinary", "remaster", "original version",
                                         "album version", "single version", "bonus track")
                 or title_compact(title_base(title)) != title_compact(spotify_title_base)):
             v268.reject(matcher_state, item, "reviewed_release_recording_identity")
+            continue
+        if not v297.reviewed_version_matches(artist, title, item.get("name", "")):
+            v268.reject(matcher_state, item, "reviewed_named_version_identity")
             continue
         _v316_remaster_tier = None
         if v316.parts(title):
