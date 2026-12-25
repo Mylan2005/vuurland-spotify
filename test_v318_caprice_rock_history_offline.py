@@ -266,6 +266,18 @@ class HistoryTests(unittest.TestCase):
             self.assertEqual(SOURCE_NAMES[sid],name)
         with patch.object(live,"get_radiobox_tracks",return_value=[("Don Toliver","Euphoria"),("Travis Scott","MELTDOWN"),("Unknown Artist","Other")]):
             self.assertEqual(live.get_v326_radiobox_tracks("urban_hit_love","Urban Hit Love","https://example.test"),[("Don Toliver","Euphoria")])
+        dream={"laut_fm_phantogram_radio":"laut.fm Phantogram Radio","laut_fm_trentemoller_radio":"laut.fm Trentemøller Radio","soma_groove_salad":"SomaFM Groove Salad"}
+        next_position=live.RADIO_SOURCE_ORDER.index("laut_fm_don_toliver_radio")+1
+        self.assertEqual(live.RADIO_SOURCE_ORDER[next_position:next_position+3],tuple(dream))
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),134)
+        for sid,name in dream.items():
+            self.assertEqual(ACTIVE_SOURCES[sid],name)
+            self.assertEqual(BRONNEN[sid],name)
+            self.assertEqual(SOURCE_NAMES[sid],name)
+        with patch.object(live,"get_laut_fm_station_tracks",return_value=[("New Dream Pop Artist","Synthetic Song"),("laut.fm","News")]) as getter:
+            self.assertEqual(live.get_v326_laut_tracks("laut_fm_phantogram_radio","laut.fm Phantogram Radio","phantogram-radio"),[("New Dream Pop Artist","Synthetic Song")])
+            getter.assert_called_once_with("phantogram-radio","laut.fm Phantogram Radio")
+        self.assertEqual(live.v326_source_hygiene("soma_groove_salad","SomaFM Groove Salad",[("New Ambient Artist","Synthetic Track"),("Break / Station ID","Promotion")]),[("New Ambient Artist","Synthetic Track")])
         self.assertNotIn("radio_paradise_rock",live.RADIO_SOURCE_ORDER)
         self.assertNotIn("radio_paradise_main",live.RADIO_SOURCE_ORDER)
         self.assertEqual(live.FIFO_SOURCE_ORDER,live.RADIO_SOURCE_ORDER+("duyster",))
