@@ -1143,16 +1143,23 @@ def get_active_volume_playlist(cache):
     target = next((n for n, count in older.items() if count < VOLUME_LIMIT), frontier)
     volume_number = target
     playlist_id = volume_playlists[str(target)]
+    # Reuse an authoritative count obtained while selecting the destination.
+    # The next sync stage must not repeat that exact count immediately.
+    target_checked_at = None
     if target in older:
         cached_count = older[target]
+        target_checked_at = checks[str(target)]["checked_at"]
     elif (cached_playlist_id != playlist_id or type(cached_count) is not int
           or cached_count < 0):
         cached_count = _get_playlist_total(playlist_id)
+        target_checked_at = time.time()
 
     # A cached full frontier may have lost a track just before rollover.
     # Confirm capacity once before opening or selecting a new volume.
-    if cached_count >= VOLUME_LIMIT and volume_number == frontier and cached_playlist_id == playlist_id:
+    if (cached_count >= VOLUME_LIMIT and volume_number == frontier
+            and cached_playlist_id == playlist_id and target_checked_at is None):
         cached_count = _get_playlist_total(playlist_id)
+        target_checked_at = time.time()
 
     while cached_count >= VOLUME_LIMIT:
         next_volume = volume_number + 1
@@ -1165,9 +1172,12 @@ def get_active_volume_playlist(cache):
 
         if next_playlist_id:
             next_count = _get_playlist_total(next_playlist_id)
+            target_checked_at = time.time()
         else:
             next_playlist_id = _create_volume_playlist(next_volume)
             next_count = 0
+            # New playlist: retain the regular authoritative count check.
+            target_checked_at = None
 
         volume_playlists[next_key] = next_playlist_id
         volume_number = next_volume
@@ -1178,12 +1188,16 @@ def get_active_volume_playlist(cache):
         # The existing delta cursor and count timestamp are target-specific.
         cache.pop("__v177_playlist_delta", None)
         cache.pop("__v164_playlist_count_checked_at", None)
-        if volume_number in older:
-            # The older-volume observation already supplies a count.
-            cache["__v164_playlist_count_checked_at"] = checks[str(volume_number)]["checked_at"]
         if volume_number < frontier:
             print(f"v314: Volume {volume_number} aanvullen ({cached_count}/{VOLUME_LIMIT}).")
 
+    if target_checked_at is not None:
+        # Same playlist: never replace a newer count-check timestamp with an
+        # older refill observation. Changed playlist: timestamp was cleared.
+        cache["__v164_playlist_count_checked_at"] = max(
+            float(cache.get("__v164_playlist_count_checked_at", 0) or 0),
+            target_checked_at,
+        )
     if refreshed or cached_playlist_id != playlist_id:
         print(f"v321: Schrijfbestemming Volume {volume_number}.")
     cache["__vuurland_volume_playlists"] = volume_playlists
