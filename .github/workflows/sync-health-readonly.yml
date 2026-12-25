@@ -1,0 +1,39 @@
+name: Vuurland read-only sync health
+on:
+  push:
+    branches: [diagnostic/sync-health-dec25]
+permissions:
+  contents: read
+  statuses: write
+jobs:
+  health:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Save aggregate operational health only
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VUURLAND_SPOTIFY_QUOTA_RELEASE: ${{ vars.VUURLAND_SPOTIFY_QUOTA_RELEASE }}
+        run: |
+          python3 - <<'PY'
+          import json, time, os, subprocess
+          from collections import Counter
+          import v305_spotify_quota as quota
+          with open('.vuurland_spotify_cache.json') as f:
+              cache = json.load(f)
+          with open('vuurland_live_queue.json') as f:
+              queue = json.load(f)
+          now = time.time()
+          def wait(k):
+              return max(0, int(float(cache.get(k, 0) or 0) - now))
+          def publish(context, description):
+              subprocess.run(['gh','api','--method','POST',f'repos/{os.environ["GITHUB_REPOSITORY"]}/statuses/{os.environ["GITHUB_SHA"]}', '-f','state=success','-f','context='+context,'-f','description='+description[:140]],check=True,stdout=subprocess.DEVNULL)
+          hold = quota.blocked(cache)
+          publish('sync-health/pause',f'quota_hold={hold}; api_wait_s={wait("__spotify_api_blocked_until")}; server_wait_s={wait("__spotify_server_error_until")}; search_wait_s={wait("__spotify_search_blocked_until")}')
+          publish('sync-health/queue',f'queued={len(queue)}; active_sources={len({x.get("source") for x in queue if isinstance(x,dict)})}; slot_wait_s={wait("__v150_next_spotify_round_at")}')
+          publish('sync-health/write',f'active_volume={cache.get("__vuurland_active_volume",0)}; registered_count={cache.get("__vuurland_active_playlist_count",0)}; indexed={len(cache.get("__playlist_uris",[]))}')
+          PY
