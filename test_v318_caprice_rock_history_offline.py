@@ -278,6 +278,20 @@ class HistoryTests(unittest.TestCase):
             self.assertEqual(live.get_v326_laut_tracks("laut_fm_phantogram_radio","laut.fm Phantogram Radio","phantogram-radio"),[("New Dream Pop Artist","Synthetic Song")])
             getter.assert_called_once_with("phantogram-radio","laut.fm Phantogram Radio")
         self.assertEqual(live.v326_source_hygiene("soma_groove_salad","SomaFM Groove Salad",[("New Ambient Artist","Synthetic Track"),("Break / Station ID","Promotion")]),[("New Ambient Artist","Synthetic Track")])
+        discovery={"dreamscape_radio":"Dreamscape Radio","soma_cliqhop":"SomaFM cliqhop idm","soma_poptron":"SomaFM PopTron","laut_fm_planet80s":"laut.fm Planet 80s","laut_fm_popadelica":"laut.fm Popadelica"}
+        start=live.RADIO_SOURCE_ORDER.index("soma_groove_salad")+1
+        self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+5],tuple(discovery))
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),139)
+        for sid,name in discovery.items():
+            self.assertEqual(ACTIVE_SOURCES[sid],name)
+            self.assertEqual(BRONNEN[sid],name)
+            self.assertEqual(SOURCE_NAMES[sid],name)
+            self.assertEqual(live.v326_source_hygiene(sid,name,[("New Discovery Artist","Synthetic Song"),(name,"Station ID"),("Break / Station ID","Promotion")]),[("New Discovery Artist","Synthetic Song")])
+        with patch.object(live,"get_radiobox_tracks",return_value=[("New Modern Classical Artist","Synthetic Song"),("Dreamscape Radio","Station ID")]) as getter:
+            self.assertEqual(live.get_v326_radiobox_tracks("dreamscape_radio","Dreamscape Radio","https://example.test"),[("New Modern Classical Artist","Synthetic Song")])
+        with patch.object(live,"get_laut_fm_station_tracks",return_value=[("New Wave Artist","Synthetic Song"),("laut.fm","News")]) as getter:
+            self.assertEqual(live.get_v326_laut_tracks("laut_fm_planet80s","laut.fm Planet 80s","planet80s"),[("New Wave Artist","Synthetic Song")])
+            getter.assert_called_once_with("planet80s","laut.fm Planet 80s")
         self.assertNotIn("radio_paradise_rock",live.RADIO_SOURCE_ORDER)
         self.assertNotIn("radio_paradise_main",live.RADIO_SOURCE_ORDER)
         self.assertEqual(live.FIFO_SOURCE_ORDER,live.RADIO_SOURCE_ORDER+("duyster",))
