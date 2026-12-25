@@ -197,5 +197,74 @@ class Dec15LaterRecovery(unittest.TestCase):
             self.assertNotEqual(q,v.release_query(a,t,{"queries":[q]},2))
         self.assertFalse(v.dec15_retry_relevant("OMD","Unrelated"))
 
+class Dec25Recovery(unittest.TestCase):
+    def test_owner_reported_metadata_and_query(self):
+        from v203_matcher_upgrade_requeue import applicable_rules
+        for a,t,expected,album in (
+            ("Crawl Across the Sky","Breathless III: Prosopon",("Crawl Across the Sky","Breathless III: Prosópon"),"The Void Alone"),
+            ("Killing Joke","Bonus: Wilful Days",("Killing Joke","Wilful Days"),"Wilful Days"),
+            ("Hawkwind (Dave Brock)","Earth Breath",("Hawkwind","Earth Breath"),"Spacebrock"),
+            ("Mandrake Memorial","House of Mirrors",("Mandrake Memorial","House of Mirrors"),"Mandrake Memorial"),
+            ("Lisa Papineau","Call Me Frenchy",("Lisa Papineau","Call Me Frenchy"),"Night Moves"),
+            ("Swervedriver","Never Lose That Feeling / Never Learn",("Swervedriver","Never Lose That Feeling/Never Learn"),"Mezcal Head"),
+        ):
+            self.assertEqual(v.release_metadata(a,t),expected)
+            self.assertIn("v324_dec25_release_recovery",applicable_rules(a,t))
+            q=v.release_query(a,t,{},1)
+            self.assertIn('album:"'+album+'"',q)
+            self.assertNotEqual(q,v.release_query(a,t,{"v272_queries":[q]},2))
+        for a,t in (("Hawkwind (Dave Brock)","Other Song"),
+                    ("Killing Joke","Bonus: Wilful Days (Live)"),
+                    ("Crawl Across the Sky","Breathless II: Prosopon"),
+                    ("Nmesh","????????"),
+                    ("Swervedriver","Never Lose That Feeling")):
+            self.assertEqual(v.release_metadata(a,t),(a,t))
+            self.assertFalse(v.dec25_retry_relevant(a,t))
+        self.assertIsNone(v.release_query("Nmesh","????????",{},1))
+    def test_generic_search_only_hints(self):
+        self.assertEqual(v.bonus_track_query_title("Bonus: Fictional Song"),"Fictional Song")
+        self.assertIsNone(v.bonus_track_query_title("Bonus: Fictional Song (Live)"))
+        self.assertEqual(v.release_metadata("Fictional Artist","Bonus: Fictional Song"),("Fictional Artist","Bonus: Fictional Song"))
+        self.assertIn('track:"Fictional Song"',v.release_query("Fictional Artist","Bonus: Fictional Song",{},1))
+        self.assertEqual(v.slash_query_title("Long Passage / Silent Valley"),"Long Passage/Silent Valley")
+        self.assertIn('track:"Long Passage/Silent Valley"',v.release_query("Fictional Artist","Long Passage / Silent Valley",{},1))
+        self.assertIsNone(v.slash_query_title("A / B"))
+        self.assertIsNone(v.slash_query_title("Long Passage / Silent Valley (Live)"))
+    def test_actual_production_rejects_shorter_song_and_wrong_artist(self):
+        import os,tempfile
+        from unittest.mock import patch
+        from contextlib import redirect_stdout
+        from io import StringIO
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,
+                {"VUURLAND_DATA_DIR":tmp,"SPOTIFY_CLIENT_ID":"offline"}):
+            import vuurland_sync as sync
+            cases=[
+                ("Killing Joke","Bonus: Wilful Days","Wilful Days","Killing Joke","Example Release"),
+                ("Hawkwind (Dave Brock)","Earth Breath","Earth Breath","Hawkwind","Example Release"),
+                ("Swervedriver","Never Lose That Feeling / Never Learn","Never Lose That Feeling/Never Learn","Swervedriver","Mezcal Head"),
+            ]
+            for artist,title,match,credit,album in cases:
+                for candidate_title,candidate_artist,expected in (
+                    (match,credit,"spotify:track:synthetic"),
+                    (match,"Fictional Unrelated Artist",None),
+                    (match+" (Live)",credit,None),
+                ):
+                    candidate={"name":candidate_title,"artists":[{"name":candidate_artist}],
+                               "uri":"spotify:track:synthetic","id":"synthetic",
+                               "album":{"name":album},"is_playable":True}
+                    with patch.object(sync,"spotify_request",return_value={"tracks":{"items":[candidate]}}) as req, \
+                         patch.object(sync,"load_cache",return_value={}), redirect_stdout(StringIO()):
+                        actual=sync.find_spotify_track(artist,title,search_variant=1)
+                    self.assertEqual(actual,expected,(artist,title,candidate_title,candidate_artist))
+                    req.assert_called_once()
+            candidate={"name":"Never Lose That Feeling","artists":[{"name":"Swervedriver"}],
+                       "uri":"spotify:track:synthetic","id":"synthetic",
+                       "album":{"name":"Example Release"},"is_playable":True}
+            with patch.object(sync,"spotify_request",return_value={"tracks":{"items":[candidate]}}) as req, \
+                 patch.object(sync,"load_cache",return_value={}), redirect_stdout(StringIO()):
+                actual=sync.find_spotify_track("Swervedriver","Never Lose That Feeling / Never Learn",search_variant=2)
+            self.assertIsNone(actual)
+            req.assert_called_once()
+
 if __name__=="__main__":
     unittest.main()
