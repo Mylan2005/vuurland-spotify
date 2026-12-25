@@ -177,6 +177,67 @@ def melodic_track_allowed(artist,title):
     return _song_key(raw) in (_MELODIC_TRAVIS if primary=="travis scott" else _MELODIC_DON)
 
 
+
+# Owner review, 25 Dec: the older all-or-nothing artist exclusions were too
+# broad for mellow alternative rock, melodic post-hardcore and electronica.
+# Only these reviewed title identities are exceptions, not entire catalogs.
+_REVIEWED_ALTERNATIVE_TRACKS = {
+    "blink-182": frozenset(["adams song","i miss you","stay together for the kids","down","always","asthenia","not now","all of this","after midnight","even if she falls"]),
+    "turnstile": frozenset(["alien love call","underwater boi","mystery","new heart design","lonely dezires","never enough","i care","seein stars","look out for me","slowdive"]),
+    "green day": frozenset(["boulevard of broken dreams","wake me up when september ends","good riddance time of your life","21 guns","macys day parade","last night on earth","whatsername","restless heart syndrome"]),
+    "the clash": frozenset(["london calling","the guns of brixton","straight to hell","lost in the supermarket","train in vain","spanish bombs","the magnificent seven"]),
+    "linkin park": frozenset(["shadow of the day","leave out all the rest","breaking the habit","my december","waiting for the end","roads untraveled","the messenger","one more light","numb","in the end","iridescent"]),
+    "disclosure": frozenset(["help me lose my mind","white noise","magnets","holding on","nocturnal","when a fire starts to burn","f for you"]),
+    "sprints": frozenset(["literary mind","shadow of a doubt","a wreck a mess","ticking"]),
+    "a place to bury strangers": frozenset(["keep slipping away","in your heart","i live my life to stand in the shadow of your heart","i lived my life to stand in the shadow of your heart","everything always goes wrong"]),
+}
+# Known collaborator credits for the reviewed recordings only. An unknown
+# guest never grants permission to bypass an artist exclusion.
+_REVIEWED_ALTERNATIVE_GUESTS = {
+    ("blink-182", "all of this"): {"robert smith"},
+    ("turnstile", "alien love call"): {"blood orange"},
+    ("turnstile", "lonely dezires"): {"blood orange"},
+    ("disclosure", "help me lose my mind"): {"london grammar"},
+    ("disclosure", "white noise"): {"alunageorge"},
+    ("disclosure", "magnets"): {"lorde"},
+    ("disclosure", "holding on"): {"gregory porter"},
+    ("disclosure", "nocturnal"): {"the weeknd"},
+}
+_REVIEWED_CREDIT_SEPARATOR = r"\s*\(\s*(?:feat\.?|ft\.?|featuring|with)\s+|\s+(?:feat\.?|ft\.?|featuring|with|x|and)\s+|\s*(?:&|,|/)\s*"
+
+
+def _reviewed_credit_parts(artist):
+    return [p.strip(" ()[]") for p in re.split(_REVIEWED_CREDIT_SEPARATOR, _key(artist)) if p.strip(" ()[]")]
+
+
+def reviewed_alternative_primary(artist):
+    parts = _reviewed_credit_parts(artist)
+    if not parts:
+        return None
+    primary = {"blink 182": "blink-182", "blink182": "blink-182"}.get(parts[0], parts[0])
+    return primary if primary in _REVIEWED_ALTERNATIVE_TRACKS else None
+
+
+def reviewed_alternative_allowed(artist, title):
+    primary = reviewed_alternative_primary(artist)
+    if primary is None:
+        return False
+    raw = _key(title)
+    # A named remaster is the same recording for taste purposes. Never
+    # strip live, remix, cover, demo, edit or arbitrary version labels.
+    raw = re.sub(r"(?:\s*[\[(]\s*(?:(?:19|20)\d{2}\s+)?remaster(?:ed)?(?:\s+(?:version|(?:19|20)\d{2}))?\s*[\])]\s*$|\s+[-–—]\s+(?:(?:19|20)\d{2}\s+)?remaster(?:ed)?(?:\s+(?:version|(?:19|20)\d{2}))?\s*$)", "", raw)
+    title_guests = []
+    guest = re.search(r"\s*\(\s*(?:feat\.?|ft\.?|featuring|with)\s+([^()]+)\)\s*$|\s+(?:feat\.?|ft\.?|featuring|with)\s+(.+)$", raw)
+    if guest:
+        title_guests = [p.strip(" ()[]") for p in re.split(_REVIEWED_CREDIT_SEPARATOR, next(g for g in guest.groups() if g is not None))]
+        raw = raw[:guest.start()].strip()
+    key = _song_key(raw.replace("'", "").replace("’", ""))
+    if key not in _REVIEWED_ALTERNATIVE_TRACKS[primary]:
+        return False
+    guests = _reviewed_credit_parts(artist)[1:] + title_guests
+    return all(g in _REVIEWED_ALTERNATIVE_GUESTS.get((primary, key), set()) for g in guests)
+
+
 DARK_EDGE_USER_BLOCKED_KEYS = frozenset(
     (_song_key(artist), _song_key(title))
     for artist, title in DARK_EDGE_USER_BLOCKED_TRACKS
@@ -210,6 +271,9 @@ def dark_edge_reject_reason(artist, title):
         r"\s*\(\s*(?:feat\.?|ft\.?|featuring|with)\s+|\s+(?:feat\.?|ft\.?|featuring|with)\s+",
         a, maxsplit=1, flags=re.I,
     )[0].strip()
+    reviewed = reviewed_alternative_primary(artist)
+    if reviewed and not reviewed_alternative_allowed(artist, title):
+        return "gebruikersvoorkeur: alleen geselecteerde alternatieve opnames"
     if drake_primary_credit(artist) and not drake_rnb_track_allowed(artist,title):
         return "gebruikersvoorkeur: Drake alleen geselecteerde R&B-opnames"
     if melodic_primary_credit(artist) and not melodic_track_allowed(artist,title):
@@ -237,8 +301,9 @@ def dark_edge_reject_reason(artist, title):
             r"\s+(?:feat\.?|ft\.?|featuring|with)\s+|\s*(?:&|,)\s*", credits
         ) if part.strip(" ()[]")
     ]
-    if a in DARK_EDGE_BLOCKED_ARTISTS or any(
-        name in DARK_EDGE_BLOCKED_ARTISTS for name in credited
+    if (a in DARK_EDGE_BLOCKED_ARTISTS and a != reviewed) or any(
+        name in DARK_EDGE_BLOCKED_ARTISTS and not (i == 0 and name == reviewed)
+        for i, name in enumerate(credited)
     ):
         # Behoud het bestaande redenlabel: Duysters archiefpoort en offline
         # regressies herkennen dit letterlijk. Geen Duyster-gedrag wijzigen.
