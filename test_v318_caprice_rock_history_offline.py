@@ -367,6 +367,30 @@ class HistoryTests(unittest.TestCase):
             self.assertEqual(BRONNEN[sid],name)
             self.assertEqual(SOURCE_NAMES[sid],name)
             self.assertEqual(live.v326_source_hygiene(sid,name,[("Tool","Synthetic Song"),("Unknown Prog Artist","Synthetic Song"),(name,"Station ID")]),[("Tool","Synthetic Song"),("Unknown Prog Artist","Synthetic Song")])
+        ambient_sources={"soma_dronezone":"SomaFM Drone Zone","soma_synphaera":"SomaFM Synphaera Radio","soma_groove_salad_2":"SomaFM Groove Salad 2","radio_art_ambient":"Radio Art - Ambient","radio_art_ambient_piano":"Radio Art - Ambient Piano","nicecream_green":"Nicecream.fm Green"}
+        start=live.RADIO_SOURCE_ORDER.index("laut_fm_stone_prog")+1
+        self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+6],tuple(ambient_sources))
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),169)
+        for sid,name in ambient_sources.items():
+            self.assertEqual(ACTIVE_SOURCES[sid],name)
+            self.assertEqual(BRONNEN[sid],name)
+            self.assertEqual(SOURCE_NAMES[sid],name)
+            self.assertNotIn(sid,live._V326_SCOPE)
+            self.assertEqual(live.v326_source_hygiene(sid,name,[("Unknown Ambient Artist","Synthetic Song"),(name,"Station ID")]),[("Unknown Ambient Artist","Synthetic Song")])
+        for sid in ("radio_art_ambient","radio_art_ambient_piano"):
+            self.assertTrue(live.v276_non_music(sid,"Radio Art","Upgrade to Premium"))
+            self.assertTrue(live.v276_non_music(sid,"Download our free","mobile application"))
+            self.assertFalse(live.v276_non_music(sid,"Unknown Artist","Synthetic Song"))
+        self.assertTrue(live.v276_non_music("nicecream_green","nicecream.fm","mellowdrop"))
+        with patch.object(live,"get_radiobox_tracks",return_value=[("Overmono","Synthetic Song"),("Nicecream.fm","This is nicecream fm"),("New Electronic Artist","Synthetic Track")]) as getter:
+            self.assertEqual(live.get_v326_radiobox_tracks("nicecream_green","Nicecream.fm Green","https://example.test"),[("Overmono","Synthetic Song"),("New Electronic Artist","Synthetic Track")])
+        html="<table><tr><td>12:01</td><td>New Ambient Artist</td><td>New Track</td><td>Album</td></tr><tr><td>12:00</td><td>Break / Station ID</td><td></td><td></td></tr></table>"
+        for channel in ("synphaera","groovesalad2"):
+            empty=SimpleNamespace(raise_for_status=lambda:None,json=lambda:{"songs":[]})
+            fallback=SimpleNamespace(raise_for_status=lambda:None,text=html)
+            with patch("requests.get",side_effect=[empty,fallback]) as getter:
+                self.assertEqual(live.get_somafm_tracks(channel,"Synthetic Station"),[("New Ambient Artist","New Track")])
+                self.assertEqual(getter.call_args_list[1].args[0],f"https://somafm.com/{channel}/songhistory.html")
         removed_dance=("radio_iro_dance","bbc_radio1_dance","dance_department_538","radio_indiexl","laut_fm_sludge_427")
         for sid in removed_dance:
             self.assertNotIn(sid,live.RADIO_SOURCE_ORDER)
