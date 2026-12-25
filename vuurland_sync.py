@@ -1373,7 +1373,7 @@ def v261_station_jingle(artist, title):
 
 def v276_non_music(source, artist, title):
     """Single conservative gate for radio ingestion, FIFO and Spotify matching."""
-    return bool((source in v318.STATIONS
+    return bool((source in ("caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock", "caprice_britpop", "caprice_new_wave", "caprice_chamber_pop", "caprice_idm_ambient", "caprice_downtempo", "caprice_art_rock", "caprice_gothic_rock", "caprice_synthpop")
                  and v318.non_music(source, artist, title)) or v261_station_jingle(artist, title) or v263.jingle(artist, title)
                 or v256_non_music_fragment(source, artist, title)
                 or v271.radio_set(title) or v272.non_music(artist, title)
@@ -8209,7 +8209,7 @@ def v96_collect_live_plays(radio_sources, cache, seen, live_queue,
         elif sid == "caprice_indie_folk":
             from v290_caprice_indie_folk import new_arrivals as folk_arrivals
             arrivals = folk_arrivals(source["tracks"], current, cache)
-        elif sid in v318.STATIONS:
+        elif sid in ("caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock", "caprice_britpop", "caprice_new_wave", "caprice_chamber_pop", "caprice_idm_ambient", "caprice_downtempo", "caprice_art_rock", "caprice_gothic_rock", "caprice_synthpop"):
             arrivals = v318.new_arrivals(sid, source["tracks"], current, cache)
         elif sid == "wa3_psyrock":
             arrivals = v301.new_arrivals(source["tracks"], current, cache)
