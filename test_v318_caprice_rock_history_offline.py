@@ -173,9 +173,12 @@ class HistoryTests(unittest.TestCase):
         self.assertNotIn(kexp.STATE, state)
 
     def test_electronic_source_wiring_and_metadata(self):
+        import os
+        os.environ.setdefault('SPOTIFY_CLIENT_ID', 'offline-test-no-spotify')
         import vuurland_sync as live
         from bronrapport_v138 import ACTIVE_SOURCES
         from live_music_stream import BRONNEN
+        from maak_muziekoverzicht import SOURCE_NAMES
         from unittest.mock import patch, Mock
         import datetime
         names = {"flux_elektro":"FluxFM ElektroFlux","flux_finest":"FluxFM Finest","onefm_underground":"1.FM Underground","laut_fm_royalfm":"laut.fm Royal FM","laut_fm_1000_e":"laut.fm 1000 E","laut_fm_zoo":"laut.fm Zoo","laut_fm_alternative_radio":"laut.fm Alternative Radio","laut_fm_boombarradio":"laut.fm Boombar Radio","fip_electro":"FIP Electro","dirty_radio":"Dirty Radio"}
@@ -183,6 +186,7 @@ class HistoryTests(unittest.TestCase):
         for sid, name in names.items():
             self.assertEqual(ACTIVE_SOURCES[sid], name)
             self.assertEqual(BRONNEN[sid], name)
+            self.assertEqual(SOURCE_NAMES[sid], name)
         with patch.object(live, "get_radiobox_tracks", return_value=[
             ("Synthetic Artist", "Track A"), ("1FM30", "1FM30"), ("FluxFM - ElektroFlux", "Station ID")]):
             self.assertEqual(live.get_electronic_radiobox_tracks("onefm_underground", "1.FM Underground", "https://example.invalid"), [("Synthetic Artist", "Track A")])
