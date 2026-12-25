@@ -391,6 +391,21 @@ class HistoryTests(unittest.TestCase):
             with patch("requests.get",side_effect=[empty,fallback]) as getter:
                 self.assertEqual(live.get_somafm_tracks(channel,"Synthetic Station"),[("New Ambient Artist","New Track")])
                 self.assertEqual(getter.call_args_list[1].args[0],f"https://somafm.com/{channel}/songhistory.html")
+        specialized = {"caprice_slowcore":"Radio Caprice - Slowcore / Sadcore", "caprice_indie_twee":"Radio Caprice - Indie / Twee Pop", "caprice_abstract_hiphop":"Radio Caprice - Abstract Hip-Hop", "radio_80s80s_darkwave":"80s80s Dark Wave"}
+        start=live.RADIO_SOURCE_ORDER.index("nicecream_green")+1
+        self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+4],tuple(specialized))
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),173)
+        for sid,name in specialized.items():
+            self.assertEqual(ACTIVE_SOURCES[sid],name)
+            self.assertEqual(BRONNEN[sid],name)
+            self.assertEqual(SOURCE_NAMES[sid],name)
+            self.assertNotIn(sid,live._V326_SCOPE)
+            self.assertFalse(live.v276_non_music(sid,"Unfamiliar Artist","Synthetic Song"))
+            if sid in cap.STATIONS:
+                self.assertTrue(live.v276_non_music(sid,"Radio Caprice","Station ID"))
+        self.assertTrue(live.v276_non_music("radio_80s80s_darkwave","80s80s DARK WAVE","Station ID"))
+        with patch.object(live,"get_radiobox_tracks",return_value=[("Unfamiliar Darkwave Artist","Synthetic Song"),("80s80s DARK WAVE","Station ID")]):
+            self.assertEqual(live.get_v326_radiobox_tracks("radio_80s80s_darkwave","80s80s Dark Wave","https://example.test"),[("Unfamiliar Darkwave Artist","Synthetic Song")])
         removed_dance=("radio_iro_dance","bbc_radio1_dance","dance_department_538","radio_indiexl","laut_fm_sludge_427")
         for sid in removed_dance:
             self.assertNotIn(sid,live.RADIO_SOURCE_ORDER)

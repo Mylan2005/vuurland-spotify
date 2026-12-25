@@ -27,6 +27,8 @@ def non_music_fragment(source, artist, title):
             return True
     if source == "nicecream_green" and a in {"nicecream.fm", "nicecream fm", "nicecream"}:
         return True
+    if source == "radio_80s80s_darkwave" and (a in {"80s80s dark wave", "80s80s darkwave", "80s80s"} or t == "80s80s dark wave"):
+        return True
     # IndieXL's published playlists also list complete radio programmes under
     # their presenters, which are not individual tracks. The same guard runs
     # for incoming rows, the queue and pre-match checks.

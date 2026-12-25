@@ -31,6 +31,9 @@ STATIONS = {
     "caprice_art_rock": ("Radio Caprice - Art Rock", "2/artrock-ph.php", "ART ROCK"),
     "caprice_gothic_rock": ("Radio Caprice - Gothic Rock", "3/gothicrock-ph.php", "GOTHIC ROCK"),
     "caprice_synthpop": ("Radio Caprice - Synthpop", "1/synthpop-ph.php", "SYNTHPOP / ELECTROPOP / TECHNOPOP"),
+    "caprice_slowcore": ("Radio Caprice - Slowcore / Sadcore", "5/slowcore-ph.php", "SLOWCORE / SADCORE"),
+    "caprice_indie_twee": ("Radio Caprice - Indie / Twee Pop", "4/indietweepop-ph.php", "INDIE / TWEE POP"),
+    "caprice_abstract_hiphop": ("Radio Caprice - Abstract Hip-Hop", "3/abstracthiphop-ph.php", "ABSTRACT HIP-HOP"),
 }
 MAX_BYTES = 128 * 1024
 MAX_OVERLAP_AGE = 12 * 3600
