@@ -21,6 +21,12 @@ def non_music_fragment(source, artist, title):
         return True
     if re.fullmatch(station_labels, a) and re.fullmatch(r"(?:station[ -]*)?(?:jingles?|idents?|ids?|promos?|sweepers?)[ _-]*\d*[ _-]*", t):
         return True
+    # Explicit non-music credits from the newly enabled laut.fm stations.
+    if source in {"laut_fm_a_motionradio", "laut_fm_the_clash_of_music", "laut_fm_schneeweissfm"}:
+        if re.search(r"\(radio\s+jingle\)\s*$", t):
+            return True
+        if a in {"laut.fm", "laut fm"} and t in {"nachrichten & wetter", "nachrichten und wetter", "nachrichten", "wetter", "werbung"}:
+            return True
     # v303: Morow's actual RadioBox station liners and promo credits.
     # No music genre, artist or recording-type bans are introduced here.
     if source == "morow_fm":
