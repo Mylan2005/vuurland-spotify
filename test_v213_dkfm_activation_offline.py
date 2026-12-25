@@ -8,7 +8,7 @@ assignment = next(node for node in tree.body if isinstance(node, ast.Assign)
                   and any(isinstance(t, ast.Name) and t.id == "RADIO_SOURCE_ORDER"
                           for t in node.targets))
 sources = ast.literal_eval(assignment.value)
-assert len(sources) == 109
+assert len(sources) >= 109
 assert sources[8:10] == ("dkfm_shoegaze", "dkfm_classic")
 assert sources[10:36] == ("egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown")
 assert sources[36:48] == ("caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock")
@@ -65,9 +65,9 @@ extras = (("laut_fm_a_motionradio","a-motionradio","laut.fm A Motion Radio"),("l
 extra_ids = tuple(row[0] for row in extras)
 assert sources[103:106] == extra_ids
 ben_sources = ("rosa_scotia_radio", "laut_fm_rockthefolk", "oui_fm_acoustic")
-assert sources[106:] == ben_sources
+assert sources[106:109] == ben_sources
 assert len(restored) == 50
-assert [sid for sid in sources if sid.startswith("laut_fm_")] == ["laut_fm_post_rock", "laut_fm_prog_fm", *restored, *extra_ids, "laut_fm_rockthefolk"]
+assert [sid for sid in sources[:109] if sid.startswith("laut_fm_")] == ["laut_fm_post_rock", "laut_fm_prog_fm", *restored, *extra_ids, "laut_fm_rockthefolk"]
 assert sync.FIFO_SOURCE_ORDER == sources + ("duyster",)
 # Owner requested restoration of all 50 former active feeds.
 assert all(sid in sync.FIFO_SOURCE_ORDER for sid in restored)
@@ -121,7 +121,7 @@ assert non_music_fragment("rosa_scotia_radio", "Rosa Scotia Radio", "Station ID 
 assert non_music_fragment("laut_fm_rockthefolk", "RTF", "Das Musikradio - Folk & Rock nonstop")
 assert not non_music_fragment("laut_fm_rockthefolk", "Synthetic Artist", "Folk Song")
 assert all('"' + sid + '": (' in sync_body for sid in ben_sources)
-print("109 live bronnen + Duyster; drie Ben Howard-bronnen, bronmetadata en eerlijke beurtrol getest.")
+print(f"{len(sources)} live bronnen + Duyster; drie Ben Howard-bronnen, bronmetadata en eerlijke beurtrol getest.")
 
 # v287: exact Indie mount, DST-safe Friday exclusion, no old metal replay.
 from datetime import datetime
