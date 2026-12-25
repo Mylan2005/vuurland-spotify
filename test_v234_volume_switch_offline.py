@@ -257,3 +257,44 @@ with tempfile.TemporaryDirectory() as root:
     assert re.fullmatch(r"⚠️ \d{2}:\d{2} \| DKFM Edge \| Geen betrouwbare Spotify-match: Fictief - Onbekend",visible[0])
     assert re.fullmatch(r"✅ \d{2}:\d{2} \| Morow FM \| Synthetic — Track",visible[1])
     assert log.read_text(encoding="utf-8")==raw
+
+
+# Fresh authoritative routing counts must also satisfy the subsequent hourly
+# count stage. Never skip the final pre-POST guard or overwrite a newer stamp.
+scope["PLAYLIST_ID"] = ids["1"]
+scope["_get_playlist_total"] = counted
+totals.update({ids["1"]:10000,ids["2"]:9999,ids["3"]:10000,ids["4"]:2100})
+reads.clear()
+cache = {"__vuurland_volume_playlists":dict(ids),
+         "__vuurland_active_volume":2,
+         "__vuurland_active_playlist_id":ids["2"],
+         "__vuurland_active_playlist_count":9999,
+         "__v164_playlist_count_checked_at":1}
+with patch("time.time",return_value=400000):
+    assert choose(cache)==(ids["2"],2,9999)
+    assert cache["__v164_playlist_count_checked_at"]==400000
+    assert reads==[ids["1"],ids["2"],ids["3"]]
+    cache["__v164_playlist_count_checked_at"]=400001
+    assert choose(cache)==(ids["2"],2,9999)
+    assert cache["__v164_playlist_count_checked_at"]==400001
+    totals[ids["2"]]=10000
+    cache["__vuurland_active_playlist_count"]=10000
+    assert choose(cache)==(ids["4"],4,2100)
+    assert cache["__v164_playlist_count_checked_at"]==400000
+    assert reads==[ids["1"],ids["2"],ids["3"],ids["4"]]
+# An unknown frontier count which is already full is never read twice in
+# routing; the existing next volume is checked and reused.
+scope["PLAYLIST_ID"]=ids["1"]
+scope["_find_named_playlist"]=lambda _:ids["2"]
+totals[ids["1"]]=10000
+totals[ids["2"]]=22
+reads.clear()
+with patch("time.time",return_value=500000):
+    cache={"__vuurland_volume_playlists":{"1":ids["1"]},
+           "__vuurland_active_volume":1,
+           "__vuurland_active_playlist_id":ids["1"],
+           "__vuurland_active_playlist_count":None}
+    assert choose(cache)==(ids["2"],2,22)
+    assert reads==[ids["1"],ids["2"]]
+    assert cache["__v164_playlist_count_checked_at"]==500000
+print("Fresh capacity observation reused; no redundant count read and final guard intact.")
