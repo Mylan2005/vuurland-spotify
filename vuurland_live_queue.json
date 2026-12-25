@@ -310267,12 +310267,6 @@
     "_v116_fifo_seq": 74984
   },
   {
-    "artist": "Curve",
-    "title": "Arms Out [Radio Session 23rd February '92]",
-    "source": "caprice_shoegaze",
-    "_v116_fifo_seq": 74985
-  },
-  {
     "artist": "Oh Hiroshima",
     "title": "Neu",
     "source": "caprice_post_rock",
@@ -349207,5 +349201,140 @@
     "title": "Leland",
     "source": "soma_digitalis",
     "_v116_fifo_seq": 80516
+  },
+  {
+    "artist": "Fragile Animals",
+    "title": "Worldview",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 80517
+  },
+  {
+    "artist": "Pere Ubu",
+    "title": "Over My Head",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 80518
+  },
+  {
+    "artist": "Tropics",
+    "title": "Ophelia",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 80519
+  },
+  {
+    "artist": "Dustin Tebbutt",
+    "title": "Brighter Than the Sun",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 80520
+  },
+  {
+    "artist": "Love Is Colder Than Death",
+    "title": "Sinfonia of the Moon",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 80521
+  },
+  {
+    "artist": "Quantum Fantay",
+    "title": "Winttershades",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 80522
+  },
+  {
+    "artist": "Curve",
+    "title": "Arms Out [Radio Session 23rd February '92]",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 74985,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3NyNhCNfk1r1fC03T4VSDE",
+          "title": "Mars Needs Woman",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "08twlX0G9SbnMUUcZQ9XOX",
+          "title": "And Now It Shows",
+          "artists": [
+            "Eosine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0W3LwoVkRZEcyBxzZ2cs90",
+          "title": "April & June",
+          "artists": [
+            "The Sands",
+            "Guy Van Nueten"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5vlNAzebYcqCpIAVrZbv3F",
+          "title": "The Art of Conversation",
+          "artists": [
+            "Red Zebra"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2WI7XkOzU1ml6eXavUyUjp",
+          "title": "Overland",
+          "artists": [
+            "Vitja Pauwels",
+            "Early Life Forms"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "07dMoh9gW06wTuiCmy5xg0",
+          "title": "Reveal",
+          "artists": [
+            "Emmy d'Arc"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5jhDNuxsdb5YmRCg3WiFfv",
+          "title": "Angles",
+          "artists": [
+            "Girls In Hawaii"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Arms Out [Radio Session 23rd February '92] Curve"
+      ],
+      "replay_query": "Arms Out [Radio Session 23rd February '92] Curve",
+      "hints": [],
+      "queries": [
+        "Arms Out [Radio Session 23rd February '92] Curve"
+      ],
+      "at": 1798162849,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798166449
   }
 ]
