@@ -309643,12 +309643,6 @@
     "_v116_fifo_seq": 74900
   },
   {
-    "artist": "Kirby Lauryen",
-    "title": "We Don't Funk",
-    "source": "black_corvette",
-    "_v116_fifo_seq": 74903
-  },
-  {
     "artist": "Channel Tres",
     "title": "Sleep When Dead",
     "source": "black_corvette",
@@ -352205,5 +352199,121 @@
     "title": "Watchdog",
     "source": "soma_indiepop",
     "_v116_fifo_seq": 80981
+  },
+  {
+    "artist": "Kirby Lauryen",
+    "title": "We Don't Funk",
+    "source": "black_corvette",
+    "_v116_fifo_seq": 74903,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6M40tXXUSmYeadDMnVULsR",
+          "title": "We Don't Funk",
+          "artists": [
+            "KIRBY"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5k8dJvnLKfv1YN9W3bO79x",
+          "title": "Don't Believe The Hype",
+          "artists": [
+            "Public Enemy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "72Dd7GCaepMi8ktuXxmSZF",
+          "title": "If It Feels Good (Then It Must Be)",
+          "artists": [
+            "Leon Bridges"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1i8rqFjsyv3GURH7aJ8Zns",
+          "title": "Don't Believe The Hype",
+          "artists": [
+            "Public Enemy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5eRAeATuIUzBEhL5Cbmzoi",
+          "title": "Don't Believe The Hype",
+          "artists": [
+            "Public Enemy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6holGuk1jKHTdWyWBOZi8l",
+          "title": "My Generation",
+          "artists": [
+            "Limp Bizkit"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "53b01BqAmdR1eojNyJmIk0",
+          "title": "Read Your Mind",
+          "artists": [
+            "Mark Dwyer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3TuITweXB29YB1Uo9O4KEZ",
+          "title": "Through the Barricades",
+          "artists": [
+            "Oscar van der Veer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Wwf3ZzY5edNsU72x3ywAB",
+          "title": "We've Come",
+          "artists": [
+            "Tonya Gipson Miller"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1JkuoM8MTchF8d6YfQ6RpV",
+          "title": "Amigos",
+          "artists": [
+            "Mark Dwyer"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Kirby Lauryen We Don't Funk"
+      ],
+      "replay_query": "Kirby Lauryen We Don't Funk",
+      "hints": [
+        {
+          "title": "We Don't Funk",
+          "artists": [
+            "KIRBY"
+          ],
+          "id": "6M40tXXUSmYeadDMnVULsR",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Kirby Lauryen We Don't Funk"
+      ],
+      "at": 1798170250,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798173850
   }
 ]
