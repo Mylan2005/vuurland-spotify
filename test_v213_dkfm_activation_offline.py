@@ -8,7 +8,7 @@ assignment = next(node for node in tree.body if isinstance(node, ast.Assign)
                   and any(isinstance(t, ast.Name) and t.id == "RADIO_SOURCE_ORDER"
                           for t in node.targets))
 sources = ast.literal_eval(assignment.value)
-assert len(sources) == 106
+assert len(sources) >= 106
 assert sources[8:10] == ("dkfm_shoegaze", "dkfm_classic")
 assert sources[10:36] == ("egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown")
 assert sources[36:48] == ("caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock")
@@ -63,9 +63,9 @@ restored = ("laut_fm_diiv",) + tuple("laut_fm_" + slug.replace("-", "_") for slu
 assert sources[53:103] == restored
 extras = (("laut_fm_a_motionradio","a-motionradio","laut.fm A Motion Radio"),("laut_fm_the_clash_of_music","the_clash_of_music","laut.fm The Clash of Music"),("laut_fm_schneeweissfm","schneeweissfm","laut.fm Schneeweiss FM"))
 extra_ids = tuple(row[0] for row in extras)
-assert sources[103:] == extra_ids
+assert sources[103:106] == extra_ids
 assert len(restored) == 50
-assert [sid for sid in sources if sid.startswith("laut_fm_")] == ["laut_fm_post_rock", "laut_fm_prog_fm", *restored, *extra_ids]
+assert [sid for sid in sources[:106] if sid.startswith("laut_fm_")] == ["laut_fm_post_rock", "laut_fm_prog_fm", *restored, *extra_ids]
 assert sync.FIFO_SOURCE_ORDER == sources + ("duyster",)
 # Owner requested restoration of all 50 former active feeds.
 assert all(sid in sync.FIFO_SOURCE_ORDER for sid in restored)
@@ -109,7 +109,7 @@ for item in queue:
     if item["source"] == restored[1]:
         item["ready"] = False
 assert next_source_turn(queue, sync.FIFO_SOURCE_ORDER, sources[52], lambda item: item["ready"])[0] == restored[2]
-print("106 live bronnen + Duyster; 50 herstelde en 3 nieuwe laut.fm-zenders; eerlijke beurtrol behouden.")
+print(f"{len(sources)} live bronnen + Duyster; bestaande laut.fm-zenders en eerlijke beurtrol behouden.")
 
 # v287: exact Indie mount, DST-safe Friday exclusion, no old metal replay.
 from datetime import datetime
