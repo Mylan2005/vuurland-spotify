@@ -111,6 +111,38 @@ def _song_key(value):
     return " ".join(re.findall(r"[^\W_]+", value, flags=re.UNICODE))
 
 
+# Owner preference, 25 Dec: Drake's singing-led R&B, not his whole
+# hip-hop catalog. Exact title list, no genre guessing from an artist name.
+_DRAKE_RNB_TRACKS = frozenset({
+    "marvins room", "jungle", "hold on were going home", "feel no ways",
+    "fire and desire", "teenage fever", "passionfruit", "find your love",
+    "shot for me", "doing it wrong", "trust issues", "girls love beyonce",
+    "days in the east", "not you too", "liability", "bahamas promises",
+    "tried our best", "slime you out", "members only", "since way back",
+    "ceces interlude", "brias interlude", "my side", "the motion",
+})
+
+def drake_primary_credit(artist):
+    a = _key(artist)
+    # Exact first credit with an explicit collaborator separator; not
+    # another artist named Drake Bell and not a guest on someone else's song.
+    return a == "drake" or bool(re.match(
+        r"^drake(?:\s*(?:&|,|/)\s*|\s+(?:and|x|feat\.?|ft\.?|featuring|with)\s+|\s*\(\s*(?:feat\.?|ft\.?)\s+).+", a))
+
+def drake_rnb_track_allowed(artist,title):
+    if not drake_primary_credit(artist):
+        return False
+    raw=_key(title)
+    if re.search(r"\b(?:live|remix|mix|demo|acoustic|instrumental|edit|version)\b",raw):
+        return False
+    # Only a final explicit guest credit may be removed; a live, remix or
+    # other performance suffix is never treated as the original.
+    raw=re.sub(r"\s*\(\s*(?:feat\.?|ft\.?|featuring)\s+[^()]+\)\s*$","",raw)
+    raw=re.sub(r"\s+(?:feat\.?|ft\.?|featuring)\s+[^()]+$","",raw)
+    raw=raw.replace("’","").replace("'","").replace("&"," and ")
+    return _song_key(raw) in _DRAKE_RNB_TRACKS
+
+
 DARK_EDGE_USER_BLOCKED_KEYS = frozenset(
     (_song_key(artist), _song_key(title))
     for artist, title in DARK_EDGE_USER_BLOCKED_TRACKS
@@ -144,6 +176,8 @@ def dark_edge_reject_reason(artist, title):
         r"\s*\(\s*(?:feat\.?|ft\.?|featuring|with)\s+|\s+(?:feat\.?|ft\.?|featuring|with)\s+",
         a, maxsplit=1, flags=re.I,
     )[0].strip()
+    if drake_primary_credit(artist) and not drake_rnb_track_allowed(artist,title):
+        return "gebruikersvoorkeur: Drake alleen geselecteerde R&B-opnames"
     if _song_key(primary) in TASTE_CORE_EXCLUDED_PRIMARY:
         return "geblokkeerde dance-/EDM-, punk-/metalartiest of persoonlijke uitzondering"
     if _is_user_blocked_track(artist, title):
