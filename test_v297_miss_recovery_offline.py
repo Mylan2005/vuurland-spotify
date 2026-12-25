@@ -266,5 +266,65 @@ class Dec25Recovery(unittest.TestCase):
             self.assertIsNone(actual)
             req.assert_called_once()
 
+class Dec25LateRecovery(unittest.TestCase):
+    def test_exact_release_aliases(self):
+        from v203_matcher_upgrade_requeue import applicable_rules
+        for a,t,expected,album in (
+            ("Vic Chesnutt","Said the Gramophone's Best of 2009, Flirted With You All My Life",("Vic Chesnutt","Flirted With You All My Life"),"At The Cut"),
+            ("Sigur Ros","Gong Endir",("Sigur Rós","Andvari"),"Takk..."),
+            ("Sigur Rós","Gong Endir",("Sigur Rós","Andvari"),"Takk..."),
+        ):
+            self.assertEqual(v.release_metadata(a,t),expected)
+            self.assertIn("v324_dec25_release_recovery",applicable_rules(a,t))
+            self.assertIn('album:"'+album+'"',v.release_query(a,t,{},1))
+            self.assertTrue(v.dec25_studio_retry_relevant(*expected))
+        self.assertEqual(v.release_metadata("Sigur Rós","Gong"),("Sigur Rós","Gong"))
+        self.assertEqual(v.release_metadata("Other Artist","Gong Endir"),("Other Artist","Gong Endir"))
+        self.assertEqual(v.release_metadata("Other Artist","A Blog's Best of 2009, Fictional Long Song"),("Other Artist","A Blog's Best of 2009, Fictional Long Song"))
+        self.assertIn('track:"Fictional Long Song"',v.release_query("Other Artist","A Blog's Best of 2009, Fictional Long Song",{},1))
+    def test_variant_search_and_guards(self):
+        from v203_matcher_upgrade_requeue import applicable_rules
+        for a,t,album,version,good,bad in (
+            ("Editors","Papillon (L'Amour La Morgue remix)","Papillon","L'Amour La Morgue Remix",
+                "Papillon - L’Amour La Morgue Remix",["Papillon","Papillon (Tiësto Remix)","Papillon (Live)"]),
+            ("Deerhunter","Timebends (Edit)","Timebends","Edit",
+                "Timebends - Edit",["Timebends","Timebends (Live)","Timebends (Extended Mix)"]),
+        ):
+            self.assertIn("v324_dec25_release_recovery",applicable_rules(a,t))
+            self.assertFalse(v.dec25_studio_retry_relevant(a,t))
+            first=v.release_query(a,t,{},1,True)
+            self.assertIn('album:"'+album+'"',first)
+            second=v.release_query(a,t,{"v272_queries":[first]},2,True)
+            self.assertIn(version,second)
+            self.assertTrue(v.reviewed_version_matches(a,t,good))
+            for variant in bad:
+                self.assertFalse(v.reviewed_version_matches(a,t,variant))
+        self.assertTrue(v.reviewed_version_matches("Deerhunter","Timebends (Edit)","Timebends (Radio Edit)"))
+        self.assertTrue(v.reviewed_version_matches("Unrelated","Ordinary Song","Ordinary Song"))
+    def test_actual_production_strict_candidates(self):
+        import os,tempfile
+        from unittest.mock import patch
+        from contextlib import redirect_stdout
+        from io import StringIO
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,
+                {"VUURLAND_DATA_DIR":tmp,"SPOTIFY_CLIENT_ID":"offline"}):
+            import vuurland_sync as sync
+            examples=[
+                ("Vic Chesnutt","Said the Gramophone's Best of 2009, Flirted With You All My Life","Flirted With You All My Life","Vic Chesnutt","At The Cut",["Flirted With You All My Life (Live)"]),
+                ("Sigur Ros","Gong Endir","Andvari","Sigur Rós","Takk...",["Gong","Andvari (Live)"]),
+                ("Editors","Papillon (L'Amour La Morgue remix)","Papillon - L'Amour La Morgue Remix","Editors","Papillon",["Papillon","Papillon (Tiësto Remix)"]),
+                ("Deerhunter","Timebends (Edit)","Timebends - Edit","Deerhunter","Timebends",["Timebends","Timebends (Live)"]),
+            ]
+            for artist,title,match,credit,album,wrong_titles in examples:
+                for candidate_title,candidate_artist,expected in [(match,credit,"spotify:track:synthetic"),(match,"Fictional Unrelated Artist",None)]+[(wrong,credit,None) for wrong in wrong_titles]:
+                    candidate={"name":candidate_title,"artists":[{"name":candidate_artist}],
+                               "uri":"spotify:track:synthetic","id":"synthetic",
+                               "album":{"name":album},"is_playable":True}
+                    with patch.object(sync,"spotify_request",return_value={"tracks":{"items":[candidate]}}) as req, \
+                         patch.object(sync,"load_cache",return_value={}), redirect_stdout(StringIO()):
+                        actual=sync.find_spotify_track(artist,title,search_variant=2)
+                    self.assertEqual(actual,expected,(artist,title,candidate_title,candidate_artist))
+                    req.assert_called_once()
+
 if __name__=="__main__":
     unittest.main()
