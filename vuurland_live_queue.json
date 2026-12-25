@@ -309829,12 +309829,6 @@
     "_v116_fifo_seq": 74845
   },
   {
-    "artist": "Maya Delilah",
-    "title": "Need A Word With Cupid - Need A Word With Cupid",
-    "source": "black_corvette",
-    "_v116_fifo_seq": 74857
-  },
-  {
     "artist": "Slam",
     "title": "Ghost Song - Joris Voorn Remix",
     "source": "dj_neihtul",
@@ -347474,5 +347468,161 @@
     "title": "Complicated",
     "source": "soma_digitalis",
     "_v116_fifo_seq": 80237
+  },
+  {
+    "artist": "Bucky",
+    "title": "Let it go",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 80238
+  },
+  {
+    "artist": "Landing",
+    "title": "Gravitational III Pt.II",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 80239
+  },
+  {
+    "artist": "Avon",
+    "title": "Cabriolet",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 80240
+  },
+  {
+    "artist": "Bombay Bicycle Club",
+    "title": "Whenever, Wherever",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 80241
+  },
+  {
+    "artist": "90 Day Men",
+    "title": "Hans Lucas",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 80242
+  },
+  {
+    "artist": "Maya Delilah",
+    "title": "Need A Word With Cupid - Need A Word With Cupid",
+    "source": "black_corvette",
+    "_v116_fifo_seq": 74857,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2iNaO2WiHVDZDoVtUxtMpU",
+          "title": "Need A Word With Cupid",
+          "artists": [
+            "Maya Delilah"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "24Du3RtNZa67DPb1tycsEw",
+          "title": "Need A Word With Cupid",
+          "artists": [
+            "Maya Delilah"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "7946MKO5pmKrzu78wG4F7y",
+          "title": "De Maya dans",
+          "artists": [
+            "Maya de Bij"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6KWbzTJPYfUYEYnYMKeA32",
+          "title": "Words",
+          "artists": [
+            "GOOSE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "54X7VeCF3qgapvH8IcV15o",
+          "title": "De Ebbenhout blues",
+          "artists": [
+            "Wigbert"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2gkPMjtJHecinQHFXvhDFY",
+          "title": "Hoop doet leven",
+          "artists": [
+            "Will Tura"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7FeC6wsHSv95q3q7TXQhFf",
+          "title": "Lang zal ze leven",
+          "artists": [
+            "Maya de Bij"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "11dJKuKK7BDQzCJ7nKPGq5",
+          "title": "Het bal van prinses Maya",
+          "artists": [
+            "Maya de Bij"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0nDvaZcvZSorLtHrNUEQzN",
+          "title": "Maak me gek",
+          "artists": [
+            "#LikeMe Cast"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "60dmCbUwgGxDl1XJPzpqZC",
+          "title": "Magie",
+          "artists": [
+            "Camille"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Maya Delilah Need A Word With Cupid Need A Word With Cupid"
+      ],
+      "replay_query": "Maya Delilah Need A Word With Cupid Need A Word With Cupid",
+      "hints": [
+        {
+          "title": "Need A Word With Cupid",
+          "artists": [
+            "Maya Delilah"
+          ],
+          "id": "2iNaO2WiHVDZDoVtUxtMpU",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Need A Word With Cupid",
+          "artists": [
+            "Maya Delilah"
+          ],
+          "id": "24Du3RtNZa67DPb1tycsEw",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Maya Delilah Need A Word With Cupid Need A Word With Cupid"
+      ],
+      "at": 1798158400,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798162000
   }
 ]
