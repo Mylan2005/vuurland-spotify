@@ -139,6 +139,53 @@ class Reaudit(unittest.TestCase):
         self.assertEqual(cache["__v203_matcher_upgrade_last_release"],100)
         self.assertEqual(release_for_matcher_upgrades(cache,queue,set(),verified_key=k,**kwargs),(0,0))
 
+    def test_verified_recovery_at_large_queue_and_legacy_duyster(self):
+        from v203_matcher_upgrade_requeue import release_for_matcher_upgrades, RADIO_RETRY_MAX_TOTAL_QUEUE
+        key=lambda a,t:a+"|"+t
+        radio={"artist":"Fictional Band","title":"Song A","source":"radio"}
+        duyster={"artist":"Fictional Band","title":"Song B"}
+        a,b=key(radio["artist"],radio["title"]),key(duyster["artist"],duyster["title"])
+        cache={"__v51_radio_unmatched":{a:radio},"__v50_duyster_unmatched":{b:duyster},
+               audit.AUDIT:{"rows":{
+                 a:{"archived":True,"status":"safe_match","last_checked_at":10},
+                 b:{"archived":True,"status":"safe_match","last_checked_at":11}}}}
+        queue=[{"artist":"Other","title":str(n),"source":"radio"} for n in range(RADIO_RETRY_MAX_TOTAL_QUEUE)]
+        first=queue[0]
+        kwargs=dict(active_sources=("radio",),make_key=key,
+                    in_playlist=lambda *_:False,eligible=lambda *_:True,now=20)
+        self.assertEqual(release_for_matcher_upgrades(cache,queue,set(),verified_key=a,**kwargs),(1,0))
+        self.assertIs(queue[0],first)
+        self.assertEqual(queue[-1]["source"],"radio")
+        self.assertNotIn("uri",queue[-1])
+        self.assertEqual(release_for_matcher_upgrades(cache,queue,set(),verified_key=b,**kwargs),(1,0))
+        self.assertEqual(queue[-1]["source"],"duyster")
+        self.assertEqual(cache[audit.AUDIT]["rows"][a]["recovery_consumed_at"],10)
+        self.assertEqual(release_for_matcher_upgrades(cache,queue,set(),verified_key=a,**kwargs),(0,0))
+        # A later real failure and a fresh audit confirmation may recover again.
+        queue.pop(-2)
+        cache["__v51_radio_unmatched"][a]=radio
+        cache[audit.AUDIT]["rows"][a]["last_checked_at"]=30
+        self.assertEqual(release_for_matcher_upgrades(cache,queue,set(),verified_key=a,**kwargs),(1,0))
+
+    def test_audit_title_only_still_requires_full_identity(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,
+                {"VUURLAND_DATA_DIR":tmp,"SPOTIFY_CLIENT_ID":"offline"}):
+            import vuurland_sync as sync
+            title="A Long Trail Under Silver Stars"
+            artist="Fictional Example Band"
+            candidate={"name":title,"artists":[{"name":"Unrelated Performer"}],
+                       "uri":"spotify:track:synthetic","id":"synthetic",
+                       "album":{"name":"Fictional Release"},"is_playable":True}
+            row={"artist":artist,"title":title,"attempts":2}
+            for credit,expected in (("Unrelated Performer",None),(artist,candidate["uri"])):
+                candidate["artists"]=[{"name":credit}]
+                with patch.object(sync,"spotify_request",return_value={"tracks":{"items":[candidate]}}) as req, \
+                     patch.object(sync,"load_cache",return_value={}), redirect_stdout(StringIO()):
+                    actual=audit.lookup(row,{},sync.find_spotify_track)
+                self.assertEqual(actual,expected)
+                req.assert_called_once()
+                self.assertEqual(req.call_args.kwargs["params"]["q"],f'track:"{title}"')
+
     def test_once_with_source_evidence(self):
         def key(a,t): return a+"|"+t
         def row(title,source="station"):
