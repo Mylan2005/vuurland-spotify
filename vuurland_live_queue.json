@@ -352579,13 +352579,6 @@
     "_v116_fifo_seq": 81083
   },
   {
-    "artist": "DAMIEN RICE & LISA HANNIGAN",
-    "title": "9 crimes",
-    "source": "vuurland",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 81084
-  },
-  {
     "artist": "Toner",
     "title": "Tar",
     "source": "ignoreradio_shoegaze",
@@ -354823,12 +354816,6 @@
     "_v116_fifo_seq": 81383
   },
   {
-    "artist": "JOSE GONZALEZ",
-    "title": "Crosses (Bibio remix)",
-    "source": "vuurland",
-    "_v116_fifo_seq": 81384
-  },
-  {
     "artist": "Ray LaMontagne",
     "title": "Part Two - A Murmuration of Starlings",
     "source": "caprice_indie_folk",
@@ -354917,5 +354904,186 @@
     "title": "tides",
     "source": "caprice_chillwave",
     "_v116_fifo_seq": 81400
+  },
+  {
+    "artist": "Ilya",
+    "title": "Endgame",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 81401
+  },
+  {
+    "artist": "Silversun Pickups",
+    "title": "Friendly Fires",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 81402
+  },
+  {
+    "artist": "The Dreamside",
+    "title": "Godsent",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 81403
+  },
+  {
+    "artist": "Falling You",
+    "title": "Ariadne",
+    "source": "soma_lush",
+    "_v116_fifo_seq": 81404
+  },
+  {
+    "artist": "DAMIEN RICE & LISA HANNIGAN",
+    "title": "9 crimes",
+    "source": "vuurland",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 81084,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5GZEeowhvSieFDiR8fQ2im",
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "08YEGpKt2LHJ0URCXKHEie",
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3anLOwg6vuuvpVUx4m3QvP",
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2fBUoLdRFrMjTLMQdjXRAh",
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3EyE5Tanm2uEYsNaW5lvrV",
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "31VdbMngS4qIXl6USIEYMr",
+          "title": "Twee meisjes",
+          "artists": [
+            "Raymond Van Het Groenewoud"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ZZYRFRyj7sInAqqx7QM3o",
+          "title": "Dag Vreemde Man",
+          "artists": [
+            "Ann Christy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1LIHsueuahhzNWb1TRaZQf",
+          "title": "Kulet",
+          "artists": [
+            "Fateeha"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6DrX8QZPNHqkPGTvpkWPI7",
+          "title": "PRESIDENTZ",
+          "artists": [
+            "Dakota Cook"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "634uogm3HqSdV793NmrOg5",
+          "title": "808",
+          "artists": [
+            "Slaey Lcetti",
+            "Reckmond"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "\"DAMIEN RICE\" 9 crimes"
+      ],
+      "replay_query": "\"DAMIEN RICE\" 9 crimes",
+      "hints": [
+        {
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "id": "5GZEeowhvSieFDiR8fQ2im",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "id": "08YEGpKt2LHJ0URCXKHEie",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "id": "3anLOwg6vuuvpVUx4m3QvP",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "id": "2fBUoLdRFrMjTLMQdjXRAh",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "9 Crimes",
+          "artists": [
+            "Damien Rice"
+          ],
+          "id": "3EyE5Tanm2uEYsNaW5lvrV",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"DAMIEN RICE\" 9 crimes"
+      ],
+      "at": 1798176727,
+      "reason": "title_found_credit_differs"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798180327
   }
 ]
