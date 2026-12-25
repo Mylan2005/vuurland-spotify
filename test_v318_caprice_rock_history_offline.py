@@ -307,7 +307,7 @@ class HistoryTests(unittest.TestCase):
                 self.assertFalse(live.v276_non_music(sid,"New Discovery Artist","Synthetic Song"))
             else:
                 self.assertEqual(live.v326_source_hygiene(sid,name,[("Break / Station ID","Promotion"),("New Discovery Artist","Synthetic Song")]),[("New Discovery Artist","Synthetic Song")])
-        specialists={"nicecream_red":"Nicecream.fm RED","sunshine_peaceful_beats":"Sunshine Live - Peaceful Beats","neo_soul_cafe":"Neo Soul Cafe","ella_jazz_hop":"Ella Radio - Jazz Hop"}
+        specialists={"egofm_flash":"egoFM FLASH","sunshine_peaceful_beats":"Sunshine Live - Peaceful Beats","neo_soul_cafe":"Neo Soul Cafe","ella_jazz_hop":"Ella Radio - Jazz Hop"}
         start=live.RADIO_SOURCE_ORDER.index("caprice_synthpop")+1
         self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+4],tuple(specialists))
         self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),155)
@@ -318,7 +318,7 @@ class HistoryTests(unittest.TestCase):
             self.assertEqual(live.v326_source_hygiene(sid,name,[("New Discovery Artist","Synthetic Song"),(name,"Station ID")]),[("New Discovery Artist","Synthetic Song")])
         with patch.object(live,"get_radiobox_tracks",return_value=[("RÜFÜS DU SOL","Synthetic Song"),("Unknown Melodic Artist","Synthetic Song"),("Ed Sheeran","Synthetic Pop Remix"),("Kygo, Conrad Sewell","Synthetic Pop"),("sunshine live","Peaceful Beats")]):
             self.assertEqual(live.get_v326_radiobox_tracks("sunshine_peaceful_beats","Sunshine Live - Peaceful Beats","https://example.test"),[("RÜFÜS DU SOL","Synthetic Song"),("Unknown Melodic Artist","Synthetic Song")])
-        self.assertEqual(live.v326_source_hygiene("nicecream_red","Nicecream.fm RED",[("Overmono","Synthetic Song"),("New Electronic Artist","Synthetic Song")]),[("Overmono","Synthetic Song"),("New Electronic Artist","Synthetic Song")])
+        self.assertEqual(live.v326_source_hygiene("egofm_flash","egoFM FLASH",[("Overmono","Synthetic Song"),("New Electronic Artist","Synthetic Song")]),[("Overmono","Synthetic Song"),("New Electronic Artist","Synthetic Song")])
         self.assertEqual(live.v326_source_hygiene("neo_soul_cafe","Neo Soul Cafe",[("Loyle Carner","Synthetic Song"),("New Soul Artist","Synthetic Song")]),[("Loyle Carner","Synthetic Song"),("New Soul Artist","Synthetic Song")])
         removed_dance=("radio_iro_dance","bbc_radio1_dance","dance_department_538")
         for sid in removed_dance:
