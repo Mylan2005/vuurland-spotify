@@ -54,7 +54,7 @@ SOURCE_NAMES = {
     'soma_cliqhop': 'SomaFM cliqhop idm',
     'soma_poptron': 'SomaFM PopTron',
     'laut_fm_planet80s': 'laut.fm Planet 80s',
-    'laut_fm_popadelica': 'laut.fm Popadelica',
+    'laut_fm_077radio': 'laut.fm 077 Radio',
     'laut_fm_beach_house_radio': 'laut.fm Beach House Radio',
     'laut_fm_slowdive_radio': 'laut.fm Slowdive Radio',
     'laut_fm_cocteau_twins_radio': 'laut.fm Cocteau Twins Radio',
