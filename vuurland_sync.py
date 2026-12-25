@@ -3167,6 +3167,7 @@ def find_spotify_track(
     global LAST_SPOTIFY_MATCH_ISRC, LAST_SPOTIFY_MATCH_METADATA, LAST_SPOTIFY_TRIAGE
     matcher_state = matcher_state if isinstance(matcher_state, dict) else {}
     v268.start(matcher_state)
+    matcher_state.pop('v325_plan', None)
     LAST_SPOTIFY_MATCH_ISRC = None
     LAST_SPOTIFY_MATCH_METADATA = None
     LAST_SPOTIFY_TRIAGE = ("uncertain", [])
@@ -4352,7 +4353,8 @@ def find_spotify_track(
         if _v294_mix_hint:
             query = _v294_mix_hint
             matcher_state["strategy"] = "v294_original_mix_retrieval"
-        _v295_album_query = v295.album_query(load_cache(), artist, title, matcher_state, search_variant)
+        _v325_learning_cache = load_cache()  # reuse the existing album-hint cache read
+        _v295_album_query = v295.album_query(_v325_learning_cache, artist, title, matcher_state, search_variant)
         if _v295_album_query:
             query = _v295_album_query
             matcher_state["strategy"] = "v295_observed_album_retrieval"
@@ -4424,6 +4426,23 @@ def find_spotify_track(
         if _v316_query:
             query = _v316_query
             matcher_state["strategy"] = "v316_remaster_core_search"
+    # Online strategy selection operates only on the already planned,
+    # generic retry Search. Never override specialized release/credit/version
+    # hints or create another API call. The same candidate guards run below.
+    if (not catalog_id and search_variant >= 1 and not protected_query
+            and not _v316_query and not _v317_fallback
+            and not v297.dec25_retry_relevant(artist, title)
+            and not any((_v278_hint, _v294_mix_hint, _v293_hint,
+                         _v295_album_query, _v297_index_query, _v304_radio_query,
+                         _v306_encoding_query, _v310_release_query))
+            and not locals().get("_v315_hint")
+            and v101_original_key[0] != "lorelei"):
+        _v325_query = v264.learned_retry_query(
+            _v325_learning_cache, matcher_state, spotify_search_artist, title,
+            query, search_variant, protected_query)
+        if _v325_query:
+            query = _v325_query
+            matcher_state["strategy"] = "v325_bounded_learning"
     if _v317_fallback:
         # Keep the existing single-request budget and explicit full-title
         # validation. Do not use a locator learned for the reverse track.
@@ -10438,6 +10457,8 @@ def sync():
             save_cache(cache)
             return
         print(f"📊 v322-search audit {'matched' if _audit_uri else ('empty' if _audit_state.get('reason') in ('no_results', 'geen_resultaten') else 'unresolved')} {(SPOTIFY_SEARCH_HTTP_USED - _v322_audit_http_before)}")
+        v264.learn_query_outcome(cache, _audit_state, bool(_audit_uri),
+                                 SPOTIFY_SEARCH_HTTP_USED - _v322_audit_http_before)
         v295.finish(_audit_row, _audit_uri, _audit_state)
         if _audit_uri:
             # One locally validated audit result may rejoin its original
@@ -11104,6 +11125,8 @@ def sync():
 
             print(f"📊 v322-search {_v322_cohort} {'matched' if uri is not None else ('empty' if matcher_state.get('reason') in ('no_results', 'geen_resultaten') else 'unresolved')} {(SPOTIFY_SEARCH_HTTP_USED - _v322_http_before)}")
             searches_used += 1
+            v264.learn_query_outcome(cache, matcher_state, uri is not None,
+                                     SPOTIFY_SEARCH_HTTP_USED - _v322_http_before)
             v264.metrics(cache, item.get("source", "duyster"),
                          int(item.get("_v34_search_variant", 0) or 0),
                          uri is not None, matcher_state.get("reason", "no_safe_match"),
