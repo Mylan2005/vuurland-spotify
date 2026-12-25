@@ -309319,12 +309319,6 @@
     "_v116_fifo_seq": 74885
   },
   {
-    "artist": "Ventura",
-    "title": "Le Petit Chaperon Beige",
-    "source": "caprice_math_rock",
-    "_v116_fifo_seq": 74899
-  },
-  {
     "artist": "The Planet You",
     "title": "The Electric Lesson",
     "source": "caprice_math_rock",
@@ -357649,5 +357643,127 @@
     "title": "The Risk",
     "source": "soma_digitalis",
     "_v116_fifo_seq": 81736
+  },
+  {
+    "artist": "Konsuesta",
+    "title": "(Stroll, Pt. 2)",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 81737
+  },
+  {
+    "artist": "Alpha Male Tea Party",
+    "title": "Year of Winter",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 81738
+  },
+  {
+    "artist": "Ventura",
+    "title": "Le Petit Chaperon Beige",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 74899,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5TNiQTCI0oJFglQ6vzxhZ3",
+          "title": "La Guele Du Loup",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0TpCabCnhZAxFlRC9QtksR",
+          "title": "Chaperon",
+          "artists": [
+            "Les Louanges"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1JlrnS4a8lc0nDlMAGVlCR",
+          "title": "'t Smidje",
+          "artists": [
+            "Laïs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3b12RbuGdchYFdN98lOUXY",
+          "title": "Le retour de Gérard Lambert",
+          "artists": [
+            "Renaud"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2eAZA1w9ud7yHiXdOEhLDl",
+          "title": "Le retour de Gérard Lambert",
+          "artists": [
+            "Renaud"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3i0STV9zBlqhMKZQTgcIJ0",
+          "title": "Sans vous",
+          "artists": [
+            "Sauvan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1npJEq0udwE3toGG9iUoUP",
+          "title": "Je te dirai quoi",
+          "artists": [
+            "Jean-Luc Fonck",
+            "Sttellla"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Sy8pa4W65Ij6oYrvMfrTr",
+          "title": "Vergeet Barbara",
+          "artists": [
+            "Will Tura"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5AATsbjtYNMMTpEl34RVS9",
+          "title": "Sinterklaas Kapoentje",
+          "artists": [
+            "Kabouter Plop",
+            "Sinterklaasliedjes",
+            "Studio 100",
+            "Liedjestuin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0P0hIKKfMDj3UydUsStOGg",
+          "title": "Vergeet De Tijd",
+          "artists": [
+            "Regi",
+            "Camille"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Le Petit Chaperon Beige Ventura"
+      ],
+      "replay_query": "Le Petit Chaperon Beige Ventura",
+      "hints": [],
+      "queries": [
+        "Le Petit Chaperon Beige Ventura"
+      ],
+      "at": 1798182366,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798185966
   }
 ]
