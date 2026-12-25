@@ -8916,7 +8916,7 @@ def sync():
         "flux_finest": ("FluxFM Finest", lambda: get_electronic_radiobox_tracks("flux_finest", "FluxFM Finest", "https://onlineradiobox.com/de/fluxkompensator/playlist/?lang=en"), "__last_radio_key_flux_finest"),
         "onefm_underground": ("1.FM Underground", lambda: get_electronic_radiobox_tracks("onefm_underground", "1.FM Underground", "https://onlineradiobox.com/ch/1fmgorillafmradio/playlist/?lang=en"), "__last_radio_key_onefm_underground"),
         "laut_fm_royalfm": ("laut.fm Royal FM", lambda: get_laut_fm_station_tracks("royalfm", "laut.fm Royal FM"), "__last_radio_key_laut_fm_royalfm"),
-        "laut_fm_1000_e": ("laut.fm 1000 E", lambda: get_laut_fm_station_tracks("1000-e", "laut.fm 1000 E"), "__last_radio_key_laut_fm_1000_e"),
+        "laut_fm_1000_e": ("laut.fm 1000 E", lambda: get_laut_fm_station_tracks("1000e", "laut.fm 1000 E"), "__last_radio_key_laut_fm_1000_e"),
         "laut_fm_zoo": ("laut.fm Zoo", lambda: get_laut_fm_station_tracks("zoo", "laut.fm Zoo"), "__last_radio_key_laut_fm_zoo"),
         "laut_fm_alternative_radio": ("laut.fm Alternative Radio", lambda: get_laut_fm_station_tracks("alternative-radio", "laut.fm Alternative Radio"), "__last_radio_key_laut_fm_alternative_radio"),
         "laut_fm_boombarradio": ("laut.fm Boombar Radio", lambda: get_laut_fm_station_tracks("boombarradio", "laut.fm Boombar Radio"), "__last_radio_key_laut_fm_boombarradio"),
