@@ -33,6 +33,7 @@ TASTE_CORE_EXCLUDED_PRIMARY = frozenset({
     "run d m c", "run dmc", "rundmc",
     "public enemy",
     "n w a", "nwa",
+    "dyscordia",  # Owner correction: melodic/power metal act does not fit.
 })
 
 
@@ -280,6 +281,8 @@ def dark_edge_reject_reason(artist, title):
         return "gebruikersvoorkeur: Travis Scott/Don Toliver alleen geselecteerde sfeervolle opnames"
     if _song_key(primary) in TASTE_CORE_EXCLUDED_PRIMARY:
         return "geblokkeerde dance-/EDM-, punk-/metalartiest of persoonlijke uitzondering"
+    if _song_key(artist) == "brutus" and re.match(r"^all along(?:$| (?:live|remaster(?:ed)?|radio edit|album version)(?:\b|$))", _song_key(title)):
+        return "gebruikerskeuze: expliciet uitgesloten opname"
     if _is_user_blocked_track(artist, title):
         return "gebruikerskeuze: expliciet uitgesloten opname"
 

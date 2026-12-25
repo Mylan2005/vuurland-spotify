@@ -183,3 +183,12 @@ for artist, title in (
 for artist in ("Metallica", "Cannibal Corpse", "Slayer", "Napalm Death", "Rammstein", "Lorna Shore"):
     assert global_music_reject_reason(artist, "Synthetic Track"), artist
 print("Selective alternative recordings; post-metal discovery intact, personal exclusions preserved.")
+
+# Owner correction: no Dyscordia or All Along; do not ban all Brutus.
+for reject in (global_music_reject_reason, dark_edge_reject_reason):
+    assert reject("Dyscordia", "Synthetic Track")
+    assert reject("Brutus", "All Along")
+    assert reject("Brutus", "All Along (Live)")
+    assert reject("Brutus", "Synthetic Different Track") is None
+    assert reject("STAKE", "Synthetic Track") is None
+    assert reject("Psychonaut", "Synthetic Track") is None
