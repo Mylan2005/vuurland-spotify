@@ -27,6 +27,13 @@ def non_music_fragment(source, artist, title):
             return True
         if a in {"laut.fm", "laut fm"} and t in {"nachrichten & wetter", "nachrichten und wetter", "nachrichten", "wetter", "werbung"}:
             return True
+    # Station-only credits verified in public radio listings.
+    if source == "rosa_scotia_radio" and a == "rosa scotia radio":
+        if re.fullmatch(r"station\s+id\s*\d*", t):
+            return True
+    if source == "laut_fm_rockthefolk" and a == "rtf":
+        if t.startswith("das musikradio") or t in {"musik mit charakter", "so macht musik spaß"}:
+            return True
     # v303: Morow's actual RadioBox station liners and promo credits.
     # No music genre, artist or recording-type bans are introduced here.
     if source == "morow_fm":
