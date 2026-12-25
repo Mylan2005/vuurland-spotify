@@ -336296,74 +336296,6 @@
     "_v116_fifo_seq": 78805
   },
   {
-    "artist": "Whitelands feat. Dottie",
-    "title": "Tell Me About It",
-    "source": "dkfm_edge",
-    "_v34_search_variant": 2,
-    "_v270_retry": true,
-    "_v116_fifo_seq": 78073,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "5zVv6skD3mjBQNHVfEhsg7",
-          "title": "Tell Me About It",
-          "artists": [
-            "Whitelands",
-            "deary"
-          ],
-          "reason": "guest_credit_mismatch"
-        },
-        {
-          "id": "5irRRSv7l717x7zYzdGtMt",
-          "title": "Tell Me About It",
-          "artists": [
-            "Whitelands",
-            "deary"
-          ],
-          "reason": "guest_credit_mismatch"
-        }
-      ],
-      "strategy": "planned",
-      "request_kind": "search",
-      "v272_queries": [
-        "Tell Me About It Whitelands",
-        "artist:\"Whitelands\" track:\"Tell Me About It\""
-      ],
-      "replay_query": "artist:\"Whitelands\" track:\"Tell Me About It\"",
-      "hints": [
-        {
-          "title": "Tell Me About It",
-          "artists": [
-            "Whitelands",
-            "deary"
-          ],
-          "id": "5zVv6skD3mjBQNHVfEhsg7",
-          "artist_hit": true,
-          "title_hit": true,
-          "playable": true
-        },
-        {
-          "title": "Tell Me About It",
-          "artists": [
-            "Whitelands",
-            "deary"
-          ],
-          "id": "5irRRSv7l717x7zYzdGtMt",
-          "artist_hit": true,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Tell Me About It Whitelands",
-        "artist:\"Whitelands\" track:\"Tell Me About It\""
-      ],
-      "at": 1798135651,
-      "reason": "title_found_credit_differs"
-    },
-    "_v34_retry_at": 1798157251
-  },
-  {
     "artist": "We Made God",
     "title": "Brennt Barn Fordast Eldinn",
     "source": "caprice_post_rock",
@@ -347930,5 +347862,23 @@
     "title": "Soft Blue",
     "source": "soma_digitalis",
     "_v116_fifo_seq": 80298
+  },
+  {
+    "artist": "Julien Jabre",
+    "title": "Swimming Places",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 80299
+  },
+  {
+    "artist": "Andain",
+    "title": "Promises",
+    "source": "soma_lush",
+    "_v116_fifo_seq": 80300
+  },
+  {
+    "artist": "Underlined Passages",
+    "title": "Magic Logic Life",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 80301
   }
 ]
