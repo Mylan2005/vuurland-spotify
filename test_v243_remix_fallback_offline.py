@@ -45,6 +45,8 @@ assert not original_mix_query("Leftfield","Afrika Shox (12 inch Remix)",{},0)
 assert original_mix_query("Leftfield","Afrika Shox (12 inch Remix)",{},2) == 'artist:"Leftfield" track:"Afrika Shox"'
 assert not allowed(**args,candidate_album="Live at the BBC")
 assert not allowed(**args,candidate_album="The Remixes")
+assert not allowed(**args,requested_title="Yet Again (Club Remix)",candidate_title="Yet Again Extended")
+assert allowed(**args,requested_title="Yet Again (Club Remix)",candidate_title="Yet Again (2011 Remaster)")
 
 import os,tempfile
 from unittest.mock import patch
