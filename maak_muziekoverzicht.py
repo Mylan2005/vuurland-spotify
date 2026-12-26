@@ -46,7 +46,6 @@ SOURCE_NAMES = {
     'laut_fm_trentemoller_radio': 'laut.fm Trentemøller Radio',
     'soma_groove_salad': 'SomaFM Groove Salad',
     'dreamscape_radio': 'Dreamscape Radio',
-    'soma_cliqhop': 'SomaFM cliqhop idm',
     'soma_poptron': 'SomaFM PopTron',
     'laut_fm_planet80s': 'laut.fm Planet 80s',
     'laut_fm_077radio': 'laut.fm 077 Radio',
