@@ -294954,12 +294954,6 @@
     "_v116_fifo_seq": 75036
   },
   {
-    "artist": "Android Trio",
-    "title": "Theme in Three (In Four)",
-    "source": "caprice_math_rock",
-    "_v116_fifo_seq": 75038
-  },
-  {
     "artist": "Moby Grape",
     "title": "Lazy Me",
     "source": "caprice_psychedelic_rock",
@@ -488894,5 +488888,141 @@
     "title": "Before She Was On Her Own",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 106172
+  },
+  {
+    "artist": "Somi",
+    "title": "Ankara Sundays",
+    "source": "black_corvette",
+    "_v116_fifo_seq": 106173
+  },
+  {
+    "artist": "Man/Woman/Chainsaw",
+    "title": "What Lucy Found There",
+    "source": "laut_fm_popklub",
+    "_v116_fifo_seq": 106174
+  },
+  {
+    "artist": "Protokoll",
+    "title": "Moving Forward (Designer Drugs RMX)",
+    "source": "laut_fm_herzrasenfm",
+    "_v116_fifo_seq": 106175
+  },
+  {
+    "artist": "Manic Street Preachers",
+    "title": "(It's Not War) Just The End Of Love",
+    "source": "laut_fm_royalfm",
+    "_v116_fifo_seq": 106176
+  },
+  {
+    "artist": "Android Trio",
+    "title": "Theme in Three (In Four)",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 75038,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3RAIYzDHm6aqPXzjtKQG1n",
+          "title": "Three O' Three",
+          "artists": [
+            "Public Energy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2TSJh1K6DK7KMr3e2oQfWc",
+          "title": "Rapper's Delight - Sugar Hill Mix By the Scratch Perverts' Prime Cuts",
+          "artists": [
+            "The Sugarhill Gang"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "796aqHbAOjuMnE6UNWUCzC",
+          "title": "Section 37",
+          "artists": [
+            "Steve Stone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "759fzpnRkH3yjHsqBsXwKK",
+          "title": "First Person Shooter (feat. J. Cole)",
+          "artists": [
+            "Drake",
+            "J. Cole"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5KnjpvGBF8L9JQuItWAjEC",
+          "title": "Help Me to Remember",
+          "artists": [
+            "Sugar Hill"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4jxVeF81zYIq4bmTOnOi6k",
+          "title": "Help me to Remember",
+          "artists": [
+            "Sugar Hill"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1rWW0tUWjBy0BqFQgp9sEA",
+          "title": "Day Off",
+          "artists": [
+            "Daniel Triunfo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7lt8445QqpfVbUMezvqtGl",
+          "title": "My Writes",
+          "artists": [
+            "De La Soul",
+            "Tash",
+            "J-Ro",
+            "Xzibit"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0x6o7Iv40llGIDdrlFAkAW",
+          "title": "Night of the Living Dead",
+          "artists": [
+            "Misfits"
+          ],
+          "reason": "market_unplayable"
+        },
+        {
+          "id": "2MTxMSX8mX6vSMaIeZ8hra",
+          "title": "My Writes",
+          "artists": [
+            "De La Soul",
+            "Tash",
+            "J-Ro",
+            "Xzibit"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Android Trio Theme in Three"
+      ],
+      "replay_query": "Android Trio Theme in Three",
+      "hints": [],
+      "queries": [
+        "Android Trio Theme in Three"
+      ],
+      "at": 1798322859,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798326459
   }
 ]
