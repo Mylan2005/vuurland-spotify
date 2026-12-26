@@ -132,6 +132,8 @@ with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {"VUURLAND_DAT
         title="Synthetic Melody ("+label+")"
         query=v327_check(title,2,[ordinary],"spotify:track:ordinary")
         assert "Synthetic Melody" in query["params"]["q"],(label,query)
+    named=v327_candidate("Synthetic Melody (Special Version)","named")
+    v327_check("Synthetic Melody (Special Version)",2,[ordinary,named],"spotify:track:named")
     edit=v327_candidate("Synthetic Melody (Radio Edit)","edit")
     v327_check("Synthetic Melody (Radio Edit)",2,[ordinary,edit],"spotify:track:edit")
     for wrong in (v327_candidate("Synthetic Melody","wrong-artist",["Other Artist"]),
