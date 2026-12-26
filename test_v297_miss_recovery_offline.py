@@ -313,7 +313,7 @@ class Dec25LateRecovery(unittest.TestCase):
                 ("Vic Chesnutt","Said the Gramophone's Best of 2009, Flirted With You All My Life","Flirted With You All My Life","Vic Chesnutt","At The Cut",["Flirted With You All My Life (Live)"]),
                 ("Sigur Ros","Gong Endir","Andvari","Sigur Rós","Takk...",["Gong","Andvari (Live)"]),
                 ("Editors","Papillon (L'Amour La Morgue remix)","Papillon - L'Amour La Morgue Remix","Editors","Papillon",["Papillon (Tiësto Remix)","Papillon (Live)"]),
-                ("Deerhunter","Timebends (Edit)","Timebends - Edit","Deerhunter","Timebends",["Timebends","Timebends (Live)"]),
+                ("Deerhunter","Timebends (Edit)","Timebends - Edit","Deerhunter","Timebends",["Timebends (Live)","Timebends (Extended Mix)"]),
             ]
             for artist,title,match,credit,album,wrong_titles in examples:
                 for candidate_title,candidate_artist,expected in [(match,credit,"spotify:track:synthetic"),(match,"Fictional Unrelated Artist",None)]+[(wrong,credit,None) for wrong in wrong_titles]:
@@ -329,6 +329,24 @@ class Dec25LateRecovery(unittest.TestCase):
             for attempt,expected in [(0,None),(2,"spotify:track:synthetic")]:
                 with patch.object(sync,"spotify_request",return_value={"tracks":{"items":[candidate]}}) as req, patch.object(sync,"load_cache",return_value={}), redirect_stdout(StringIO()):
                     actual=sync.find_spotify_track("Editors","Papillon (L\u0027Amour La Morgue remix)",search_variant=attempt)
+                self.assertEqual(actual,expected)
+                req.assert_called_once()
+
+    def test_reviewed_edit_original_only_as_last_resort(self):
+        import os,tempfile
+        from unittest.mock import patch
+        from contextlib import redirect_stdout
+        from io import StringIO
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,
+                {"VUURLAND_DATA_DIR":tmp,"SPOTIFY_CLIENT_ID":"offline"}):
+            import vuurland_sync as sync
+            ordinary={"name":"Timebends","artists":[{"name":"Deerhunter"}],"uri":"spotify:track:ordinary","id":"ordinary","album":{"name":"Timebends"},"is_playable":True}
+            exact={**ordinary,"name":"Timebends (Edit)","uri":"spotify:track:exact","id":"exact"}
+            for attempt,items,expected in [(0,[ordinary],None),(1,[ordinary],None),
+                    (2,[ordinary],"spotify:track:ordinary"),(2,[ordinary,exact],"spotify:track:exact")]:
+                with patch.object(sync,"spotify_request",return_value={"tracks":{"items":items}}) as req, \
+                     patch.object(sync,"load_cache",return_value={}), redirect_stdout(StringIO()):
+                    actual=sync.find_spotify_track("Deerhunter","Timebends (Edit)",search_variant=attempt)
                 self.assertEqual(actual,expected)
                 req.assert_called_once()
 

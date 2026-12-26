@@ -20,6 +20,7 @@ from v256_station_hygiene import non_music_fragment as v256_non_music_fragment, 
 from v214_processed_history import preserve_processed_playlist_history
 from v215_multi_version_guard import has_unrequested_performance_modifiers
 from v243_remix_fallback import safe_remix_original_fallback, mix_parts as v243_mix_parts, canonical_mix as v243_canonical_mix, exact_mix_label as v243_exact_mix_label, original_mix_query as v243_original_mix_query
+from v243_remix_fallback import ordinary_version_parts as v327_version_parts, ordinary_version_query as v327_version_query, safe_version_original_fallback as v327_original_allowed
 from v260_named_remix_search import original_search_hint
 import v263_matcher_core as v263
 import v264_adaptive_matcher as v264
@@ -4562,11 +4563,19 @@ def find_spotify_track(
         if _v316_query:
             query = _v316_query
             matcher_state["strategy"] = "v316_remaster_core_search"
+    _v327_query = None
+    if (not catalog_id and not _v317_fallback and not v316.parts(title)
+            and not v243_mix_parts(title) and not featured_bare_remix
+            and not v297.is_ardor_instrumental(artist, title)):
+        _v327_query = v327_version_query(spotify_search_artist, title, matcher_state, search_variant)
+        if _v327_query:
+            query = _v327_query
+            matcher_state["strategy"] = "v327_ordinary_version_last_resort"
     # Online strategy selection operates only on the already planned,
     # generic retry Search. Never override specialized release/credit/version
     # hints or create another API call. The same candidate guards run below.
     if (not catalog_id and search_variant >= 1 and not protected_query
-            and not _v316_query and not _v317_fallback
+            and not _v316_query and not _v327_query and not _v317_fallback
             and not v297.dec25_retry_relevant(artist, title)
             and not any((_v278_hint, _v294_mix_hint, _v293_hint,
                          _v295_album_query, _v297_index_query, _v304_radio_query,
@@ -6510,6 +6519,34 @@ def find_spotify_track(
             v268.reject(matcher_state, item, "performance_modifiers")
             continue
 
+        # v327: explicit edition not recovered after the preceding searches:
+        # only a full, exact ordinary recording by the same credited artist(s).
+        # The previous artist, mandatory guest, region and recording safety
+        # gates have already run. Rank below any valid requested version and
+        # never accept a different performance, partially matched title or
+        # catalog item from an alternate-edition album.
+        if (not _v317_relevant and not v316.parts(title) and not v243_mix_parts(title)
+                and not featured_bare_remix and not v297.is_ardor_instrumental(artist, title)
+                and v327_version_parts(title)
+                and v327_original_allowed(
+                    requested_title=title, candidate_title=item.get("name", ""),
+                    candidate_version=spotify_version, candidate_album=(item.get("album") or {}).get("name", ""),
+                    search_variant=search_variant, primary_artist_exact=primary_artist_exact,
+                    all_credits_present=(not missing_feature_count and not guest_only_catalog_match
+                        and not solo_collab_fallback
+                        and (not explicit_feature_count or all(
+                            alias_key(w) in {alias_key(a) for a in spotify_artists}
+                            for w in wanted_artists)))
+                ) and str(item.get("uri", "")).startswith("spotify:track:")):
+            candidate_isrc = str((item.get("external_ids") or {}).get("isrc", "")).strip().upper() or None
+            candidates.append((
+                -1 if spotify_version != "remaster" else -2, feature_tier, 5, 3.0, -len(candidates),
+                item["uri"], candidate_isrc, v277_raw_name,
+                ", ".join(a.get("name", "") for a in spotify_artist_objects),
+                "v327 exact ordinary fallback", spotify_version or "ordinary",
+            ))
+            continue
+
         # v243: on an existing later search attempt, the user permits an
         # ordinary recording if the requested remix could not be matched.
         # Require exact primary artist, complete featuring credits, and exact
@@ -7364,6 +7401,15 @@ def find_spotify_track(
 
         if _v316_remaster_tier is not None:
             version_tier = _v316_remaster_tier
+        elif (v327_version_parts(title) and not v243_mix_parts(title)
+                and not featured_bare_remix and not v297.is_ardor_instrumental(artist, title)
+                and primary_artist_exact and not missing_feature_count
+                and not guest_only_catalog_match and not solo_collab_fallback
+                and spotify_version == wanted_version
+                and spotify_compact == wanted_compact):
+            # A fully exact requested named edition ranks above the ordinary
+            # fallback, even if its legacy family order favored normal songs.
+            version_tier = 0
         if candidate_family == wanted_family:
             candidate_score += 0.60
         elif candidate_family == "ordinary":
