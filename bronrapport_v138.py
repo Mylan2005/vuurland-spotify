@@ -77,7 +77,6 @@ ACTIVE_SOURCES = {
     'caprice_art_rock': 'Radio Caprice - Art Rock',
     'caprice_gothic_rock': 'Radio Caprice - Gothic Rock',
     'caprice_synthpop': 'Radio Caprice - Synthpop',
-    'egofm_flash': 'egoFM FLASH',
     'sunshine_peaceful_beats': 'Sunshine Live - Peaceful Beats',
     'neo_soul_cafe': 'Neo Soul Cafe',
     'laut_fm_trip_hop': 'laut.fm Trip Hop',
