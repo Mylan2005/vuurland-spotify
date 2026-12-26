@@ -332,5 +332,35 @@ class Dec25LateRecovery(unittest.TestCase):
                 self.assertEqual(actual,expected)
                 req.assert_called_once()
 
+    def test_dec26_dkfm_source_metadata_and_real_matcher(self):
+        import os,tempfile
+        from unittest.mock import patch
+        from contextlib import redirect_stdout
+        from io import StringIO
+        self.assertEqual(v.release_metadata("Rave Down","Staircase Paradox - 19-91"),("Staircase Paradox","19/91"))
+        self.assertEqual(v.release_metadata("Love Spirals Downwards","I Could Find It (Instrumental)"),("Love Spirals Downwards","I Could Find It (Instrumental Mix)"))
+        self.assertIn("Ardor",v.release_query("Love Spirals Downwards","I Could Find It (Instrumental)",{},1))
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,{"VUURLAND_DATA_DIR":tmp,"SPOTIFY_CLIENT_ID":"offline"}):
+            import vuurland_sync as sync
+            cases=[
+                ("Rave Down","Staircase Paradox - 19-91","Staircase Paradox","19/91","19/91",0,True),
+                ("Rave Down","Staircase Paradox - 19-91","Staircase Paradox","1991","19/91",2,False),
+                ("Rave Down","Staircase Paradox - 19-91","Rave Down","19/91","19/91",2,False),
+                ("Rave Down","Staircase Paradox - 19-91","Staircase Paradox","19/91 (Live)","19/91",2,False),
+                ("Love Spirals Downwards","I Could Find It (Instrumental)","Love Spirals Downwards","I Could Find It (Instrumental Mix)","Ardor [Remastered Reissue]",0,True),
+                ("Love Spirals Downwards","I Could Find It (Instrumental)","Love Spirals Downwards","I Could Find It Only By Chance","Ardor",0,False),
+                ("Love Spirals Downwards","I Could Find It (Instrumental)","Love Spirals Downwards","I Could Find It Only By Chance","Ardor",2,True),
+                ("Love Spirals Downwards","I Could Find It (Instrumental)","Love Spirals Downwards","I Could Find It Only By Chance (Live)","Ardor",2,False),
+                ("Love Spirals Downwards","I Could Find It (Instrumental)","Other Artist","I Could Find It Only By Chance","Ardor",2,False),
+                ("Love Spirals Downwards","I Could Find It (Instrumental)","Love Spirals Downwards","I Could Find It Only By Chance","Unrelated Album",2,False),
+            ]
+            for artist,title,credit,name,album,attempt,ok in cases:
+                candidate={"name":name,"artists":[{"name":credit}],"uri":"spotify:track:synthetic","id":"synthetic","album":{"name":album},"is_playable":True}
+                state={}
+                with patch.object(sync,"spotify_request",return_value={"tracks":{"items":[candidate]}}) as req, patch.object(sync,"load_cache",return_value={}), redirect_stdout(StringIO()):
+                    actual=sync.find_spotify_track(artist,title,search_variant=attempt,matcher_state=state)
+                self.assertEqual(actual,"spotify:track:synthetic" if ok else None,(artist,title,name,attempt,state.get("reason")))
+                req.assert_called_once()
+
 if __name__=="__main__":
     unittest.main()
