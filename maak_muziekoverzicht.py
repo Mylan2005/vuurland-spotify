@@ -33,6 +33,7 @@ SOURCE_NAMES = {
     'fip_electro': 'FIP Electro',
     'dirty_radio': 'Dirty Radio',
     'soma_beatblender': 'SomaFM Beat Blender',
+    'soma_fluid': 'SomaFM Fluid',
     'george_chillsville': 'George FM Chillsville',
     'loudrift': 'Loudrift',
     'rb_modern': 'R&B Modern',
