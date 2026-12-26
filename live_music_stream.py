@@ -85,7 +85,6 @@ BRONNEN = {
     'egofm_flash': 'egoFM FLASH',
     'sunshine_peaceful_beats': 'Sunshine Live - Peaceful Beats',
     'neo_soul_cafe': 'Neo Soul Cafe',
-    'ella_jazz_hop': 'Ella Radio - Jazz Hop',
     'laut_fm_trip_hop': 'laut.fm Trip Hop',
     'laut_fm_downtempo': 'laut.fm Downtempo',
     'laut_fm_tallest_man_on_earth': 'laut.fm Tallest Man On Earth Radio',
