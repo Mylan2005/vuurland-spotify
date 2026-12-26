@@ -58,25 +58,28 @@ print("DIIV Radio: official history and safe polling OK")
 
 # v285: shared fetcher, source segregation, and preserved existing source order.
 assert len(set(sources)) == len(sources)
-from v285_lautfm_audit import ACTIVE, TRIAL
+from v285_lautfm_audit import ACTIVE, TRIAL, OWNER_DISABLED
 restored = ("laut_fm_diiv",) + tuple("laut_fm_" + slug.replace("-", "_") for slug in ACTIVE)
-assert sources[53:103] == restored
+assert sources[53:53+len(restored)] == restored
 extras = (("laut_fm_a_motionradio","a-motionradio","laut.fm A Motion Radio"),("laut_fm_the_clash_of_music","the_clash_of_music","laut.fm The Clash of Music"),("laut_fm_schneeweissfm","schneeweissfm","laut.fm Schneeweiss FM"))
 extra_ids = tuple(row[0] for row in extras)
-assert sources[103:106] == extra_ids
+extra_start = 53 + len(restored)
+assert sources[extra_start:extra_start+len(extra_ids)] == extra_ids
 ben_sources = ("rosa_scotia_radio", "laut_fm_rockthefolk", "oui_fm_acoustic")
-assert sources[106:109] == ben_sources
-assert len(restored) == 50
-assert [sid for sid in sources[:109] if sid.startswith("laut_fm_")] == ["laut_fm_post_rock", "laut_fm_prog_fm", *restored, *extra_ids, "laut_fm_rockthefolk"]
+ben_start = extra_start + len(extra_ids)
+assert sources[ben_start:ben_start+len(ben_sources)] == ben_sources
+assert len(restored) == 49
+assert [sid for sid in sources[:ben_start+len(ben_sources)] if sid.startswith("laut_fm_")] == ["laut_fm_post_rock", "laut_fm_prog_fm", *restored, *extra_ids, "laut_fm_rockthefolk"]
 assert sync.FIFO_SOURCE_ORDER == sources + ("duyster",)
-# Owner requested restoration of all 50 former active feeds.
+# Owner restored 50 former feeds on 25 Dec, then disabled Indie Experience on 26 Dec.
 assert all(sid in sync.FIFO_SOURCE_ORDER for sid in restored)
 # Restored source mappings are present; historical trial stations stay disabled.
 sync_body = ast.get_source_segment(src, funcs["sync"])
 assert '"laut_fm_post_rock": (' in sync_body
 assert all('"' + sid + '": (' in sync_body for sid in restored)
 assert all('"laut_fm_' + slug.replace("-", "_") + '": (' not in sync_body for slug in TRIAL)
-assert not (set(sources) & {"laut_fm_" + slug.replace("-", "_") for slug in TRIAL})
+assert not (set(sources) & {"laut_fm_" + slug.replace("-", "_") for slug in TRIAL + OWNER_DISABLED})
+assert all('"laut_fm_' + slug.replace("-", "_") + '": (' not in sync_body for slug in OWNER_DISABLED)
 with patch.object(sync.requests, "get", return_value=response) as get:
     assert sync.get_laut_fm_station_tracks("beach-house-radio", "Beach House") == [("DIIV", "Doused"), ("Wild Nothing", "Paradise")]
     assert get.call_args.args[0] == "https://api.laut.fm/station/beach-house-radio/last_songs"
