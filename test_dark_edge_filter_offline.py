@@ -78,6 +78,7 @@ assert DARK_EDGE_BLOCKED_ARTISTS == frozenset({
     "lambrini girls",
     "fat dog",
     "beastie boys", "the beastie boys",
+    "the prodigy",
 })
 assert len(DARK_EDGE_USER_BLOCKED_TRACKS) == 35
 for artist, title in DARK_EDGE_USER_BLOCKED_TRACKS:
