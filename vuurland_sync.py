@@ -5741,6 +5741,13 @@ def find_spotify_track(
             item = dict(item, name=_v297_title)
         v277_raw_name = item.get("name", "")
         _v316_candidate_title = v243_canonical_mix(v316.canonical(v277_raw_name))
+        _instrumental_core, _instrumental_label = v261_version_parts(_v316_candidate_title)
+        if _instrumental_label == "instrumental":
+            # The source already canonicalizes pure Instrumental Mix/Version;
+            # catalog metadata must use the same label so the mix word cannot
+            # be misclassified as a different remix. All compound modifiers
+            # in the core remain available to the existing performance guard.
+            _v316_candidate_title = _instrumental_core + " (Instrumental)"
         if _v316_candidate_title != v277_raw_name:
             item = dict(item, name=_v316_candidate_title)
         v277_bonus = None
