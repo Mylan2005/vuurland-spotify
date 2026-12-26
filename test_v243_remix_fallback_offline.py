@@ -82,4 +82,10 @@ with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {"VUURLAND_DAT
         candidate("Afrika Shox Extended","synthetic-wrong-title"),
     ]:
         check(2,[wrong],None)
+    for attempt,credit,expected in [(0,["Synthetic Artist","Synthetic Guest"],None),(2,["Synthetic Artist","Synthetic Guest"],"spotify:track:synthetic-bare-original"),(2,["Synthetic Artist"],None)]:
+        row={"name":"Synthetic Melody","artists":[{"name":a} for a in credit],"uri":"spotify:track:synthetic-bare-original","id":"synthetic-bare-original","album":{"name":"Synthetic Album"},"is_playable":True}
+        with patch.object(live,"spotify_request",return_value={"tracks":{"items":[row]}}) as req, patch.object(live,"load_cache",return_value={}), redirect_stdout(StringIO()):
+            found=live.find_spotify_track("Synthetic Artist feat. Synthetic Guest","Synthetic Melody Remix",search_variant=attempt)
+        assert found==expected, (attempt, credit, found, expected)
+        req.assert_called_once()
 print("✅ Requested mix first; verified ordinary fallback on later search, no substitute live/wrong remix/credit.")
