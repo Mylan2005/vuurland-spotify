@@ -112,3 +112,70 @@ def exact_ordinary_core(requested_core, candidate_title):
         if ordinary:
             raw = ordinary[1].strip()
     return bool(_identity(_credit_core(requested_core)) and _identity(_credit_core(requested_core)) == _identity(_credit_core(raw)))
+
+
+# v327: the owner wants the ordinary recording as the last resort for
+# every explicit recording-version request. Only peel recognized, delimited
+# suffixes, never a song's subtitle, numbered movement, medley or composition.
+_VERSION_SEGMENT = re.compile(r"^(.*?)(?:\s*\(([^()]*)\)|\s*\[([^\[\]]*)\]|\s+[-–—]\s+([^()\[\]]+))\s*$", re.I)
+_VERSION_LABEL = re.compile(
+    r"(?:(?:19|20)\d{2}\s+)?(?:live(?:\s+(?:at|from|in|on|op|acoustic|version|session|recording)\b.*)?"
+    r"|(?:[^()\[\]]+\s+)?(?:remix|mix|edit|version|cut|session)"
+    r"|acoustic|unplugged|stripped|instrumental|demo(?:\s+\d{4})?|alternate(?:\s+take\s*\d*)?"
+    r"|take\s*\d+|mono|stereo|extended|remaster(?:ed)?(?:\s+version)?(?:\s+\d{4})?"
+    r"|spotify\s+singles?|re[- ]?record(?:ed|ing)?|sped\s*up|slowed(?:\s*\+?\s*reverb)?|nightcore)",
+    re.I,
+)
+_UNSAFE_LABEL = re.compile(r"\b(?:cover|tribute|karaoke|medley|reprise|part\s*\d+|movement|bootleg)\b", re.I)
+_ALTERNATE_ALBUM = re.compile(r"\b(?:live|acoustic|unplugged|demos?|remixes?|karaoke|bootleg|tribute|covers|instrumental|session|nightcore|slowed|sped\s*up)\b",re.I)
+
+
+def ordinary_version_parts(title):
+    """Return full song core for an explicit alternate edition, not arbitrary text."""
+    core = str(title or "").strip()
+    labels = []
+    # A year is radio release metadata only when a clear version suffix
+    # precedes it; never drop a year that is genuinely part of the song title.
+    year = re.fullmatch(r"(.*)\s*[\[(]((?:19|20)\d{2})[\])]\s*", core)
+    if year:
+        core = year[1].strip()
+    while m := _VERSION_SEGMENT.fullmatch(core):
+        label = next(x for x in m.groups()[1:] if x is not None).strip()
+        if not label or _UNSAFE_LABEL.search(label) or not _VERSION_LABEL.fullmatch(label):
+            break
+        labels.append(label)
+        core = m[1].strip()
+    if not labels or not _identity(core):
+        return None
+    # Never strip one half of a compound concert/medley label.
+    prior = _VERSION_SEGMENT.fullmatch(core)
+    if prior and _UNSAFE_LABEL.search(next(x for x in prior.groups()[1:] if x is not None)):
+        return None
+    return core, tuple(reversed(labels))
+
+
+def ordinary_version_query(artist,title,state,attempt):
+    """Use only the last existing search slot, preserving actual query history."""
+    p = ordinary_version_parts(title)
+    if not p or attempt < 2:
+        return None
+    a = str(artist or "").replace('"', " ").strip()
+    t = p[0].replace('"', " ").strip()
+    if not a or not t:
+        return None
+    options = [f'artist:"{a}" track:"{t}"', f'"{t}" "{a}"', f'{a} "{t}"']
+    history = state.get("v272_queries", []) if ("v272_queries" in state or state.get("request_kind") == "locator") else state.get("queries", [])
+    key = lambda q: " ".join(str(q).casefold().split())
+    seen = {key(q) for q in history}
+    return next((q for q in options if key(q) not in seen), None)
+
+
+def safe_version_original_fallback(*, requested_title, candidate_title, candidate_version,
+                                   candidate_album, search_variant, primary_artist_exact,
+                                   all_credits_present):
+    p = ordinary_version_parts(requested_title)
+    if (not p or search_variant < 2 or not primary_artist_exact or not all_credits_present
+            or candidate_version not in (None,"ordinary","original version","album version","single version","remaster")
+            or _ALTERNATE_ALBUM.search(str(candidate_album or ""))):
+        return False
+    return exact_ordinary_core(p[0], candidate_title)
