@@ -359,7 +359,7 @@ class Dec25LateRecovery(unittest.TestCase):
                 state={}
                 with patch.object(sync,"spotify_request",return_value={"tracks":{"items":[candidate]}}) as req, patch.object(sync,"load_cache",return_value={}), redirect_stdout(StringIO()):
                     actual=sync.find_spotify_track(artist,title,search_variant=attempt,matcher_state=state)
-                self.assertEqual(actual,"spotify:track:synthetic" if ok else None,(artist,title,name,attempt,state.get("reason")))
+                self.assertEqual(actual,"spotify:track:synthetic" if ok else None,(artist,title,name,attempt,state.get("reason"),state.get("rejections")))
                 req.assert_called_once()
 
 if __name__=="__main__":
