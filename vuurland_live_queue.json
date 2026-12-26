@@ -386377,13 +386377,6 @@
     "_v116_fifo_seq": 89772
   },
   {
-    "artist": "Whitelands feat. Dottie",
-    "title": "Tell Me About It",
-    "source": "dkfm_edge",
-    "_v270_retry": true,
-    "_v116_fifo_seq": 89773
-  },
-  {
     "artist": "The Breath Of Life",
     "title": "Deep Blue Land",
     "source": "caprice_darkwave",
@@ -439572,12 +439565,6 @@
     "_v116_fifo_seq": 98375
   },
   {
-    "artist": "Mint Julep",
-    "title": "Mint Julep - All That We'll Ever Be",
-    "source": "dkfm_edge",
-    "_v116_fifo_seq": 98376
-  },
-  {
     "artist": "Halou",
     "title": "Say Yes",
     "source": "caprice_dream_pop",
@@ -456118,5 +456105,184 @@
     "title": "Jumbo",
     "source": "laut_fm_moby_radio",
     "_v116_fifo_seq": 100956
+  },
+  {
+    "artist": "The Black Garden Circus",
+    "title": "Everything is Different",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 100957
+  },
+  {
+    "artist": "Manicure",
+    "title": "Repetition",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 100958
+  },
+  {
+    "artist": "8mm",
+    "title": "Life is Good",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 100959
+  },
+  {
+    "artist": "Department Of Eagles",
+    "title": "Classical Records",
+    "source": "rosa_scotia_radio",
+    "_v116_fifo_seq": 100960
+  },
+  {
+    "artist": "Echo Season",
+    "title": "Vapor Trails",
+    "source": "soma_space_station",
+    "_v116_fifo_seq": 100961
+  },
+  {
+    "artist": "x3d5",
+    "title": "Magnolia Kee",
+    "source": "caprice_idm_ambient",
+    "_v116_fifo_seq": 100962
+  },
+  {
+    "artist": "Dredg",
+    "title": "Upon Returning",
+    "source": "laut_fm_a_perfect_circle_radio",
+    "_v116_fifo_seq": 100963
+  },
+  {
+    "artist": "The Legends",
+    "title": "Change (Bonus Track)",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 100964
+  },
+  {
+    "artist": "Whitelands feat. Dottie",
+    "title": "Tell Me About It",
+    "source": "dkfm_edge",
+    "_v270_retry": true,
+    "_v116_fifo_seq": 89773,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5zVv6skD3mjBQNHVfEhsg7",
+          "title": "Tell Me About It",
+          "artists": [
+            "Whitelands",
+            "deary"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "5irRRSv7l717x7zYzdGtMt",
+          "title": "Tell Me About It",
+          "artists": [
+            "Whitelands",
+            "deary"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "004G3nON9ejsOF4Fnb5eX3",
+          "title": "Everything On Fire",
+          "artists": [
+            "Maia Toakley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4KULAymBBJcPRpk1yO4dOG",
+          "title": "I Remember Everything (feat. Kacey Musgraves)",
+          "artists": [
+            "Zach Bryan",
+            "Kacey Musgraves"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3pD0f7hSJg2XdQ6udw5Tey",
+          "title": "What Goes Around.../...Comes Around (Interlude)",
+          "artists": [
+            "Justin Timberlake"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6M5moMxk4EmYc61DpmpWe5",
+          "title": "Tell Me What It Takes",
+          "artists": [
+            "Soulsister"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0R03f3Axt495bkgGhivLEe",
+          "title": "What Goes Around...Comes Around - Radio Edit",
+          "artists": [
+            "Justin Timberlake"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0IVAlb0cFCH1cQ974iR1TU",
+          "title": "Ms. Fat Booty",
+          "artists": [
+            "Mos Def"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6t7DnGhWIYG7yd9fXCn1Rm",
+          "title": "Housewife",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Tell Me About It Whitelands"
+      ],
+      "replay_query": "Tell Me About It Whitelands",
+      "hints": [
+        {
+          "title": "Tell Me About It",
+          "artists": [
+            "Whitelands",
+            "deary"
+          ],
+          "id": "5zVv6skD3mjBQNHVfEhsg7",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Tell Me About It",
+          "artists": [
+            "Whitelands",
+            "deary"
+          ],
+          "id": "5irRRSv7l717x7zYzdGtMt",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Tell Me About It Whitelands"
+      ],
+      "at": 1798293429,
+      "reason": "title_found_credit_differs"
+    },
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798297029
   }
 ]
