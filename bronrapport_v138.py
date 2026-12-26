@@ -94,8 +94,6 @@ ACTIVE_SOURCES = {
     'soma_dronezone': 'SomaFM Drone Zone',
     'soma_synphaera': 'SomaFM Synphaera Radio',
     'soma_groove_salad_2': 'SomaFM Groove Salad 2',
-    'radio_art_ambient': 'Radio Art - Ambient',
-    'radio_art_ambient_piano': 'Radio Art - Ambient Piano',
     'nicecream_green': 'Nicecream.fm Green',
     'caprice_slowcore': 'Radio Caprice - Slowcore / Sadcore',
     'caprice_indie_twee': 'Radio Caprice - Indie / Twee Pop',
