@@ -6436,6 +6436,14 @@ def find_spotify_track(
         )
 
         spotify_version = spotify_candidate_version(item)
+        # A label-confirmed ordinary vocal counterpart to the Ardor instrumental
+        # has a longer title. Recognize it only on the last existing attempt and
+        # with exact artist/credits, album and ordinary recording identity.
+        if (primary_artist_exact and not missing_feature_count and not guest_only_catalog_match
+                and not solo_collab_fallback and v297.ardor_documented_original(
+                    artist,title,item.get("name",""),(item.get("album") or {}).get("name",""),
+                    spotify_version,search_variant)):
+            spotify_title_base = title_base(title)
         # Exact independently documented December 25 studio/combined releases.
         # These corrections retrieve the whole requested recording; never let
         # the ordinary-version soft fallback substitute a live/demo/remix or
