@@ -77,7 +77,6 @@ SOURCE_NAMES = {
     'nicecream_green': 'Nicecream.fm Green',
     'caprice_slowcore': 'Radio Caprice - Slowcore / Sadcore',
     'caprice_indie_twee': 'Radio Caprice - Indie / Twee Pop',
-    'caprice_abstract_hiphop': 'Radio Caprice - Abstract Hip-Hop',
     'radio_80s80s_darkwave': '80s80s Dark Wave',
     'laut_fm_feist_radio': 'laut.fm Feist Radio',
     'laut_fm_faye_webster_radio': 'laut.fm Faye Webster Radio',
