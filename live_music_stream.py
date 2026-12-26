@@ -157,6 +157,7 @@ BRONNEN = {
     'kexp_astral_plane': 'KEXP Astral Plane',
     'morow_fm': 'Morow FM',
     'laut_fm_prog_fm': 'laut.fm Prog FM',
+    'soma_fluid': 'SomaFM Fluid',
     'kexp_mechanical_breakdown': 'KEXP Mechanical Breakdown',
     'caprice_dream_pop': 'Radio Caprice - Dream Pop',
     'caprice_shoegaze': 'Radio Caprice - Shoegazing',

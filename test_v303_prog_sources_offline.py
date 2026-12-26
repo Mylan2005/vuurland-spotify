@@ -31,8 +31,10 @@ with patch.object(s,"get_laut_fm_station_tracks",return_value=music) as get:
     get.assert_called_once_with("prog_fm","laut.fm Prog FM")
 print("v303: Morow FM and Prog FM routing, real music and station-only filter OK")
 
-assert "soma_fluid" not in s.RADIO_SOURCE_ORDER
-assert "soma_fluid" not in ACTIVE_SOURCES and "soma_fluid" not in BRONNEN
+assert "soma_fluid" in s.RADIO_SOURCE_ORDER
+assert ACTIVE_SOURCES["soma_fluid"] == BRONNEN["soma_fluid"] == "SomaFM Fluid"
+from maak_muziekoverzicht import SOURCE_NAMES
+assert SOURCE_NAMES["soma_fluid"] == "SomaFM Fluid"
 assert "kexp_street_sounds" not in s.RADIO_SOURCE_ORDER
 with patch.object(s,"get_somafm_tracks",return_value=[("Example","Track")]) as get:
     assert s.get_soma_fluid_tracks()==[("Example","Track")]
