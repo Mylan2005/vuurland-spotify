@@ -44,6 +44,44 @@ class Recovery(unittest.TestCase):
             (a/".vuurland_spotify_cache.json").write_text((b/".vuurland_spotify_cache.json").read_text())
             with self.assertRaises(ValueError): r.recover(b,a,expected)
             self.assertEqual(r.blob(b/".vuurland_spotify_cache.json"),expected[".vuurland_spotify_cache.json"])
+
+    def test_partial_snapshot_preserves_index(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            b,a,expected=self.fixture(tmp)
+            (b/"vuurland_sync.py").write_text(
+                "def normalize_match(s): return str(s).lower()\n"
+                "def normalize_radio_artists(s): return [normalize_match(s)]\n"
+                "def v71_core_song_title(s): return normalize_match(s)\n")
+            c=json.loads((b/".vuurland_spotify_cache.json").read_text())
+            c.update({"__playlist_keys":["old|||song"],"__playlist_uris":["spotify:track:synthetic"]})
+            (b/".vuurland_spotify_cache.json").write_text(json.dumps(c))
+            expected[".vuurland_spotify_cache.json"]=r.blob(b/".vuurland_spotify_cache.json")
+            (a/".vuurland_spotify_cache.json").unlink()
+            (a/"vuurland_live_queue.json").write_text("[]")
+            log=Path(tmp)/"technical.log"
+            log.write_text("Sync-state opgeslagen op GitHub.\n"
+                           "v321: Schrijfbestemming Volume 4.\n"
+                           "✅ Toegevoegd: Synthetic - Fictional\n"
+                           "Lokale state als herstelartifact bewaard\n"
+                           "State kon niet veilig naar GitHub worden gepusht\n")
+            r.recover(b,a,expected,technical=log)
+            new=json.loads((b/".vuurland_spotify_cache.json").read_text())
+            self.assertEqual(new["__playlist_keys"],["old|||song","synthetic|||fictional"])
+            self.assertEqual(new["__playlist_uris"],c["__playlist_uris"])
+            self.assertEqual(new["__vuurland_active_playlist_count"],101)
+            self.assertEqual((b/"vuurland_live_queue.json").read_text(),"[]")
+            self.assertIn("URI not verified",(b/r.MARKER).read_text())
+    def test_partial_without_confirmation_fails_closed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            b,a,expected=self.fixture(tmp)
+            (a/".vuurland_spotify_cache.json").unlink()
+            log=Path(tmp)/"technical.log"
+            log.write_text("Sync-state opgeslagen op GitHub.\n")
+            with self.assertRaises(ValueError):
+                r.recover(b,a,expected,technical=log)
+            self.assertEqual(r.blob(b/".vuurland_spotify_cache.json"),expected[".vuurland_spotify_cache.json"])
+            self.assertFalse((b/r.MARKER).exists())
+
     def test_retry_fetch_without_spotify(self):
         yml=(Path(__file__).parent/".github/workflows/vuurland.yml").read_text()
         start=yml.index("          push_state() {")
