@@ -19,6 +19,7 @@ DARK_EDGE_BLOCKED_ARTISTS = frozenset({
     "fat dog",
     # Expliciete gebruikersuitsluiting, 2026-12-24: alle bronnen.
     "beastie boys", "the beastie boys",
+    "the prodigy",  # Owner feedback: all future source additions, not the distinct rapper Prodigy.
 })
 
 # v313: owner feedback 2026-12-15. Small, explicit taste exclusions across
