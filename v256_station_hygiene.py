@@ -45,6 +45,16 @@ def non_music_fragment(source, artist, title):
             return True
         if a in {"laut.fm", "laut fm"} and t in {"nachrichten & wetter", "nachrichten und wetter", "nachrichten", "wetter", "werbung"}:
             return True
+    # laut.fm station end-of-year bumpers: official/public metadata shows
+    # the same "Danke <year>" marker under several station identities.
+    # Match the exact station credit, not a genuine song named Danke.
+    if re.fullmatch(r"danke\s+(?:19|20)\d{2}", t):
+        if a in {"1000 e", "1000-e", "1000e"} and source in {None, "laut_fm_1000_e"}:
+            return True
+        if isinstance(source, str) and source.startswith("laut_fm_"):
+            compact = lambda value: re.sub(r"[^a-z0-9]+", "", value.casefold())
+            if compact(a) == compact(source[len("laut_fm_"):]):
+                return True
     # Station-only credits verified in public radio listings.
     if source == "rosa_scotia_radio" and a == "rosa scotia radio":
         if re.fullmatch(r"station\s+id\s*\d*", t):

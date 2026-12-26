@@ -252,6 +252,14 @@ _DEC25_CORRECTIONS={
     # https://decayfm.com/new-tracks-weekend/new-tracks-weekend-september-9-11-2022/
     # https://staircaseparadox.wordpress.com/2022/02/
     ("rave down","staircase paradox - 19-91"):("Staircase Paradox","19/91"),
+    # Dec 26: artist/label discographies independently verify these full titles.
+    # seapowerband.com/news and official store, Andrew Bird artist Bandcamp,
+    # Sony Music UK, Milky Chance official album, Domino 2025 reissue.
+    ("british sea power","carrion"):("Sea Power","Carrion"),
+    ("andrew bird","a nervous tic motion"):("Andrew Bird","A Nervous Tic Motion of the Head to the Left"),
+    ("lizzy mcalpine","ceilings platz 88"):("Lizzy McAlpine","ceilings"),
+    ("milky chance","living in a haze.ogg"):("Milky Chance","Living In A Haze"),
+    ("franz ferdinand","evil and a heathen (album version)"):("Franz Ferdinand","Evil And A Heathen"),
 }
 _DEC25_ALBUMS={
     ("crawl across the sky","breathless iii: prosópon"):"The Void Alone",
@@ -265,6 +273,11 @@ _DEC25_ALBUMS={
     ("sigur rós","andvari"):"Takk...",
     ("sigur ros","andvari"):"Takk...",
     ("staircase paradox","19/91"):"19/91",
+    ("sea power","carrion"):"The Decline of British Sea Power",
+    ("andrew bird","a nervous tic motion of the head to the left"):"The Mysterious Production of Eggs",
+    ("lizzy mcalpine","ceilings"):"five seconds flat",
+    ("milky chance","living in a haze"):"Living In A Haze",
+    ("franz ferdinand","evil and a heathen"):"You Could Have It So Much Better",
 }
 # Distinct edited/remixed versions reported later that evening. Independent
 # metadata confirms the version labels, but not current Spotify availability.
@@ -274,6 +287,13 @@ _DEC25_VERSION_HINTS = {
     ("deerhunter","timebendsedit"): ("Timebends","Timebends","Edit"),
     ("deerhunter","timebendsradioedit"): ("Timebends","Timebends","Radio Edit"),
 }
+
+def dec26_exact_studio(artist,title):
+    return (str(artist).strip().casefold(),str(title).strip().casefold()) in {
+        ("sea power","carrion"), ("andrew bird","a nervous tic motion of the head to the left"),
+        ("lizzy mcalpine","ceilings"), ("milky chance","living in a haze"),
+        ("franz ferdinand","evil and a heathen"),
+    }
 
 def reviewed_version_key(artist,title):
     return identity(artist), identity(title)
@@ -343,6 +363,11 @@ def release_metadata(artist,title):
     # confirms Clairo's vocal performance on this exact recording.
     a,t=_DEC15.get((a.casefold(),t.casefold()),(a,t))
     a,t=_DEC25_CORRECTIONS.get((a.casefold(),t.casefold()),(a,t))
+    # Factory FAC 293: the England New Order credit is the documented
+    # New Order single; preserve the exact named Subbuteo Mix and remove only
+    # the observed release-year annotation. Do not equate alternate mixes.
+    if (a.casefold(),t.casefold()) == ("england new order","world in motion (subbuteo mix) (1990)"):
+        a,t="New Order","World In Motion (Subbuteo Mix)"
     # Projekt confirms the exact instrumental mix on the remastered Ardor.
     # https://www.projekt.com/store/product/pro00205/
     if (a.casefold(),t.casefold()) == ("love spirals downwards","i could find it (instrumental)"):
@@ -365,6 +390,25 @@ def release_metadata(artist,title):
     if m and m[3] and re.fullmatch(r"(?:radio edit|single edit|original mix|extended mix|(?:19|20)\d{2} demo)",m[3].strip(),re.I):
         t=m[1].strip()+" ("+m[3].strip()+")"
     return a,t
+
+def radio_delivery_title(title):
+    """Late search rescue for explicit delivery artifacts, never arbitrary truncation."""
+    raw=str(title or "").strip()
+    # Very clear file extension attached to a multiword title; no compound
+    # recording, feature or performance qualifier is removed by this helper.
+    m=re.fullmatch(r"(.{5,})\.(?:ogg|mp3|flac|wav|m4a|aac)",raw,re.I)
+    if m and len(m[1].split())>=2 and len(identity(m[1]))>=8:
+        core=m[1].strip()
+    else:
+        # German radio chart positions: explicit Platz followed by 1–3 digits.
+        m=re.fullmatch(r"(.{4,}?)\s+Platz\s+[1-9]\d{0,2}",raw,re.I)
+        if not m:
+            return None
+        core=m[1].strip()
+    if not core or _EDITION.search(core) or re.search(r"[/\\\[\]()]|\b(?:part|pt|movement|medley|feat|ft|featuring)\b",core,re.I):
+        return None
+    return core
+
 
 def clock_query_title(title):
     m=_CLOCK.fullmatch(str(title).strip())
@@ -422,6 +466,9 @@ def release_query(artist,title,state,attempt,protected=False):
     a,t=release_metadata(artist,title)
     def q(v): return '"'+str(v).replace('"',' ').strip()+'"'
     options=[]
+    if (a.casefold(), t.casefold()) == ("new order","world in motion (subbuteo mix)"):
+        options.extend([f'artist:{q(a)} track:{q("World In Motion")} {q("Subbuteo Mix")}',
+                        f'artist:{q(a)} album:{q("World In Motion")} track:{q(t)}'])
     if is_ardor_instrumental(a,t):
         options.extend([f'artist:{q(a)} album:{q("Ardor")} track:{q("I Could Find It")} instrumental',
                         f'artist:{q(a)} album:{q("Ardor")} track:{q("I Could Find It")}'])
@@ -447,7 +494,7 @@ def release_query(artist,title,state,attempt,protected=False):
             options.extend([f'artist:{q(a)} track:{q(core)} {q("Radio Edit")}',
                             f'{q(a)} {q(core)} {q("Edit")}'])
     if not protected:
-        for alternative in (bonus_track_query_title(t),slash_query_title(t),blog_prefix_query_title(t)):
+        for alternative in (radio_delivery_title(t),bonus_track_query_title(t),slash_query_title(t),blog_prefix_query_title(t)):
             if alternative:
                 options.extend([f'artist:{q(a)} track:{q(alternative)}',f'{q(a)} {q(alternative)}'])
     if key in _DEC15_HINTS:

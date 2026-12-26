@@ -20,7 +20,7 @@ from v256_station_hygiene import non_music_fragment as v256_non_music_fragment, 
 from v214_processed_history import preserve_processed_playlist_history
 from v215_multi_version_guard import has_unrequested_performance_modifiers
 from v243_remix_fallback import safe_remix_original_fallback, mix_parts as v243_mix_parts, canonical_mix as v243_canonical_mix, exact_mix_label as v243_exact_mix_label, original_mix_query as v243_original_mix_query
-from v243_remix_fallback import ordinary_version_parts as v327_version_parts, ordinary_version_query as v327_version_query, safe_version_original_fallback as v327_original_allowed
+from v243_remix_fallback import ordinary_version_parts as v327_version_parts, ordinary_version_query as v327_version_query, safe_version_original_fallback as v327_original_allowed, exact_ordinary_core as v328_exact_ordinary_core
 from v260_named_remix_search import original_search_hint
 import v263_matcher_core as v263
 import v264_adaptive_matcher as v264
@@ -3356,6 +3356,12 @@ def find_spotify_track(
     artist, title = v297.radio_metadata(artist, title)
     artist, title = v297.encoding_metadata(artist, title)
     artist, title = v297.release_metadata(artist, title)
+    # Retry-only cleanup of explicit radio file/position annotations. The
+    # original queue identity remains untouched; exact title/credit validation
+    # below is stricter for this rescue than for normal search results.
+    _v328_noise_core = v297.radio_delivery_title(title) if search_variant >= 1 else None
+    if _v328_noise_core:
+        title = _v328_noise_core
     title = v316.canonical(title)
     title = v243_canonical_mix(title)
     title = v293.bonus_title(title) or title
@@ -6452,6 +6458,15 @@ def find_spotify_track(
         )
 
         spotify_version = spotify_candidate_version(item)
+        if _v328_noise_core or v297.dec26_exact_studio(artist,title):
+            if (not primary_artist_exact or missing_feature_count or guest_only_catalog_match
+                    or solo_collab_fallback or len(spotify_artist_objects) != 1
+                    or spotify_version not in (None,"ordinary","original version","album version","single version","remaster")
+                    or not v328_exact_ordinary_core(title, item.get("name", ""))
+                    or re.search(r"\b(?:live|acoustic|unplugged|demos?|remixes?|karaoke|tribute|covers|instrumental|sessions?)\b",
+                                 str((item.get("album") or {}).get("name","")),re.I)):
+                v268.reject(matcher_state,item,"radio_delivery_exact_recording_guard")
+                continue
         # A label-confirmed ordinary vocal counterpart to the Ardor instrumental
         # has a longer title. Recognize it only on the last existing attempt and
         # with exact artist/credits, album and ordinary recording identity.
@@ -10697,7 +10712,7 @@ def sync():
         return (isinstance(a, str) and isinstance(t, str)
                 and source in FIFO_SOURCE_ORDER and _v47_key(a, t) == key
                 and key not in seen and key not in playlist_keys
-                and _v194_eligible(a, t) and not global_music_reject_reason(a, t))
+                and _v194_eligible(a, t) and not v276_non_music(source, a, t) and not global_music_reject_reason(a, t))
     _v316_reopened = v295.reopen_observed(_audit, cache, live_queue, _v47_key, _v316_audit_allowed)
     if _v316_reopened:
         print(f"♻️ v316: {_v316_reopened} oude missers opnieuw voor audit ingepland.")

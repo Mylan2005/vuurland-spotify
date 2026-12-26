@@ -380,5 +380,72 @@ class Dec25LateRecovery(unittest.TestCase):
                 self.assertEqual(actual,"spotify:track:synthetic" if ok else None,(artist,title,name,attempt,state.get("reason"),state.get("rejections")))
                 req.assert_called_once()
 
+
+class Dec26DeliveryRecovery(unittest.TestCase):
+    def test_metadata_and_delivery_guards(self):
+        from v203_matcher_upgrade_requeue import applicable_rules
+        examples=[
+            ("British Sea Power","Carrion","Sea Power","Carrion"),
+            ("Andrew Bird","A Nervous Tic Motion","Andrew Bird","A Nervous Tic Motion of the Head to the Left"),
+            ("Lizzy McAlpine","Ceilings Platz 88","Lizzy McAlpine","ceilings"),
+            ("Milky Chance","Living In A Haze.ogg","Milky Chance","Living In A Haze"),
+            ("Franz Ferdinand","Evil And A Heathen (Album Version)","Franz Ferdinand","Evil And A Heathen"),
+            ("England New Order","World In Motion (Subbuteo Mix) (1990)","New Order","World In Motion (Subbuteo Mix)"),
+        ]
+        for a,t,credit,title in examples:
+            self.assertEqual(v.release_metadata(a,t),(credit,title))
+            self.assertIn("v310_release_retrieval",applicable_rules(a,t))
+        for t,core in [
+            ("Synthetic Long Melody.ogg","Synthetic Long Melody"),
+            ("Synthetic Long Melody.flac","Synthetic Long Melody"),
+            ("Synthetic Long Melody Platz 88","Synthetic Long Melody"),
+            ("Ceilings Platz 88","Ceilings"),
+        ]:
+            self.assertEqual(v.radio_delivery_title(t),core)
+            self.assertIn(core,v.release_query("Synthetic Artist",t,{},1))
+        for t in ("Song (Live).ogg","Song Part II.ogg","RYD / DARK RED.ogg","Platz 88","Song 88","Songplatz 88","mp3","1990","Song (Live) Platz 88"):
+            self.assertIsNone(v.radio_delivery_title(t),t)
+
+    def test_actual_production_recovery_and_non_music(self):
+        import os,tempfile
+        from unittest.mock import patch
+        from contextlib import redirect_stdout
+        from io import StringIO
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,
+                {"VUURLAND_DATA_DIR":tmp,"SPOTIFY_CLIENT_ID":"offline"}):
+            import vuurland_sync as live
+            def check(a,t,credit,name,expected,attempt=2,album="Synthetic Album",extra=()):
+                row={"name":name,"artists":[{"name":artist} for artist in (credit,*extra)],
+                     "uri":"spotify:track:synthetic","id":"synthetic","album":{"name":album},"is_playable":True}
+                state={}
+                with patch.object(live,"spotify_request",return_value={"tracks":{"items":[row]}}) as req, \
+                     patch.object(live,"load_cache",return_value={}), redirect_stdout(StringIO()):
+                    result=live.find_spotify_track(a,t,search_variant=attempt,matcher_state=state)
+                self.assertEqual(result,expected,(a,t,credit,name,state.get("reason"),state.get("rejections")))
+                req.assert_called_once()
+            for a,t,credit,title in (
+                ("British Sea Power","Carrion","Sea Power","Carrion"),
+                ("Andrew Bird","A Nervous Tic Motion","Andrew Bird","A Nervous Tic Motion of the Head to the Left"),
+                ("Lizzy McAlpine","Ceilings Platz 88","Lizzy McAlpine","ceilings"),
+                ("Milky Chance","Living In A Haze.ogg","Milky Chance","Living In A Haze"),
+                ("Franz Ferdinand","Evil And A Heathen (Album Version)","Franz Ferdinand","Evil And A Heathen"),
+                ("Synthetic Artist","Synthetic Long Melody.ogg","Synthetic Artist","Synthetic Long Melody"),
+                ("Synthetic Artist","Synthetic Long Melody Platz 88","Synthetic Artist","Synthetic Long Melody"),
+            ):
+                check(a,t,credit,title,"spotify:track:synthetic")
+                check(a,t,"Unrelated Artist",title,None)
+                check(a,t,credit,title+" (Live)",None)
+                check(a,t,credit,title+" Part II",None)
+                check(a,t,credit,title,None,extra=("Unrequested Artist",))
+            check("England New Order","World in Motion (Subbuteo Mix) (1990)","New Order","World in Motion (Subbuteo Mix)","spotify:track:synthetic")
+            check("England New Order","World in Motion (Subbuteo Mix) (1990)","New Order","World in Motion (Other Mix)",None)
+            check("England New Order","World in Motion (Subbuteo Mix) (1990)","New Order","World in Motion","spotify:track:synthetic")
+            self.assertTrue(live.v276_non_music("laut_fm_1000_e","1000 E","Danke 2026"))
+            self.assertTrue(live.v276_non_music("laut_fm_1000melodien","1000 Melodien","Danke 2026"))
+            self.assertFalse(live.v276_non_music("laut_fm_1000_e","Real Artist","Danke 2026"))
+            with patch.object(live,"spotify_request") as req:
+                self.assertIsNone(live.find_spotify_track("1000 E","Danke 2026",search_variant=2))
+                req.assert_not_called()
+
 if __name__=="__main__":
     unittest.main()
