@@ -68,7 +68,6 @@ BRONNEN = {
     'soma_poptron': 'SomaFM PopTron',
     'laut_fm_planet80s': 'laut.fm Planet 80s',
     'laut_fm_077radio': 'laut.fm 077 Radio',
-    'soma_underground80s': 'SomaFM Underground 80s',
     'soma_groove_salad_classic': 'SomaFM Groove Salad Classic',
     'soma_space_station': 'SomaFM Space Station Soma',
     'soma_deep_space_one': 'SomaFM Deep Space One',
