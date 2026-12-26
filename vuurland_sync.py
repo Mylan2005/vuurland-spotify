@@ -5741,6 +5741,13 @@ def find_spotify_track(
             item = dict(item, name=_v297_title)
         v277_raw_name = item.get("name", "")
         _v316_candidate_title = v243_canonical_mix(v316.canonical(v277_raw_name))
+        _instrumental_core, _instrumental_label = v261_version_parts(_v316_candidate_title)
+        if _instrumental_label == "instrumental":
+            # The source already canonicalizes pure Instrumental Mix/Version;
+            # catalog metadata must use the same label so the mix word cannot
+            # be misclassified as a different remix. All compound modifiers
+            # in the core remain available to the existing performance guard.
+            _v316_candidate_title = _instrumental_core + " (Instrumental)"
         if _v316_candidate_title != v277_raw_name:
             item = dict(item, name=_v316_candidate_title)
         v277_bonus = None
@@ -6436,6 +6443,14 @@ def find_spotify_track(
         )
 
         spotify_version = spotify_candidate_version(item)
+        # A label-confirmed ordinary vocal counterpart to the Ardor instrumental
+        # has a longer title. Recognize it only on the last existing attempt and
+        # with exact artist/credits, album and ordinary recording identity.
+        if (primary_artist_exact and not missing_feature_count and not guest_only_catalog_match
+                and not solo_collab_fallback and v297.ardor_documented_original(
+                    artist,title,item.get("name",""),(item.get("album") or {}).get("name",""),
+                    spotify_version,search_variant)):
+            spotify_title_base = title_base(title)
         # Exact independently documented December 25 studio/combined releases.
         # These corrections retrieve the whole requested recording; never let
         # the ordinary-version soft fallback substitute a live/demo/remix or

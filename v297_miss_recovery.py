@@ -247,6 +247,11 @@ _DEC25_CORRECTIONS={
     # name, not track 8 Gong. Artist: sigurros.com/music/takk/
     ("sigur ros","gong endir"):("Sigur Rós","Andvari"),
     ("sigur rós","gong endir"):("Sigur Rós","Andvari"),
+    # DKFM advertises the independent Rave Down label compilation; the
+    # artist's own February 2022 release confirms the entire title 19/91.
+    # https://decayfm.com/new-tracks-weekend/new-tracks-weekend-september-9-11-2022/
+    # https://staircaseparadox.wordpress.com/2022/02/
+    ("rave down","staircase paradox - 19-91"):("Staircase Paradox","19/91"),
 }
 _DEC25_ALBUMS={
     ("crawl across the sky","breathless iii: prosópon"):"The Void Alone",
@@ -259,6 +264,7 @@ _DEC25_ALBUMS={
     ("vic chesnutt","flirted with you all my life"):"At The Cut",
     ("sigur rós","andvari"):"Takk...",
     ("sigur ros","andvari"):"Takk...",
+    ("staircase paradox","19/91"):"19/91",
 }
 # Distinct edited/remixed versions reported later that evening. Independent
 # metadata confirms the version labels, but not current Spotify availability.
@@ -281,6 +287,11 @@ def dec25_retry_relevant(artist,title):
 
 def reviewed_version_matches(artist,title,candidate):
     key=reviewed_version_key(artist,title)
+    if key == ("staircaseparadox","1991") and str(title).strip() in {"19/91","19-91"}:
+        from v316_remaster import parts
+        raw = str(candidate).strip()
+        p = parts(raw)
+        return (p[0] if p else raw) in {"19/91","19-91"}
     if key not in _DEC25_VERSION_HINTS:
         return True
     # Exact title plus named mix/edit; no ordinary, other remix or live fallback.
@@ -332,6 +343,10 @@ def release_metadata(artist,title):
     # confirms Clairo's vocal performance on this exact recording.
     a,t=_DEC15.get((a.casefold(),t.casefold()),(a,t))
     a,t=_DEC25_CORRECTIONS.get((a.casefold(),t.casefold()),(a,t))
+    # Projekt confirms the exact instrumental mix on the remastered Ardor.
+    # https://www.projekt.com/store/product/pro00205/
+    if (a.casefold(),t.casefold()) == ("love spirals downwards","i could find it (instrumental)"):
+        t="I Could Find It (Instrumental Mix)"
     # Hard Hands/Columbia 1999 single credits both Leftfield and Afrika
     # Bambaataa. The radio 12-inch label does NOT identify which named remix.
     # https://released.co.uk/collections/electro/products/leftfield-bambaataa-afrika-shox-12-uk
@@ -381,12 +396,35 @@ def slash_truncated_equal(left,right):
     b=re.findall(r"[^\W_]+",str(right).casefold(),re.UNICODE)
     return bool(len(b)>len(a) and len(a[-1])>=4 and a[:-1]==b[:len(a)-1] and b[len(a)-1].startswith(a[-1]))
 
+def is_ardor_instrumental(artist,title):
+    return identity(artist) == "lovespiralsdownwards" and identity(title) in {
+        "icouldfinditinstrumental","icouldfinditinstrumentalmix"}
+
+
+def ardor_documented_original(artist,title,candidate,album,version,attempt):
+    """Projekt and the band document this alternate title for the vocal take."""
+    if not is_ardor_instrumental(artist,title) or attempt < 2:
+        return False
+    if version not in (None,"ordinary","remaster","original version","album version","single version"):
+        return False
+    from v316_remaster import parts
+    raw=str(candidate).strip()
+    p=parts(raw)
+    if p:
+        raw=p[0]
+    return (raw.casefold()=="i could find it only by chance"
+            and identity(album) in {"ardor","ardorremasteredreissue","ardorremastered"})
+
+
 def release_query(artist,title,state,attempt,protected=False):
     if attempt<1:
         return None
     a,t=release_metadata(artist,title)
     def q(v): return '"'+str(v).replace('"',' ').strip()+'"'
     options=[]
+    if is_ardor_instrumental(a,t):
+        options.extend([f'artist:{q(a)} album:{q("Ardor")} track:{q("I Could Find It")} instrumental',
+                        f'artist:{q(a)} album:{q("Ardor")} track:{q("I Could Find It")}'])
     key=(a.casefold(),t.casefold())
     reviewed_version=_DEC25_VERSION_HINTS.get(reviewed_version_key(a,t))
     album=_DEC25_ALBUMS.get(key) or _DEC15_HINTS.get(key) or _RELEASE_HINTS.get(key) or (reviewed_version[0] if reviewed_version else None)
