@@ -312,7 +312,7 @@ class Dec25LateRecovery(unittest.TestCase):
             examples=[
                 ("Vic Chesnutt","Said the Gramophone's Best of 2009, Flirted With You All My Life","Flirted With You All My Life","Vic Chesnutt","At The Cut",["Flirted With You All My Life (Live)"]),
                 ("Sigur Ros","Gong Endir","Andvari","Sigur Rós","Takk...",["Gong","Andvari (Live)"]),
-                ("Editors","Papillon (L'Amour La Morgue remix)","Papillon - L'Amour La Morgue Remix","Editors","Papillon",["Papillon","Papillon (Tiësto Remix)"]),
+                ("Editors","Papillon (L'Amour La Morgue remix)","Papillon - L'Amour La Morgue Remix","Editors","Papillon",["Papillon (Tiësto Remix)","Papillon (Live)"]),
                 ("Deerhunter","Timebends (Edit)","Timebends - Edit","Deerhunter","Timebends",["Timebends","Timebends (Live)"]),
             ]
             for artist,title,match,credit,album,wrong_titles in examples:
@@ -325,6 +325,12 @@ class Dec25LateRecovery(unittest.TestCase):
                         actual=sync.find_spotify_track(artist,title,search_variant=2)
                     self.assertEqual(actual,expected,(artist,title,candidate_title,candidate_artist))
                     req.assert_called_once()
+            candidate={"name":"Papillon","artists":[{"name":"Editors"}],"uri":"spotify:track:synthetic","id":"synthetic","album":{"name":"In This Light and on This Evening"},"is_playable":True}
+            for attempt,expected in [(0,None),(2,"spotify:track:synthetic")]:
+                with patch.object(sync,"spotify_request",return_value={"tracks":{"items":[candidate]}}) as req, patch.object(sync,"load_cache",return_value={}), redirect_stdout(StringIO()):
+                    actual=sync.find_spotify_track("Editors","Papillon (L\u0027Amour La Morgue remix)",search_variant=attempt)
+                self.assertEqual(actual,expected)
+                req.assert_called_once()
 
 if __name__=="__main__":
     unittest.main()

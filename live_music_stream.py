@@ -94,7 +94,6 @@ BRONNEN = {
     'laut_fm_a_perfect_circle_radio': 'laut.fm A Perfect Circle Radio',
     'laut_fm_puscifer_radio': 'laut.fm Puscifer Radio',
     'laut_fm_stone_prog': 'laut.fm Stone Prog',
-    'soma_dronezone': 'SomaFM Drone Zone',
     'soma_synphaera': 'SomaFM Synphaera Radio',
     'soma_groove_salad_2': 'SomaFM Groove Salad 2',
     'nicecream_green': 'Nicecream.fm Green',

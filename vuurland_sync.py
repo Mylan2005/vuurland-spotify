@@ -19,7 +19,7 @@ from vuurland_music_policy import global_music_reject_reason
 from v256_station_hygiene import non_music_fragment as v256_non_music_fragment, britannia_heavy_caution as v256_britannia_heavy_caution
 from v214_processed_history import preserve_processed_playlist_history
 from v215_multi_version_guard import has_unrequested_performance_modifiers
-from v243_remix_fallback import safe_remix_original_fallback
+from v243_remix_fallback import safe_remix_original_fallback, mix_parts as v243_mix_parts, canonical_mix as v243_canonical_mix, exact_mix_label as v243_exact_mix_label, original_mix_query as v243_original_mix_query
 from v260_named_remix_search import original_search_hint
 import v263_matcher_core as v263
 import v264_adaptive_matcher as v264
@@ -212,7 +212,7 @@ DKFM_SHOEGAZE_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmshoegazeradio/play
 DKFM_CLASSIC_SOURCE_URL = "https://onlineradiobox.com/ca/dkfmclassic/playlist/?lang=nl"
 
 # Zelfde volgorde voor live-queue, lege rondes en eerlijke v97-fallback.
-RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown", "caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock", "black_corvette", "soma_digitalis", "kexp_pacific_notions", "soma_lush", "soma_indiepop", "laut_fm_diiv", "laut_fm_beach_house_radio", "laut_fm_slowdive_radio", "laut_fm_cocteau_twins_radio", "laut_fm_current_joys_radio", "laut_fm_mazzy_star_radio", "laut_fm_cigarettes_after_sex_radio", "laut_fm_m83_radio", "laut_fm_beabadoobee_radio", "laut_fm_alex_g_radio", "laut_fm_mac_demarco_radio", "laut_fm_editors_radio", "laut_fm_interpol_radio", "laut_fm_fontaines_d_c_radio", "laut_fm_placebo_radio", "laut_fm_joy_division_radio", "laut_fm_new_order_radio", "laut_fm_nothing_but_thieves_radio", "laut_fm_depeche_mode_radio", "laut_fm_black_country_new_road_radio", "laut_fm_bon_iver_radio", "laut_fm_big_thief_radio", "laut_fm_phoebe_bridgers_radio", "laut_fm_boygenius_radio", "laut_fm_sufjan_stevens_radio", "laut_fm_elliott_smith_radio", "laut_fm_jeff_buckley_radio", "laut_fm_mitski_radio", "laut_fm_hozier_radio", "laut_fm_michael_kiwanuka_radio", "laut_fm_massive_attack_radio", "laut_fm_portishead_radio", "laut_fm_blood_orange_radio", "laut_fm_boards_of_canada_radio", "laut_fm_alt_j_radio", "laut_fm_clairo_radio", "laut_fm_mgmt_radio", "laut_fm_popklub", "laut_fm_a_passing_feeling", "laut_fm_indieandmore", "laut_fm_schallgrenzen", "laut_fm_radioaktiv", "laut_fm_herzrasenfm", "laut_fm_the_cure_radio", "laut_fm_radiohead_radio", "laut_fm_my_bloody_valentine_radio", "laut_fm_the_smiths_radio", "laut_fm_death_cab_for_cutie_radio", "laut_fm_tame_impala_radio", "laut_fm_a_motionradio", "laut_fm_the_clash_of_music", "laut_fm_schneeweissfm", "rosa_scotia_radio", "laut_fm_rockthefolk", "oui_fm_acoustic", "flux_elektro", "flux_finest", "onefm_underground", "laut_fm_royalfm", "laut_fm_1000_e", "laut_fm_zoo", "laut_fm_alternative_radio", "laut_fm_boombarradio", "fip_electro", "dirty_radio", "soma_beatblender", "george_chillsville", "loudrift", "rb_modern", "laut_fm_sza_radio", "laut_fm_mac_miller_radio", "laut_fm_daniel_caesar_radio", "laut_fm_pink_floyd_radio", "laut_fm_led_zeppelin_radio", "urban_hit_love", "laut_fm_don_toliver_radio", "laut_fm_phantogram_radio", "laut_fm_trentemoller_radio", "soma_groove_salad", "dreamscape_radio", "soma_cliqhop", "soma_poptron", "laut_fm_planet80s", "laut_fm_077radio", "soma_underground80s", "soma_groove_salad_classic", "soma_space_station", "soma_deep_space_one", "caprice_britpop", "caprice_new_wave", "caprice_chamber_pop", "caprice_idm_ambient", "caprice_downtempo", "caprice_art_rock", "caprice_gothic_rock", "caprice_synthpop", "egofm_flash", "sunshine_peaceful_beats", "neo_soul_cafe", "ella_jazz_hop", "laut_fm_bristol_sound", "laut_fm_trip_hop", "laut_fm_downtempo", "laut_fm_tallest_man_on_earth", "laut_fm_tool_radio", "laut_fm_a_perfect_circle_radio", "laut_fm_puscifer_radio", "laut_fm_stone_prog", "soma_dronezone", "soma_synphaera", "soma_groove_salad_2", "nicecream_green", "caprice_slowcore", "caprice_indie_twee", "caprice_abstract_hiphop", "radio_80s80s_darkwave", "laut_fm_feist_radio", "laut_fm_faye_webster_radio", "laut_fm_neutral_milk_hotel_radio", "laut_fm_moby_radio", "laut_fm_brent_faiyaz_radio", "laut_fm_partynextdoor_radio")  # 175 live bronnen; nieuwe bronnen achteraan, bestaande volgorde behouden.
+RADIO_SOURCE_ORDER = ("vuurland", "mellow_mix", "big_sonic_heaven", "radio_x_chilled", "dreampop_radio", "indie_select", "dkfm_edge", "dark_edge", "dkfm_shoegaze", "dkfm_classic", "egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown", "caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock", "black_corvette", "soma_digitalis", "kexp_pacific_notions", "soma_lush", "soma_indiepop", "laut_fm_diiv", "laut_fm_beach_house_radio", "laut_fm_slowdive_radio", "laut_fm_cocteau_twins_radio", "laut_fm_current_joys_radio", "laut_fm_mazzy_star_radio", "laut_fm_cigarettes_after_sex_radio", "laut_fm_m83_radio", "laut_fm_beabadoobee_radio", "laut_fm_alex_g_radio", "laut_fm_mac_demarco_radio", "laut_fm_editors_radio", "laut_fm_interpol_radio", "laut_fm_fontaines_d_c_radio", "laut_fm_placebo_radio", "laut_fm_joy_division_radio", "laut_fm_new_order_radio", "laut_fm_nothing_but_thieves_radio", "laut_fm_depeche_mode_radio", "laut_fm_black_country_new_road_radio", "laut_fm_bon_iver_radio", "laut_fm_big_thief_radio", "laut_fm_phoebe_bridgers_radio", "laut_fm_boygenius_radio", "laut_fm_sufjan_stevens_radio", "laut_fm_elliott_smith_radio", "laut_fm_jeff_buckley_radio", "laut_fm_mitski_radio", "laut_fm_hozier_radio", "laut_fm_michael_kiwanuka_radio", "laut_fm_massive_attack_radio", "laut_fm_portishead_radio", "laut_fm_blood_orange_radio", "laut_fm_boards_of_canada_radio", "laut_fm_alt_j_radio", "laut_fm_clairo_radio", "laut_fm_mgmt_radio", "laut_fm_popklub", "laut_fm_a_passing_feeling", "laut_fm_indieandmore", "laut_fm_schallgrenzen", "laut_fm_radioaktiv", "laut_fm_herzrasenfm", "laut_fm_the_cure_radio", "laut_fm_radiohead_radio", "laut_fm_my_bloody_valentine_radio", "laut_fm_the_smiths_radio", "laut_fm_death_cab_for_cutie_radio", "laut_fm_tame_impala_radio", "laut_fm_a_motionradio", "laut_fm_the_clash_of_music", "laut_fm_schneeweissfm", "rosa_scotia_radio", "laut_fm_rockthefolk", "oui_fm_acoustic", "flux_elektro", "flux_finest", "onefm_underground", "laut_fm_royalfm", "laut_fm_1000_e", "laut_fm_zoo", "laut_fm_alternative_radio", "laut_fm_boombarradio", "fip_electro", "dirty_radio", "soma_beatblender", "george_chillsville", "loudrift", "rb_modern", "laut_fm_sza_radio", "laut_fm_mac_miller_radio", "laut_fm_daniel_caesar_radio", "laut_fm_pink_floyd_radio", "laut_fm_led_zeppelin_radio", "urban_hit_love", "laut_fm_don_toliver_radio", "laut_fm_phantogram_radio", "laut_fm_trentemoller_radio", "soma_groove_salad", "dreamscape_radio", "soma_cliqhop", "soma_poptron", "laut_fm_planet80s", "laut_fm_077radio", "soma_underground80s", "soma_groove_salad_classic", "soma_space_station", "soma_deep_space_one", "caprice_britpop", "caprice_new_wave", "caprice_chamber_pop", "caprice_idm_ambient", "caprice_downtempo", "caprice_art_rock", "caprice_gothic_rock", "caprice_synthpop", "egofm_flash", "sunshine_peaceful_beats", "neo_soul_cafe", "ella_jazz_hop", "laut_fm_bristol_sound", "laut_fm_trip_hop", "laut_fm_downtempo", "laut_fm_tallest_man_on_earth", "laut_fm_tool_radio", "laut_fm_a_perfect_circle_radio", "laut_fm_puscifer_radio", "laut_fm_stone_prog", "soma_synphaera", "soma_groove_salad_2", "nicecream_green", "caprice_slowcore", "caprice_indie_twee", "caprice_abstract_hiphop", "radio_80s80s_darkwave", "laut_fm_feist_radio", "laut_fm_faye_webster_radio", "laut_fm_neutral_milk_hotel_radio", "laut_fm_moby_radio", "laut_fm_brent_faiyaz_radio", "laut_fm_partynextdoor_radio")  # 174 live bronnen; nieuwe bronnen achteraan, bestaande volgorde behouden.
 # Duyster is een archief, geen negende live radiofeed.
 FIFO_SOURCE_ORDER = RADIO_SOURCE_ORDER + ("duyster",)
 
@@ -3356,6 +3356,7 @@ def find_spotify_track(
     artist, title = v297.encoding_metadata(artist, title)
     artist, title = v297.release_metadata(artist, title)
     title = v316.canonical(title)
+    title = v243_canonical_mix(title)
     title = v293.bonus_title(title) or title
     _v238_radio_duo = _v238_re.fullmatch(r"\s*(.{2,}?)\s+x\s+(.{2,}?)\s*", str(artist or ""))
 
@@ -4549,6 +4550,14 @@ def find_spotify_track(
                 matcher_state["strategy"] = "distinct_final_retry"
                 print("🔎 v292: herhaalde zoekquery vervangen door een nieuwe strategie.")
     if not catalog_id:
+        _v243_query_title = title
+        if featured_bare_remix and v265.featured_remix_core(title):
+            _v243_query_title = v265.featured_remix_core(title) + " (Remix)"
+        _v243_last_query = v243_original_mix_query(primary_search_artist, _v243_query_title, matcher_state, search_variant)
+        if _v243_last_query:
+            query = _v243_last_query
+            matcher_state["strategy"] = "v243_original_mix_last_resort"
+    if not catalog_id:
         _v316_query = v316.query(spotify_search_artist, title, matcher_state, search_variant)
         if _v316_query:
             query = _v316_query
@@ -5731,7 +5740,7 @@ def find_spotify_track(
         if _v297_title != item.get("name", ""):
             item = dict(item, name=_v297_title)
         v277_raw_name = item.get("name", "")
-        _v316_candidate_title = v316.canonical(v277_raw_name)
+        _v316_candidate_title = v243_canonical_mix(v316.canonical(v277_raw_name))
         if _v316_candidate_title != v277_raw_name:
             item = dict(item, name=_v316_candidate_title)
         v277_bonus = None
@@ -6438,9 +6447,6 @@ def find_spotify_track(
                 or title_compact(title_base(title)) != title_compact(spotify_title_base)):
             v268.reject(matcher_state, item, "reviewed_release_recording_identity")
             continue
-        if not v297.reviewed_version_matches(artist, title, item.get("name", "")):
-            v268.reject(matcher_state, item, "reviewed_named_version_identity")
-            continue
         _v316_remaster_tier = None
         if v316.parts(title):
             _v316_remaster_tier = v316.preference(
@@ -6459,19 +6465,27 @@ def find_spotify_track(
         if _v238_complete_duo and wanted_version is None and spotify_version not in (None, "remaster"):
             v268.reject(matcher_state, item, "joint_duo_unrequested_version")
             continue
+        _v243_featured_original = False
         if featured_bare_remix:
             candidate_remix_core = v265.featured_remix_core(item.get("name", ""))
             requested_remix_core = v265.featured_remix_core(title)
-            if (not candidate_remix_core or not requested_remix_core
-                    or not primary_artist_exact or missing_feature_count
-                    or guest_only_catalog_match or solo_collab_fallback
-                    or not all(alias_key(w) in {alias_key(a) for a in spotify_artists}
-                               for w in wanted_artists)
-                    or title_compact(requested_remix_core) != title_compact(candidate_remix_core)):
-                v268.reject(matcher_state, item, "featured_remix_identity")
-                continue
-            spotify_version = "remix"
-            spotify_title_base = normalize(candidate_remix_core)
+            full_features = (primary_artist_exact and not missing_feature_count
+                             and not guest_only_catalog_match and not solo_collab_fallback
+                             and all(alias_key(w) in {alias_key(a) for a in spotify_artists}
+                                     for w in wanted_artists))
+            _v243_featured_original = safe_remix_original_fallback(
+                requested_version="remix", candidate_version=spotify_version,
+                search_variant=search_variant, primary_artist_exact=primary_artist_exact,
+                all_credits_present=full_features, requested_base=requested_remix_core,
+                candidate_base=spotify_title_base, candidate_album=(item.get("album") or {}).get("name", ""),
+                requested_title=(requested_remix_core or "")+" (Remix)", candidate_title=item.get("name", ""))
+            if not _v243_featured_original:
+                if (not candidate_remix_core or not requested_remix_core or not full_features
+                        or title_compact(requested_remix_core) != title_compact(candidate_remix_core)):
+                    v268.reject(matcher_state, item, "featured_remix_identity")
+                    continue
+                spotify_version = "remix"
+                spotify_title_base = normalize(candidate_remix_core)
 
         # v215: een expliciet gevraagde uitvoering kan meerdere kenmerken
         # tegelijk dragen (bv. 'Live Acoustic'). Andere extra kenmerken
@@ -6495,7 +6509,25 @@ def find_spotify_track(
                                  and not solo_collab_fallback),
             requested_base=title_base(title),
             candidate_base=spotify_title_base,
+            candidate_album=(item.get("album") or {}).get("name", ""),
+            requested_title=title, candidate_title=item.get("name", ""),
         )
+        v243_remix_original = v243_remix_original or _v243_featured_original
+        _v243_explicit_mix = v243_mix_parts(title)
+        if (_v243_explicit_mix and spotify_version in (None, "original version", "album version", "single version", "remaster")
+                and not v243_remix_original):
+            v268.reject(matcher_state, item, "mix_original_full_title_guard")
+            continue
+        # A reviewed named remix may now fall back to the exact ordinary song
+        # after a prior search. A reviewed plain edit (or another mix) cannot.
+        if not v297.reviewed_version_matches(artist, title, item.get("name", "")) and not (
+                _v243_explicit_mix and v243_remix_original):
+            v268.reject(matcher_state, item, "reviewed_named_version_identity")
+            continue
+        if (_v243_explicit_mix and spotify_version in ("mix", "remix")
+                and not v243_exact_mix_label(title, item.get("name", ""))):
+            v268.reject(matcher_state, item, "explicit_mix_label_mismatch")
+            continue
 
         # A missing instrumental or Original Mix may fall back only to
         # the ordinary recording, with exact artist, credits and core title.
@@ -9191,7 +9223,6 @@ def sync():
         "laut_fm_a_perfect_circle_radio": ("laut.fm A Perfect Circle Radio", lambda: get_v326_laut_tracks("laut_fm_a_perfect_circle_radio", "laut.fm A Perfect Circle Radio", "a-perfect-circle-radio"), "__last_radio_key_laut_fm_a_perfect_circle_radio"),
         "laut_fm_puscifer_radio": ("laut.fm Puscifer Radio", lambda: get_v326_laut_tracks("laut_fm_puscifer_radio", "laut.fm Puscifer Radio", "puscifer-radio"), "__last_radio_key_laut_fm_puscifer_radio"),
         "laut_fm_stone_prog": ("laut.fm Stone Prog", lambda: get_v326_laut_tracks("laut_fm_stone_prog", "laut.fm Stone Prog", "stone-prog"), "__last_radio_key_laut_fm_stone_prog"),
-        "soma_dronezone": ("SomaFM Drone Zone", lambda: v326_source_hygiene("soma_dronezone", "SomaFM Drone Zone", get_somafm_tracks("dronezone", "SomaFM Drone Zone")), "__last_radio_key_soma_dronezone"),
         "soma_synphaera": ("SomaFM Synphaera Radio", lambda: v326_source_hygiene("soma_synphaera", "SomaFM Synphaera Radio", get_somafm_tracks("synphaera", "SomaFM Synphaera Radio")), "__last_radio_key_soma_synphaera"),
         "soma_groove_salad_2": ("SomaFM Groove Salad 2", lambda: v326_source_hygiene("soma_groove_salad_2", "SomaFM Groove Salad 2", get_somafm_tracks("groovesalad2", "SomaFM Groove Salad 2")), "__last_radio_key_soma_groove_salad_2"),
         "nicecream_green": ("Nicecream.fm Green", lambda: get_v326_radiobox_tracks("nicecream_green", "Nicecream.fm Green", "https://onlineradiobox.com/uk/nicecreamgreen/playlist/?lang=en"), "__last_radio_key_nicecream_green"),
