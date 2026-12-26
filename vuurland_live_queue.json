@@ -2361,12 +2361,6 @@
     "_v116_fifo_seq": 18684
   },
   {
-    "artist": "E80",
-    "title": "La femme en bleu",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 18685
-  },
-  {
     "artist": "GURR",
     "title": "Moby Dick",
     "source": "dark_edge",
@@ -426535,13 +426529,6 @@
     "_v116_fifo_seq": 96403
   },
   {
-    "artist": "highspire",
-    "title": "joke's on you",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17400,
-    "_v34_retry_at": 1798274956
-  },
-  {
     "artist": "Brothertiger",
     "title": "You Should Know",
     "source": "caprice_chillwave",
@@ -456698,5 +456685,175 @@
     "title": "Les Mur",
     "source": "nicecream_green",
     "_v116_fifo_seq": 101034
+  },
+  {
+    "artist": "Lights & Motion",
+    "title": "Discovering Mathematics",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 101035
+  },
+  {
+    "artist": "Ccllme",
+    "title": "Fictional",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 101036
+  },
+  {
+    "artist": "Detroit (Bertrand Cantat, Pascal Humbert)",
+    "title": "Sonic 5",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 101037
+  },
+  {
+    "artist": "The Octopus Project + Black Moth Super Rainbow",
+    "title": "Tony Face",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 101038
+  },
+  {
+    "artist": "Biffy Clyro",
+    "title": "Woe Is Me, Wow Is You",
+    "source": "laut_fm_nothing_but_thieves_radio",
+    "_v116_fifo_seq": 101039
+  },
+  {
+    "artist": "Chain Of Flowers",
+    "title": "Serving Purpose",
+    "source": "laut_fm_popklub",
+    "_v116_fifo_seq": 101040
+  },
+  {
+    "artist": "San Fermin",
+    "title": "Emily",
+    "source": "laut_fm_a_passing_feeling",
+    "_v116_fifo_seq": 101041
+  },
+  {
+    "artist": "Baths",
+    "title": "Miasma Sky",
+    "source": "laut_fm_schallgrenzen",
+    "_v116_fifo_seq": 101042
+  },
+  {
+    "artist": "Iggy Pop And The Stooges",
+    "title": "Wanna Be Your Dog",
+    "source": "laut_fm_herzrasenfm",
+    "_v116_fifo_seq": 101043
+  },
+  {
+    "artist": "highspire",
+    "title": "joke's on you",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17400,
+    "_v34_retry_at": 1798297424
+  },
+  {
+    "artist": "E80",
+    "title": "La femme en bleu",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 18685,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5dG7NQhOdhHjbRh7RLlr9N",
+          "title": "La femme à la peau bleue",
+          "artists": [
+            "Vendredi sur Mer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ZzhV6JIDKWvWR7wiKWD0C",
+          "title": "La femme d'argent",
+          "artists": [
+            "Air"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2B3PBq5Sh63zt0mPpZ5gXG",
+          "title": "J'suis pas dupe",
+          "artists": [
+            "Pomme"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2mOGkkEHVnivEvMVjhKQSq",
+          "title": "Quand est-ce qu'on oublie qu'on aime",
+          "artists": [
+            "Zed Yun Pavarotti",
+            "Marguerite Thiam"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0YtkBsAVQM8En4dRTrPjVp",
+          "title": "Colore",
+          "artists": [
+            "Les Innocents"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3SxTMLVG7S2MRczCbEtnx0",
+          "title": "Je viens du Sud",
+          "artists": [
+            "Michel Sardou"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5nJS7pqeZlPQioI9F135sO",
+          "title": "Lena (Remaster)",
+          "artists": [
+            "2 Belgen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7aeMoOjk2XxtFopJOSesrO",
+          "title": "Irene",
+          "artists": [
+            "De Mens"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0pxwzHAlnK86CIfDbbJLr4",
+          "title": "Kriminal - Prod. by Roberto Ferrante",
+          "artists": [
+            "Baby Gang",
+            "El Alfa",
+            "Omega",
+            "Roberto Ferrante"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3HDBZCOk9sW0b8XFyDYMTn",
+          "title": "Todas Elas Juntas Num Só Ser",
+          "artists": [
+            "Lenine"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "La femme en bleu E80"
+      ],
+      "replay_query": "La femme en bleu E80",
+      "hints": [],
+      "queries": [
+        "La femme en bleu E80"
+      ],
+      "at": 1798293830,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798297430
   }
 ]
