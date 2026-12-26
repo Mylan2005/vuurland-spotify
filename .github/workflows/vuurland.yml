@@ -177,7 +177,8 @@ jobs:
           # One-time recovery of the previous runner's already-written
           # local state. The helper validates all persisted base blob hashes,
           # the recovery schema and the single confirmed playlist addition
-          # before copying anything. Do not start Spotify unless it saves.
+          # before copying anything. A missing cache uses a strict radio-key
+          # fallback; no unverified Spotify URI is invented.
           if [ ! -f scripts/.recovered-run-946 ]; then
             fetch_main_safely || exit 1
             git merge --ff-only origin/main || exit 1
@@ -186,7 +187,17 @@ jobs:
               echo "🛑 Herstelartifact #946 niet beschikbaar; geen Spotify-ronde."
               exit 1
             fi
-            python3 scripts/recover_run_946.py "$RECOVERY_DIR" || exit 1
+            # The failed runner's actual recovery artifact lacks the hidden
+            # cache. Recover only the queue and exact successful radio key
+            # from that runner's local diagnostic, without exposing content.
+            if [ ! -f "$RECOVERY_DIR/.vuurland_spotify_cache.json" ]; then
+              DIAG_DIR="$(mktemp -d "$RUNNER_TEMP/vuurland-diagnostic-946.XXXXXX")"
+              gh run download 51985409815 --repo "$GITHUB_REPOSITORY" --name vuurland-technische-details --dir "$DIAG_DIR" || exit 1
+              python3 scripts/recover_run_946.py "$RECOVERY_DIR" "$DIAG_DIR/vuurland_technische_live.log" || exit 1
+              rm -rf "$DIAG_DIR"
+            else
+              python3 scripts/recover_run_946.py "$RECOVERY_DIR" || exit 1
+            fi
             git add scripts/.recovered-run-946
             push_state || exit 1
             rm -rf "$RECOVERY_DIR"
