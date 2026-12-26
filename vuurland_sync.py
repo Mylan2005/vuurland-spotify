@@ -6477,7 +6477,8 @@ def find_spotify_track(
                 requested_version="remix", candidate_version=spotify_version,
                 search_variant=search_variant, primary_artist_exact=primary_artist_exact,
                 all_credits_present=full_features, requested_base=requested_remix_core,
-                candidate_base=spotify_title_base, candidate_album=(item.get("album") or {}).get("name", ""))
+                candidate_base=spotify_title_base, candidate_album=(item.get("album") or {}).get("name", ""),
+                requested_title=(requested_remix_core or "")+" (Remix)", candidate_title=item.get("name", ""))
             if not _v243_featured_original:
                 if (not candidate_remix_core or not requested_remix_core or not full_features
                         or title_compact(requested_remix_core) != title_compact(candidate_remix_core)):
@@ -6509,9 +6510,14 @@ def find_spotify_track(
             requested_base=title_base(title),
             candidate_base=spotify_title_base,
             candidate_album=(item.get("album") or {}).get("name", ""),
+            requested_title=title, candidate_title=item.get("name", ""),
         )
         v243_remix_original = v243_remix_original or _v243_featured_original
         _v243_explicit_mix = v243_mix_parts(title)
+        if (_v243_explicit_mix and spotify_version in (None, "original version", "album version", "single version", "remaster")
+                and not v243_remix_original):
+            v268.reject(matcher_state, item, "mix_original_full_title_guard")
+            continue
         # A reviewed named remix may now fall back to the exact ordinary song
         # after a prior search. A reviewed plain edit (or another mix) cannot.
         if not v297.reviewed_version_matches(artist, title, item.get("name", "")) and not (
