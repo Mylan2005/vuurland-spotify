@@ -219,7 +219,7 @@ class HistoryTests(unittest.TestCase):
         from live_music_stream import BRONNEN
         from maak_muziekoverzicht import SOURCE_NAMES
         from unittest.mock import patch
-        names = {"soma_beatblender": "SomaFM Beat Blender", "george_chillsville": "George FM Chillsville", "radio_nova_porto": "Radio Nova Porto"}
+        names = {"soma_beatblender": "SomaFM Beat Blender", "george_chillsville": "George FM Chillsville"}
         self.assertEqual(tuple(k for k in live.RADIO_SOURCE_ORDER if k in names), tuple(names))
         self.assertEqual(live.FIFO_SOURCE_ORDER, live.RADIO_SOURCE_ORDER + ("duyster",))
         for sid, name in names.items():
@@ -252,7 +252,7 @@ class HistoryTests(unittest.TestCase):
           "laut_fm_pink_floyd_radio": "laut.fm Pink Floyd Radio",
           "laut_fm_led_zeppelin_radio": "laut.fm Led Zeppelin Radio"
         }
-        start=live.RADIO_SOURCE_ORDER.index("radio_nova_porto")+1
+        start=live.RADIO_SOURCE_ORDER.index("george_chillsville")+1
         self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+7],tuple(names))
         self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),129)
         self.assertEqual(len(set(live.RADIO_SOURCE_ORDER)),len(live.RADIO_SOURCE_ORDER))
@@ -409,7 +409,7 @@ class HistoryTests(unittest.TestCase):
         artist_radios = {"laut_fm_feist_radio":("laut.fm Feist Radio","feist-radio"), "laut_fm_faye_webster_radio":("laut.fm Faye Webster Radio","faye-webster-radio"), "laut_fm_neutral_milk_hotel_radio":("laut.fm Neutral Milk Hotel Radio","neutral-milk-hotel-radio"), "laut_fm_moby_radio":("laut.fm Moby Radio","moby-radio"), "laut_fm_brent_faiyaz_radio":("laut.fm Brent Faiyaz Radio","brent-faiyaz-radio"), "laut_fm_partynextdoor_radio":("laut.fm PARTYNEXTDOOR Radio","partynextdoor-radio")}
         start=live.RADIO_SOURCE_ORDER.index("radio_80s80s_darkwave")+1
         self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+6],tuple(artist_radios))
-        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),179)
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),177)
         for sid,(name,slug) in artist_radios.items():
             self.assertEqual(ACTIVE_SOURCES[sid],name)
             self.assertEqual(BRONNEN[sid],name)
@@ -418,13 +418,13 @@ class HistoryTests(unittest.TestCase):
             with patch.object(live,"get_laut_fm_station_tracks",return_value=[("Unfamiliar Artist","Synthetic Song"),(name,"Station ID"),("laut.fm","Nachrichten & Wetter")]) as getter:
                 self.assertEqual(live.get_v326_laut_tracks(sid,name,slug),[("Unfamiliar Artist","Synthetic Song")])
                 getter.assert_called_once_with(slug,name)
-        removed_dance=("radio_iro_dance","bbc_radio1_dance","dance_department_538","radio_indiexl","laut_fm_sludge_427")
-        for sid in removed_dance:
+        disabled_sources=("radio_iro_dance","bbc_radio1_dance","dance_department_538","radio_indiexl","laut_fm_sludge_427","radio_nova_porto","laut_fm_indie_experience")
+        for sid in disabled_sources:
             self.assertNotIn(sid,live.RADIO_SOURCE_ORDER)
             self.assertNotIn(sid,ACTIVE_SOURCES)
             self.assertNotIn(sid,BRONNEN)
             self.assertNotIn(sid,SOURCE_NAMES)
-        self.assertEqual(next_source_turn([{"source": sid, "ready": True} for sid in removed_dance], live.FIFO_SOURCE_ORDER, None, lambda item: item["ready"]), (None, 0))
+        self.assertEqual(next_source_turn([{"source": sid, "ready": True} for sid in disabled_sources], live.FIFO_SOURCE_ORDER, None, lambda item: item["ready"]), (None, 0))
         self.assertNotIn("radio_paradise_rock",live.RADIO_SOURCE_ORDER)
         self.assertNotIn("radio_paradise_main",live.RADIO_SOURCE_ORDER)
         self.assertEqual(live.FIFO_SOURCE_ORDER,live.RADIO_SOURCE_ORDER+("duyster",))
