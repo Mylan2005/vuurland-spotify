@@ -288,6 +288,13 @@ _DEC25_VERSION_HINTS = {
     ("deerhunter","timebendsradioedit"): ("Timebends","Timebends","Radio Edit"),
 }
 
+def dec26_exact_studio(artist,title):
+    return (str(artist).strip().casefold(),str(title).strip().casefold()) in {
+        ("sea power","carrion"), ("andrew bird","a nervous tic motion of the head to the left"),
+        ("lizzy mcalpine","ceilings"), ("milky chance","living in a haze"),
+        ("franz ferdinand","evil and a heathen"),
+    }
+
 def reviewed_version_key(artist,title):
     return identity(artist), identity(title)
 
