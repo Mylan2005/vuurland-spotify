@@ -332,6 +332,11 @@ def release_metadata(artist,title):
     # confirms Clairo's vocal performance on this exact recording.
     a,t=_DEC15.get((a.casefold(),t.casefold()),(a,t))
     a,t=_DEC25_CORRECTIONS.get((a.casefold(),t.casefold()),(a,t))
+    # Hard Hands/Columbia 1999 single credits both Leftfield and Afrika
+    # Bambaataa. The radio 12-inch label does NOT identify which named remix.
+    # https://released.co.uk/collections/electro/products/leftfield-bambaataa-afrika-shox-12-uk
+    if a.casefold()=="leftfield" and identity(t) in {"afrikashox12remix", "afrikashox12inchremix"}:
+        a,t="Leftfield feat. Afrika Bambaataa","Afrika Shox (12 inch Remix)"
     # Duyster 838's "Punish It" is the likely misprint of the 2 Dec 2026
     # single "Punish II", not the original 2024 "Punish".
     if (a.casefold(),t.casefold())==("ethel cain","punish it"):
