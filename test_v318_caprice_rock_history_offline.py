@@ -307,9 +307,9 @@ class HistoryTests(unittest.TestCase):
                 self.assertFalse(live.v276_non_music(sid,"New Discovery Artist","Synthetic Song"))
             else:
                 self.assertEqual(live.v326_source_hygiene(sid,name,[("Break / Station ID","Promotion"),("New Discovery Artist","Synthetic Song")]),[("New Discovery Artist","Synthetic Song")])
-        specialists={"sunshine_peaceful_beats":"Sunshine Live - Peaceful Beats","neo_soul_cafe":"Neo Soul Cafe"}
+        specialists={"sunshine_peaceful_beats":"Sunshine Live - Peaceful Beats"}
         start=live.RADIO_SOURCE_ORDER.index("caprice_synthpop")+1
-        self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+2],tuple(specialists))
+        self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+1],tuple(specialists))
         self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),155)
         for sid,name in specialists.items():
             self.assertEqual(ACTIVE_SOURCES[sid],name)
@@ -321,7 +321,7 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual(live.v326_source_hygiene("egofm_flash","egoFM FLASH",[("Overmono","Synthetic Song"),("New Electronic Artist","Synthetic Song")]),[("Overmono","Synthetic Song"),("New Electronic Artist","Synthetic Song")])
         self.assertEqual(live.v326_source_hygiene("neo_soul_cafe","Neo Soul Cafe",[("Loyle Carner","Synthetic Song"),("New Soul Artist","Synthetic Song")]),[("Loyle Carner","Synthetic Song"),("New Soul Artist","Synthetic Song")])
         festival={"laut_fm_trip_hop":"laut.fm Trip Hop","laut_fm_downtempo":"laut.fm Downtempo","laut_fm_tallest_man_on_earth":"laut.fm Tallest Man On Earth Radio"}
-        start=live.RADIO_SOURCE_ORDER.index("neo_soul_cafe")+1
+        start=live.RADIO_SOURCE_ORDER.index("sunshine_peaceful_beats")+1
         self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+3],tuple(festival))
         self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),159)
         for sid,name in festival.items():
@@ -370,7 +370,7 @@ class HistoryTests(unittest.TestCase):
         ambient_sources={"soma_synphaera":"SomaFM Synphaera Radio","soma_groove_salad_2":"SomaFM Groove Salad 2","nicecream_green":"Nicecream.fm Green"}
         start=live.RADIO_SOURCE_ORDER.index("laut_fm_stone_prog")+1
         self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+3],tuple(ambient_sources))
-        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),167)
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),166)
         for sid,name in ambient_sources.items():
             self.assertEqual(ACTIVE_SOURCES[sid],name)
             self.assertEqual(BRONNEN[sid],name)
@@ -394,7 +394,7 @@ class HistoryTests(unittest.TestCase):
         specialized = {"caprice_slowcore":"Radio Caprice - Slowcore / Sadcore", "caprice_indie_twee":"Radio Caprice - Indie / Twee Pop", "radio_80s80s_darkwave":"80s80s Dark Wave"}
         start=live.RADIO_SOURCE_ORDER.index("nicecream_green")+1
         self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+3],tuple(specialized))
-        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),167)
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),166)
         for sid,name in specialized.items():
             self.assertEqual(ACTIVE_SOURCES[sid],name)
             self.assertEqual(BRONNEN[sid],name)
@@ -409,7 +409,7 @@ class HistoryTests(unittest.TestCase):
         artist_radios = {"laut_fm_feist_radio":("laut.fm Feist Radio","feist-radio"), "laut_fm_faye_webster_radio":("laut.fm Faye Webster Radio","faye-webster-radio"), "laut_fm_neutral_milk_hotel_radio":("laut.fm Neutral Milk Hotel Radio","neutral-milk-hotel-radio"), "laut_fm_moby_radio":("laut.fm Moby Radio","moby-radio"), "laut_fm_brent_faiyaz_radio":("laut.fm Brent Faiyaz Radio","brent-faiyaz-radio"), "laut_fm_partynextdoor_radio":("laut.fm PARTYNEXTDOOR Radio","partynextdoor-radio")}
         start=live.RADIO_SOURCE_ORDER.index("radio_80s80s_darkwave")+1
         self.assertEqual(live.RADIO_SOURCE_ORDER[start:start+6],tuple(artist_radios))
-        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),167)
+        self.assertGreaterEqual(len(live.RADIO_SOURCE_ORDER),166)
         for sid,(name,slug) in artist_radios.items():
             self.assertEqual(ACTIVE_SOURCES[sid],name)
             self.assertEqual(BRONNEN[sid],name)
@@ -418,7 +418,7 @@ class HistoryTests(unittest.TestCase):
             with patch.object(live,"get_laut_fm_station_tracks",return_value=[("Unfamiliar Artist","Synthetic Song"),(name,"Station ID"),("laut.fm","Nachrichten & Wetter")]) as getter:
                 self.assertEqual(live.get_v326_laut_tracks(sid,name,slug),[("Unfamiliar Artist","Synthetic Song")])
                 getter.assert_called_once_with(slug,name)
-        disabled_sources=("radio_iro_dance","bbc_radio1_dance","dance_department_538","radio_indiexl","laut_fm_sludge_427","radio_nova_porto","laut_fm_indie_experience","radio_art_ambient","radio_art_ambient_piano","soma_dronezone","laut_fm_bristol_sound","ella_jazz_hop","laut_fm_boombarradio","laut_fm_zoo","egofm_flash","soma_underground80s","caprice_abstract_hiphop")
+        disabled_sources=("radio_iro_dance","bbc_radio1_dance","dance_department_538","radio_indiexl","laut_fm_sludge_427","radio_nova_porto","laut_fm_indie_experience","radio_art_ambient","radio_art_ambient_piano","soma_dronezone","laut_fm_bristol_sound","ella_jazz_hop","laut_fm_boombarradio","laut_fm_zoo","egofm_flash","soma_underground80s","caprice_abstract_hiphop","neo_soul_cafe")
         for sid in disabled_sources:
             self.assertNotIn(sid,live.RADIO_SOURCE_ORDER)
             self.assertNotIn(sid,ACTIVE_SOURCES)

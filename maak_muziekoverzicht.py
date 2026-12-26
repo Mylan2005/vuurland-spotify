@@ -64,7 +64,6 @@ SOURCE_NAMES = {
     'caprice_gothic_rock': 'Radio Caprice - Gothic Rock',
     'caprice_synthpop': 'Radio Caprice - Synthpop',
     'sunshine_peaceful_beats': 'Sunshine Live - Peaceful Beats',
-    'neo_soul_cafe': 'Neo Soul Cafe',
     'laut_fm_trip_hop': 'laut.fm Trip Hop',
     'laut_fm_downtempo': 'laut.fm Downtempo',
     'laut_fm_tallest_man_on_earth': 'laut.fm Tallest Man On Earth Radio',
