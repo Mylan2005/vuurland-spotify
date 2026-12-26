@@ -98,7 +98,7 @@ jobs:
           # wijzigingen op GitHub. Nooit automatisch queue-JSON overschrijven.
           save_recovery() {
             mkdir -p v73_state_recovery
-            for f in vuurland_seen.json vuurland_live_queue.json .vuurland_spotify_cache.json; do
+            for f in vuurland_seen.json vuurland_live_queue.json .vuurland_spotify_cache.json spotify_scan_status.json; do
               if [ -f "$f" ]; then cp "$f" "v73_state_recovery/$f"; fi
             done
             echo "⚠️ Lokale state als herstelartifact bewaard; niet geforceerd gepusht."
@@ -133,21 +133,23 @@ jobs:
             for attempt in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do
               echo "🔄 Push-poging $attempt/15..."
 
-              if ! fetch_main_safely; then
-                save_recovery
-                return 1
-              fi
+              # A temporary GitHub fetch failure is retried just like a push
+              # failure: keep the exact local state commit and never call Spotify
+              # again until it is durably saved. True rebase conflicts stop.
+              if fetch_main_safely; then
+                if ! git rebase origin/main; then
+                  echo "❌ Rebase-conflict tijdens opslaan sync-state."
+                  git rebase --abort || true
+                  save_recovery
+                  return 1
+                fi
 
-              if ! git rebase origin/main; then
-                echo "❌ Rebase-conflict tijdens opslaan sync-state."
-                git rebase --abort || true
-                save_recovery
-                return 1
-              fi
-
-              if git push origin HEAD:main; then
-                echo "✅ Sync-state opgeslagen op GitHub."
-                return 0
+                if git push origin HEAD:main; then
+                  echo "✅ Sync-state opgeslagen op GitHub."
+                  return 0
+                fi
+              else
+                echo "⚠️ GitHub-fetch tijdens state-push tijdelijk mislukt; lokale commit behouden."
               fi
 
               echo "⚠️ GitHub state-push mislukt. De lokale state-commit blijft behouden en wordt opnieuw geprobeerd."
@@ -171,6 +173,24 @@ jobs:
             echo "🛑 Sync wordt gestopt zodat niet verder wordt gewerkt op state die nog niet duurzaam op GitHub staat."
             return 1
           }
+
+          # One-time recovery of the previous runner's already-written
+          # local state. The helper validates all persisted base blob hashes,
+          # the recovery schema and the single confirmed playlist addition
+          # before copying anything. Do not start Spotify unless it saves.
+          if [ ! -f scripts/.recovered-run-946 ]; then
+            fetch_main_safely || exit 1
+            git merge --ff-only origin/main || exit 1
+            RECOVERY_DIR="$(mktemp -d "$RUNNER_TEMP/vuurland-recovery-946.XXXXXX")"
+            if ! gh run download 51985409815 --repo "$GITHUB_REPOSITORY" --name vuurland-v73-state-herstel --dir "$RECOVERY_DIR"; then
+              echo "🛑 Herstelartifact #946 niet beschikbaar; geen Spotify-ronde."
+              exit 1
+            fi
+            python3 scripts/recover_run_946.py "$RECOVERY_DIR" || exit 1
+            git add scripts/.recovered-run-946
+            push_state || exit 1
+            rm -rf "$RECOVERY_DIR"
+          fi
 
           while [ "$SECONDS" -lt "$END_TIME" ]; do
             # Oude langdurige runners mogen niet doorgaan op verouderde code
