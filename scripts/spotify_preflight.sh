@@ -143,3 +143,6 @@ python3 -m unittest -v test_v322_matcher_run_report_offline.py
 
 # v323: ephemeral indexed duplicate checks, synthetic only.
 python3 test_v323_playlist_index_offline.py
+
+# v329: synthetic state-recovery and Git fetch retry tests.
+python3 test_v329_sync_recovery_offline.py
