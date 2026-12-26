@@ -3359,6 +3359,7 @@ def find_spotify_track(
     # Retry-only cleanup of explicit radio file/position annotations. The
     # original queue identity remains untouched; exact title/credit validation
     # below is stricter for this rescue than for normal search results.
+    _v329_album_info = v297.radio_album_annotation(title) if search_variant >= 1 else None
     _v328_noise_core = v297.radio_delivery_title(title) if search_variant >= 1 else None
     if _v328_noise_core:
         title = _v328_noise_core
@@ -4504,7 +4505,8 @@ def find_spotify_track(
         if _v306_encoding_query and not _v295_album_query and not _v294_mix_hint and not _v304_radio_query:
             query = _v306_encoding_query
             matcher_state["strategy"] = "v306_encoding_retrieval"
-        _v310_release_query = v297.release_query(artist, title, matcher_state, search_variant, protected_query)
+        _v310_release_query = (v297.radio_album_query(artist,_v329_album_info,matcher_state,search_variant)
+                             or v297.release_query(artist, title, matcher_state, search_variant, protected_query))
         if _v310_release_query and not _v295_album_query:
             query = _v310_release_query
             matcher_state["strategy"] = "v310_release_retrieval"
@@ -6463,6 +6465,7 @@ def find_spotify_track(
                     or solo_collab_fallback or len(spotify_artist_objects) != 1
                     or spotify_version not in (None,"ordinary","original version","album version","single version","remaster")
                     or not v328_exact_ordinary_core(title, item.get("name", ""))
+                    or not v297.radio_album_context_matches(_v329_album_info,(item.get("album") or {}).get("name",""))
                     or re.search(r"\b(?:live|acoustic|unplugged|demos?|remixes?|karaoke|tribute|covers|instrumental|sessions?)\b",
                                  str((item.get("album") or {}).get("name","")),re.I)):
                 v268.reject(matcher_state,item,"radio_delivery_exact_recording_guard")

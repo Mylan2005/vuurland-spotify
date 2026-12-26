@@ -447,5 +447,69 @@ class Dec26DeliveryRecovery(unittest.TestCase):
                 self.assertIsNone(live.find_spotify_track("1000 E","Danke 2026",search_variant=2))
                 req.assert_not_called()
 
+
+class Dec26AlbumAnnotationRecovery(unittest.TestCase):
+    def test_release_hints_and_album_delivery(self):
+        from v203_matcher_upgrade_requeue import applicable_rules
+        self.assertEqual(v.release_metadata("Maxïmo Park","Brains Cells"),("Maxïmo Park","Brain Cells"))
+        self.assertEqual(v.radio_album_annotation('Loose talk (Costs Lives) (1981) Album "Always now"'),("Loose talk (Costs Lives)","Always now"))
+        self.assertEqual(v.radio_album_annotation("Zebra (Album)"),("Zebra",""))
+        self.assertEqual(v.radio_album_annotation('Synthetic Melody (1999) Album "Fictional Release"'),("Synthetic Melody","Fictional Release"))
+        for t in ("Song (1981)","Song (Live) (Album)","Song Part II (Album)",
+                  'Medley / Song (1999) Album "Fictional Release"','Song (1999) Album Unquoted',
+                  "Actual (Album Cover)","A (Album)"):
+            self.assertIsNone(v.radio_album_annotation(t),t)
+        a,t="Section 25",'Dirty Disco (1981) Album "Always now"'
+        self.assertIn('album:"Always now"',v.release_query(a,t,{},1))
+        self.assertIsNone(v.release_query(a,t,{},0))
+        self.assertIn("v310_release_retrieval",applicable_rules(a,t))
+        for a,t,album in (
+            ("Kiasmos","Thrown (Original Mix)","Thrown EP"),
+            ("Efdemin","America (Original Mix)","America / The Pulse"),
+            ("Camouflage","That smiling face (Justin Strauss Remix)","That Smiling Face"),
+            ("Remote Vision","NullSec","Machine Arcology"),
+            ("Whitelands feat. Dottie","Tell Me About It","Night-bound Eyes Are Blind To The Day"),
+            ("Deerhoof","My Lovely Cat!","Miracle-Level"),
+            ("Craw","Bouzo","Celephais"),
+            ("Maxïmo Park","Brains Cells","Too Much Information"),
+        ):
+            self.assertIn(album,v.release_query(a,t,{},1))
+            self.assertIn("v310_release_retrieval",applicable_rules(a,t))
+
+    def test_actual_album_delivery_and_full_identity(self):
+        import os,tempfile
+        from unittest.mock import patch
+        from contextlib import redirect_stdout
+        from io import StringIO
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,
+                {"VUURLAND_DATA_DIR":tmp,"SPOTIFY_CLIENT_ID":"offline"}):
+            import vuurland_sync as live
+            def check(a,t,credit,name,album,ok,attempt=2,extra=()):
+                row={"name":name,"artists":[{"name":artist} for artist in (credit,*extra)],
+                     "uri":"spotify:track:synthetic","id":"synthetic","album":{"name":album},"is_playable":True}
+                state={}
+                with patch.object(live,"spotify_request",return_value={"tracks":{"items":[row]}}) as req, \
+                     patch.object(live,"load_cache",return_value={}), redirect_stdout(StringIO()):
+                    result=live.find_spotify_track(a,t,search_variant=attempt,matcher_state=state)
+                self.assertEqual(result,"spotify:track:synthetic" if ok else None,(a,t,credit,name,album,state.get("reason"),state.get("rejections")))
+                req.assert_called_once()
+            for a,t,credit,name,album in (
+                ("Maxïmo Park","Brains Cells","Maxïmo Park","Brain Cells","Too Much Information"),
+                ("Beach House","Zebra (Album)","Beach House","Zebra","Teen Dream"),
+                ("Section 25",'Dirty Disco (1981) Album "Always now"',"Section 25","Dirty Disco","Always Now"),
+                ("Section 25",'Loose talk (Costs Lives) (1981) Album "Always now"',"Section 25","Loose Talk (Costs Lives)","Always Now"),
+                ("Synthetic Artist",'Silver Light (1999) Album "Fictional Release"',"Synthetic Artist","Silver Light","Fictional Release"),
+            ):
+                check(a,t,credit,name,album,True)
+                check(a,t,"Unrelated Artist",name,album,False)
+                check(a,t,credit,name+" (Live)",album,False)
+                check(a,t,credit,name+" Part II",album,False)
+                check(a,t,credit,name,album,False,extra=("Unrequested Artist",))
+            check("Section 25",'Dirty Disco (1981) Album "Always now"',"Section 25","Dirty Disco","Unrelated Album",False)
+            check("Section 25",'Loose talk (Costs Lives) (1981) Album "Always now"',"Section 25","Loose Talk","Always Now",False)
+            check("Kiasmos","Thrown (Original Mix)","Kiasmos","Thrown","Thrown EP",True)
+            check("Kiasmos","Thrown (Original Mix)","Kiasmos","Thrown (Other Remix)","Thrown EP",False)
+
+
 if __name__=="__main__":
     unittest.main()

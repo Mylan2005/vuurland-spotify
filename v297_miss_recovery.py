@@ -260,6 +260,9 @@ _DEC25_CORRECTIONS={
     ("lizzy mcalpine","ceilings platz 88"):("Lizzy McAlpine","ceilings"),
     ("milky chance","living in a haze.ogg"):("Milky Chance","Living In A Haze"),
     ("franz ferdinand","evil and a heathen (album version)"):("Franz Ferdinand","Evil And A Heathen"),
+    # Universal Music, Too Much Information.
+    ("maxïmo park","brains cells"):("Maxïmo Park","Brain Cells"),
+    ("maximo park","brains cells"):("Maxïmo Park","Brain Cells"),
 }
 _DEC25_ALBUMS={
     ("crawl across the sky","breathless iii: prosópon"):"The Void Alone",
@@ -278,6 +281,8 @@ _DEC25_ALBUMS={
     ("lizzy mcalpine","ceilings"):"five seconds flat",
     ("milky chance","living in a haze"):"Living In A Haze",
     ("franz ferdinand","evil and a heathen"):"You Could Have It So Much Better",
+    ("maxïmo park","brain cells"):"Too Much Information",
+    ("maximo park","brain cells"):"Too Much Information",
 }
 # Distinct edited/remixed versions reported later that evening. Independent
 # metadata confirms the version labels, but not current Spotify availability.
@@ -293,6 +298,7 @@ def dec26_exact_studio(artist,title):
         ("sea power","carrion"), ("andrew bird","a nervous tic motion of the head to the left"),
         ("lizzy mcalpine","ceilings"), ("milky chance","living in a haze"),
         ("franz ferdinand","evil and a heathen"),
+        ("maxïmo park","brain cells"), ("maximo park","brain cells"),
     }
 
 def reviewed_version_key(artist,title):
@@ -349,6 +355,18 @@ _RELEASE_HINTS={
     ("ethel cain","punish ii"):"Punish II",
     ("bruit ≤","the machine is burning (live at gésu church, 2021)"):"Live Session Collection",
     ("strict border","zebra crossing (original mix)"):"Tehranto EP",
+    # Owner-reported radio misses, independently confirmed release listings.
+    # Erased Tapes ERATP044; Curle CURLE016 (independent release distributor);
+    # Camouflage official discography 27/31; verified artist Bandcamp releases:
+    # Remote Vision Machine Arcology, Whitelands Night-bound Eyes, Deerhoof
+    # Miracle-Level, craw Celephais. Keep the requested edition/credits.
+    ("kiasmos","thrown (original mix)"):"Thrown EP",
+    ("efdemin","america (original mix)"):"America / The Pulse",
+    ("camouflage","that smiling face (justin strauss remix)"):"That Smiling Face",
+    ("remote vision","nullsec"):"Machine Arcology",
+    ("whitelands feat. dottie","tell me about it"):"Night-bound Eyes Are Blind To The Day",
+    ("deerhoof","my lovely cat!"):"Miracle-Level",
+    ("craw","bouzo"):"Celephais",
     ("intermix","voices"):"Intermix",
     ("mantis","miasma"):"Magnolia",
     ("daft punk feat. julian casablancas & the voidz","infinity repeating (2013 demo)"):"Random Access Memories",
@@ -391,9 +409,55 @@ def release_metadata(artist,title):
         t=m[1].strip()+" ("+m[3].strip()+")"
     return a,t
 
+def radio_album_annotation(title):
+    """Radio delivery suffix, not a generic parenthesis/year stripper.
+
+    Only explicit (Album), or a release year followed by Album "quoted name".
+    Keep all other title text, including a real parenthesized subtitle.
+    """
+    raw=str(title or "").strip()
+    m=re.fullmatch(r'(.+?)\s+\(((?:19|20)\d{2})\)\s+Album\s+["“]([^"“”]{1,100})["”]\s*',raw,re.I)
+    if m:
+        core,album=m[1].strip(),m[3].strip()
+    else:
+        m=re.fullmatch(r'(.+?)\s+\(Album\)\s*',raw,re.I)
+        if not m:
+            return None
+        core,album=m[1].strip(),""
+    if (len(identity(core))<5 or _EDITION.search(core)
+            or re.search(r'[/\\]|\b(?:part|pt|movement|medley|feat|ft|featuring)\b',core,re.I)
+            or (album and not identity(album))):
+        return None
+    return core,album
+
+
+def radio_album_query(artist,info,state,attempt):
+    if not info or attempt<1:
+        return None
+    core,album=info
+    def q(v): return '"'+str(v).replace('"',' ').strip()+'"'
+    options=[]
+    if album:
+        options.append(f'artist:{q(artist)} album:{q(album)} track:{q(core)}')
+    options.extend([f'artist:{q(artist)} track:{q(core)}',f'{q(artist)} {q(core)}'])
+    seen={" ".join(str(x).casefold().split()) for x in state.get("v272_queries",state.get("queries",[]))}
+    return next((x for x in options if " ".join(x.casefold().split()) not in seen),None)
+
+
+def radio_album_context_matches(info,album):
+    if not info or not info[1]:
+        return True
+    from v316_remaster import parts
+    raw=str(album or "").strip()
+    p=parts(raw)
+    return identity(p[0] if p else raw)==identity(info[1])
+
+
 def radio_delivery_title(title):
     """Late search rescue for explicit delivery artifacts, never arbitrary truncation."""
     raw=str(title or "").strip()
+    if info := radio_album_annotation(raw):
+        return info[0]
     # Very clear file extension attached to a multiword title; no compound
     # recording, feature or performance qualifier is removed by this helper.
     m=re.fullmatch(r"(.{5,})\.(?:ogg|mp3|flac|wav|m4a|aac)",raw,re.I)
@@ -494,6 +558,8 @@ def release_query(artist,title,state,attempt,protected=False):
             options.extend([f'artist:{q(a)} track:{q(core)} {q("Radio Edit")}',
                             f'{q(a)} {q(core)} {q("Edit")}'])
     if not protected:
+        if album_query := radio_album_query(a,radio_album_annotation(t),state,attempt):
+            options.insert(0,album_query)
         for alternative in (radio_delivery_title(t),bonus_track_query_title(t),slash_query_title(t),blog_prefix_query_title(t)):
             if alternative:
                 options.extend([f'artist:{q(a)} track:{q(alternative)}',f'{q(a)} {q(alternative)}'])
