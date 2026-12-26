@@ -78,6 +78,7 @@ assert DARK_EDGE_BLOCKED_ARTISTS == frozenset({
     "lambrini girls",
     "fat dog",
     "beastie boys", "the beastie boys",
+    "the prodigy",
 })
 assert len(DARK_EDGE_USER_BLOCKED_TRACKS) == 35
 for artist, title in DARK_EDGE_USER_BLOCKED_TRACKS:
@@ -172,3 +173,13 @@ assert 'item.get("source") != "dark_edge" and is_confirmed_german_vocal' in sync
 assert "def _duyster_song_allowed(artist, title):" in source
 print("✅ Dark Edge: 35 verboden tracks en expliciete artiestenblokkades, Chemical Brothers volledig welkom.")
 print("✅ Andere bronnen, globale filters, FIFO en Spotify-budget onveranderd.")
+
+# 26 December owner preference: exact UK act identity, not the distinct rapper.
+from vuurland_music_policy import global_music_reject_reason
+for credit in ("The Prodigy", "THE PRODIGY", "The Prodigy feat. Synthetic Artist",
+               "Synthetic Artist feat. The Prodigy", "Synthetic Artist & The Prodigy"):
+    assert dark_edge_reject_reason(credit, "Synthetic Song"), credit
+    assert global_music_reject_reason(credit, "Synthetic Song"), credit
+for credit in ("Prodigy", "The Prodigy Tribute", "The Chemical Brothers", "Underworld", "Moby"):
+    assert dark_edge_reject_reason(credit, "Synthetic Song") is None, credit
+    assert global_music_reject_reason(credit, "Synthetic Song") is None, credit
