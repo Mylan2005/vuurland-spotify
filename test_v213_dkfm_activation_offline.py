@@ -10,9 +10,9 @@ assignment = next(node for node in tree.body if isinstance(node, ast.Assign)
 sources = ast.literal_eval(assignment.value)
 assert len(sources) >= 109
 assert sources[8:10] == ("dkfm_shoegaze", "dkfm_classic")
-assert sources[10:36] == ("egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "soma_fluid", "kexp_mechanical_breakdown")
-assert sources[36:48] == ("caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock")
-assert sources[48:53] == ("black_corvette", "soma_digitalis", "kexp_pacific_notions", "soma_lush", "soma_indiepop")
+assert sources[10:35] == ("egofm_rnb", "egofm_chillout", "dj_neihtul", "gri_balkon", "ignoreradio_shoegaze", "radio_britannia", "wbru", "indie_x_fm", "post_rock_nation", "laut_fm_post_rock", "caprice_post_metal", "pinguin_indie", "radio_phenix", "flux_lounge", "soma_folkfwd", "caprice_indie_folk", "soma_n5md", "rtbf_jam", "radio_robotic", "eight_radio", "wa3_psyrock", "kexp_astral_plane", "morow_fm", "laut_fm_prog_fm", "kexp_mechanical_breakdown")
+assert sources[35:47] == ("caprice_dream_pop", "caprice_shoegaze", "caprice_post_rock", "caprice_post_punk", "caprice_trip_hop", "caprice_chillwave", "caprice_indie_rock", "caprice_indie_electronic", "caprice_darkwave", "caprice_math_rock", "caprice_psychedelic_rock", "caprice_space_rock")
+assert sources[47:52] == ("black_corvette", "soma_digitalis", "kexp_pacific_notions", "soma_lush", "soma_indiepop")
 assert "duyster" not in sources
 assert "radio_x_main" not in sources
 
@@ -60,10 +60,10 @@ print("DIIV Radio: official history and safe polling OK")
 assert len(set(sources)) == len(sources)
 from v285_lautfm_audit import ACTIVE, TRIAL, OWNER_DISABLED
 restored = ("laut_fm_diiv",) + tuple("laut_fm_" + slug.replace("-", "_") for slug in ACTIVE)
-assert sources[53:53+len(restored)] == restored
+assert sources[52:52+len(restored)] == restored
 extras = (("laut_fm_a_motionradio","a-motionradio","laut.fm A Motion Radio"),("laut_fm_the_clash_of_music","the_clash_of_music","laut.fm The Clash of Music"),("laut_fm_schneeweissfm","schneeweissfm","laut.fm Schneeweiss FM"))
 extra_ids = tuple(row[0] for row in extras)
-extra_start = 53 + len(restored)
+extra_start = 52 + len(restored)
 assert sources[extra_start:extra_start+len(extra_ids)] == extra_ids
 ben_sources = ("rosa_scotia_radio", "laut_fm_rockthefolk", "oui_fm_acoustic")
 ben_start = extra_start + len(extra_ids)
@@ -113,7 +113,7 @@ queue = [item for item in queue if item["source"] != restored[0]]
 for item in queue:
     if item["source"] == restored[1]:
         item["ready"] = False
-assert next_source_turn(queue, sync.FIFO_SOURCE_ORDER, sources[52], lambda item: item["ready"])[0] == restored[2]
+assert next_source_turn(queue, sync.FIFO_SOURCE_ORDER, sources[51], lambda item: item["ready"])[0] == restored[2]
 # RadioBox OUI FM Acoustic uses reversed metadata. Pure synthetic HTML.
 synthetic_response = Mock()
 synthetic_response.text = "<table><tr><td>12:00</td><td>Track (Acoustic - Session) - Synthetic Artist</td></tr><tr><td>11:57</td><td>OUI FM Acoustic</td></tr></table>"
