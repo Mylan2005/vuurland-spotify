@@ -89,3 +89,55 @@ with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {"VUURLAND_DAT
         assert found==expected, (attempt, credit, found, expected)
         req.assert_called_once()
 print("✅ Requested mix first; verified ordinary fallback on later search, no substitute live/wrong remix/credit.")
+
+
+# v327: generic explicit edition requests use a same-song ordinary fallback
+# on the last already budgeted search, not an extra request.
+from v243_remix_fallback import ordinary_version_parts, ordinary_version_query, safe_version_original_fallback
+for label in ("Radio Edit", "Extended Version", "Live at Synthetic Hall 2019",
+              "Acoustic", "Instrumental", "Demo", "Mono", "Stereo", "Piano Version",
+              "Alternate Take 2", "2011 Remaster", "Club Remix", "Special Version",
+              "Live Acoustic", "Remix Edit", "Session"):
+    assert ordinary_version_parts("Synthetic Melody ("+label+")")[0]=="Synthetic Melody",label
+assert ordinary_version_parts("Synthetic Melody [Instrumental] (1990)")[0]=="Synthetic Melody"
+assert ordinary_version_parts("Synthetic Melody (Live) (2019 Remaster)")[0]=="Synthetic Melody"
+for title in ("Synthetic Melody (Alternate Universe)", "RYD / DARK RED", "Synthetic Melody (Reprise)",
+              "Synthetic Melody (Cover Version)", "Synthetic Melody (Medley)", "Synthetic Melody (1990)"):
+    assert not ordinary_version_parts(title),title
+assert ordinary_version_query("Synthetic Artist","Synthetic Melody (Radio Edit)",{},2)=='artist:"Synthetic Artist" track:"Synthetic Melody"'
+assert ordinary_version_query("Synthetic Artist","Synthetic Melody (Radio Edit)",{},1) is None
+params=dict(requested_title="Synthetic Melody (Radio Edit)",candidate_title="Synthetic Melody",
+            candidate_version=None,candidate_album="Synthetic Album",search_variant=2,
+            primary_artist_exact=True,all_credits_present=True)
+assert safe_version_original_fallback(**params)
+for wrong in ({"search_variant":1},{"candidate_title":"Synthetic Melody Extended"},
+              {"candidate_title":"Synthetic Melody Part II"},{"candidate_version":"live"},
+              {"candidate_album":"Live at Synthetic Hall"},{"candidate_album":"Acoustic Sessions"},
+              {"primary_artist_exact":False},{"all_credits_present":False}):
+    assert not safe_version_original_fallback(**{**params,**wrong}),wrong
+
+with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {"VUURLAND_DATA_DIR":tmp,"SPOTIFY_CLIENT_ID":"offline"}):
+    def v327_candidate(title, ident, credit=None, album="Synthetic Album", playable=True):
+        return {"name":title,"artists":[{"name":a} for a in (credit or ["Synthetic Artist"])],
+                "uri":"spotify:track:"+ident,"id":ident,"album":{"name":album},"is_playable":playable}
+    def v327_check(title,attempt,items,expected,artist="Synthetic Artist"):
+        state={}
+        with patch.object(live,"spotify_request",return_value={"tracks":{"items":items}}) as req, patch.object(live,"load_cache",return_value={}), redirect_stdout(StringIO()):
+            found=live.find_spotify_track(artist,title,search_variant=attempt,matcher_state=state)
+        assert found==expected,(title,attempt,expected,found,state.get("reason"),state.get("rejections"))
+        req.assert_called_once()
+        return req.call_args.kwargs
+    ordinary=v327_candidate("Synthetic Melody","ordinary")
+    for label in ("Radio Edit","Extended Version","Live at Synthetic Hall 2019","Demo","Mono","Stereo","Piano Version","Special Version"):
+        title="Synthetic Melody ("+label+")"
+        query=v327_check(title,2,[ordinary],"spotify:track:ordinary")
+        assert "Synthetic Melody" in query["params"]["q"],(label,query)
+    edit=v327_candidate("Synthetic Melody (Radio Edit)","edit")
+    v327_check("Synthetic Melody (Radio Edit)",2,[ordinary,edit],"spotify:track:edit")
+    for wrong in (v327_candidate("Synthetic Melody","wrong-artist",["Other Artist"]),
+                  v327_candidate("Synthetic Melody Part II","wrong-title"),
+                  v327_candidate("Synthetic Melody","wrong-album",album="Live at Synthetic Hall"),
+                  v327_candidate("Synthetic Melody","unplayable",playable=False)):
+        v327_check("Synthetic Melody (Special Version)",2,[wrong],None)
+    v327_check("Synthetic Melody (Special Version)",2,[ordinary],None,artist="Synthetic Artist feat. Synthetic Guest")
+print("✅ Explicit alternate versions can use the exact ordinary recording on the final existing search.")
