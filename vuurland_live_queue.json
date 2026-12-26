@@ -295037,12 +295037,6 @@
     "_v116_fifo_seq": 74991
   },
   {
-    "artist": "Captain Beefheart & the Magic Band",
-    "title": "Harp Boogie I - (1972 Radio)",
-    "source": "caprice_psychedelic_rock",
-    "_v116_fifo_seq": 74994
-  },
-  {
     "artist": "Mother Of Fire",
     "title": "Hex (Part 1)",
     "source": "caprice_psychedelic_rock",
@@ -435914,5 +435908,173 @@
     "title": "Turning",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 97426
+  },
+  {
+    "artist": "Calla",
+    "title": "Trinidad",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 97427
+  },
+  {
+    "artist": "Jefferson Starship",
+    "title": "See The Light",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 97428
+  },
+  {
+    "artist": "Alien Planetscapes",
+    "title": "Gravel",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 97429
+  },
+  {
+    "artist": "Lone",
+    "title": "Mouth of God",
+    "source": "laut_fm_boards_of_canada_radio",
+    "_v116_fifo_seq": 97430
+  },
+  {
+    "artist": "Crows",
+    "title": "Garden of England",
+    "source": "laut_fm_popklub",
+    "_v116_fifo_seq": 97431
+  },
+  {
+    "artist": "Dreamboat",
+    "title": "Spent The Day Lying In Bed",
+    "source": "laut_fm_a_passing_feeling",
+    "_v116_fifo_seq": 97432
+  },
+  {
+    "artist": "Joakim",
+    "title": "Spiders.",
+    "source": "flux_elektro",
+    "_v116_fifo_seq": 97433
+  },
+  {
+    "artist": "Jens Buchert",
+    "title": "Elevation",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 97434
+  },
+  {
+    "artist": "Captain Beefheart & the Magic Band",
+    "title": "Harp Boogie I - (1972 Radio)",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 74994,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2KrT6ep7VKMIauNcK61aFM",
+          "title": "Harp Boogie I - (1972 Radio)",
+          "artists": [
+            "Captain Beefheart"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4R1qnKezYfEISFvVaOZDwy",
+          "title": "Harp Boogie Ii - (1972 Radio)",
+          "artists": [
+            "Captain Beefheart"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ZGCi9kUo8GD7EtZyZwlHf",
+          "title": "Harp Boogie Iii - (1972 Radio Phone-in)",
+          "artists": [
+            "Captain Beefheart"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1a19kiTeYBOaS9G9aYNnEQ",
+          "title": "Muffin Man",
+          "artists": [
+            "Frank Zappa",
+            "Captain Beefheart",
+            "The Mothers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0YbaMbJJ2eZypwZLLMPIDa",
+          "title": "losing my edge - live at madison square garden",
+          "artists": [
+            "LCD Soundsystem"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5TE89ganvsinWf3IXfRkUM",
+          "title": "Muffin Man",
+          "artists": [
+            "Frank Zappa",
+            "Captain Beefheart",
+            "The Mothers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2HLedQzM34x6eergbacaop",
+          "title": "Muffin Man",
+          "artists": [
+            "Frank Zappa"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "\"Captain Beefheart\" Harp Boogie I -"
+      ],
+      "replay_query": "\"Captain Beefheart\" Harp Boogie I -",
+      "hints": [
+        {
+          "title": "Harp Boogie I - (1972 Radio)",
+          "artists": [
+            "Captain Beefheart"
+          ],
+          "id": "2KrT6ep7VKMIauNcK61aFM",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Captain Beefheart\" Harp Boogie I -"
+      ],
+      "at": 1798276084,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798279684
   }
 ]
