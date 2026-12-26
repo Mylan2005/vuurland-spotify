@@ -380677,12 +380677,6 @@
     "_v116_fifo_seq": 88427
   },
   {
-    "artist": "STEVE LACY",
-    "title": "RYD / DARK RED",
-    "source": "laut_fm_brent_faiyaz_radio",
-    "_v116_fifo_seq": 88430
-  },
-  {
     "artist": "Majid Jordan",
     "title": "Stars Align (with Drake)",
     "source": "laut_fm_brent_faiyaz_radio",
@@ -428067,5 +428061,205 @@
     "title": "We Hunger",
     "source": "radio_80s80s_darkwave",
     "_v116_fifo_seq": 96170
+  },
+  {
+    "artist": "Fanfarlo",
+    "title": "Tightrope",
+    "source": "laut_fm_a_passing_feeling",
+    "_v116_fifo_seq": 96171
+  },
+  {
+    "artist": "Gene",
+    "title": "Shake",
+    "source": "laut_fm_the_smiths_radio",
+    "_v116_fifo_seq": 96172
+  },
+  {
+    "artist": "ROBERT FRANCIS",
+    "title": "THE WEIGHT (THE BAND - ACOUSTIQUE OUI FM - 07.06.12)",
+    "source": "oui_fm_acoustic",
+    "_v116_fifo_seq": 96173
+  },
+  {
+    "artist": "Digitalism",
+    "title": "Just Gazin'",
+    "source": "onefm_underground",
+    "_v116_fifo_seq": 96174
+  },
+  {
+    "artist": "Hybrid Minds",
+    "title": "Stay (feat. Lily Denning)",
+    "source": "george_chillsville",
+    "_v116_fifo_seq": 96175
+  },
+  {
+    "artist": "The Who",
+    "title": "Behind Blue Eyes",
+    "source": "laut_fm_led_zeppelin_radio",
+    "_v116_fifo_seq": 96176
+  },
+  {
+    "artist": "Extrawelt",
+    "title": "Titelheld",
+    "source": "laut_fm_trentemoller_radio",
+    "_v116_fifo_seq": 96177
+  },
+  {
+    "artist": "Mica Levi",
+    "title": "Love",
+    "source": "dreamscape_radio",
+    "_v116_fifo_seq": 96178
+  },
+  {
+    "artist": "STEVE LACY",
+    "title": "RYD / DARK RED",
+    "source": "laut_fm_brent_faiyaz_radio",
+    "_v116_fifo_seq": 88430,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3EaJDYHA0KnX88JvDhL9oa",
+          "title": "Dark Red",
+          "artists": [
+            "Steve Lacy"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "3cJjqvXbFwiWgnuWgoyhPM",
+          "title": "Dark Red",
+          "artists": [
+            "Steve Lacy"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "4k6Uh1HXdhtusDW5y8Gbvy",
+          "title": "Bad Habit",
+          "artists": [
+            "Steve Lacy"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "5CM4UuQ9Gnd6K2YyKGPMoK",
+          "title": "Bad Habit",
+          "artists": [
+            "Steve Lacy"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "3knmVgodcjI8cRNqb9NT3T",
+          "title": "this time around",
+          "artists": [
+            "Soulmouth"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3HaL4nsGxs3mIEsPQhI75Z",
+          "title": "Mama - Live And Acoustic",
+          "artists": [
+            "Ray Wilson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2U5LWQNvxKkZ5nLaF420st",
+          "title": "This time around",
+          "artists": [
+            "Soulmouth"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7ewd31gP2MF6sg1sJjrcnl",
+          "title": "Take Every Chance",
+          "artists": [
+            "sklater",
+            "Dijent"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0vv3CsFAHOSrLd1Y126kcn",
+          "title": "Cactus Plant no Flea Market",
+          "artists": [
+            "Døm"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "090XOyckUa9S4Z9j9AvSIL",
+          "title": "Gladiator Pit (feat. NEMS, Oswin Benjamin, OT The Real, Quake Matthews & Showly)",
+          "artists": [
+            "Chris Webby",
+            "NEMS",
+            "Oswin Benjamin",
+            "OT The Real",
+            "Quake Matthews",
+            "Showly"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Steve Lacy RYD / DARK RED"
+      ],
+      "replay_query": "Steve Lacy RYD / DARK RED",
+      "hints": [
+        {
+          "title": "Dark Red",
+          "artists": [
+            "Steve Lacy"
+          ],
+          "id": "3EaJDYHA0KnX88JvDhL9oa",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Dark Red",
+          "artists": [
+            "Steve Lacy"
+          ],
+          "id": "3cJjqvXbFwiWgnuWgoyhPM",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Bad Habit",
+          "artists": [
+            "Steve Lacy"
+          ],
+          "id": "4k6Uh1HXdhtusDW5y8Gbvy",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Bad Habit",
+          "artists": [
+            "Steve Lacy"
+          ],
+          "id": "5CM4UuQ9Gnd6K2YyKGPMoK",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Steve Lacy RYD / DARK RED"
+      ],
+      "at": 1798270433,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798274033
   }
 ]
