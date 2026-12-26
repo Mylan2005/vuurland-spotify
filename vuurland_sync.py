@@ -6540,7 +6540,7 @@ def find_spotify_track(
                 ) and str(item.get("uri", "")).startswith("spotify:track:")):
             candidate_isrc = str((item.get("external_ids") or {}).get("isrc", "")).strip().upper() or None
             candidates.append((
-                -10 if spotify_version != "remaster" else -11, feature_tier, 5, 2.0, -len(candidates),
+                -1 if spotify_version != "remaster" else -2, feature_tier, 5, 3.0, -len(candidates),
                 item["uri"], candidate_isrc, v277_raw_name,
                 ", ".join(a.get("name", "") for a in spotify_artist_objects),
                 "v327 exact ordinary fallback", spotify_version or "ordinary",
@@ -7401,6 +7401,15 @@ def find_spotify_track(
 
         if _v316_remaster_tier is not None:
             version_tier = _v316_remaster_tier
+        elif (v327_version_parts(title) and not v243_mix_parts(title)
+                and not featured_bare_remix and not v297.is_ardor_instrumental(artist, title)
+                and primary_artist_exact and not missing_feature_count
+                and not guest_only_catalog_match and not solo_collab_fallback
+                and spotify_version == wanted_version
+                and spotify_compact == wanted_compact):
+            # A fully exact requested named edition ranks above the ordinary
+            # fallback, even if its legacy family order favored normal songs.
+            version_tier = 0
         if candidate_family == wanted_family:
             candidate_score += 0.60
         elif candidate_family == "ordinary":
