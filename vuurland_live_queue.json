@@ -385390,12 +385390,6 @@
     "_v116_fifo_seq": 90052
   },
   {
-    "artist": "ASP",
-    "title": "Kuss mich (Chamber version)",
-    "source": "caprice_gothic_rock",
-    "_v116_fifo_seq": 90055
-  },
-  {
     "artist": "The Echoing Green",
     "title": "Anthem",
     "source": "caprice_synthpop",
@@ -525107,5 +525101,168 @@
     "title": "Xmas Japan",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 111855
+  },
+  {
+    "artist": "EPSON",
+    "title": "JETSKI SALESMAN",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 111856
+  },
+  {
+    "artist": "Godspeed You! Black Emperor",
+    "title": "Fire at Static Valley",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 111857
+  },
+  {
+    "artist": "The Cure",
+    "title": "Doubt",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 111858
+  },
+  {
+    "artist": "Traffic Sounds",
+    "title": "Chicama Way",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 111859
+  },
+  {
+    "artist": "Hey Marseilles",
+    "title": "Rio",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 111860
+  },
+  {
+    "artist": "The American Analog Set",
+    "title": "Cool Kids Keep",
+    "source": "laut_fm_the_clash_of_music",
+    "_v116_fifo_seq": 111861
+  },
+  {
+    "artist": "Kaytranada feat. H.E.R.",
+    "title": "Intimidated",
+    "source": "george_chillsville",
+    "_v116_fifo_seq": 111862
+  },
+  {
+    "artist": "Aimless",
+    "title": "Jaws",
+    "source": "caprice_gothic_rock",
+    "_v116_fifo_seq": 111863
+  },
+  {
+    "artist": "Perfume Genius",
+    "title": "Die 4 You",
+    "source": "caprice_slowcore",
+    "_v116_fifo_seq": 111864
+  },
+  {
+    "artist": "ASP",
+    "title": "Kuss mich (Chamber version)",
+    "source": "caprice_gothic_rock",
+    "_v116_fifo_seq": 90055,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1q247kCja3osGbcPAYhFgS",
+          "title": "Letzte Version (2016 Remaster)",
+          "artists": [
+            "Herbert Grönemeyer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6jkdllCaDEFFCSZjsYt2dO",
+          "title": "Kiss My Trance",
+          "artists": [
+            "The Subs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3iGnqEzkFTAJUd9ACXgPzk",
+          "title": "Traumfrau",
+          "artists": [
+            "Ferris MC"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2GnbPzcDq1rT5iSc4HyR05",
+          "title": "Tribut - Remix",
+          "artists": [
+            "Kool Savas"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0nrU0pQYCNwsuRgQ1hij8D",
+          "title": "As",
+          "artists": [
+            "Sunset Chasers",
+            "Alex Grey",
+            "Skye"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7AuD9ET8oiBodairdB2WPH",
+          "title": "Remember Me",
+          "artists": [
+            "J-oCee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1S5uk03zOCOVeMz6EMdADW",
+          "title": "Tribut - Red Bull Symphonic",
+          "artists": [
+            "Kool Savas"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0l5v8eNn6u9YS1L5tZVZxV",
+          "title": "Tribut - Red Bull Symphonic",
+          "artists": [
+            "Kool Savas"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5b2QAF36jz84QUJVRiii4L",
+          "title": "Mit dir im Spiegel",
+          "artists": [
+            "La Lizbeth"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0GduIH2nMW8pbxbk9eqtW2",
+          "title": "Kiss Me",
+          "artists": [
+            "Afrostylez",
+            "Blevo",
+            "Mysterie"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Kuss mich (Chamber version) ASP"
+      ],
+      "replay_query": "Kuss mich (Chamber version) ASP",
+      "hints": [],
+      "queries": [
+        "Kuss mich (Chamber version) ASP"
+      ],
+      "at": 1798359781,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798363381
   }
 ]
