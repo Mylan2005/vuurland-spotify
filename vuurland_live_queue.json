@@ -357772,12 +357772,6 @@
     "_v116_fifo_seq": 84729
   },
   {
-    "artist": "10.000 MANIACS",
-    "title": "THESE ARE DAYS (MTV UNPLUGGED)",
-    "source": "oui_fm_acoustic",
-    "_v116_fifo_seq": 84730
-  },
-  {
     "artist": "Calexico",
     "title": "Cumbia Peninsula",
     "source": "caprice_indie_folk",
@@ -496919,12 +496913,6 @@
     "_v116_fifo_seq": 107618
   },
   {
-    "artist": "STEREOPHONICS",
-    "title": "I WANNA GET LOST WITH YOU (ACOUSTIC 2015)",
-    "source": "oui_fm_acoustic",
-    "_v116_fifo_seq": 107619
-  },
-  {
     "artist": "KRONO feat. VanJess",
     "title": "Redlight (Pretty Pink Remix)",
     "source": "caprice_downtempo",
@@ -520000,5 +519988,186 @@
     "title": "Queen Of The Sighs",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 111117
+  },
+  {
+    "artist": "Noah and the Whale",
+    "title": "Jocasta",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 111118
+  },
+  {
+    "artist": "Midnight Syndicate",
+    "title": "Residents Past",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 111119
+  },
+  {
+    "artist": "Implodes",
+    "title": "You Wouldn't Know It",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 111120
+  },
+  {
+    "artist": "Beyond-O-Matic",
+    "title": "Green Organ Preciface",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 111121
+  },
+  {
+    "artist": "Thievery Corporation",
+    "title": "From creation",
+    "source": "laut_fm_1000_e",
+    "_v116_fifo_seq": 111122
+  },
+  {
+    "artist": "Alex Cortiz",
+    "title": "Barista Breaks",
+    "source": "soma_groove_salad",
+    "_v116_fifo_seq": 111123
+  },
+  {
+    "artist": "D.P. Kaufman",
+    "title": "This Was Never Our Mountain",
+    "source": "caprice_idm_ambient",
+    "_v116_fifo_seq": 111124
+  },
+  {
+    "artist": "10.000 MANIACS",
+    "title": "THESE ARE DAYS (MTV UNPLUGGED)",
+    "source": "oui_fm_acoustic",
+    "_v116_fifo_seq": 84730,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "48wdHboeyHMI3y7sDRHQPi",
+          "title": "These Are Days - Live Unplugged",
+          "artists": [
+            "10,000 Maniacs"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "6MnOua9ZLbP9NasLzZHZih",
+          "title": "These Are Days - Live on MTV Unplugged",
+          "artists": [
+            "10,000 Maniacs"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "3ENfdbhqOaAde9vgVn0wPx",
+          "title": "These Are Days - Live Unplugged",
+          "artists": [
+            "10,000 Maniacs"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "73DZDrPuiT1ktGWq9rV0JY",
+          "title": "These Days",
+          "artists": [
+            "Ozark Henry"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "28FGV3ORH14MYORd7s5dlU",
+          "title": "Not Alike (feat. Royce Da 5'9)",
+          "artists": [
+            "Eminem",
+            "Royce Da 5'9\""
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3r18oDiOVKUU8fTRsMJ1RN",
+          "title": "Unsaid",
+          "artists": [
+            "DUKES."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Nv3aL9rRmk0UzwyRaXtj3",
+          "title": "Ants",
+          "artists": [
+            "Alko"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1cjVkwzdcR7VwujaLR8pgw",
+          "title": "Four Seasons",
+          "artists": [
+            "LTtheMonk"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "10.000 MANIACS THESE ARE DAYS unplugged"
+      ],
+      "replay_query": "10.000 MANIACS THESE ARE DAYS unplugged",
+      "hints": [
+        {
+          "title": "These Are Days - Live Unplugged",
+          "artists": [
+            "10,000 Maniacs"
+          ],
+          "id": "48wdHboeyHMI3y7sDRHQPi",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "These Are Days - Live on MTV Unplugged",
+          "artists": [
+            "10,000 Maniacs"
+          ],
+          "id": "6MnOua9ZLbP9NasLzZHZih",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "These Are Days",
+          "artists": [
+            "10,000 Maniacs"
+          ],
+          "id": "786h4kDeZiX5nYvOwA3wtE",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "These Are Days - Live Unplugged",
+          "artists": [
+            "10,000 Maniacs"
+          ],
+          "id": "3ENfdbhqOaAde9vgVn0wPx",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "10.000 MANIACS THESE ARE DAYS unplugged"
+      ],
+      "at": 1798354947,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798358547
   }
 ]
