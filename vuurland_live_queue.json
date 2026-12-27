@@ -357634,12 +357634,6 @@
     "_v116_fifo_seq": 84569
   },
   {
-    "artist": "Todd Terje",
-    "title": "Snooze for love",
-    "source": "laut_fm_1000_e",
-    "_v116_fifo_seq": 84572
-  },
-  {
     "artist": "DJ Cam",
     "title": "Danger Interlude (feat. DJ Jam & DJ Jmdee)",
     "source": "caprice_trip_hop",
@@ -498239,5 +498233,174 @@
     "title": "Omega Threshold",
     "source": "soma_synphaera",
     "_v116_fifo_seq": 107656
+  },
+  {
+    "artist": "King Gizzard & The Lizard Wizard & Mild High Club",
+    "title": "Countdown",
+    "source": "radio_robotic",
+    "_v116_fifo_seq": 107657
+  },
+  {
+    "artist": "Soiree",
+    "title": "Cookies",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 107658
+  },
+  {
+    "artist": "Black Tape For A Blue Girl",
+    "title": "Like A Dog / Letter To Brod",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 107659
+  },
+  {
+    "artist": "The Cure",
+    "title": "The Walk (Razormaid Mix)",
+    "source": "laut_fm_planet80s",
+    "_v116_fifo_seq": 107660
+  },
+  {
+    "artist": "Pentatonik",
+    "title": "El Amor",
+    "source": "caprice_idm_ambient",
+    "_v116_fifo_seq": 107661
+  },
+  {
+    "artist": "Todd Terje",
+    "title": "Snooze for love",
+    "source": "laut_fm_1000_e",
+    "_v116_fifo_seq": 84572,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3wsWRUS06lRAhSiZvfdooR",
+          "title": "Snooze 4 Love",
+          "artists": [
+            "Todd Terje"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "738oaUEbgZrY0dQTBaHFx1",
+          "title": "Snooze 4 Love - Dixon Remix",
+          "artists": [
+            "Todd Terje",
+            "Dixon"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "2tF2Ns8DAL1nQAoDsNeivo",
+          "title": "Snooze 4 Love - Version",
+          "artists": [
+            "Todd Terje"
+          ],
+          "reason": "three_word_title_threshold"
+        },
+        {
+          "id": "20Fm9h5Yur6KqoryFry8yR",
+          "title": "Without",
+          "artists": [
+            "Shy Girls"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0US6gDAsSqrJAwNAOySGJG",
+          "title": "A Lap Dance Is So Much Better When The Stripper Is Crying",
+          "artists": [
+            "Bloodhound Gang"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "73QBq00uceBN2idLrtytsu",
+          "title": "Dare to love",
+          "artists": [
+            "Zita Swoon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3mEErzqUg8exSpHrSPYxgk",
+          "title": "Song for a Friend - Live at Montalvo Arts Center, Saratoga, CA, 2006",
+          "artists": [
+            "Jason Mraz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0nzsCN9rtXdugPoiIT49Kj",
+          "title": "So Far...",
+          "artists": [
+            "Eminem"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4p1zG4LxvISl25LN0ItzUX",
+          "title": "Together Tonight",
+          "artists": [
+            "Helmut Lotti",
+            "Silvy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5IVhxDz8BOPUPUkyS1FXiv",
+          "title": "Harry Styles",
+          "artists": [
+            "Malcolm Todd"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Todd Terje Snooze for love"
+      ],
+      "replay_query": "Todd Terje Snooze for love",
+      "hints": [
+        {
+          "title": "Snooze 4 Love",
+          "artists": [
+            "Todd Terje"
+          ],
+          "id": "3wsWRUS06lRAhSiZvfdooR",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Snooze 4 Love - Dixon Remix",
+          "artists": [
+            "Todd Terje",
+            "Dixon"
+          ],
+          "id": "738oaUEbgZrY0dQTBaHFx1",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Snooze 4 Love - Version",
+          "artists": [
+            "Todd Terje"
+          ],
+          "id": "2tF2Ns8DAL1nQAoDsNeivo",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Todd Terje Snooze for love"
+      ],
+      "at": 1798332250,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798335850
   }
 ]
