@@ -295110,12 +295110,6 @@
     "_v116_fifo_seq": 75124
   },
   {
-    "artist": "Caroline Lavelle",
-    "title": "Firefly Night",
-    "source": "soma_lush",
-    "_v116_fifo_seq": 75126
-  },
-  {
     "artist": "The London Apartments",
     "title": "Forgot My Way Home",
     "source": "caprice_shoegaze",
@@ -512083,5 +512077,147 @@
     "title": "Box 3, Reel 5",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 109825
+  },
+  {
+    "artist": "Panama Picture",
+    "title": "Goldfisch",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 109826
+  },
+  {
+    "artist": "Spacin'",
+    "title": "Kensington Real",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 109827
+  },
+  {
+    "artist": "New Candys",
+    "title": "Zyko",
+    "source": "laut_fm_popklub",
+    "_v116_fifo_seq": 109828
+  },
+  {
+    "artist": "Victories at Sea",
+    "title": "Florentine",
+    "source": "laut_fm_indieandmore",
+    "_v116_fifo_seq": 109829
+  },
+  {
+    "artist": "The Walkmen",
+    "title": "Everyone Who Pretended to Like Me Is Gone",
+    "source": "laut_fm_a_motionradio",
+    "_v116_fifo_seq": 109830
+  },
+  {
+    "artist": "Nour",
+    "title": "Wana",
+    "source": "nicecream_green",
+    "_v116_fifo_seq": 109831
+  },
+  {
+    "artist": "Caroline Lavelle",
+    "title": "Firefly Night",
+    "source": "soma_lush",
+    "_v116_fifo_seq": 75126,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "50Rw5exbvIgm5lWhvJdl1L",
+          "title": "Caroline",
+          "artists": [
+            "Douglas Firs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1weUCYkjvFkYbHfXMhrVGz",
+          "title": "Caroline",
+          "artists": [
+            "Abel Ghekiere"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "64GDMFOBiKwaKbOKbcfhyK",
+          "title": "Caroline (live)",
+          "artists": [
+            "Abel Ghekiere"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5boPCwX7bR3ecJ85v8N8gx",
+          "title": "Caroline Cool",
+          "artists": [
+            "Kid Safari"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7d0VYHsLGjonizpQboVOL2",
+          "title": "Leave A Light On",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6JVUDd1x5IuDrfEtbLGmMZ",
+          "title": "Hear Me Talking",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6aTNryiPzosA8RMnNm2LGI",
+          "title": "Leave A Light On",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Kt5jS6peMDtLBo8Q4eJvD",
+          "title": "Sweet Caroline",
+          "artists": [
+            "Christoff"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1WOSxVo7xB4J1DRk4UNNiC",
+          "title": "Dear Caroline",
+          "artists": [
+            "Beggars and Outlaws",
+            "Aaron Pile"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Caroline Lavelle Firefly Night"
+      ],
+      "replay_query": "Caroline Lavelle Firefly Night",
+      "hints": [],
+      "queries": [
+        "Caroline Lavelle Firefly Night"
+      ],
+      "at": 1798346372,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798349972
   }
 ]
