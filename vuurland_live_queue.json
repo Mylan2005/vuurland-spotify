@@ -358369,12 +358369,6 @@
     "_v116_fifo_seq": 85080
   },
   {
-    "artist": "Talk Talk",
-    "title": "The Rainbow, Eden, Desire",
-    "source": "laut_fm_schallgrenzen",
-    "_v116_fifo_seq": 85083
-  },
-  {
     "artist": "Yeah Yeah Yeahs",
     "title": "Runaway",
     "source": "rosa_scotia_radio",
@@ -454175,12 +454169,6 @@
     "title": "Shapeshift",
     "source": "laut_fm_popklub",
     "_v116_fifo_seq": 101330
-  },
-  {
-    "artist": "Gary Numan",
-    "title": "Are Friends Electric?",
-    "source": "laut_fm_schallgrenzen",
-    "_v116_fifo_seq": 101331
   },
   {
     "artist": "THE VELVET UNDERGROUND & NICO",
@@ -563826,5 +563814,169 @@
     "title": "Standing On A Strand",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 118039
+  },
+  {
+    "artist": "Sean Hayes",
+    "title": "Calling All Cars",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 118040
+  },
+  {
+    "artist": "Adele",
+    "title": "Cold Shoulder",
+    "source": "flux_finest",
+    "_v116_fifo_seq": 118041
+  },
+  {
+    "artist": "The Searchers",
+    "title": "Popcorn, Double Feature",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 118042
+  },
+  {
+    "artist": "Utopia",
+    "title": "Second Nature",
+    "source": "caprice_art_rock",
+    "_v116_fifo_seq": 118043
+  },
+  {
+    "artist": "Seigmen",
+    "title": "The Modern End",
+    "source": "caprice_gothic_rock",
+    "_v116_fifo_seq": 118044
+  },
+  {
+    "artist": "Joy Orbison",
+    "title": "bernard",
+    "source": "nicecream_green",
+    "_v116_fifo_seq": 118045
+  },
+  {
+    "artist": "Talk Talk",
+    "title": "The Rainbow, Eden, Desire",
+    "source": "laut_fm_schallgrenzen",
+    "_v116_fifo_seq": 85083,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4k2CdsRopiwCKqO6rOSiVY",
+          "title": "The Rainbow (1997 Remaster)",
+          "artists": [
+            "Talk Talk"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "4BixGe6AcqJU2etTzeh2cN",
+          "title": "Such a Shame",
+          "artists": [
+            "Talk Talk"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "60FaXKuiMVpmpvsabFEAD2",
+          "title": "Melted Rope",
+          "artists": [
+            "Wand"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0iws1eHIV2gpKREGl9gSDI",
+          "title": "Biology",
+          "artists": [
+            "Girls Aloud"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6ZaX8g3BVcX8YPwIAZ2iis",
+          "title": "Talk About It",
+          "artists": [
+            "Jake Isaac",
+            "Yuna"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5tDbyeaCvxjNCBcupQucGo",
+          "title": "#BrooklynBloodPop!",
+          "artists": [
+            "SyKo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "01XtdppQXEil8LLNLderPd",
+          "title": "Yours Now",
+          "artists": [
+            "ATO"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3lLH0FlC2pYCeZEf05zKQn",
+          "title": "CRAZY (feat. PinkPantheress)",
+          "artists": [
+            "LE SSERAFIM",
+            "PinkPantheress"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Talk Talk The Rainbow, Eden, Desire"
+      ],
+      "replay_query": "Talk Talk The Rainbow, Eden, Desire",
+      "hints": [
+        {
+          "title": "The Rainbow - 1997 Remaster",
+          "artists": [
+            "Talk Talk"
+          ],
+          "id": "4k2CdsRopiwCKqO6rOSiVY",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Such a Shame",
+          "artists": [
+            "Talk Talk"
+          ],
+          "id": "4BixGe6AcqJU2etTzeh2cN",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Talk Talk The Rainbow, Eden, Desire"
+      ],
+      "at": 1798401884,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798405484
   }
 ]
