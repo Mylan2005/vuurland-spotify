@@ -385219,12 +385219,6 @@
     "_v116_fifo_seq": 90344
   },
   {
-    "artist": "Paltry Dream",
-    "title": "I.L.U.M.Z",
-    "source": "caprice_idm_ambient",
-    "_v116_fifo_seq": 90345
-  },
-  {
     "artist": "Axian",
     "title": "Struggles",
     "source": "caprice_downtempo",
@@ -570354,5 +570348,130 @@
     "title": "Patterns Of Fairytales",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 119082
+  },
+  {
+    "artist": "Damon & Naomi",
+    "title": "Mirror Phase",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 119083
+  },
+  {
+    "artist": "Partynextdoor",
+    "title": "Her Old Friends",
+    "source": "urban_hit_love",
+    "_v116_fifo_seq": 119084
+  },
+  {
+    "artist": "Carl Fath",
+    "title": "Humans Cry",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 119085
+  },
+  {
+    "artist": "Paltry Dream",
+    "title": "I.L.U.M.Z",
+    "source": "caprice_idm_ambient",
+    "_v116_fifo_seq": 90345,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2rYUvhdM2uhXV8SvS3lHJf",
+          "title": "Blackpool Illuminations",
+          "artists": [
+            "Yard Act"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4o65tRyrdb3REu4E0aOxKI",
+          "title": "Blackpool Illuminations",
+          "artists": [
+            "Yard Act"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1WyMzhRWLIRbtKn3FNomZ6",
+          "title": "Zero + Imagination - Radio Edit",
+          "artists": [
+            "Dave Kane"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3eW0gBvYHYRjjGvOw7GpkS",
+          "title": "Nocturne",
+          "artists": [
+            "Sylvia Plath"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6CZvb2G7LM0itj7lPhBuyL",
+          "title": "DREAM - After You intro",
+          "artists": [
+            "Typh Barrow"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5fbe3ih6Xkjjhl8qXHmKhk",
+          "title": "To Be Taught, If Fortunate",
+          "artists": [
+            "Anders"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "76zg1a9DvGpEHVVQh7Yuv1",
+          "title": "The Raven Child",
+          "artists": [
+            "Avantasia",
+            "Hansi Kursch",
+            "Jorn Lande"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5xbPheBrhFjpJPuPBQyliB",
+          "title": "She Was My Lady",
+          "artists": [
+            "The Jerry Williams Group"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5oC5Eou5EN4S2ozM6cTx1G",
+          "title": "Gallienne's Rubaiyat Hilites",
+          "artists": [
+            "Austin P. Torney"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5cOHF4Lb9s7i89ZpSACdNF",
+          "title": "A Dreamscape",
+          "artists": [
+            "Hans DeGeer"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Paltry Dream ILUMZ"
+      ],
+      "replay_query": "Paltry Dream ILUMZ",
+      "hints": [],
+      "queries": [
+        "Paltry Dream ILUMZ"
+      ],
+      "at": 1798409412,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798413012
   }
 ]
