@@ -358177,12 +358177,6 @@
     "_v116_fifo_seq": 84907
   },
   {
-    "artist": "Men I Trust",
-    "title": "Out in myself ft. Emma",
-    "source": "laut_fm_mac_demarco_radio",
-    "_v116_fifo_seq": 84910
-  },
-  {
     "artist": "Black Pumas",
     "title": "Stay Gold",
     "source": "laut_fm_michael_kiwanuka_radio",
@@ -531394,12 +531388,6 @@
     "_v116_fifo_seq": 112938
   },
   {
-    "artist": "Yellow Days",
-    "title": "What's It All For?",
-    "source": "laut_fm_mac_demarco_radio",
-    "_v116_fifo_seq": 112939
-  },
-  {
     "artist": "EEO",
     "title": "Dead Love",
     "source": "laut_fm_a_passing_feeling",
@@ -535677,5 +535665,184 @@
     "title": "In Love",
     "source": "nicecream_green",
     "_v116_fifo_seq": 113568
+  },
+  {
+    "artist": "Lullaby for the Working Class",
+    "title": "Honey, Drop the Knife",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 113569
+  },
+  {
+    "artist": "Dillard",
+    "title": "From Rain",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 113570
+  },
+  {
+    "artist": "Pere Ubu",
+    "title": "Make Hay",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 113571
+  },
+  {
+    "artist": "Black Tape For A Blue Girl",
+    "title": "Lie Broken, Bleeding",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 113572
+  },
+  {
+    "artist": "U.S. Maple",
+    "title": "Open A Rose",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 113573
+  },
+  {
+    "artist": "Keimzeit",
+    "title": "Irrenhaus",
+    "source": "laut_fm_herzrasenfm",
+    "_v116_fifo_seq": 113574
+  },
+  {
+    "artist": "Parov Stelar",
+    "title": "All Night.",
+    "source": "flux_elektro",
+    "_v116_fifo_seq": 113575
+  },
+  {
+    "artist": "Trentemøller",
+    "title": "Sycamore Feeling (Trentemoller Remix Edit)",
+    "source": "laut_fm_trentemoller_radio",
+    "_v116_fifo_seq": 113576
+  },
+  {
+    "artist": "The B-52's",
+    "title": "Pump",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 113577
+  },
+  {
+    "artist": "Antimatter",
+    "title": "The Freak Show",
+    "source": "laut_fm_stone_prog",
+    "_v116_fifo_seq": 113578
+  },
+  {
+    "artist": "Men I Trust",
+    "title": "Out in myself ft. Emma",
+    "source": "laut_fm_mac_demarco_radio",
+    "_v116_fifo_seq": 84910,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5g5mRUoyD0ZhuBFZdnnZFp",
+          "title": "Out in Myself",
+          "artists": [
+            "Men I Trust",
+            "Emmanuelle"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "4wRTJI4x83tIIdJJmO3bY2",
+          "title": "Fountains Flowing",
+          "artists": [
+            "June Tabor",
+            "Oysterband"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6C7S3LAPokFppY2ttt6VSi",
+          "title": "Healing",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1jcINBNyQwQW4fC83C3l51",
+          "title": "Twisted Tales",
+          "artists": [
+            "Jane's Addiction"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "29tDJJaRem718n4dE0ppp9",
+          "title": "Whiskey & Water",
+          "artists": [
+            "Voxtrot"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7yKc2z8GNAfw4H5CG4XdRk",
+          "title": "DUST TO DUST",
+          "artists": [
+            "Hibot"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7p5i9vvsW2PGTF9gS4zD3A",
+          "title": "Rabbit Holes",
+          "artists": [
+            "Yoder"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0PeYp8AH348ZVErvqrArYb",
+          "title": "Be First",
+          "artists": [
+            "Full Device"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3eZjDYBS6oVs1z5POqjX9f",
+          "title": "Runaway",
+          "artists": [
+            "J. Cole"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3DX10E6qoh0IzU0AOd3WWO",
+          "title": "self-made woman",
+          "artists": [
+            "Judith"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Men Trust Out in myself"
+      ],
+      "replay_query": "Men Trust Out in myself",
+      "hints": [
+        {
+          "title": "Out in Myself",
+          "artists": [
+            "Men I Trust",
+            "Emmanuelle"
+          ],
+          "id": "5g5mRUoyD0ZhuBFZdnnZFp",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Men Trust Out in myself"
+      ],
+      "at": 1798371203,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798374803
   }
 ]
