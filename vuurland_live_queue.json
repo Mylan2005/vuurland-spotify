@@ -361454,12 +361454,6 @@
     "_v116_fifo_seq": 85445
   },
   {
-    "artist": "Tentendo",
-    "title": "I Want Your Love (ft Tasker & Dante Knows)",
-    "source": "george_chillsville",
-    "_v116_fifo_seq": 85447
-  },
-  {
     "artist": "Steven Wilson",
     "title": "Insurgentes Mex",
     "source": "laut_fm_prog_fm",
@@ -521261,5 +521255,181 @@
     "title": "One Second Hallucination",
     "source": "caprice_synthpop",
     "_v116_fifo_seq": 111283
+  },
+  {
+    "artist": "White Flowers",
+    "title": "Portra",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 111284
+  },
+  {
+    "artist": "Ricky Eat Acid",
+    "title": "Nobody Wants To Be Sometimes",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 111285
+  },
+  {
+    "artist": "Sherwood",
+    "title": "For the Longest Time",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 111286
+  },
+  {
+    "artist": "Ebu Gogo",
+    "title": "Take Your Clothes Off (Now Put Them Back On)",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 111287
+  },
+  {
+    "artist": "Maya Delilah",
+    "title": "Breakup Season",
+    "source": "black_corvette",
+    "_v116_fifo_seq": 111288
+  },
+  {
+    "artist": "Sugar For The Pill",
+    "title": "Anelia",
+    "source": "laut_fm_popklub",
+    "_v116_fifo_seq": 111289
+  },
+  {
+    "artist": "Let's Say We Did",
+    "title": "Galaxies",
+    "source": "laut_fm_herzrasenfm",
+    "_v116_fifo_seq": 111290
+  },
+  {
+    "artist": "Smooth Genestar",
+    "title": "Sputnik III",
+    "source": "soma_groove_salad",
+    "_v116_fifo_seq": 111291
+  },
+  {
+    "artist": "Piano Magic",
+    "title": "Revolving Moth Cage",
+    "source": "caprice_slowcore",
+    "_v116_fifo_seq": 111292
+  },
+  {
+    "artist": "Tentendo",
+    "title": "I Want Your Love (ft Tasker & Dante Knows)",
+    "source": "george_chillsville",
+    "_v116_fifo_seq": 85447,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7EyD4OwGvbSCK1i90jVan1",
+          "title": "I Want Your Love",
+          "artists": [
+            "Tentendo",
+            "Tasker",
+            "Danté Knows",
+            "Annalisa Fernandez"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "7ooheiWgbyNtGOBTPbjNoq",
+          "title": "I Want Your Love (2018 Remaster)",
+          "artists": [
+            "CHIC"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2t0wwvR15fc3K1ey8OiOaN",
+          "title": "Selfless",
+          "artists": [
+            "The Strokes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0WoFs3EdGOx58yX5BtXvOa",
+          "title": "Your Love",
+          "artists": [
+            "The Outfield"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ChulFMnwxoD74Me8eX2TU",
+          "title": "You Spin Me Round (Like a Record)",
+          "artists": [
+            "Dead Or Alive"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2HKDVLcHYBD8asWWttLU3W",
+          "title": "Kool Aid",
+          "artists": [
+            "Royel Otis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1uqnKeoy55KA6LqoOiW4Pm",
+          "title": "I Want Your Soul",
+          "artists": [
+            "Armand Van Helden"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5WEYk2b7fdg0hl42Ts3f4I",
+          "title": "I Want Your Soul - Original",
+          "artists": [
+            "Armand Van Helden"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "40A4eR3xf3ybS0GTemQZSd",
+          "title": "You Spin Me Round (Like a Record)",
+          "artists": [
+            "Dead Or Alive"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4iFoGrGEE9GXTgA5HDkpJf",
+          "title": "10:00",
+          "artists": [
+            "AG Ulpindo"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "I Want Your Love Tentendo"
+      ],
+      "replay_query": "I Want Your Love Tentendo",
+      "hints": [
+        {
+          "title": "I Want Your Love",
+          "artists": [
+            "Tentendo",
+            "Tasker",
+            "Danté Knows",
+            "Annalisa Fernandez"
+          ],
+          "id": "7EyD4OwGvbSCK1i90jVan1",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "I Want Your Love Tentendo"
+      ],
+      "at": 1798356124,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798359724
   }
 ]
