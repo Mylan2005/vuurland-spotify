@@ -376516,12 +376516,6 @@
     "_v116_fifo_seq": 88592
   },
   {
-    "artist": "Kinobe",
-    "title": "Butterfly (Swag's Flying High vocal mix)",
-    "source": "laut_fm_downtempo",
-    "_v116_fifo_seq": 88596
-  },
-  {
     "artist": "Lusine",
     "title": "Lucky",
     "source": "soma_lush",
@@ -571361,5 +571355,103 @@
     "title": "Blue And Gold Print",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 119239
+  },
+  {
+    "artist": "Moose",
+    "title": "Can't Get Enough Of You",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 119240
+  },
+  {
+    "artist": "The Legendary Pink Dots",
+    "title": "Is It Something I Said?",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 119241
+  },
+  {
+    "artist": "Hawklords",
+    "title": "PSI Power",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 119242
+  },
+  {
+    "artist": "Octopus Project",
+    "title": "Music Is Happiness",
+    "source": "soma_poptron",
+    "_v116_fifo_seq": 119243
+  },
+  {
+    "artist": "Bronski Beat",
+    "title": "Why (Hot Tracks)",
+    "source": "laut_fm_planet80s",
+    "_v116_fifo_seq": 119244
+  },
+  {
+    "artist": "Jeevas",
+    "title": "Stoned Love",
+    "source": "caprice_britpop",
+    "_v116_fifo_seq": 119245
+  },
+  {
+    "artist": "Stuart A. Staples",
+    "title": "Shame on You",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 119246
+  },
+  {
+    "artist": "Five Seasons",
+    "title": "Keep Breathing",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 119247
+  },
+  {
+    "artist": "Barclay James Harvest",
+    "title": "African",
+    "source": "caprice_art_rock",
+    "_v116_fifo_seq": 119248
+  },
+  {
+    "artist": "Kinobe",
+    "title": "Butterfly (Swag's Flying High vocal mix)",
+    "source": "laut_fm_downtempo",
+    "_v116_fifo_seq": 88596,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1FGF72anqPUeobaaV8Aydv",
+          "title": "Butterfly",
+          "artists": [
+            "Kinobe"
+          ],
+          "reason": "mix_original_full_title_guard"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Kinobe\" track:\"Butterfly\""
+      ],
+      "replay_query": "artist:\"Kinobe\" track:\"Butterfly\"",
+      "hints": [
+        {
+          "title": "Butterfly",
+          "artists": [
+            "Kinobe"
+          ],
+          "id": "1FGF72anqPUeobaaV8Aydv",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Kinobe\" track:\"Butterfly\""
+      ],
+      "at": 1798410619,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798414219
   }
 ]
