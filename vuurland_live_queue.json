@@ -359320,12 +359320,6 @@
     "_v116_fifo_seq": 85070
   },
   {
-    "artist": "Sylvan Esso",
-    "title": "PARAD(w/m)E [Lyric Video]",
-    "source": "laut_fm_alt_j_radio",
-    "_v116_fifo_seq": 85071
-  },
-  {
     "artist": "Animal Collective",
     "title": "No More Runnin",
     "source": "laut_fm_mgmt_radio",
@@ -517052,5 +517046,165 @@
     "title": "Over And Over (Remix By Pallers)",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 110639
+  },
+  {
+    "artist": "Follow The Compass",
+    "title": "Gale Warning",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 110640
+  },
+  {
+    "artist": "Christophe Goze & Cathy Battistessa",
+    "title": "Dreams & Promises",
+    "source": "soma_lush",
+    "_v116_fifo_seq": 110641
+  },
+  {
+    "artist": "Famous Friend",
+    "title": "Tanlines",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 110642
+  },
+  {
+    "artist": "Bill Callahan",
+    "title": "Small Place",
+    "source": "laut_fm_the_clash_of_music",
+    "_v116_fifo_seq": 110643
+  },
+  {
+    "artist": "Herbie Hancock",
+    "title": "Rock it",
+    "source": "laut_fm_1000_e",
+    "_v116_fifo_seq": 110644
+  },
+  {
+    "artist": "Carbon Based Lifeforms",
+    "title": "Clouds",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 110645
+  },
+  {
+    "artist": "Extraworld",
+    "title": "Deep Drift",
+    "source": "soma_synphaera",
+    "_v116_fifo_seq": 110646
+  },
+  {
+    "artist": "Sylvan Esso",
+    "title": "PARAD(w/m)E [Lyric Video]",
+    "source": "laut_fm_alt_j_radio",
+    "_v116_fifo_seq": 85071,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "30GGIrrJdSNtecPiFcVP5O",
+          "title": "Coffee",
+          "artists": [
+            "Sylvan Esso"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "2EvdZsbNSGkpK2i5NHTFV5",
+          "title": "Sylvan Echoes",
+          "artists": [
+            "Jacob LaVallee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1CoxEXTlSeScqLOUJS0EBY",
+          "title": "Ride Away",
+          "artists": [
+            "Sylvie Kreusch"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Wb0VFETsGsf5HUpt3lNsZ",
+          "title": "Ding Dong",
+          "artists": [
+            "Sylvie Kreusch"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2XBIauoQUfeMlsmhulGxLw",
+          "title": "Cloud 9",
+          "artists": [
+            "Sylvie Kreusch"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "24RpwvT2rVtoCpUJ9BNvSa",
+          "title": "Sylvan",
+          "artists": [
+            "Joel Holm"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7j8cb81XleLLI0EgZrC8IY",
+          "title": "Cloud 9",
+          "artists": [
+            "Sylvie Kreusch"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1eWyYq8D8cnrkfZeq7wCIW",
+          "title": "Kiss The Grass (Allez Allez)",
+          "artists": [
+            "Sylvie Kreusch",
+            "Roméo Elvis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2j7ex6Rt50bJJw2ei7KOO1",
+          "title": "Silverline (lean on me)",
+          "artists": [
+            "Laura Tesoro",
+            "Anna Winkin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0Y9A3Hwd3ayZ3vzjcgvtoH",
+          "title": "Minor Feelings",
+          "artists": [
+            "Sylvani"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Sylvan Esso PARAD(w m)E [Lyric Video]"
+      ],
+      "replay_query": "Sylvan Esso PARAD(w m)E [Lyric Video]",
+      "hints": [
+        {
+          "title": "Coffee",
+          "artists": [
+            "Sylvan Esso"
+          ],
+          "id": "30GGIrrJdSNtecPiFcVP5O",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Sylvan Esso PARAD(w m)E [Lyric Video]"
+      ],
+      "at": 1798351912,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798355512
   }
 ]
