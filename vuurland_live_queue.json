@@ -294915,12 +294915,6 @@
     "_v116_fifo_seq": 75117
   },
   {
-    "artist": "Xiu Xiu",
-    "title": "Hay Choco Bananas",
-    "source": "caprice_indie_electronic",
-    "_v116_fifo_seq": 75118
-  },
-  {
     "artist": "Cats And Cats And Cats",
     "title": "Anchoress",
     "source": "caprice_math_rock",
@@ -533028,5 +533022,142 @@
     "title": "London Halflife",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 113156
+  },
+  {
+    "artist": "Etienne De Crecy",
+    "title": "Tempovision (Radio Edit)",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 113157
+  },
+  {
+    "artist": "Geographer",
+    "title": "Intro",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 113158
+  },
+  {
+    "artist": "Love",
+    "title": "Good & Evil I",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 113159
+  },
+  {
+    "artist": "a-ha",
+    "title": "Minor Earth, Major Sky",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 113160
+  },
+  {
+    "artist": "Right Away, Great Captain!",
+    "title": "Devil Dressed In Blue",
+    "source": "caprice_slowcore",
+    "_v116_fifo_seq": 113161
+  },
+  {
+    "artist": "Xiu Xiu",
+    "title": "Hay Choco Bananas",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 75118,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4NME8DtyXA85r0MmBvfymR",
+          "title": "The Bananaqueen",
+          "artists": [
+            "Zita Swoon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6sAwuvLUJgitGLGxxAbAiU",
+          "title": "Aren't You Tired",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Ud3vWlMaw6qSn9xEOsH8E",
+          "title": "Hồn Quê Trong Khúc Dân Ca",
+          "artists": [
+            "Vương Đại Thành"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3f3Z76CAULxTLhjsMMX09j",
+          "title": "Dù Anh Nghèo",
+          "artists": [
+            "Mai Tuấn",
+            "Bích Thảo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1RorY6dll3d8V3E9vJqons",
+          "title": "Khói Vũ Trường",
+          "artists": [
+            "Nguyễn Đình Vũ"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "19MjFEE4yHIrmekhSiUPsa",
+          "title": "TOA LA PERRA KIEREN LUZ",
+          "artists": [
+            "LonelyFriendly"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4WXWZKkBQAlDKtjAD5gWWr",
+          "title": "kniệm",
+          "artists": [
+            "ớtt"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5jR5Fbz5KUEKgV4p8694n0",
+          "title": "em là em bé iu",
+          "artists": [
+            "Olew",
+            "Ngắn"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Xiu Xiu Hay Choco Bananas"
+      ],
+      "replay_query": "Xiu Xiu Hay Choco Bananas",
+      "hints": [],
+      "queries": [
+        "Xiu Xiu Hay Choco Bananas"
+      ],
+      "at": 1798368357,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798371957
   }
 ]
