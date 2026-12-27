@@ -361790,12 +361790,6 @@
     "_v116_fifo_seq": 85420
   },
   {
-    "artist": "MC Crafty & Merlow Heights",
-    "title": "Go To Lager",
-    "source": "george_chillsville",
-    "_v116_fifo_seq": 85422
-  },
-  {
     "artist": "Pleasure Leftists",
     "title": "The Return",
     "source": "caprice_post_punk",
@@ -498684,5 +498678,155 @@
     "title": "Love's Humming",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 107710
+  },
+  {
+    "artist": "Gossamer",
+    "title": "Print",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 107711
+  },
+  {
+    "artist": "Tomte",
+    "title": "wilhelm, das war nichts",
+    "source": "laut_fm_herzrasenfm",
+    "_v116_fifo_seq": 107712
+  },
+  {
+    "artist": "Donna Summer",
+    "title": "I feel love",
+    "source": "laut_fm_1000_e",
+    "_v116_fifo_seq": 107713
+  },
+  {
+    "artist": "Secession",
+    "title": "Touch (Part 4)",
+    "source": "laut_fm_planet80s",
+    "_v116_fifo_seq": 107714
+  },
+  {
+    "artist": "Steve Lacy",
+    "title": "Bad Habit (Clean)",
+    "source": "laut_fm_brent_faiyaz_radio",
+    "_v116_fifo_seq": 107715
+  },
+  {
+    "artist": "MC Crafty & Merlow Heights",
+    "title": "Go To Lager",
+    "source": "george_chillsville",
+    "_v116_fifo_seq": 85422,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6LAUGfzKTyusTbWNnT24T9",
+          "title": "Go to lager",
+          "artists": [
+            "MC Crafty"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7rQEsMAmRB4KaXhx3xJM13",
+          "title": "Holiday",
+          "artists": [
+            "Dizzee Rascal"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5KapB9KJnRsZrprzIAXycW",
+          "title": "Uknowhowwedu",
+          "artists": [
+            "Bahamadia"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Dr9gPGGAZnGdUmP7WiVsU",
+          "title": "Spare Ribs",
+          "artists": [
+            "Sleaford Mods"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5J0fx9jfWkYozECp44By6q",
+          "title": "Holiday",
+          "artists": [
+            "Dizzee Rascal"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3KTRve0Kx6ytMtlEWkWcgt",
+          "title": "Toxic (Freestyle)",
+          "artists": [
+            "Songer",
+            "BL@CKBOX"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2btEcitO3CtSHUKE1ycKtd",
+          "title": "Just How You Like It",
+          "artists": [
+            "K.A.D",
+            "Kak Hatt"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0rVVUNBgbnT5jjdOeDyYe8",
+          "title": "Just How You Like It",
+          "artists": [
+            "K.A.D",
+            "Kak Hatt"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6AshXllQhobwSXsdpgp41w",
+          "title": "Johnny P's Caddy",
+          "artists": [
+            "Benny The Butcher",
+            "J. Cole"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4tZrtTbP3aoj7cdyOLDneg",
+          "title": "Crazy MF",
+          "artists": [
+            "Flinke Herrie"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "\"MC Crafty\" Go To Lager"
+      ],
+      "replay_query": "\"MC Crafty\" Go To Lager",
+      "hints": [
+        {
+          "title": "Go to lager",
+          "artists": [
+            "MC Crafty"
+          ],
+          "id": "6LAUGfzKTyusTbWNnT24T9",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"MC Crafty\" Go To Lager"
+      ],
+      "at": 1798332637,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798336237
   }
 ]
