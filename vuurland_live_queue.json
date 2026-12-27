@@ -375439,12 +375439,6 @@
     "_v116_fifo_seq": 88187
   },
   {
-    "artist": "Daniel Caesar",
-    "title": "CYANIDE REMIX (feat. Koffee)",
-    "source": "laut_fm_daniel_caesar_radio",
-    "_v116_fifo_seq": 88188
-  },
-  {
     "artist": "Robag Wruhme",
     "title": "Wuzzelbud",
     "source": "laut_fm_trentemoller_radio",
@@ -544013,5 +544007,101 @@
     "title": "Till The Bitter End",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 114893
+  },
+  {
+    "artist": "Merz",
+    "title": "Toy",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 114894
+  },
+  {
+    "artist": "Paradox Obscur",
+    "title": "Animal Reactor",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 114895
+  },
+  {
+    "artist": "Circular",
+    "title": "Meteorites",
+    "source": "soma_space_station",
+    "_v116_fifo_seq": 114896
+  },
+  {
+    "artist": "I'm from Barcelona",
+    "title": "This Boy (feat. Loney, Dear)",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 114897
+  },
+  {
+    "artist": "Daniel Caesar",
+    "title": "CYANIDE REMIX (feat. Koffee)",
+    "source": "laut_fm_daniel_caesar_radio",
+    "_v116_fifo_seq": 88188,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1087W2iAl2M08JCTgz6cw1",
+          "title": "CYANIDE REMIX (feat. Koffee)",
+          "artists": [
+            "Daniel Caesar",
+            "Original Koffee"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "79b7PmKewGEC1jqjnGoorr",
+          "title": "Cyanide - Live",
+          "artists": [
+            "Daniel Caesar"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "3V3HFh3y4PWapD3eLn2N5G",
+          "title": "Feel",
+          "artists": [
+            "Daniel Santoro"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Daniel Caesar CYANIDE REMIX"
+      ],
+      "replay_query": "Daniel Caesar CYANIDE REMIX",
+      "hints": [
+        {
+          "title": "CYANIDE REMIX (feat. Koffee)",
+          "artists": [
+            "Daniel Caesar",
+            "Original Koffee"
+          ],
+          "id": "1087W2iAl2M08JCTgz6cw1",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Cyanide - Live",
+          "artists": [
+            "Daniel Caesar"
+          ],
+          "id": "79b7PmKewGEC1jqjnGoorr",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Daniel Caesar CYANIDE REMIX"
+      ],
+      "at": 1798380201,
+      "reason": "identity_found_other_guard"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798383801
   }
 ]
