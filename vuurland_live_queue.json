@@ -361653,12 +361653,6 @@
     "_v116_fifo_seq": 85661
   },
   {
-    "artist": "Killing Joke",
-    "title": "Bonus: The Gathering",
-    "source": "laut_fm_the_cure_radio",
-    "_v116_fifo_seq": 85662
-  },
-  {
     "artist": "Orange Juice",
     "title": "Upwards And Onwards (BBC Radio 1 Richard Skinner Session, 19/1/81)",
     "source": "laut_fm_the_smiths_radio",
@@ -529959,12 +529953,6 @@
     "_v116_fifo_seq": 112949
   },
   {
-    "artist": "The Cure",
-    "title": "Close To Me (Closer Mix)",
-    "source": "laut_fm_the_cure_radio",
-    "_v116_fifo_seq": 112950
-  },
-  {
     "artist": "Forrest Fang",
     "title": "Chasing Stars",
     "source": "soma_deep_space_one",
@@ -542182,12 +542170,6 @@
     "title": "Let 'Em In",
     "source": "laut_fm_herzrasenfm",
     "_v116_fifo_seq": 114776
-  },
-  {
-    "artist": "The Psychedelic Furs",
-    "title": "Love My Way",
-    "source": "laut_fm_the_cure_radio",
-    "_v116_fifo_seq": 114777
   },
   {
     "artist": "Lorenz Rhode",
@@ -564469,5 +564451,144 @@
     "title": "Long Into The Evening",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 118113
+  },
+  {
+    "artist": "Foo Fighters",
+    "title": "This is a call",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 118114
+  },
+  {
+    "artist": "Vibravoid",
+    "title": "Audio Revolution Vol.2",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 118115
+  },
+  {
+    "artist": "Slow Pulp",
+    "title": "Yellow And Green",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 118116
+  },
+  {
+    "artist": "Talk Talk",
+    "title": "It's My Life (Rhythm Stick)",
+    "source": "laut_fm_planet80s",
+    "_v116_fifo_seq": 118118
+  },
+  {
+    "artist": "Sam Paganini",
+    "title": "One World",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 118119
+  },
+  {
+    "artist": "Killing Joke",
+    "title": "Bonus: The Gathering",
+    "source": "laut_fm_the_cure_radio",
+    "_v116_fifo_seq": 85662,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "48wcP0z3iHh0MR1peKJ6jv",
+          "title": "Eye Luv U",
+          "artists": [
+            "Tiga"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1iyTHSoIIc4bAPllUtzytn",
+          "title": "Psyche",
+          "artists": [
+            "Nouvelle Vague",
+            "Sir Alice"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7zfLS7MJmy8zmj1OL7s6bk",
+          "title": "My Mind Went Blank - Screwed",
+          "artists": [
+            "DJ Screw",
+            "Point Blank"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2rJIFmmSqXVauopoWcdHJX",
+          "title": "Joke",
+          "artists": [
+            "Jan De Wilde"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6M90eKi3Y5qNs2UenJ8XbF",
+          "title": "Tower Of Joking",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4uKHcHM23YxcZQcixLxjWZ",
+          "title": "Luv (sic.) pt3",
+          "artists": [
+            "Nujabes",
+            "Shing02"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1TsDDGxa7auUxEHojnGLid",
+          "title": "Luv (sic.) pt3",
+          "artists": [
+            "Nujabes",
+            "Shing02"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0QhvKlgXSKJqqJyDJsDn7X",
+          "title": "Strange Days",
+          "artists": [
+            "The Cheeky Monkeys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1MDvoeaPPiAWarSOy6jjWf",
+          "title": "Killing Time",
+          "artists": [
+            "BLUAI"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6OzpGTgiIyGuykfJoWKcn8",
+          "title": "Madammen Met Een Bontjas - Live",
+          "artists": [
+            "Urbanus"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Killing Joke Bonus: The Gathering"
+      ],
+      "replay_query": "Killing Joke Bonus: The Gathering",
+      "hints": [],
+      "queries": [
+        "Killing Joke Bonus: The Gathering"
+      ],
+      "at": 1798402479,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798406079
   }
 ]
