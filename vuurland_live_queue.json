@@ -371056,12 +371056,6 @@
     "_v116_fifo_seq": 87281
   },
   {
-    "artist": "Electribe 101",
-    "title": "Talking with myself (Extended Mix)",
-    "source": "laut_fm_planet80s",
-    "_v116_fifo_seq": 87285
-  },
-  {
     "artist": "Palaye Royale",
     "title": "Tonight Is The Night I Die",
     "source": "laut_fm_nothing_but_thieves_radio",
@@ -545590,5 +545584,175 @@
     "title": "Symphony Of Life",
     "source": "caprice_gothic_rock",
     "_v116_fifo_seq": 115141
+  },
+  {
+    "artist": "Bonobo",
+    "title": "All In Forms (Mike Slott remix)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 115142
+  },
+  {
+    "artist": "Wilco",
+    "title": "Normal American Kids",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 115143
+  },
+  {
+    "artist": "erdmoebel",
+    "title": "dreierbahn",
+    "source": "laut_fm_herzrasenfm",
+    "_v116_fifo_seq": 115144
+  },
+  {
+    "artist": "Primal Scream",
+    "title": "Imperial",
+    "source": "laut_fm_planet80s",
+    "_v116_fifo_seq": 115145
+  },
+  {
+    "artist": "Elea",
+    "title": "Transkalimba",
+    "source": "soma_groove_salad_classic",
+    "_v116_fifo_seq": 115146
+  },
+  {
+    "artist": "Extraworld",
+    "title": "Artemis Verge",
+    "source": "soma_synphaera",
+    "_v116_fifo_seq": 115147
+  },
+  {
+    "artist": "Bryan Carrigan",
+    "title": "New Day",
+    "source": "soma_groove_salad_2",
+    "_v116_fifo_seq": 115148
+  },
+  {
+    "artist": "Electribe 101",
+    "title": "Talking with myself (Extended Mix)",
+    "source": "laut_fm_planet80s",
+    "_v116_fifo_seq": 87285,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1mqgumZf8MUmNsy9tIWWI3",
+          "title": "Talking with Myself '98 (Canny Remix)",
+          "artists": [
+            "Electribe 101"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "3gWqKLSMxUCktaOPp0wRGw",
+          "title": "Talking With Myself - 8-Track Demo",
+          "artists": [
+            "Electribe 101"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "2F1ePU7nY8hrd9WreoJQWz",
+          "title": "Electric Voodoo - Club Attack",
+          "artists": [
+            "Tyrome"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Cg0lxsVasVS7qBY2yWZYX",
+          "title": "Smash",
+          "artists": [
+            "Varsity"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "67kR7YRPQCkqE9FxtHuvuJ",
+          "title": "Winston Smith Takes It on the Jaw",
+          "artists": [
+            "Utopia",
+            "Todd Rundgren"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1APPnUlxR07bUbSRIhjPOf",
+          "title": "Requiem",
+          "artists": [
+            "King Iso",
+            "Tech N9ne"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0HqcVauD8vUH1ge7e7GNmN",
+          "title": "DIFFERENT",
+          "artists": [
+            "IMG"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6UEMIGSAdpDKzVccLlIHNm",
+          "title": "Time",
+          "artists": [
+            "1TakeVick"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7ECKTubM9dYrzv4i8iPlWQ",
+          "title": "bb cakes im not dead",
+          "artists": [
+            "santyi"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Electribe 101 \"Talking with myself\" extended mix"
+      ],
+      "replay_query": "Electribe 101 \"Talking with myself\" extended mix",
+      "hints": [
+        {
+          "title": "Talking with Myself '98 (Canny Remix)",
+          "artists": [
+            "Electribe 101"
+          ],
+          "id": "1mqgumZf8MUmNsy9tIWWI3",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Talking With Myself - 8-Track Demo",
+          "artists": [
+            "Electribe 101"
+          ],
+          "id": "3gWqKLSMxUCktaOPp0wRGw",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Electribe 101 \"Talking with myself\" extended mix"
+      ],
+      "at": 1798381877,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798385477
   }
 ]
