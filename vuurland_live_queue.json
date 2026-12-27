@@ -372567,12 +372567,6 @@
     "_v116_fifo_seq": 87459
   },
   {
-    "artist": "Steve Roach",
-    "title": "Three",
-    "source": "soma_space_station",
-    "_v116_fifo_seq": 87460
-  },
-  {
     "artist": "Pasteboard",
     "title": "Flipper",
     "source": "caprice_dream_pop",
@@ -523585,5 +523579,187 @@
     "title": "Christmas",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 111666
+  },
+  {
+    "artist": "Sun Airway",
+    "title": "Activity 1",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 111667
+  },
+  {
+    "artist": "The Panic Division",
+    "title": "DWI",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 111668
+  },
+  {
+    "artist": "Harmonic Resonance Recordings",
+    "title": "Safe Journey",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 111669
+  },
+  {
+    "artist": "Steven Wilson",
+    "title": "Wheel",
+    "source": "laut_fm_stone_prog",
+    "_v116_fifo_seq": 111670
+  },
+  {
+    "artist": "Steve Roach",
+    "title": "Three",
+    "source": "soma_space_station",
+    "_v116_fifo_seq": 87460,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0WRcJjfxJ1a6TVFGLh6LJ0",
+          "title": "Void Memory Three",
+          "artists": [
+            "Steve Roach"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "79wCFY3DMmPnWsd0jDmVTC",
+          "title": "Day Three",
+          "artists": [
+            "Steve Roach"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "0XYc4bY0bj8rAF5iXRFdVs",
+          "title": "Ultra Immersion Concert Part Three",
+          "artists": [
+            "Steve Roach"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "5KCxTaXdLEp1HAKqrB9sGl",
+          "title": "Sense Three",
+          "artists": [
+            "Radiant Mind",
+            "Steve Roach"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "11Na793IYWDjw8H3Ok792Z",
+          "title": "Three Reptiles Wait at the Opening to the Underworld",
+          "artists": [
+            "Steve Roach"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "6buixEVQtHE0m7Nm25l9xo",
+          "title": "Crossroads of Three",
+          "artists": [
+            "Steve Roach"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "0rEoQeiKM9gmflpypxHjs3",
+          "title": "Passage Three",
+          "artists": [
+            "Michael Stearns",
+            "Ron Sunsinger",
+            "Steve Roach"
+          ],
+          "reason": "title_identity_threshold"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Steve Roach\" track:\"Three\""
+      ],
+      "replay_query": "artist:\"Steve Roach\" track:\"Three\"",
+      "hints": [
+        {
+          "title": "Void Memory Three",
+          "artists": [
+            "Steve Roach"
+          ],
+          "id": "0WRcJjfxJ1a6TVFGLh6LJ0",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Day Three",
+          "artists": [
+            "Steve Roach"
+          ],
+          "id": "79wCFY3DMmPnWsd0jDmVTC",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Ultra Immersion Concert Part Three",
+          "artists": [
+            "Steve Roach"
+          ],
+          "id": "0XYc4bY0bj8rAF5iXRFdVs",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Sense Three",
+          "artists": [
+            "Radiant Mind",
+            "Steve Roach"
+          ],
+          "id": "5KCxTaXdLEp1HAKqrB9sGl",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Three Reptiles Wait at the Opening to the Underworld",
+          "artists": [
+            "Steve Roach"
+          ],
+          "id": "11Na793IYWDjw8H3Ok792Z",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Crossroads of Three",
+          "artists": [
+            "Steve Roach"
+          ],
+          "id": "6buixEVQtHE0m7Nm25l9xo",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Passage Three",
+          "artists": [
+            "Michael Stearns",
+            "Ron Sunsinger",
+            "Steve Roach"
+          ],
+          "id": "0rEoQeiKM9gmflpypxHjs3",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Steve Roach\" track:\"Three\""
+      ],
+      "at": 1798358602,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798362202
   }
 ]
