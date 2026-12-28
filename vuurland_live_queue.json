@@ -294465,12 +294465,6 @@
     "_v116_fifo_seq": 75060
   },
   {
-    "artist": "String Quartet",
-    "title": "Gigantic",
-    "source": "caprice_indie_rock",
-    "_v116_fifo_seq": 75067
-  },
-  {
     "artist": "The National",
     "title": "Bitters & Absolut",
     "source": "caprice_indie_rock",
@@ -579071,5 +579065,116 @@
     "title": "Senior Living",
     "source": "soma_groove_salad_2",
     "_v116_fifo_seq": 120450
+  },
+  {
+    "artist": "The Aloof",
+    "title": "Sold",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 120451
+  },
+  {
+    "artist": "Daughter",
+    "title": "Glass",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 120452
+  },
+  {
+    "artist": "Letters Letters",
+    "title": "Between The Seams",
+    "source": "soma_digitalis",
+    "_v116_fifo_seq": 120453
+  },
+  {
+    "artist": "Late Night Drive Home",
+    "title": "Day 2",
+    "source": "laut_fm_popklub",
+    "_v116_fifo_seq": 120454
+  },
+  {
+    "artist": "Paper Pilots",
+    "title": "Lacksadaisical",
+    "source": "laut_fm_a_passing_feeling",
+    "_v116_fifo_seq": 120455
+  },
+  {
+    "artist": "Hayden James",
+    "title": "Something About You",
+    "source": "flux_elektro",
+    "_v116_fifo_seq": 120456
+  },
+  {
+    "artist": "Hydra",
+    "title": "The Joy Of The World",
+    "source": "soma_space_station",
+    "_v116_fifo_seq": 120457
+  },
+  {
+    "artist": "Mr.Kitty",
+    "title": "Mirror Casket",
+    "source": "caprice_synthpop",
+    "_v116_fifo_seq": 120458
+  },
+  {
+    "artist": "String Quartet",
+    "title": "Gigantic",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 75067,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6SWp4rWem36WpkpmMeyIIZ",
+          "title": "Gigantic",
+          "artists": [
+            "Vitamin String Quartet"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ZzXBGhDg0MVJqUwy3M995",
+          "title": "Gigantic God",
+          "artists": [
+            "Ethel"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6IP56NAztrygODPoEUSX0E",
+          "title": "And The Butterflies Begin to Sing: X. Part IV Images Will Descend to the Ground: Truth will remain simple, and gigantic wheels will ride the bitter waves",
+          "artists": [
+            "Morton Subotnick",
+            "Amernet String Quartet",
+            "Bleda Elibal",
+            "James Tocco"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"String Quartet\" track:\"Gigantic\""
+      ],
+      "replay_query": "artist:\"String Quartet\" track:\"Gigantic\"",
+      "hints": [
+        {
+          "title": "Gigantic",
+          "artists": [
+            "Vitamin String Quartet"
+          ],
+          "id": "6SWp4rWem36WpkpmMeyIIZ",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"String Quartet\" track:\"Gigantic\""
+      ],
+      "at": 1798419526,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798423126
   }
 ]
