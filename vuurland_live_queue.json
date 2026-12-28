@@ -145320,12 +145320,6 @@
     "_v116_fifo_seq": 53214
   },
   {
-    "artist": "Teramaze",
-    "title": "Gold (Flight of the Wounded)",
-    "source": "morow_fm",
-    "_v116_fifo_seq": 53215
-  },
-  {
     "artist": "Moguai, Zenker",
     "title": "Ray Diamond - Oliver Koletzki Remix",
     "source": "dj_neihtul",
@@ -598360,13 +598354,6 @@
     "_v116_fifo_seq": 123821
   },
   {
-    "artist": "Saga",
-    "title": "Till The Well Runs Dry",
-    "source": "morow_fm",
-    "_v116_fifo_seq": 52069,
-    "_v34_retry_at": 1798448289
-  },
-  {
     "artist": "Moose",
     "title": "Last Of The Good Old Days",
     "source": "caprice_shoegaze",
@@ -620387,5 +620374,172 @@
     "title": "Seide",
     "source": "caprice_gothic_rock",
     "_v116_fifo_seq": 127050
+  },
+  {
+    "artist": "The Black Heart Rebellion",
+    "title": "Avraham",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 127051
+  },
+  {
+    "artist": "Freedom Voyagers",
+    "title": "Meditative Street Spiral",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 127052
+  },
+  {
+    "artist": "Sovetskoe Foto",
+    "title": "Speed of thoughts",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 127053
+  },
+  {
+    "artist": "Farflung",
+    "title": "Future Days",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 127054
+  },
+  {
+    "artist": "Peter Schilling",
+    "title": "Funfte Dimension",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 127055
+  },
+  {
+    "artist": "Airbag",
+    "title": "Colours",
+    "source": "laut_fm_stone_prog",
+    "_v116_fifo_seq": 127056
+  },
+  {
+    "artist": "Saga",
+    "title": "Till The Well Runs Dry",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 52069,
+    "_v34_retry_at": 1798473072
+  },
+  {
+    "artist": "Teramaze",
+    "title": "Gold (Flight of the Wounded)",
+    "source": "morow_fm",
+    "_v116_fifo_seq": 53215,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "207EmwQcGTBd86S3aTPEI6",
+          "title": "Gold",
+          "artists": [
+            "SX"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4XEU7L2eXHsRwHAwEFoLO9",
+          "title": "Gold",
+          "artists": [
+            "Teramaze"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "5x2TDyeeTpf0riUoQDrvsV",
+          "title": "Ride Wit Me",
+          "artists": [
+            "Nelly",
+            "City Spud"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5sudeyMvFFqay7iQBXQ1Af",
+          "title": "Diamonds and Gold",
+          "artists": [
+            "Cæcilie Norby",
+            "Lars Danielsson",
+            "Leszek Możdżer",
+            "Nguyên Lê",
+            "Robert Mehmet Ikiz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "38k1WaHnLnAVVnKnAOkRew",
+          "title": "Diamonds & Gold",
+          "artists": [
+            "Cæcilie Norby"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0PCVV6xl0MnSEkNlW4550F",
+          "title": "Diamonds and Gold",
+          "artists": [
+            "Firewater"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7GqFzCeibI6mu4RLIskydy",
+          "title": "Ride Wit Me",
+          "artists": [
+            "Nelly",
+            "City Spud"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1D70EbZoedMGzZWYZvfQIY",
+          "title": "Ride Wit Me",
+          "artists": [
+            "Nelly",
+            "City Spud"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6bLXJ6xVpDWbjujhnSE5sM",
+          "title": "Ride Wit Me",
+          "artists": [
+            "Nelly",
+            "City Spud"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Gold (Flight of the Wounded) Teramaze"
+      ],
+      "replay_query": "Gold (Flight of the Wounded) Teramaze",
+      "hints": [
+        {
+          "title": "Gold",
+          "artists": [
+            "Teramaze"
+          ],
+          "id": "4XEU7L2eXHsRwHAwEFoLO9",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Gold (Flight of the Wounded) Teramaze"
+      ],
+      "at": 1798469478,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798473078
   }
 ]
