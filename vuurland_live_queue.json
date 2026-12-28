@@ -359141,12 +359141,6 @@
     "_v116_fifo_seq": 85390
   },
   {
-    "artist": "The Cure",
-    "title": "Love Song (extended Remix)",
-    "source": "laut_fm_placebo_radio",
-    "_v116_fifo_seq": 85392
-  },
-  {
     "artist": "Lianne La Havas",
     "title": "Midnight (Solo)",
     "source": "laut_fm_michael_kiwanuka_radio",
@@ -476602,12 +476596,6 @@
     "title": "Ain't Nobody",
     "source": "black_corvette",
     "_v116_fifo_seq": 105044
-  },
-  {
-    "artist": "The Smashing Pumpkins",
-    "title": "1979",
-    "source": "laut_fm_placebo_radio",
-    "_v116_fifo_seq": 105045
   },
   {
     "artist": "Donots",
@@ -605101,5 +605089,172 @@
     "title": "Estuary",
     "source": "soma_groove_salad_2",
     "_v116_fifo_seq": 124596
+  },
+  {
+    "artist": "Sx",
+    "title": "Black Video",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 124597
+  },
+  {
+    "artist": "Midnight Faces",
+    "title": "Feeling Like a Stranger",
+    "source": "laut_fm_a_passing_feeling",
+    "_v116_fifo_seq": 124598
+  },
+  {
+    "artist": "Pale Saints",
+    "title": "Half Life, Remembered",
+    "source": "laut_fm_my_bloody_valentine_radio",
+    "_v116_fifo_seq": 124599
+  },
+  {
+    "artist": "Urban Cone",
+    "title": "Kings & Queens",
+    "source": "laut_fm_the_clash_of_music",
+    "_v116_fifo_seq": 124600
+  },
+  {
+    "artist": "Fiat Lux",
+    "title": "Basement City Living",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 124601
+  },
+  {
+    "artist": "Four Tet",
+    "title": "Planet",
+    "source": "nicecream_green",
+    "_v116_fifo_seq": 124602
+  },
+  {
+    "artist": "The Cure",
+    "title": "Love Song (extended Remix)",
+    "source": "laut_fm_placebo_radio",
+    "_v116_fifo_seq": 85392,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "49edirvFZwWjxAMZJRg1hN",
+          "title": "Lovesong",
+          "artists": [
+            "The Cure"
+          ],
+          "reason": "mix_original_full_title_guard"
+        },
+        {
+          "id": "2mIrfke7vosXAEWfz6ucyo",
+          "title": "Lovesong (Remaster)",
+          "artists": [
+            "The Cure"
+          ],
+          "reason": "mix_original_full_title_guard"
+        },
+        {
+          "id": "2T9jopxGi7d92gbU5lmxDh",
+          "title": "Tell Me a Poem",
+          "artists": [
+            "Papermoon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4sGbchdTqq2PYMSMg1FqJq",
+          "title": "Lovesong",
+          "artists": [
+            "Ciska Ciska"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1vd6RAAMj6SZyXFKtsW2jl",
+          "title": "The Interview",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6yQAwPJmFn0OBTKWOnQFfv",
+          "title": "Go on Then, Love",
+          "artists": [
+            "Said The Sky",
+            "The Maine"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4PdSICTVRI1xrXZM1sOSCe",
+          "title": "Back To You",
+          "artists": [
+            "Lost Frequencies",
+            "Elley Duhé",
+            "X Ambassadors"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3K00Ib1shkOEiAXU5pec6e",
+          "title": "Back To You",
+          "artists": [
+            "Lost Frequencies",
+            "Elley Duhé",
+            "X Ambassadors"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5GTBhhlLkOMcwpoJgB63Xc",
+          "title": "Take My Love",
+          "artists": [
+            "Good Shape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7o3AmSqYnQGDR79WEMpO78",
+          "title": "GLASS EYED IDOLS",
+          "artists": [
+            "ROMES"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Love Song (extended Remix) Cure"
+      ],
+      "replay_query": "Love Song (extended Remix) Cure",
+      "hints": [
+        {
+          "title": "Lovesong",
+          "artists": [
+            "The Cure"
+          ],
+          "id": "49edirvFZwWjxAMZJRg1hN",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Lovesong - Remastered",
+          "artists": [
+            "The Cure"
+          ],
+          "id": "2mIrfke7vosXAEWfz6ucyo",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Love Song (extended Remix) Cure"
+      ],
+      "at": 1798450626,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798454226
   }
 ]
