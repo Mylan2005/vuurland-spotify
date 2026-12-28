@@ -294267,12 +294267,6 @@
     "_v116_fifo_seq": 75026
   },
   {
-    "artist": "Ego Ella May & Nubiyan Twist",
-    "title": "247",
-    "source": "black_corvette",
-    "_v116_fifo_seq": 75045
-  },
-  {
     "artist": "Stella Talpo",
     "title": "Girl",
     "source": "black_corvette",
@@ -602089,5 +602083,129 @@
     "title": "Every Now And Then",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 124192
+  },
+  {
+    "artist": "William Fitzsimmons",
+    "title": "Took",
+    "source": "soma_digitalis",
+    "_v116_fifo_seq": 124193
+  },
+  {
+    "artist": "Erdmöbel",
+    "title": "In den Schuhen von Audrey Hepburn",
+    "source": "laut_fm_herzrasenfm",
+    "_v116_fifo_seq": 124194
+  },
+  {
+    "artist": "Ego Ella May & Nubiyan Twist",
+    "title": "247",
+    "source": "black_corvette",
+    "_v116_fifo_seq": 75045,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2pELJurjiOmGzcpuYyQUkd",
+          "title": "What We Do",
+          "artists": [
+            "Ego Ella May"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "55qSg9QyasMkfV9jYOmz3u",
+          "title": "What You Waiting For",
+          "artists": [
+            "Ego Ella May"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7M2DbRhTl0wHZzeHGVZvn6",
+          "title": "What You Waiting For",
+          "artists": [
+            "Ego Ella May"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0301nLjG0ti26rx5ZmfqtP",
+          "title": "Scenario (feat. Busta Rhymes, Dinco D & Charlie Brown) - LP Mix",
+          "artists": [
+            "A Tribe Called Quest",
+            "Busta Rhymes",
+            "Dinco D",
+            "Charlie Brown"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ed22m9FTkWiFlDTUiYubA",
+          "title": "Scenario (feat. Busta Rhymes, Dinco D & Charlie Brown) - LP Mix",
+          "artists": [
+            "A Tribe Called Quest",
+            "Busta Rhymes",
+            "Dinco D",
+            "Charlie Brown"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3DX10E6qoh0IzU0AOd3WWO",
+          "title": "self-made woman",
+          "artists": [
+            "Judith"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6figbpzScXtzzlc4lYTLNw",
+          "title": "EGOTRIP",
+          "artists": [
+            "Aaron Blommaert"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4spI2z3bBKtDEQL0aOACFd",
+          "title": "T.O.P",
+          "artists": [
+            "Staqs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0keFmIyjElHH87tXB1v59J",
+          "title": "Daybreak",
+          "artists": [
+            "Its Hoover",
+            "Dallas Gh"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ia9MZgLJ61O4RQMpgMlQX",
+          "title": "He is gone, I am what remains",
+          "artists": [
+            "Sebas Os"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "\"Ego Ella May\" 247"
+      ],
+      "replay_query": "\"Ego Ella May\" 247",
+      "hints": [],
+      "queries": [
+        "\"Ego Ella May\" 247"
+      ],
+      "at": 1798447416,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798451016
   }
 ]
