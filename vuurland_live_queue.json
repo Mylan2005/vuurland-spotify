@@ -361687,12 +361687,6 @@
     "_v116_fifo_seq": 85939
   },
   {
-    "artist": "Soft Cell",
-    "title": "Tainted love (Iván Santana Remix 2025)",
-    "source": "laut_fm_new_order_radio",
-    "_v116_fifo_seq": 85941
-  },
-  {
     "artist": "Sweet Valley",
     "title": "Chaos Speed",
     "source": "laut_fm_the_clash_of_music",
@@ -600703,12 +600697,6 @@
     "_v116_fifo_seq": 124171
   },
   {
-    "artist": "Gary Numan",
-    "title": "Are 'friends' electric (live)",
-    "source": "laut_fm_new_order_radio",
-    "_v116_fifo_seq": 124172
-  },
-  {
     "artist": "Crystal Fighters",
     "title": "Love Is All I Got (Feed Me Remix)",
     "source": "flux_finest",
@@ -606672,12 +606660,6 @@
     "title": "Distant Lights",
     "source": "soma_lush",
     "_v116_fifo_seq": 125016
-  },
-  {
-    "artist": "Joy Division",
-    "title": "A Means To An End",
-    "source": "laut_fm_new_order_radio",
-    "_v116_fifo_seq": 125017
   },
   {
     "artist": "Zeus",
@@ -624939,12 +624921,6 @@
     "_v116_fifo_seq": 127769
   },
   {
-    "artist": "スーパーカー",
-    "title": "Lucky",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 127770
-  },
-  {
     "artist": "Shlohmo",
     "title": "Your Stupid Face",
     "source": "soma_fluid",
@@ -625009,5 +624985,191 @@
     "title": "Oversexed Discoteque",
     "source": "caprice_synthpop",
     "_v116_fifo_seq": 127781
+  },
+  {
+    "artist": "Curved Air",
+    "title": "Stretch",
+    "source": "laut_fm_prog_fm",
+    "_v116_fifo_seq": 127782
+  },
+  {
+    "artist": "Howling Bells",
+    "title": "Into The Chaos",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 127783
+  },
+  {
+    "artist": "Cats On Fire",
+    "title": "1914 And Beyond",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 127784
+  },
+  {
+    "artist": "Toledo",
+    "title": "Oak Hill",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 127785
+  },
+  {
+    "artist": "Ha Ha Tonka",
+    "title": "Colorful Kids",
+    "source": "laut_fm_herzrasenfm",
+    "_v116_fifo_seq": 127786
+  },
+  {
+    "artist": "Wall Of Voodoo",
+    "title": "Animal Day",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 127787
+  },
+  {
+    "artist": "zerO One",
+    "title": "Glitch",
+    "source": "caprice_idm_ambient",
+    "_v116_fifo_seq": 127788
+  },
+  {
+    "artist": "Lemongrass",
+    "title": "Gipsy Moon",
+    "source": "soma_groove_salad_2",
+    "_v116_fifo_seq": 127789
+  },
+  {
+    "artist": "Sianna Lee",
+    "title": "You Are the Sea",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 127790
+  },
+  {
+    "artist": "Soft Cell",
+    "title": "Tainted love (Iván Santana Remix 2025)",
+    "source": "laut_fm_new_order_radio",
+    "_v116_fifo_seq": 85941,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0cGG2EouYCEEC3xfa0tDFV",
+          "title": "Tainted Love",
+          "artists": [
+            "Soft Cell"
+          ],
+          "reason": "version_not_allowed"
+        },
+        {
+          "id": "5e9U8GLIsJJdQy7bzgyjRo",
+          "title": "Tainted Love - Dave Ball 2021 Extended Mix",
+          "artists": [
+            "Soft Cell"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "5fkfdFPtgeYGvpGYblD7l1",
+          "title": "Tainted Love / Where Did Our Love Go? - Extended Version / Remastered 2008",
+          "artists": [
+            "Soft Cell"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "6hWuImKdrd2E4fZvUBhJop",
+          "title": "Tainted Love / Where Did Our Love Go? - Extended Version",
+          "artists": [
+            "Soft Cell"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "1tVzVPIcCFz5QUMGLPHJEc",
+          "title": "Tainted Love",
+          "artists": [
+            "Soft Cell"
+          ],
+          "reason": "version_not_allowed"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7vwqHw9jXr87uOSjwXMd5V",
+          "title": "Soft Spot",
+          "artists": [
+            "Lenny Lenny"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Soft Cell Tainted love (Iván Santana Remix 2025)"
+      ],
+      "replay_query": "Soft Cell Tainted love (Iván Santana Remix 2025)",
+      "hints": [
+        {
+          "title": "Tainted Love",
+          "artists": [
+            "Soft Cell"
+          ],
+          "id": "0cGG2EouYCEEC3xfa0tDFV",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Tainted Love - Dave Ball 2021 Extended Mix",
+          "artists": [
+            "Soft Cell"
+          ],
+          "id": "5e9U8GLIsJJdQy7bzgyjRo",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Tainted Love / Where Did Our Love Go? - Extended Version / Remastered 2008",
+          "artists": [
+            "Soft Cell"
+          ],
+          "id": "5fkfdFPtgeYGvpGYblD7l1",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Tainted Love / Where Did Our Love Go? - Extended Version",
+          "artists": [
+            "Soft Cell"
+          ],
+          "id": "6hWuImKdrd2E4fZvUBhJop",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Tainted Love",
+          "artists": [
+            "Soft Cell"
+          ],
+          "id": "1tVzVPIcCFz5QUMGLPHJEc",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Soft Cell Tainted love (Iván Santana Remix 2025)"
+      ],
+      "at": 1798475213,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798478813
   }
 ]
