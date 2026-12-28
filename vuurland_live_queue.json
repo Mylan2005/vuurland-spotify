@@ -295104,12 +295104,6 @@
     "_v116_fifo_seq": 75265
   },
   {
-    "artist": "F/i",
-    "title": "Straight Jacket",
-    "source": "caprice_space_rock",
-    "_v116_fifo_seq": 75266
-  },
-  {
     "artist": "Black Space Riders",
     "title": "Ride On, Black Space Rider",
     "source": "caprice_space_rock",
@@ -601731,5 +601725,135 @@
     "title": "Falling Out of Love",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 124151
+  },
+  {
+    "artist": "The Fiery Furnaces",
+    "title": "Charmaine Champagne",
+    "source": "laut_fm_indieandmore",
+    "_v116_fifo_seq": 124152
+  },
+  {
+    "artist": "Beat!Beat!Beat!",
+    "title": "One Day In The Woods",
+    "source": "laut_fm_royalfm",
+    "_v116_fifo_seq": 124153
+  },
+  {
+    "artist": "F/i",
+    "title": "Straight Jacket",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 75266,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "15TsOrGq9H29DJOSNm38AK",
+          "title": "Straight Jacket Fitting",
+          "artists": [
+            "Queens of the Stone Age"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2yajgBLdiPO7KTtMXXiwXA",
+          "title": "Black Straight Jacket from The Caretakers",
+          "artists": [
+            "Elmer Bernstein"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3SlIaoQp2lJ8tYx30070pX",
+          "title": "Straightjacket Feeling",
+          "artists": [
+            "The All-American Rejects"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1377L0AKBdZ0ATrKTW6EQ9",
+          "title": "Straight Jacket",
+          "artists": [
+            "Bay Ledges"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "31nH2FO5og83YmI3K845Jn",
+          "title": "Didn't Know What I Was In For",
+          "artists": [
+            "Better Oblivion Community Center",
+            "Conor Oberst",
+            "Phoebe Bridgers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2IcujkB93BlksKQ4L5OIqC",
+          "title": "The Backseat",
+          "artists": [
+            "Zornik"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2tuDJgHanAIxmWSdchwLeF",
+          "title": "Agony Street",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1dh5DUke1yHJzIF3Sa7nXC",
+          "title": "Pretty Girls",
+          "artists": [
+            "Reneé Rapp"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1crTf4RvraCjcPoqsaT9hd",
+          "title": "Illusions",
+          "artists": [
+            "Cypress Hill"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ROCJzbhjpP7uYRrse4fzf",
+          "title": "Explode!",
+          "artists": [
+            "Mother Mother"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Straight Jacket F/i"
+      ],
+      "replay_query": "Straight Jacket F/i",
+      "hints": [
+        {
+          "title": "Straight Jacket",
+          "artists": [
+            "Bay Ledges"
+          ],
+          "id": "1377L0AKBdZ0ATrKTW6EQ9",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Straight Jacket F/i"
+      ],
+      "at": 1798447113,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798450713
   }
 ]
