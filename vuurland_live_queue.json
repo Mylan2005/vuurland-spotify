@@ -294417,12 +294417,6 @@
     "_v116_fifo_seq": 75109
   },
   {
-    "artist": "? ? Corp.",
-    "title": "?? Lighthouse ??",
-    "source": "caprice_chillwave",
-    "_v116_fifo_seq": 75114
-  },
-  {
     "artist": "Chrome Sparks",
     "title": "Star Step",
     "source": "caprice_chillwave",
@@ -600680,5 +600674,157 @@
     "title": "Green Grass",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 124010
+  },
+  {
+    "artist": "Dyse",
+    "title": "Die Ai Wai",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 124011
+  },
+  {
+    "artist": "Buffalo Springfield",
+    "title": "Questions",
+    "source": "laut_fm_rockthefolk",
+    "_v116_fifo_seq": 124012
+  },
+  {
+    "artist": "Fotos",
+    "title": "Nach Dem Goldrausch (Pioneers Remix)",
+    "source": "laut_fm_royalfm",
+    "_v116_fifo_seq": 124013
+  },
+  {
+    "artist": "Leviathan",
+    "title": "Vae Victis!",
+    "source": "caprice_art_rock",
+    "_v116_fifo_seq": 124014
+  },
+  {
+    "artist": "? ? Corp.",
+    "title": "?? Lighthouse ??",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 75114,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0qrXUz9AeSMmrAdXnyIn3w",
+          "title": "Lighthouse",
+          "artists": [
+            "Trần Mai Anh"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7pS8bOn1YyfV7nwE36Hm2W",
+          "title": "lighthouse",
+          "artists": [
+            "Kelly Clarkson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "14pIZO7Vvm3bkNw0LEIEgk",
+          "title": "Lighthouse in the Storm",
+          "artists": [
+            "Cleve Cameron",
+            "James Milne"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6UqgjC5RPwF6USRfJHKQjE",
+          "title": "The Lighthouse - Ondea Remix",
+          "artists": [
+            "Einox",
+            "Ondea"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0xl4YO30lgrj3JqJwvnnse",
+          "title": "Lighthouse in the Night",
+          "artists": [
+            "Trần Mai Anh"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0HyXYfmw9WryoddaUDcmeS",
+          "title": "Lighthouse Glow",
+          "artists": [
+            "Marey Voon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5YJM9VxMVMxjCneZCFpTs8",
+          "title": "Mystery Light",
+          "artists": [
+            "Alice on the roof"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "04gg5mzlOBSseJ2KK9Tx2a",
+          "title": "Light",
+          "artists": [
+            "Ozark Henry"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Ix4uP4yoRo2UY4O0xm5Ez",
+          "title": "Lost in Some Dream",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4Z69GPef2LrSC8wrDSGAoI",
+          "title": "Villains",
+          "artists": [
+            "blackwave."
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "?? Lighthouse ?? Corp."
+      ],
+      "replay_query": "?? Lighthouse ?? Corp.",
+      "hints": [
+        {
+          "title": "Lighthouse",
+          "artists": [
+            "Trần Mai Anh"
+          ],
+          "id": "0qrXUz9AeSMmrAdXnyIn3w",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "lighthouse",
+          "artists": [
+            "Kelly Clarkson"
+          ],
+          "id": "7pS8bOn1YyfV7nwE36Hm2W",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "?? Lighthouse ?? Corp."
+      ],
+      "at": 1798446202,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798449802
   }
 ]
