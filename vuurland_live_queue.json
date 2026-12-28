@@ -384751,12 +384751,6 @@
     "_v116_fifo_seq": 90419
   },
   {
-    "artist": "Jeff Lynne?s ELO",
-    "title": "Sci.Fi Woman",
-    "source": "caprice_art_rock",
-    "_v116_fifo_seq": 90420
-  },
-  {
     "artist": "Tomahawk",
     "title": "Flashback",
     "source": "laut_fm_puscifer_radio",
@@ -593029,5 +593023,152 @@
     "title": "Teen Lovers",
     "source": "laut_fm_a_passing_feeling",
     "_v116_fifo_seq": 122756
+  },
+  {
+    "artist": "Nightmares On Wax",
+    "title": "Grand Unified / Shake Up (Jaddle Remix)",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 122757
+  },
+  {
+    "artist": "Jaymes Young",
+    "title": "Black Magic",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 122758
+  },
+  {
+    "artist": "Nation Of Language",
+    "title": "From The Hill",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 122759
+  },
+  {
+    "artist": "When In Rome",
+    "title": "Something Going On",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 122760
+  },
+  {
+    "artist": "Paul Roland",
+    "title": "Lucifer's Servant",
+    "source": "caprice_gothic_rock",
+    "_v116_fifo_seq": 122761
+  },
+  {
+    "artist": "Jeff Lynne?s ELO",
+    "title": "Sci.Fi Woman",
+    "source": "caprice_art_rock",
+    "_v116_fifo_seq": 90420,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3vsfYI1aRrVi8iQrpOpVTN",
+          "title": "Sci-Fi Woman",
+          "artists": [
+            "Electric Light Orchestra"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1SwOBAnIhMvIG7JIkwTj2q",
+          "title": "I Need A Woman (feat. Sarah Bettens)",
+          "artists": [
+            "Stash",
+            "Sarah Bettens"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1St8wcB0dypSbTvS9HbPcP",
+          "title": "Housewife",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6t7DnGhWIYG7yd9fXCn1Rm",
+          "title": "Housewife",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0OHZwPWgJBh8H1t77f8FBr",
+          "title": "Einstein Brain",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3EBEOcVvnI4Wcz7rgaGyP3",
+          "title": "Geoff's Ghost",
+          "artists": [
+            "Scot Free Sessions"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "28DL43zExpW0VCPLTmMzOf",
+          "title": "Jeff Bezos vs Mansa Musa",
+          "artists": [
+            "Epic Rap Battles of History"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "13kHEu7lDsFC5gOVbKo3UO",
+          "title": "Passion - Album Version (Edited)",
+          "artists": [
+            "Ja Rule"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1dQvQ6hbQEi7Qv1EmDPChU",
+          "title": "Talk",
+          "artists": [
+            "Thugga Massina"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5VlDsValf7E6FInGM5YC8d",
+          "title": "cLOUD Watchin'",
+          "artists": [
+            "M.O.W."
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Sci.Fi Woman Jeff Lynne?s"
+      ],
+      "replay_query": "Sci.Fi Woman Jeff Lynne?s",
+      "hints": [
+        {
+          "title": "Sci-Fi Woman",
+          "artists": [
+            "Electric Light Orchestra"
+          ],
+          "id": "3vsfYI1aRrVi8iQrpOpVTN",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Sci.Fi Woman Jeff Lynne?s"
+      ],
+      "at": 1798436936,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798440536
   }
 ]
