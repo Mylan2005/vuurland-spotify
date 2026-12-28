@@ -294996,12 +294996,6 @@
     "_v116_fifo_seq": 75274
   },
   {
-    "artist": "The Asteroid #4",
-    "title": "Into The Meadow",
-    "source": "caprice_shoegaze",
-    "_v116_fifo_seq": 75276
-  },
-  {
     "artist": "Pere Ubu",
     "title": "Humor Me",
     "source": "caprice_post_punk",
@@ -621148,5 +621142,157 @@
     "title": "Razor Burn",
     "source": "caprice_gothic_rock",
     "_v116_fifo_seq": 127141
+  },
+  {
+    "artist": "Alpha",
+    "title": "Firefly",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 127142
+  },
+  {
+    "artist": "HOME",
+    "title": "Intro",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 127143
+  },
+  {
+    "artist": "Dikta",
+    "title": "Lost in the light",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 127144
+  },
+  {
+    "artist": "Tim",
+    "title": "Jo Surrender",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 127145
+  },
+  {
+    "artist": "Damien Jurado",
+    "title": "Circus, Circus, Circus",
+    "source": "caprice_slowcore",
+    "_v116_fifo_seq": 127146
+  },
+  {
+    "artist": "Miss Li",
+    "title": "True Love Stalker",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 127147
+  },
+  {
+    "artist": "The Asteroid #4",
+    "title": "Into The Meadow",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 75276,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4ob4YmzaSlCz4s1ezabHkj",
+          "title": "Into the Meadow",
+          "artists": [
+            "The Asteroid No.4"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6huLeEsX1ERNf8z2au12Uu",
+          "title": "Northern Rd",
+          "artists": [
+            "Intergalactic Lovers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2mu2oL9gdgHGtlg9poer2u",
+          "title": "Rebirth of Slick (Cool Like Dat)",
+          "artists": [
+            "Digable Planets"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2L0T3dXATJix2mqUQ98trF",
+          "title": "Space",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "26q6YTrXt9l8qshIveiTX9",
+          "title": "Rebirth Of Slick (Cool Like Dat)",
+          "artists": [
+            "Digable Planets"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6or1bKJiZ06IlK0vFvY75k",
+          "title": "Rap God",
+          "artists": [
+            "Eminem"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "14Tuu2CobiHxebbrLgDQ3K",
+          "title": "Rap God",
+          "artists": [
+            "Eminem"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6r027Faonff84hxFMjMbIH",
+          "title": "Rap God",
+          "artists": [
+            "Eminem"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1zi5WxigAqXUkRKz3RN2uT",
+          "title": "I'm Into Folk",
+          "artists": [
+            "The Radios"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Into The Meadow Asteroid"
+      ],
+      "replay_query": "Into The Meadow Asteroid",
+      "hints": [
+        {
+          "title": "Into the Meadow",
+          "artists": [
+            "The Asteroid No.4"
+          ],
+          "id": "4ob4YmzaSlCz4s1ezabHkj",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Into The Meadow Asteroid"
+      ],
+      "at": 1798470181,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798473781
   }
 ]
