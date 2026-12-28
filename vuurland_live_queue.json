@@ -374671,12 +374671,6 @@
     "_v116_fifo_seq": 88515
   },
   {
-    "artist": "Floriano Castelli & Giovanni Cognoli",
-    "title": "Deep Blue Day",
-    "source": "soma_deep_space_one",
-    "_v116_fifo_seq": 88516
-  },
-  {
     "artist": "The Boo Radleys",
     "title": "Wake up boo",
     "source": "eight_radio",
@@ -614088,5 +614082,151 @@
     "title": "Fight Back",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 126004
+  },
+  {
+    "artist": "Shades",
+    "title": "Feel",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 126005
+  },
+  {
+    "artist": "In Golden Tears",
+    "title": "Urban Emotions",
+    "source": "laut_fm_a_passing_feeling",
+    "_v116_fifo_seq": 126006
+  },
+  {
+    "artist": "Helgi Hrafn Jonsson",
+    "title": "Lay It Down",
+    "source": "laut_fm_herzrasenfm",
+    "_v116_fifo_seq": 126007
+  },
+  {
+    "artist": "Gaz Nevada",
+    "title": "Going Underground (2)",
+    "source": "laut_fm_the_clash_of_music",
+    "_v116_fifo_seq": 126008
+  },
+  {
+    "artist": "Ed Haircourt",
+    "title": "Apple Of My Eye",
+    "source": "laut_fm_royalfm",
+    "_v116_fifo_seq": 126009
+  },
+  {
+    "artist": "Floriano Castelli & Giovanni Cognoli",
+    "title": "Deep Blue Day",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 88516,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6zBElcIXk9zY6PAUAGhveE",
+          "title": "Deep Blue Day",
+          "artists": [
+            "Giovanni Cognoli & Floriano Castelli"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3cArmShnXQh0ZsCWtfMOZZ",
+          "title": "Deep Burn Blue",
+          "artists": [
+            "The Paper Kites"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2FK6SnUKJY8m8kVBmdQbSM",
+          "title": "Walking On Air",
+          "artists": [
+            "King Crimson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5IlF14TaFNSN7zNkRyGgas",
+          "title": "Deep Blue",
+          "artists": [
+            "Towa Bird"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4m6KlFD4eMiQFzh4IVVFVm",
+          "title": "Angel",
+          "artists": [
+            "Jimi Hendrix"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0reIhlNWbYxMc2AAyKHzFX",
+          "title": "Something to Save (Remaster)",
+          "artists": [
+            "George Michael"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6rIXU5NueveGcKFvNncFVJ",
+          "title": "Take Me Back",
+          "artists": [
+            "Arno"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5gta1XnvSgrLRmwWwQWELw",
+          "title": "In Retrospect",
+          "artists": [
+            "Vacations"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "\"Floriano Castelli\" Deep Blue Day"
+      ],
+      "replay_query": "\"Floriano Castelli\" Deep Blue Day",
+      "hints": [
+        {
+          "title": "Deep Blue Day",
+          "artists": [
+            "Giovanni Cognoli & Floriano Castelli"
+          ],
+          "id": "6zBElcIXk9zY6PAUAGhveE",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Floriano Castelli\" Deep Blue Day"
+      ],
+      "at": 1798461425,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798465025
   }
 ]
