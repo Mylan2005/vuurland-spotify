@@ -358775,12 +358775,6 @@
     "_v116_fifo_seq": 85430
   },
   {
-    "artist": "Vic Chesnutt & Liz Durrett",
-    "title": "Somewhere",
-    "source": "laut_fm_herzrasenfm",
-    "_v116_fifo_seq": 85431
-  },
-  {
     "artist": "The Go-Betweens",
     "title": "The Devil's Eye - Remastered",
     "source": "laut_fm_the_smiths_radio",
@@ -627974,5 +627968,155 @@
     "title": "Temple Steps",
     "source": "soma_groove_salad_2",
     "_v116_fifo_seq": 128267
+  },
+  {
+    "artist": "Tamaryn",
+    "title": "Softcore",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 128268
+  },
+  {
+    "artist": "Sisters Of Mercy",
+    "title": "1959",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 128269
+  },
+  {
+    "artist": "The Servant",
+    "title": "Too Late",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 128270
+  },
+  {
+    "artist": "In The Nursery",
+    "title": "Necessity",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 128271
+  },
+  {
+    "artist": "J. Roddy Walston & The Business",
+    "title": "Take It As It Comes",
+    "source": "laut_fm_a_passing_feeling",
+    "_v116_fifo_seq": 128272
+  },
+  {
+    "artist": "Vic Chesnutt & Liz Durrett",
+    "title": "Somewhere",
+    "source": "laut_fm_herzrasenfm",
+    "_v116_fifo_seq": 85431,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2lDquvpNQa7gDbJWY6jR8J",
+          "title": "Somewhere",
+          "artists": [
+            "Edward Sharpe & The Magnetic Zeros"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7ds5ZCFvvUOO4LfhjzsgLH",
+          "title": "Somehow",
+          "artists": [
+            "SONS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1M4DLMsOQOrBxY8Qiq6kzE",
+          "title": "Scars",
+          "artists": [
+            "Stan Van Samang"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "34KYR2vQ1Y9ctjH0FctGkI",
+          "title": "Some Girls",
+          "artists": [
+            "Alice Mae"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5tWOFNIX1vCXyEb45EhbkG",
+          "title": "Heaven On Earth",
+          "artists": [
+            "VIC MENSA",
+            "The Dream"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "77dUlFRxKG5WYl6qwwmXGu",
+          "title": "The Opium Eaters",
+          "artists": [
+            "Dean Omori"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0896YhahWDc8xk2J4GM8vh",
+          "title": "Easier (Remaster)",
+          "artists": [
+            "The Nigel Purcell Trio"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7AfGTGFL3PkVlSQsSApNgR",
+          "title": "How I'm Coming",
+          "artists": [
+            "Maxo Kream",
+            "Cartel Bo",
+            "JOSH KREAM",
+            "LoLife Blacc"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0joQITLj0pq5NaGa3lKIVv",
+          "title": "PARANOID!",
+          "artists": [
+            "Kid Cricket"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "\"Vic Chesnutt\" Somewhere"
+      ],
+      "replay_query": "\"Vic Chesnutt\" Somewhere",
+      "hints": [
+        {
+          "title": "Somewhere",
+          "artists": [
+            "Edward Sharpe & The Magnetic Zeros"
+          ],
+          "id": "2lDquvpNQa7gDbJWY6jR8J",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Vic Chesnutt\" Somewhere"
+      ],
+      "at": 1798479270,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798482870
   }
 ]
