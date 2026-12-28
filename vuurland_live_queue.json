@@ -427943,12 +427943,6 @@
     "_v116_fifo_seq": 97789
   },
   {
-    "artist": "DER POLIER",
-    "title": "EinSchönerTag",
-    "source": "kexp_mechanical_breakdown",
-    "_v116_fifo_seq": 97793
-  },
-  {
     "artist": "Saigon Blue Rain",
     "title": "Pills",
     "source": "kexp_mechanical_breakdown",
@@ -640259,5 +640253,125 @@
     "title": "The Street Organ",
     "source": "caprice_gothic_rock",
     "_v116_fifo_seq": 130188
+  },
+  {
+    "artist": "The Two Live Crew",
+    "title": "We want some Pussy (Westbam Remix)",
+    "source": "laut_fm_planet80s",
+    "_v116_fifo_seq": 130189
+  },
+  {
+    "artist": "DER POLIER",
+    "title": "EinSchönerTag",
+    "source": "kexp_mechanical_breakdown",
+    "_v116_fifo_seq": 97793,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0s9w9iRFQGoBW6zSATDgoF",
+          "title": "Polizisten (2025 Remaster)",
+          "artists": [
+            "Extrabreit"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2OupiUbgrSZir7mdssr5ni",
+          "title": "Monument (Outro)",
+          "artists": [
+            "Kollegah"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "628qfDcq1pOobKlB92DRcI",
+          "title": "Beim Polizeiminister des Herodes",
+          "artists": [
+            "Paul Burkhard",
+            "Kinder der Schule Hinwil",
+            "Junge Kirche Hinwil Bläserensemble",
+            "Werner Heer",
+            "René Kiener"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "135f0hb41fr4LrXi0QvOAZ",
+          "title": "so schön rot",
+          "artists": [
+            "Wavy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZvqT6CSrwnMHCOwzj7ws0",
+          "title": "Habemus Papam",
+          "artists": [
+            "Shindy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0nrQuZd64lJrm7DcibSaki",
+          "title": "Fahrradkurier",
+          "artists": [
+            "BABA SHRIMP GANG",
+            "Jabzih"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2o78X3W2oofdULI84JsGue",
+          "title": "Kool & the Gang",
+          "artists": [
+            "Kollegah"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1wrUkdLauKPgDyca0jI1QD",
+          "title": "Polizei",
+          "artists": [
+            "Invictus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4X8XFzsZmtCHfhmtG9uJ7Q",
+          "title": "Session",
+          "artists": [
+            "Samy Deluxe",
+            "Dendemann",
+            "Illo",
+            "Nico Suave"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3mUV7NrM4705cqzfS36Pws",
+          "title": "The Christmas Song",
+          "artists": [
+            "Polizeimusik Wien",
+            "Judith Pudill"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "DER POLIER EinSchönerTag"
+      ],
+      "replay_query": "DER POLIER EinSchönerTag",
+      "hints": [],
+      "queries": [
+        "DER POLIER EinSchönerTag"
+      ],
+      "at": 1798493451,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798497051
   }
 ]
