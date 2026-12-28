@@ -125935,12 +125935,6 @@
     "_v116_fifo_seq": 48578
   },
   {
-    "artist": "Dead To A Dying World",
-    "title": "We Enter the Circle at Night... and Are Consumed by Fire",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48581
-  },
-  {
     "artist": "Zimmer90",
     "title": "Feel Like We Used To",
     "source": "flux_lounge",
@@ -574764,13 +574758,6 @@
     "_v116_fifo_seq": 119946
   },
   {
-    "artist": "Year Of No Light",
-    "title": "Saignee/Revelations",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48048,
-    "_v34_retry_at": 1798419395
-  },
-  {
     "artist": "Lola Marsh",
     "title": "Remember Roses",
     "source": "caprice_indie_folk",
@@ -597829,5 +597816,153 @@
     "title": "It's None Of Your Business",
     "source": "laut_fm_stone_prog",
     "_v116_fifo_seq": 123556
+  },
+  {
+    "artist": "The Sound Of Silence",
+    "title": "Teracracktyl VS The Utah Jazz",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 123557
+  },
+  {
+    "artist": "Floex",
+    "title": "Gone",
+    "source": "soma_digitalis",
+    "_v116_fifo_seq": 123558
+  },
+  {
+    "artist": "Bodhi Jones",
+    "title": "Never Learned How to Dance",
+    "source": "laut_fm_a_passing_feeling",
+    "_v116_fifo_seq": 123559
+  },
+  {
+    "artist": "Ganglians",
+    "title": "Lost Words",
+    "source": "laut_fm_herzrasenfm",
+    "_v116_fifo_seq": 123560
+  },
+  {
+    "artist": "Jamie XX",
+    "title": "Far Nearer (Cralias Remix)",
+    "source": "laut_fm_royalfm",
+    "_v116_fifo_seq": 123561
+  },
+  {
+    "artist": "Minerve",
+    "title": "Merge",
+    "source": "caprice_synthpop",
+    "_v116_fifo_seq": 123562
+  },
+  {
+    "artist": "Year Of No Light",
+    "title": "Saignee/Revelations",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48048,
+    "_v34_retry_at": 1798446469
+  },
+  {
+    "artist": "Dead To A Dying World",
+    "title": "We Enter the Circle at Night... and Are Consumed by Fire",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48581,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4YsgFGkP1KeSFDWfZqVioX",
+          "title": "Dance of Death (2015 Remaster)",
+          "artists": [
+            "Iron Maiden"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5PkfL56EWMQlFrIakXjrsV",
+          "title": "Dance Of Death",
+          "artists": [
+            "Iron Maiden"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6E56cO30fRxZGidISZyEDj",
+          "title": "Texas Was Clean",
+          "artists": [
+            "Indigo Girls"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "28EkqX5zV5OlvJmkEd6gjP",
+          "title": "Dance Of Death - Live In Dortmund",
+          "artists": [
+            "Iron Maiden"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0mydUN9EhC55Hek8bqxYWG",
+          "title": "End of the Line",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6oSTfInb9BvbGlwc74Ur6Z",
+          "title": "Dance Of Death",
+          "artists": [
+            "Riot"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5KWsVnnsEwm4ukISLGyzpz",
+          "title": "Set Your Head on Fire",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "We Enter the Circle at Night... and Are Consumed by Fire Dead To"
+      ],
+      "replay_query": "We Enter the Circle at Night... and Are Consumed by Fire Dead To",
+      "hints": [],
+      "queries": [
+        "We Enter the Circle at Night... and Are Consumed by Fire Dead To"
+      ],
+      "at": 1798442877,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798446477
   }
 ]
