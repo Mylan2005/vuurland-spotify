@@ -378539,12 +378539,6 @@
     "_v116_fifo_seq": 89315
   },
   {
-    "artist": "SOEN",
-    "title": "Mercenary (radio edit)",
-    "source": "laut_fm_tool_radio",
-    "_v116_fifo_seq": 89319
-  },
-  {
     "artist": "Karnivool",
     "title": "Simple Boy",
     "source": "laut_fm_a_perfect_circle_radio",
@@ -615680,5 +615674,108 @@
     "title": "Ghost",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 126247
+  },
+  {
+    "artist": "Rob Humm",
+    "title": "Hindsight",
+    "source": "laut_fm_a_passing_feeling",
+    "_v116_fifo_seq": 126248
+  },
+  {
+    "artist": "The Liminanas",
+    "title": "I'm Dead",
+    "source": "laut_fm_indieandmore",
+    "_v116_fifo_seq": 126249
+  },
+  {
+    "artist": "Kissing The Pink",
+    "title": "Certain Things Are Likely",
+    "source": "laut_fm_planet80s",
+    "_v116_fifo_seq": 126250
+  },
+  {
+    "artist": "D.Z.",
+    "title": "Sahara",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 126251
+  },
+  {
+    "artist": "SOEN",
+    "title": "Mercenary (radio edit)",
+    "source": "laut_fm_tool_radio",
+    "_v116_fifo_seq": 89319,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "21mF2dgLUwvo1j6l7vw0Db",
+          "title": "Mercenary",
+          "artists": [
+            "Soen"
+          ],
+          "reason": "version_fallback_identity"
+        },
+        {
+          "id": "6gfrg6juktpmPpXHLEJ3Hc",
+          "title": "Mercenary",
+          "artists": [
+            "Soen"
+          ],
+          "reason": "version_fallback_identity"
+        },
+        {
+          "id": "68ZIkMzA5L8ws1SuEIiyHH",
+          "title": "Paranoid in Moscow - Torpedo Mix",
+          "artists": [
+            "Pat Krimson"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1v2g5NnEoSl5xUEikhR7Yy",
+          "title": "Trance Dimanche",
+          "artists": [
+            "The Mackenzie",
+            "Marko"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "SOEN \"Mercenary\" radio edit"
+      ],
+      "replay_query": "SOEN \"Mercenary\" radio edit",
+      "hints": [
+        {
+          "title": "Mercenary",
+          "artists": [
+            "Soen"
+          ],
+          "id": "21mF2dgLUwvo1j6l7vw0Db",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Mercenary",
+          "artists": [
+            "Soen"
+          ],
+          "id": "6gfrg6juktpmPpXHLEJ3Hc",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "SOEN \"Mercenary\" radio edit"
+      ],
+      "at": 1798463368,
+      "reason": "identity_found_other_guard"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798466968
   }
 ]
