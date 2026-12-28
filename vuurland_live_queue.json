@@ -572895,99 +572895,6 @@
     "_v116_fifo_seq": 119631
   },
   {
-    "artist": "Madeleine Peyroux",
-    "title": "California Raining",
-    "source": "mellow_mix",
-    "_v34_search_variant": 1,
-    "_v270_retry": true,
-    "_v116_fifo_seq": 116844,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "0W3LwoVkRZEcyBxzZ2cs90",
-          "title": "April & June",
-          "artists": [
-            "The Sands",
-            "Guy Van Nueten"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
-          "title": "Four Times More",
-          "artists": [
-            "Elisa Waut"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "08twlX0G9SbnMUUcZQ9XOX",
-          "title": "And Now It Shows",
-          "artists": [
-            "Eosine"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5FzRD0vdPEC1kcdxXNKAHV",
-          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
-          "artists": [
-            "Portland"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6PcJHazACw6OfR4odQx2mn",
-          "title": "Bed & Breakfast",
-          "artists": [
-            "Isolde Lasoen"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5mbbTVHb8grXHGZPJr3raB",
-          "title": "Seven Horses In The Sky",
-          "artists": [
-            "The Pebbles"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "7t6PiXtldHUyVEguxaDT2y",
-          "title": "Monday Mornings",
-          "artists": [
-            "Girls In Hawaii"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "6JjNZRe4HfEC3TD7HjnSWm",
-          "title": "Rain & sun",
-          "artists": [
-            "Las Lloronas",
-            "sura sol",
-            "Amber in ‘t Veld",
-            "Marieke Werner"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "request_kind": "search",
-      "v272_queries": [
-        "Madeleine Peyroux California Raining"
-      ],
-      "replay_query": "Madeleine Peyroux California Raining",
-      "hints": [],
-      "queries": [
-        "Madeleine Peyroux California Raining"
-      ],
-      "at": 1798413528,
-      "reason": "neither_identity_found"
-    },
-    "_v34_retry_at": 1798417128
-  },
-  {
     "artist": "Blueneck",
     "title": "Other Gods",
     "source": "caprice_post_rock",
@@ -577909,12 +577816,6 @@
     "title": "Just an Engine",
     "source": "nicecream_green",
     "_v116_fifo_seq": 120397
-  },
-  {
-    "artist": "Grateful Dead",
-    "title": "Friend Of The Devil",
-    "source": "mellow_mix",
-    "_v116_fifo_seq": 120398
   },
   {
     "artist": "The Left Outsides",
@@ -596144,5 +596045,55 @@
     "title": "Jersey",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 123246
+  },
+  {
+    "artist": "Steven Bamidele",
+    "title": "Head Down (Instrumental)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 123247
+  },
+  {
+    "artist": "Goldfrapp",
+    "title": "Stranger",
+    "source": "soma_lush",
+    "_v116_fifo_seq": 123248
+  },
+  {
+    "artist": "Ali Young",
+    "title": "Make Believe",
+    "source": "laut_fm_a_passing_feeling",
+    "_v116_fifo_seq": 123249
+  },
+  {
+    "artist": "Antonionian",
+    "title": "Into the Night",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 123250
+  },
+  {
+    "artist": "Madeleine Peyroux",
+    "title": "California Raining",
+    "source": "mellow_mix",
+    "_v34_search_variant": 2,
+    "_v270_retry": true,
+    "_v116_fifo_seq": 116844,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "v325_bounded_learning",
+      "request_kind": "search",
+      "v272_queries": [
+        "Madeleine Peyroux California Raining",
+        "artist:\"Madeleine Peyroux\" track:\"California Raining\""
+      ],
+      "replay_query": "artist:\"Madeleine Peyroux\" track:\"California Raining\"",
+      "hints": [],
+      "queries": [
+        "Madeleine Peyroux California Raining",
+        "artist:\"Madeleine Peyroux\" track:\"California Raining\""
+      ],
+      "at": 1798440600,
+      "reason": "no_results"
+    },
+    "_v34_retry_at": 1798462200
   }
 ]
