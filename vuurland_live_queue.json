@@ -397968,12 +397968,6 @@
     "_v116_fifo_seq": 93428
   },
   {
-    "artist": "José González",
-    "title": "Far Away (Geste remix)",
-    "source": "laut_fm_tallest_man_on_earth",
-    "_v116_fifo_seq": 93429
-  },
-  {
     "artist": "Joy Orbison",
     "title": "Hyph Mngo",
     "source": "nicecream_green",
@@ -625950,12 +625944,6 @@
     "_v116_fifo_seq": 128403
   },
   {
-    "artist": "Laura Marling",
-    "title": "Devil's Spoke",
-    "source": "laut_fm_tallest_man_on_earth",
-    "_v116_fifo_seq": 128404
-  },
-  {
     "artist": "Esben And The Witch",
     "title": "Battlecry / Mimicry",
     "source": "caprice_indie_folk",
@@ -702174,5 +702162,211 @@
     "title": "Patapan / O Come, O Come Emmanuel",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 139936
+  },
+  {
+    "artist": "The Wooden Sky",
+    "title": "The Night Goes on and On",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 139937
+  },
+  {
+    "artist": "Brideshead",
+    "title": "Love in June",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 139938
+  },
+  {
+    "artist": "Lost In The Riots",
+    "title": "We Build Cathedrals",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 139939
+  },
+  {
+    "artist": "Ariel Pink's Haunted Graffiti",
+    "title": "Artifact",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 139940
+  },
+  {
+    "artist": "All India Radio",
+    "title": "Under Moon",
+    "source": "soma_digitalis",
+    "_v116_fifo_seq": 139941
+  },
+  {
+    "artist": "Steve Roach",
+    "title": "Motivating Factor",
+    "source": "soma_space_station",
+    "_v116_fifo_seq": 139942
+  },
+  {
+    "artist": "The Stranglers",
+    "title": "Everybody Loves You When You're Dead",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 139943
+  },
+  {
+    "artist": "Afterlife",
+    "title": "Breather (Original Version)",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 139944
+  },
+  {
+    "artist": "José González",
+    "title": "Far Away (Geste remix)",
+    "source": "laut_fm_tallest_man_on_earth",
+    "_v116_fifo_seq": 93429,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6bpvZVXgXQFgNAFRvRNfJ7",
+          "title": "Far Away",
+          "artists": [
+            "José González"
+          ],
+          "reason": "mix_original_full_title_guard"
+        },
+        {
+          "id": "71e3rZI0H4WFSTDiMxIgpW",
+          "title": "Far Away - Short Version",
+          "artists": [
+            "José González"
+          ],
+          "reason": "version_not_allowed"
+        },
+        {
+          "id": "6Veim0li1VszLIPbcp3iKE",
+          "title": "Teardrop",
+          "artists": [
+            "José González"
+          ],
+          "reason": "mix_original_full_title_guard"
+        },
+        {
+          "id": "5MD0n5OdhzQE8TGbGO0n7c",
+          "title": "You & We",
+          "artists": [
+            "José González"
+          ],
+          "reason": "mix_original_full_title_guard"
+        },
+        {
+          "id": "5kBjuzMoxyqnIQ0Oiz8zV1",
+          "title": "This Is How We Walk on the Moon",
+          "artists": [
+            "José González"
+          ],
+          "reason": "mix_original_full_title_guard"
+        },
+        {
+          "id": "2MoWVpjjmT1kMUakiQ4Oeq",
+          "title": "Down The Line",
+          "artists": [
+            "José González"
+          ],
+          "reason": "mix_original_full_title_guard"
+        },
+        {
+          "id": "0mjB0AWAsneHqT1H2cOisO",
+          "title": "Tear You Up",
+          "artists": [
+            "Iskander Moon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2xBnZkZ8Ms7BD9LxrQygqs",
+          "title": "Sense of Timing",
+          "artists": [
+            "far away mei"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "José González Far Away (Geste remix)"
+      ],
+      "replay_query": "José González Far Away (Geste remix)",
+      "hints": [
+        {
+          "title": "Far Away",
+          "artists": [
+            "José González"
+          ],
+          "id": "6bpvZVXgXQFgNAFRvRNfJ7",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Far Away - Short Version",
+          "artists": [
+            "José González"
+          ],
+          "id": "71e3rZI0H4WFSTDiMxIgpW",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Teardrop",
+          "artists": [
+            "José González"
+          ],
+          "id": "6Veim0li1VszLIPbcp3iKE",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "You & We",
+          "artists": [
+            "José González"
+          ],
+          "id": "5MD0n5OdhzQE8TGbGO0n7c",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "This Is How We Walk on the Moon",
+          "artists": [
+            "José González"
+          ],
+          "id": "5kBjuzMoxyqnIQ0Oiz8zV1",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Down The Line",
+          "artists": [
+            "José González"
+          ],
+          "id": "2MoWVpjjmT1kMUakiQ4Oeq",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "José González Far Away (Geste remix)"
+      ],
+      "at": 1798570207,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798573807
   }
 ]
