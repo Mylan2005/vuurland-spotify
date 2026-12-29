@@ -373720,12 +373720,6 @@
     "_v116_fifo_seq": 88748
   },
   {
-    "artist": "Cousin Silas",
-    "title": "Something Amiss",
-    "source": "soma_deep_space_one",
-    "_v116_fifo_seq": 88749
-  },
-  {
     "artist": "Until December",
     "title": "Mercenary (No Gifts Refused) B.D. Calhoun Mix",
     "source": "laut_fm_planet80s",
@@ -678375,5 +678369,140 @@
     "title": "Orb of Witnessing",
     "source": "soma_synphaera",
     "_v116_fifo_seq": 136139
+  },
+  {
+    "artist": "Code I",
+    "title": "Our Eyes Will Bleed Colour",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 136140
+  },
+  {
+    "artist": "Slint",
+    "title": "New Dave (tweethan mix)",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 136141
+  },
+  {
+    "artist": "AES DANA",
+    "title": "Ashen",
+    "source": "soma_space_station",
+    "_v116_fifo_seq": 136142
+  },
+  {
+    "artist": "Adam Ant",
+    "title": "Image Of Yourself",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 136143
+  },
+  {
+    "artist": "Regina Spektor",
+    "title": "The Light",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 136144
+  },
+  {
+    "artist": "Antonio Testa",
+    "title": "Lumumba",
+    "source": "caprice_idm_ambient",
+    "_v116_fifo_seq": 136145
+  },
+  {
+    "artist": "Montt Mardie",
+    "title": "Dancing Shoes",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 136146
+  },
+  {
+    "artist": "Cousin Silas",
+    "title": "Something Amiss",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 88749,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3HaXlnLbvkmdZN401glSoE",
+          "title": "My Conversation",
+          "artists": [
+            "Silas Short"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6UPyOLU7YFLz9tH6w0EmdU",
+          "title": "Vacuum",
+          "artists": [
+            "Bobbi Lu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6dzixkZW2yPKrXpBT5fsZQ",
+          "title": "Somehow",
+          "artists": [
+            "SONS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "67HM3S2jXgnuCKQfULZKtx",
+          "title": "Nothing To Fear",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5JJ97WA9vGDFQ7NHy3X3IF",
+          "title": "Walk This Way (From \"The Lost Boys\") - Sped Up",
+          "artists": [
+            "Speed Geek"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3unyhXsQWiIuMpXbGm1xGZ",
+          "title": "Walk This Way - Rd2012",
+          "artists": [
+            "Rock + Dance Ensemble"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0yF8DcL8RS2gzF1Ke89sis",
+          "title": "Alone",
+          "artists": [
+            "Spiteful",
+            "No Name 47"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Cousin Silas Something Amiss"
+      ],
+      "replay_query": "Cousin Silas Something Amiss",
+      "hints": [],
+      "queries": [
+        "Cousin Silas Something Amiss"
+      ],
+      "at": 1798539809,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798543409
   }
 ]
