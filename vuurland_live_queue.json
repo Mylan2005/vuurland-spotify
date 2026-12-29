@@ -1095,12 +1095,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "The Popguns",
-    "title": "Crazy - Remaster",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 17693
-  },
-  {
     "artist": "Rocketship",
     "title": "Friendships And Love",
     "source": "dkfm_classic",
@@ -626640,12 +626634,6 @@
     "_v116_fifo_seq": 128518
   },
   {
-    "artist": "The Verve",
-    "title": "Slide Away",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 128519
-  },
-  {
     "artist": "Sango",
     "title": "Fruitful (Maliyah's Theme)",
     "source": "soma_fluid",
@@ -684876,12 +684864,6 @@
     "_v116_fifo_seq": 137357
   },
   {
-    "artist": "Church",
-    "title": "Ripple",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 137358
-  },
-  {
     "artist": "Keeley",
     "title": "Never Here Always There",
     "source": "eight_radio",
@@ -705104,5 +705086,193 @@
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 17400,
     "_v34_retry_at": 1798577135
+  },
+  {
+    "artist": "Matt Berry",
+    "title": "The Blue Elephant",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 140372
+  },
+  {
+    "artist": "Nochnoj Prospekt",
+    "title": "Poliuretan",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 140373
+  },
+  {
+    "artist": "W?",
+    "title": "Creator",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 140374
+  },
+  {
+    "artist": "Dianogah",
+    "title": "Indie Rock Spock Ears",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 140375
+  },
+  {
+    "artist": "The Posies",
+    "title": "Apology",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 140376
+  },
+  {
+    "artist": "Control X",
+    "title": "Fat Baby At Market",
+    "source": "soma_space_station",
+    "_v116_fifo_seq": 140377
+  },
+  {
+    "artist": "IAMX",
+    "title": "The Void",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 140378
+  },
+  {
+    "artist": "Princess Chelsea",
+    "title": "Cold Glass Tube",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 140379
+  },
+  {
+    "artist": "Danny Darko",
+    "title": "My Favourite (Ansen Remix)",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 140380
+  },
+  {
+    "artist": "PFM (Premiata Forneria Marconi)",
+    "title": "Il Pescatore",
+    "source": "caprice_art_rock",
+    "_v116_fifo_seq": 140381
+  },
+  {
+    "artist": "Inkubus Sukkubus",
+    "title": "The Fallen",
+    "source": "caprice_gothic_rock",
+    "_v116_fifo_seq": 140382
+  },
+  {
+    "artist": "Erasure",
+    "title": "It Doesn't Have To Be",
+    "source": "caprice_synthpop",
+    "_v116_fifo_seq": 140383
+  },
+  {
+    "artist": "King Of Woolworths",
+    "title": "Tone Poem",
+    "source": "soma_groove_salad_2",
+    "_v116_fifo_seq": 140384
+  },
+  {
+    "artist": "Qendresa",
+    "title": "Don't Stop",
+    "source": "nicecream_green",
+    "_v116_fifo_seq": 140385
+  },
+  {
+    "artist": "Aberfeldy",
+    "title": "There you go",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 140386
+  },
+  {
+    "artist": "The Popguns",
+    "title": "Crazy - Remaster",
+    "source": "dkfm_classic",
+    "_v116_fifo_seq": 17693,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7F7fpx4yeqvrqG8VZhX5pI",
+          "title": "Crazy - Extended",
+          "artists": [
+            "The Popguns"
+          ],
+          "reason": "remaster_identity_or_performance"
+        },
+        {
+          "id": "2uxIyfxlBUaWipkrm5iBRO",
+          "title": "Crazy",
+          "artists": [
+            "The Popguns"
+          ],
+          "reason": "remaster_identity_or_performance"
+        },
+        {
+          "id": "5FNLv5AJ6z3HdqMhXBJhsH",
+          "title": "Crazy",
+          "artists": [
+            "The Popguns"
+          ],
+          "reason": "remaster_identity_or_performance"
+        },
+        {
+          "id": "7hlLPCaG3uhLoKjajVtdI4",
+          "title": "Crazy",
+          "artists": [
+            "The Popguns"
+          ],
+          "reason": "remaster_identity_or_performance"
+        }
+      ],
+      "strategy": "v316_remaster_core_search",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"The Popguns\" track:\"Crazy\""
+      ],
+      "replay_query": "artist:\"The Popguns\" track:\"Crazy\"",
+      "hints": [
+        {
+          "title": "Crazy - Extended",
+          "artists": [
+            "The Popguns"
+          ],
+          "id": "7F7fpx4yeqvrqG8VZhX5pI",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Crazy",
+          "artists": [
+            "The Popguns"
+          ],
+          "id": "2uxIyfxlBUaWipkrm5iBRO",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Crazy",
+          "artists": [
+            "The Popguns"
+          ],
+          "id": "5FNLv5AJ6z3HdqMhXBJhsH",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Crazy",
+          "artists": [
+            "The Popguns"
+          ],
+          "id": "7hlLPCaG3uhLoKjajVtdI4",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"The Popguns\" track:\"Crazy\""
+      ],
+      "at": 1798573663,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798577264
   }
 ]
