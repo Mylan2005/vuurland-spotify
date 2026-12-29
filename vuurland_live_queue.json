@@ -359647,12 +359647,6 @@
     "_v116_fifo_seq": 85741
   },
   {
-    "artist": "Pinegrove",
-    "title": "Rings (live in Denver on 2.16.20)",
-    "source": "laut_fm_big_thief_radio",
-    "_v116_fifo_seq": 85743
-  },
-  {
     "artist": "Ben Harper",
     "title": "diamonds on the inside",
     "source": "laut_fm_jeff_buckley_radio",
@@ -670191,5 +670185,157 @@
     "title": "In The City (Original Mix)",
     "source": "nicecream_green",
     "_v116_fifo_seq": 134942
+  },
+  {
+    "artist": "Jackie Mendoza",
+    "title": "Seahorse",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 134943
+  },
+  {
+    "artist": "VHS Dreams",
+    "title": "Sonar",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 134944
+  },
+  {
+    "artist": "The Machine In The Garden",
+    "title": "Falling Softly",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 134945
+  },
+  {
+    "artist": "Moby Grape",
+    "title": "Horse Out In The Rain",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 134946
+  },
+  {
+    "artist": "The Beach Boys",
+    "title": "Looking At Tomorrow (A Welfare Song)",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 134947
+  },
+  {
+    "artist": "Pinegrove",
+    "title": "Rings (live in Denver on 2.16.20)",
+    "source": "laut_fm_big_thief_radio",
+    "_v116_fifo_seq": 85743,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1BDRKVuooLvqayamtAEV4z",
+          "title": "Need 2",
+          "artists": [
+            "Pinegrove"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3tG8U0jL0UXli4jKc6LwEd",
+          "title": "Part 2",
+          "artists": [
+            "NASA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ONUK5KjdBBNIyzEVCMPOe",
+          "title": "#1 Stunna",
+          "artists": [
+            "Big Tymers",
+            "JUVENILE",
+            "Lil Wayne"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Y0XhLEISiV7CvKMd4aTX8",
+          "title": "#1 Stunna",
+          "artists": [
+            "Big Tymers",
+            "JUVENILE",
+            "Lil Wayne"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "74kAlb3OrVl15ZKgfWdxhy",
+          "title": "Pinnacles",
+          "artists": [
+            "Dressed Like Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4FRW5Nza1Ym91BGV4nFWXI",
+          "title": "Lemon Pepper Freestyle (feat. Rick Ross)",
+          "artists": [
+            "Drake",
+            "Rick Ross"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7hpQCQrEaYpFVgbQPNH7Mg",
+          "title": "Lemon Pepper Freestyle (feat. Rick Ross)",
+          "artists": [
+            "Drake",
+            "Rick Ross"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7cOzqk5mAKnSYqHrjlOyQU",
+          "title": "Monstercat Podcast Ep. 100",
+          "artists": [
+            "Monstercat Call of the Wild"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ezBNl54V0EWpAL7h9rpal",
+          "title": "Stand Over Music",
+          "artists": [
+            "EBK Jaaybo"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Rings (live in Denver on 2 16 20) Pinegrove"
+      ],
+      "replay_query": "Rings (live in Denver on 2 16 20) Pinegrove",
+      "hints": [
+        {
+          "title": "Need 2",
+          "artists": [
+            "Pinegrove"
+          ],
+          "id": "1BDRKVuooLvqayamtAEV4z",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Rings (live in Denver on 2 16 20) Pinegrove"
+      ],
+      "at": 1798530411,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798534011
   }
 ]
