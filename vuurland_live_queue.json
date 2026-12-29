@@ -376457,12 +376457,6 @@
     "_v116_fifo_seq": 89334
   },
   {
-    "artist": "Metric",
-    "title": "Artificial Nocturne (Love Thy Brother Remix)",
-    "source": "laut_fm_phantogram_radio",
-    "_v116_fifo_seq": 89335
-  },
-  {
     "artist": "Booka Shade",
     "title": "Cut the Strings",
     "source": "sunshine_peaceful_beats",
@@ -676981,12 +676975,6 @@
     "_v116_fifo_seq": 135950
   },
   {
-    "artist": "スーパーカー",
-    "title": "333",
-    "source": "dkfm_classic",
-    "_v116_fifo_seq": 135951
-  },
-  {
     "artist": "Mabisyo",
     "title": "Goodbye To The Happy Steps",
     "source": "soma_fluid",
@@ -677063,5 +677051,142 @@
     "title": "Dolphin Eyes",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 135964
+  },
+  {
+    "artist": "colourway",
+    "title": "I'm Dumb/Warm",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 135965
+  },
+  {
+    "artist": "Japanese Breakfast",
+    "title": "In Heaven",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 135966
+  },
+  {
+    "artist": "Sleepstream",
+    "title": "Cycle 24",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 135967
+  },
+  {
+    "artist": "Killing Joke",
+    "title": "Rapture",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 135968
+  },
+  {
+    "artist": "Wave Machines",
+    "title": "Unwound",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 135969
+  },
+  {
+    "artist": "The Automaton Adventure Series",
+    "title": "Hidden Somewhere In A Government Warehouse",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 135970
+  },
+  {
+    "artist": "Voice Industrie",
+    "title": "I Feel Love",
+    "source": "caprice_synthpop",
+    "_v116_fifo_seq": 135971
+  },
+  {
+    "artist": "Donsurf",
+    "title": "Yemaya",
+    "source": "nicecream_green",
+    "_v116_fifo_seq": 135972
+  },
+  {
+    "artist": "Metric",
+    "title": "Artificial Nocturne (Love Thy Brother Remix)",
+    "source": "laut_fm_phantogram_radio",
+    "_v116_fifo_seq": 89335,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6JVUDd1x5IuDrfEtbLGmMZ",
+          "title": "Hear Me Talking",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0mydUN9EhC55Hek8bqxYWG",
+          "title": "End of the Line",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6cCEmYRUrjcBi7PcnH7vRP",
+          "title": "Brotherhood",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2v6JKN8gppyXzEqzCWIlcA",
+          "title": "PRODUCT",
+          "artists": [
+            "antiyono"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2f8oN2mcC3OWtZxNoCs8Fx",
+          "title": "It Will Not Come Again",
+          "artists": [
+            "Chaucer Bot"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Artificial Nocturne (Love Thy Brother Remix) Metric"
+      ],
+      "replay_query": "Artificial Nocturne (Love Thy Brother Remix) Metric",
+      "hints": [],
+      "queries": [
+        "Artificial Nocturne (Love Thy Brother Remix) Metric"
+      ],
+      "at": 1798538364,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798541964
   }
 ]
