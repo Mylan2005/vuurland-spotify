@@ -356599,12 +356599,6 @@
     "_v116_fifo_seq": 85136
   },
   {
-    "artist": "Jingle 2013",
-    "title": "Hier ist Royal 1",
-    "source": "laut_fm_royalfm",
-    "_v116_fifo_seq": 85137
-  },
-  {
     "artist": "22-20s",
     "title": "Shoot Your Gun",
     "source": "laut_fm_royalfm",
@@ -696838,5 +696832,151 @@
     "title": "Claire",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 139112
+  },
+  {
+    "artist": "The Cribs",
+    "title": "Our Bovine Public",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 139113
+  },
+  {
+    "artist": "Nox Arcana",
+    "title": "Snow in the Shire",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 139114
+  },
+  {
+    "artist": "Archers Of Loaf",
+    "title": "Smokers In Love",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 139115
+  },
+  {
+    "artist": "Michael Kiwanuka",
+    "title": "No More Running",
+    "source": "laut_fm_indieandmore",
+    "_v116_fifo_seq": 139116
+  },
+  {
+    "artist": "Gene Loves Jezebel",
+    "title": "Over The Rooftops",
+    "source": "laut_fm_planet80s",
+    "_v116_fifo_seq": 139117
+  },
+  {
+    "artist": "Dodgy",
+    "title": "Crossroads",
+    "source": "caprice_britpop",
+    "_v116_fifo_seq": 139118
+  },
+  {
+    "artist": "Jingle 2013",
+    "title": "Hier ist Royal 1",
+    "source": "laut_fm_royalfm",
+    "_v116_fifo_seq": 85137,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6BZjeGR6gIfeIpHJPhwhkZ",
+          "title": "Jingle Bells",
+          "artists": [
+            "The Ray Conniff Singers"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6jbWgoGXdMM1uh0JBNH45g",
+          "title": "Jingle Bell Rock",
+          "artists": [
+            "Garou"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3be7AO5F1PCidN64FjzXxQ",
+          "title": "Jingle Bells",
+          "artists": [
+            "Kinderliedjes",
+            "Kerstliedjes Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5txcdV1guL1GGMjIbKp71o",
+          "title": "Kling Klokje Klingelingeling",
+          "artists": [
+            "GhostRockers",
+            "Kerstliedjes",
+            "Studio 100",
+            "Liedjestuin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2SXYShdaEY510eu7Lcqpoo",
+          "title": "Ein Lichtlein brennt",
+          "artists": [
+            "ReimOhrHasen"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2GsucP6CjdM3XQZORDChur",
+          "title": "Roast Yourself (Zugabe) - Live @ Open Mic Hamburg",
+          "artists": [
+            "DJ Kaito"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4QUIGxVSw4S7mmmSbznbFj",
+          "title": "Pein",
+          "artists": [
+            "Dolo Désir"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "29eCPIAsQgwQCdD1WYfpw5",
+          "title": "Last Step - Version 3",
+          "artists": [
+            "DJ Kaito"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7g6ahFdUt9MqFdzGNQbLXF",
+          "title": "Schwarzgelber Rauch",
+          "artists": [
+            "Reece",
+            "M.I.K.I"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6cRiFR5zTyCld549ZnIaIw",
+          "title": "Instinkte im Blut - Cod Track",
+          "artists": [
+            "Pzudemk"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Jingle 2013 Hier ist Royal 1"
+      ],
+      "replay_query": "Jingle 2013 Hier ist Royal 1",
+      "hints": [],
+      "queries": [
+        "Jingle 2013 Hier ist Royal 1"
+      ],
+      "at": 1798563839,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798567439
   }
 ]
