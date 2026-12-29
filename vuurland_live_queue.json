@@ -294101,12 +294101,6 @@
     "_v116_fifo_seq": 75191
   },
   {
-    "artist": "? ? Corp.",
-    "title": "Eden Transit",
-    "source": "caprice_chillwave",
-    "_v116_fifo_seq": 75198
-  },
-  {
     "artist": "Ricky Eat Acid",
     "title": "Happy Hymn",
     "source": "caprice_chillwave",
@@ -686550,5 +686544,107 @@
     "title": "Soul's Matter",
     "source": "nicecream_green",
     "_v116_fifo_seq": 137479
+  },
+  {
+    "artist": "Maanam",
+    "title": "Biegnij Razem Ze Mna",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 137480
+  },
+  {
+    "artist": "Hooverphonic",
+    "title": "One Big Lie",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 137481
+  },
+  {
+    "artist": "Kimbra",
+    "title": "Waltz Me To The Grave",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 137482
+  },
+  {
+    "artist": "Otto Dix",
+    "title": "Mein Faust",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 137483
+  },
+  {
+    "artist": "Silky Wave",
+    "title": "Under My Skin",
+    "source": "soma_lush",
+    "_v116_fifo_seq": 137484
+  },
+  {
+    "artist": "Bambara",
+    "title": "Death Croons",
+    "source": "laut_fm_popklub",
+    "_v116_fifo_seq": 137485
+  },
+  {
+    "artist": "Puzzle Muteson",
+    "title": "Glover",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 137486
+  },
+  {
+    "artist": "? ? Corp.",
+    "title": "Eden Transit",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 75198,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "16q8cwecGhHKGGiwTnkutf",
+          "title": "Ｅｄｅｎ Ｔｒａｎｓｉｔ",
+          "artists": [
+            "猫 シ Corp."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1qPVue1VxzJD8Y60eXDmYz",
+          "title": "Eden Transit - Remix",
+          "artists": [
+            "猫 シ Corp."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1EeA3MI28f7JO3vkXAYtXQ",
+          "title": "Eden Transit - Live",
+          "artists": [
+            "猫 シ Corp."
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"? ? Corp.\" track:\"Eden Transit\""
+      ],
+      "replay_query": "artist:\"? ? Corp.\" track:\"Eden Transit\"",
+      "hints": [
+        {
+          "title": "Ｅｄｅｎ Ｔｒａｎｓｉｔ",
+          "artists": [
+            "猫 シ Corp."
+          ],
+          "id": "16q8cwecGhHKGGiwTnkutf",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"? ? Corp.\" track:\"Eden Transit\""
+      ],
+      "at": 1798550934,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798554534
   }
 ]
