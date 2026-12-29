@@ -376487,12 +376487,6 @@
     "_v116_fifo_seq": 89356
   },
   {
-    "artist": "Safety Zone",
-    "title": "Nightmare I / Nightmare II",
-    "source": "laut_fm_partynextdoor_radio",
-    "_v116_fifo_seq": 89362
-  },
-  {
     "artist": "Sunlight Ascending",
     "title": "Picking Up Where We Left off",
     "source": "caprice_shoegaze",
@@ -682046,5 +682040,141 @@
     "title": "Upstate",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 136721
+  },
+  {
+    "artist": "The Walkabouts",
+    "title": "These Proud Streets",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 136722
+  },
+  {
+    "artist": "Nox Arcana",
+    "title": "Darkest Hour",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 136723
+  },
+  {
+    "artist": "Tears for Fears",
+    "title": "Sea Song",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 136724
+  },
+  {
+    "artist": "Fear Of Pop",
+    "title": "In Love",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 136725
+  },
+  {
+    "artist": "Alice Cohen",
+    "title": "The Lacemakers",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 136726
+  },
+  {
+    "artist": "Safety Zone",
+    "title": "Nightmare I / Nightmare II",
+    "source": "laut_fm_partynextdoor_radio",
+    "_v116_fifo_seq": 89362,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4uq7ZQVyOL3mb4ZZRtzR3h",
+          "title": "Safety Zone - Live",
+          "artists": [
+            "Mustii"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "15M7Lf2iMjP31gG8rR9Q58",
+          "title": "War",
+          "artists": [
+            "Bella Melvina"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7DMU42WuSuC4nPspSJwW8v",
+          "title": "Scared of Yourself",
+          "artists": [
+            "Zornik"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "53KPVNydLVSuIHbzpOQnR1",
+          "title": "Cross My Heart - Live",
+          "artists": [
+            "Phil Ochs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1rPiYTqwFEgpIw9F1Anu0d",
+          "title": "Safe and Sound",
+          "artists": [
+            "S10",
+            "Oscar and the Wolf"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1fsDDD6Lv5A8xUH1lRO5yE",
+          "title": "Safety Net",
+          "artists": [
+            "Bea"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2sTwBVRg0e9Fosj8r27YFL",
+          "title": "Solitary Writer",
+          "artists": [
+            "The Lost Connection"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4m79s0xUzUo6djx9SJdpCa",
+          "title": "Blank Canvas",
+          "artists": [
+            "Ashes in Sapphire"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3KFT9qhRZBxzNuF9f9JCKE",
+          "title": "Raining Stars",
+          "artists": [
+            "Lord Of The Lost"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3DD6HFNf1cOcCfhn1ghHIz",
+          "title": "VISIONS - 『仮面ライダーゼッツ』主題歌",
+          "artists": [
+            "NAQT VANE"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Safety Zone Nightmare I Nightmare II"
+      ],
+      "replay_query": "Safety Zone Nightmare I Nightmare II",
+      "hints": [],
+      "queries": [
+        "Safety Zone Nightmare I Nightmare II"
+      ],
+      "at": 1798544640,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798548240
   }
 ]
