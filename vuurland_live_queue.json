@@ -293874,12 +293874,6 @@
     "_v116_fifo_seq": 75326
   },
   {
-    "artist": "Alexis Taylor",
-    "title": "In The Light Of The Room (Blended Mix - Betsy Taylor & Alexis Taylor)",
-    "source": "caprice_indie_electronic",
-    "_v116_fifo_seq": 75327
-  },
-  {
     "artist": "Science Penguin",
     "title": "Budapest Food Truck Rally",
     "source": "caprice_math_rock",
@@ -764554,5 +764548,126 @@
     "title": "Old Photographs",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 149932
+  },
+  {
+    "artist": "Blondie",
+    "title": "11:59",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 149933
+  },
+  {
+    "artist": "Peter Doherty & Frederic Lo",
+    "title": "The Monster",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 149934
+  },
+  {
+    "artist": "Kimbra",
+    "title": "Slum Love (Bonus Track)",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 149935
+  },
+  {
+    "artist": "Delta Sleep",
+    "title": "Glow",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 149936
+  },
+  {
+    "artist": "Colony House",
+    "title": "Silhouettes",
+    "source": "laut_fm_popklub",
+    "_v116_fifo_seq": 149937
+  },
+  {
+    "artist": "Texas",
+    "title": "Everyday Now",
+    "source": "laut_fm_planet80s",
+    "_v116_fifo_seq": 149938
+  },
+  {
+    "artist": "Momma Gravy",
+    "title": "Hold It (Lady Gravy)",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 149939
+  },
+  {
+    "artist": "Graveyard Club",
+    "title": "Cellar Door",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 149940
+  },
+  {
+    "artist": "Alexis Taylor",
+    "title": "In The Light Of The Room (Blended Mix - Betsy Taylor & Alexis Taylor)",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 75327,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0mydUN9EhC55Hek8bqxYWG",
+          "title": "End of the Line",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2YSy87pZp2pWFdNK9kEY9u",
+          "title": "The Best Is Yet to Come",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7zznphrRfCUOlBw9Fm4FB3",
+          "title": "The Test Of Time",
+          "artists": [
+            "The Dinky Toys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6JVUDd1x5IuDrfEtbLGmMZ",
+          "title": "Hear Me Talking",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6HSGMOYAFEARFbVdBAbh8i",
+          "title": "Het Kan Niet Zijn",
+          "artists": [
+            "Will Tura"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Alexis Taylor In The Light Of The Room (Blended Mix Betsy Taylor & Alexis Taylor)"
+      ],
+      "replay_query": "Alexis Taylor In The Light Of The Room (Blended Mix Betsy Taylor & Alexis Taylor)",
+      "hints": [],
+      "queries": [
+        "Alexis Taylor In The Light Of The Room (Blended Mix Betsy Taylor & Alexis Taylor)"
+      ],
+      "at": 1798654181,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798657781
   }
 ]
