@@ -384936,12 +384936,6 @@
     "_v116_fifo_seq": 91718
   },
   {
-    "artist": "Burial",
-    "title": "Shell of Light (Shlohmo Remix)",
-    "source": "soma_fluid",
-    "_v116_fifo_seq": 91719
-  },
-  {
     "artist": "BENEE",
     "title": "Want Me Back",
     "source": "soma_lush",
@@ -763269,5 +763263,165 @@
     "title": "Where Good And Bad Collide",
     "source": "caprice_synthpop",
     "_v116_fifo_seq": 149744
+  },
+  {
+    "artist": "Tribes Of The City",
+    "title": "More Waves",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 149745
+  },
+  {
+    "artist": "Tommy Four Seven",
+    "title": "Ratu (Original)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 149746
+  },
+  {
+    "artist": "Brazzaville",
+    "title": "Bosphorus",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 149747
+  },
+  {
+    "artist": "Marquis De Sade",
+    "title": "Skin Desease",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 149748
+  },
+  {
+    "artist": "The Killers",
+    "title": "Dying Breed",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 149749
+  },
+  {
+    "artist": "Glueleg",
+    "title": "Pollo",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 149750
+  },
+  {
+    "artist": "Shantel",
+    "title": "The Baby",
+    "source": "soma_lush",
+    "_v116_fifo_seq": 149751
+  },
+  {
+    "artist": "Endless Wellness",
+    "title": "Hand Im Gesicht",
+    "source": "flux_finest",
+    "_v116_fifo_seq": 149752
+  },
+  {
+    "artist": "Manfred Mann's Earth Band",
+    "title": "Look Around",
+    "source": "caprice_art_rock",
+    "_v116_fifo_seq": 149753
+  },
+  {
+    "artist": "Burial",
+    "title": "Shell of Light (Shlohmo Remix)",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 91719,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2XrT34HN08B0daRtotdNAV",
+          "title": "Blood of the Funeral",
+          "artists": [
+            "Marduk"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ZXUQ1fhszNq1AzVdepb23",
+          "title": "Blood of the Funeral",
+          "artists": [
+            "Marduk"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0E4rdzKGOOVrk0blU7iDHo",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0QQKzf3G2diUjFaIgoadoX",
+          "title": "The Burial Bell",
+          "artists": [
+            "Plateau Below"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6gEuLVnuM6PCWcM2xOtJ3I",
+          "title": "The Burial Bell",
+          "artists": [
+            "Plateau Below"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1fiX2YQ3nSqGHKZgCIjmmC",
+          "title": "Metamorphosis",
+          "artists": [
+            "Kold Kwan",
+            "Sandro."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5t4I5UdIjPFjj0js0ldCTU",
+          "title": "Heaven",
+          "artists": [
+            "Daquanboi"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Shell of Light (Shlohmo Remix) Burial"
+      ],
+      "replay_query": "Shell of Light (Shlohmo Remix) Burial",
+      "hints": [],
+      "queries": [
+        "Shell of Light (Shlohmo Remix) Burial"
+      ],
+      "at": 1798652648,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798656248
   }
 ]
