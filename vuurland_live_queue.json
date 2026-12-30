@@ -366462,12 +366462,6 @@
     "_v116_fifo_seq": 87683
   },
   {
-    "artist": "Sigur Ros",
-    "title": "Hopppolla",
-    "source": "laut_fm_m83_radio",
-    "_v116_fifo_seq": 87684
-  },
-  {
     "artist": "The Microphones",
     "title": "I Want Wind to Blow [Clean]",
     "source": "laut_fm_alex_g_radio",
@@ -766621,5 +766615,143 @@
     "title": "Wait For Me",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 150223
+  },
+  {
+    "artist": "Wishbone Ash",
+    "title": "Sorrel",
+    "source": "laut_fm_rockthefolk",
+    "_v116_fifo_seq": 150224
+  },
+  {
+    "artist": "Chromeo",
+    "title": "I Can't Tell You Why",
+    "source": "soma_poptron",
+    "_v116_fifo_seq": 150225
+  },
+  {
+    "artist": "Sigur Ros",
+    "title": "Hopppolla",
+    "source": "laut_fm_m83_radio",
+    "_v116_fifo_seq": 87684,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6eTGxxQxiTFE6LfZHC33Wm",
+          "title": "Hoppípolla",
+          "artists": [
+            "Sigur Rós"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "6ahyBFv4afQMytgmpFv1G5",
+          "title": "Hoppípolla (2025 Remaster)",
+          "artists": [
+            "Sigur Rós"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "5RqKo9P4DLA0bVyY70cWkr",
+          "title": "saman",
+          "artists": [
+            "Ólafur Arnalds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0JiJbbKU6RTYJXMBI34UzM",
+          "title": "Islanda",
+          "artists": [
+            "Pinguini Tattici Nucleari"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0nYm42RuPWFaHWUXUdwHYm",
+          "title": "Happiness Does Not Wait",
+          "artists": [
+            "Ólafur Arnalds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "25mDnFOFyPmebNAok8mavk",
+          "title": "Islanda",
+          "artists": [
+            "Pinguini Tattici Nucleari"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "79EYzZd8pjEUNU0sgjfZO3",
+          "title": "Трагикомедия",
+          "artists": [
+            "SP4K"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4umtUMazlHRDIJFHGAuRrk",
+          "title": "Cambio de color",
+          "artists": [
+            "Öpik"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1QRhc9yG0nvIKJ7XTlpWeF",
+          "title": "Трагикомедия",
+          "artists": [
+            "SP4K"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1IpY6Eha5a2TdtybwcNKHB",
+          "title": "Islanda",
+          "artists": [
+            "Pinguini Tattici Nucleari"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Sigur Rós Hopppolla"
+      ],
+      "replay_query": "Sigur Rós Hopppolla",
+      "hints": [
+        {
+          "title": "Hoppípolla",
+          "artists": [
+            "Sigur Rós"
+          ],
+          "id": "6eTGxxQxiTFE6LfZHC33Wm",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Hoppípolla - 2025 Remaster",
+          "artists": [
+            "Sigur Rós"
+          ],
+          "id": "6ahyBFv4afQMytgmpFv1G5",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Sigur Rós Hopppolla"
+      ],
+      "at": 1798657088,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798660689
   }
 ]
