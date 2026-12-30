@@ -22647,12 +22647,6 @@
     "_v116_fifo_seq": 28801
   },
   {
-    "artist": "Sugar Ray",
-    "title": "Spinning Away",
-    "source": "indie_select",
-    "_v116_fifo_seq": 28804
-  },
-  {
     "artist": "TRIATHALON",
     "title": "Courtside",
     "source": "dark_edge",
@@ -330913,12 +330907,6 @@
     "_v116_fifo_seq": 80605
   },
   {
-    "artist": "Propaganda",
-    "title": "P:Machinery (Beta)",
-    "source": "indie_select",
-    "_v116_fifo_seq": 80606
-  },
-  {
     "artist": "Gold Star",
     "title": "San Francisco Good Times",
     "source": "caprice_indie_folk",
@@ -351689,12 +351677,6 @@
     "title": "A New Low",
     "source": "caprice_indie_rock",
     "_v116_fifo_seq": 83767
-  },
-  {
-    "artist": "SLOW SHOW",
-    "title": "Bloodline",
-    "source": "indie_select",
-    "_v116_fifo_seq": 83768
   },
   {
     "artist": "Stars",
@@ -453456,12 +453438,6 @@
     "_v116_fifo_seq": 102264
   },
   {
-    "artist": "Grizzly Bear",
-    "title": "Two Weeks (Fred Falke Extended Mix)",
-    "source": "indie_select",
-    "_v116_fifo_seq": 102265
-  },
-  {
     "artist": "Rebecca Dow (Feat. David Sloan)",
     "title": "War Against Emptiness",
     "source": "dkfm_shoegaze",
@@ -467825,12 +467801,6 @@
     "title": "What Lies Ahead",
     "source": "indie_select",
     "_v116_fifo_seq": 104481
-  },
-  {
-    "artist": "Villagers",
-    "title": "A Trick of the Light (Bibio Remix)",
-    "source": "indie_select",
-    "_v116_fifo_seq": 104482
   },
   {
     "artist": "Hindi Zahra",
@@ -557140,12 +557110,6 @@
     "_v116_fifo_seq": 118100
   },
   {
-    "artist": "Warpaint",
-    "title": "Undertow (Edit)",
-    "source": "indie_select",
-    "_v116_fifo_seq": 118101
-  },
-  {
     "artist": "Man Behind C",
     "title": "Miracles",
     "source": "dj_neihtul",
@@ -565850,12 +565814,6 @@
     "_v270_retry": true,
     "_v34_search_variant": 1,
     "_v34_retry_at": 1798415589
-  },
-  {
-    "artist": "The National",
-    "title": "Think You Can Wait (from the Film Win Win)",
-    "source": "indie_select",
-    "_v116_fifo_seq": 119417
   },
   {
     "artist": "Chrysta Bell",
@@ -617838,12 +617796,6 @@
     "title": "In The Shadow Of The Angel",
     "source": "caprice_gothic_rock",
     "_v116_fifo_seq": 127354
-  },
-  {
-    "artist": "Athlete",
-    "title": "Wires",
-    "source": "indie_select",
-    "_v116_fifo_seq": 127355
   },
   {
     "artist": "Saxon Shore",
@@ -710349,12 +710301,6 @@
     "_v116_fifo_seq": 141311
   },
   {
-    "artist": "Smashing Pumpkins",
-    "title": "Ava Adore",
-    "source": "indie_select",
-    "_v116_fifo_seq": 141312
-  },
-  {
     "artist": "Basia Bulat",
     "title": "The Pilgriming Vine",
     "source": "caprice_indie_folk",
@@ -712169,12 +712115,6 @@
     "title": "Church Of Extasy",
     "source": "caprice_gothic_rock",
     "_v116_fifo_seq": 141601
-  },
-  {
-    "artist": "The Cure",
-    "title": "Lament",
-    "source": "indie_select",
-    "_v116_fifo_seq": 141602
   },
   {
     "artist": "Blitzen Trapper",
@@ -723859,5 +723799,131 @@
     "title": "A Song Of Shadows",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 143341
+  },
+  {
+    "artist": "Camper Van Beethoven",
+    "title": "(We're A) Bad Trip",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 143342
+  },
+  {
+    "artist": "Dillon",
+    "title": "A Matter Of Time",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 143343
+  },
+  {
+    "artist": "Sondre Lerche",
+    "title": "It's Too Late",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 143344
+  },
+  {
+    "artist": "Sugar Ray",
+    "title": "Spinning Away",
+    "source": "indie_select",
+    "_v116_fifo_seq": 28804,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3OgI1DUfkV8QowivL3pPlj",
+          "title": "The Real Sugar",
+          "artists": [
+            "dEUS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZIw3JAHPjI57WvWW47lQT",
+          "title": "The Message",
+          "artists": [
+            "Grandmaster Flash",
+            "The Furious Five"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Cx4yrFaX8CeHwBMReOWXI",
+          "title": "We Didn't Start the Fire",
+          "artists": [
+            "Billy Joel"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "38bDGWuyYdSdNfrFfbCiVS",
+          "title": "We Didn't Start the Fire",
+          "artists": [
+            "Billy Joel"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7h5cIusH2m0AdCW9Fi2MBI",
+          "title": "We Didn't Start the Fire",
+          "artists": [
+            "Billy Joel"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2E4TXKWS23RBEdrJ9DZE8k",
+          "title": "Sweet Instigator",
+          "artists": [
+            "Ozark Henry"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5HCxyNfUA6DMJtIHavfJnw",
+          "title": "Doggy Dogg World",
+          "artists": [
+            "Snoop Dogg",
+            "Tha Dogg Pound",
+            "The Dramatics"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2W2xnRNZFzNpJYydNv8Dww",
+          "title": "We Didn't Start the Fire",
+          "artists": [
+            "Billy Joel"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Sugar Ray Spinning Away"
+      ],
+      "replay_query": "Sugar Ray Spinning Away",
+      "hints": [],
+      "queries": [
+        "Sugar Ray Spinning Away"
+      ],
+      "at": 1798597805,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798601405
   }
 ]
