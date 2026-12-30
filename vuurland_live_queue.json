@@ -381965,12 +381965,6 @@
     "_v116_fifo_seq": 90811
   },
   {
-    "artist": "The Polyphonic Spree",
-    "title": "Light & Day (alternate version)",
-    "source": "caprice_chamber_pop",
-    "_v116_fifo_seq": 90813
-  },
-  {
     "artist": "Oneohtrix Point Never",
     "title": "Measuring Ruins",
     "source": "soma_indiepop",
@@ -720787,5 +720781,124 @@
     "title": "Tarantula/Holding On",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 142837
+  },
+  {
+    "artist": "The Boxer Rebellion",
+    "title": "Hidden Meanings",
+    "source": "radio_britannia",
+    "_v116_fifo_seq": 142838
+  },
+  {
+    "artist": "Dizzy",
+    "title": "Barking Dog",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 142839
+  },
+  {
+    "artist": "The Polyphonic Spree",
+    "title": "Light & Day (alternate version)",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 90813,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2nEqkD7AogFzSZOzhnXQrG",
+          "title": "Suspicion (Remaster)",
+          "artists": [
+            "TOY"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0W3LwoVkRZEcyBxzZ2cs90",
+          "title": "April & June",
+          "artists": [
+            "The Sands",
+            "Guy Van Nueten"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6BtvyHYabaP6cfzktPaPsz",
+          "title": "Sensational",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "32E2aUxf0qRVRFlAPXUXVE",
+          "title": "Poor, Stupid & Ugly",
+          "artists": [
+            "Pitti Polak"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2kUygM9W6aHxHEt3ycpoWS",
+          "title": "Pepper's Ghost",
+          "artists": [
+            "Faith Isn't Cool"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Q60ckaZXiLN3UFUawC5Hr",
+          "title": "Michael Nesmith",
+          "artists": [
+            "The Minus 5"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5hjxhRAMSJIpYN9HenW31u",
+          "title": "My Fourth Door",
+          "artists": [
+            "Em Stilldance"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "052AuxFIP1sdXeK8qjad38",
+          "title": "Michael Nesmith",
+          "artists": [
+            "The Minus 5"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4D82dYXEbr4rEC2TKCN9JO",
+          "title": "Michael Nesmith",
+          "artists": [
+            "The Minus 5"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4gPriKgWG2Otyf4EJ5x0NS",
+          "title": "An Other Way (another way)",
+          "artists": [
+            "Vinzent",
+            "Micci.Reiss"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Polyphonic Spree Light & Day (alternate version)"
+      ],
+      "replay_query": "Polyphonic Spree Light & Day (alternate version)",
+      "hints": [],
+      "queries": [
+        "Polyphonic Spree Light & Day (alternate version)"
+      ],
+      "at": 1798593519,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798597119
   }
 ]
