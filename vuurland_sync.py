@@ -10781,11 +10781,11 @@ def sync():
         waiting_for_retry = False
         now = time.time()
 
-        # v221: na de laatst geselecteerde bron begint de volgende bron.
-        # Per bron staat het oudste bestaande FIFO-volgnummer voorop.
-        # Cooldowns worden hieronder onveranderd overgeslagen.
+        # v221: de strikte v227-beurt heeft de bron al geselecteerd.
+        # Sorteer alleen die bron in dezelfde FIFO/retry-volgorde; de
+        # cooldown-, identiteit- en budgetcontroles hieronder blijven intact.
         candidates = fair_source_candidates(
-            live_queue, source_order, round_last_selected_source,
+            live_queue, source_order, round_last_selected_source, only_source=turn_source,
         )
         for index, candidate in candidates:
             if source_housekeeping >= HOUSEKEEPING_PER_SOURCE and may_advance(searches_used, SPOTIFY_SEARCH_HTTP_USED, add_attempted):
