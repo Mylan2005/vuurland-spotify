@@ -693164,12 +693164,6 @@
     "_v116_fifo_seq": 138722
   },
   {
-    "artist": "PARTYNEXTDOOR",
-    "title": "Loyal (feat. Drake) [Official Video]",
-    "source": "laut_fm_don_toliver_radio",
-    "_v116_fifo_seq": 138723
-  },
-  {
     "artist": "Kula Shaker",
     "title": "Whistle and I Will Come",
     "source": "caprice_britpop",
@@ -718986,5 +718980,131 @@
     "title": "Deeper (Emoshun Remix)",
     "source": "soma_space_station",
     "_v116_fifo_seq": 142578
+  },
+  {
+    "artist": "Josephine Foster",
+    "title": "My Life Had Stood A Loaded Gun",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 142579
+  },
+  {
+    "artist": "Mono",
+    "title": "Surrender",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 142580
+  },
+  {
+    "artist": "SAINT PEPSI",
+    "title": "animal magic",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 142581
+  },
+  {
+    "artist": "A Minor Forest",
+    "title": "The Lonliest Enuretic",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 142582
+  },
+  {
+    "artist": "Ota Petrina",
+    "title": "Karin",
+    "source": "caprice_art_rock",
+    "_v116_fifo_seq": 142583
+  },
+  {
+    "artist": "Roger Waters",
+    "title": "The Bravery Of Being Out Of Range",
+    "source": "laut_fm_stone_prog",
+    "_v116_fifo_seq": 142584
+  },
+  {
+    "artist": "isola",
+    "title": "Lightning To Strike",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 142585
+  },
+  {
+    "artist": "PARTYNEXTDOOR",
+    "title": "Loyal (feat. Drake) [Official Video]",
+    "source": "laut_fm_don_toliver_radio",
+    "_v116_fifo_seq": 138723,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6wTOQUNs8XNeTsVAPYubFg",
+          "title": "LOYAL (feat. Drake)",
+          "artists": [
+            "PARTYNEXTDOOR",
+            "Drake"
+          ],
+          "reason": "title_identity_threshold"
+        },
+        {
+          "id": "4tH1Yh85m0FulFifSMHkm8",
+          "title": "Loyal to the Trap",
+          "artists": [
+            "Ice P"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3iNzFuZPs4va5EUrpAFiYt",
+          "title": "Loyal To The Game",
+          "artists": [
+            "2Pac",
+            "50 Cent",
+            "Lloyd Banks",
+            "Young Buck"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4hxHZUUtbo0xbfI27dDUWd",
+          "title": "ALL IN",
+          "artists": [
+            "Low G",
+            "JAZZ BRAK",
+            "Stab"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4k7qSZ5bqyyUcClVJdlDjx",
+          "title": "Loyaal",
+          "artists": [
+            "Kieks",
+            "Lijpe"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Loyal (feat. Drake) [Official Video] PARTYNEXTDOOR"
+      ],
+      "replay_query": "Loyal (feat. Drake) [Official Video] PARTYNEXTDOOR",
+      "hints": [
+        {
+          "title": "LOYAL (feat. Drake)",
+          "artists": [
+            "PARTYNEXTDOOR",
+            "Drake"
+          ],
+          "id": "6wTOQUNs8XNeTsVAPYubFg",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Loyal (feat. Drake) [Official Video] PARTYNEXTDOOR"
+      ],
+      "at": 1798591462,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798595062
   }
 ]
