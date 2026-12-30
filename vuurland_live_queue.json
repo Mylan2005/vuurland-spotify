@@ -294045,12 +294045,6 @@
     "_v116_fifo_seq": 75346
   },
   {
-    "artist": "Avoid Catoblepone",
-    "title": "Clash",
-    "source": "caprice_darkwave",
-    "_v116_fifo_seq": 75347
-  },
-  {
     "artist": "Schizofrantik",
     "title": "Salvatore",
     "source": "caprice_math_rock",
@@ -764759,5 +764753,89 @@
     "title": "Broken Songs for Broken People",
     "source": "caprice_gothic_rock",
     "_v116_fifo_seq": 149955
+  },
+  {
+    "artist": "Flamin' Groovies",
+    "title": "Yesterday's Numbers",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 149956
+  },
+  {
+    "artist": "Dum Dum Girls",
+    "title": "Oh Mein M",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 149957
+  },
+  {
+    "artist": "Lycia",
+    "title": "Wake",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 149958
+  },
+  {
+    "artist": "Sontaag",
+    "title": "Minor Keys of Anguished Weeping",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 149959
+  },
+  {
+    "artist": "Schøøl",
+    "title": "The End",
+    "source": "laut_fm_popklub",
+    "_v116_fifo_seq": 149960
+  },
+  {
+    "artist": "I Am Bones",
+    "title": "Obstacle Course",
+    "source": "laut_fm_indieandmore",
+    "_v116_fifo_seq": 149961
+  },
+  {
+    "artist": "Bart Davenport",
+    "title": "Miami Afternoon",
+    "source": "laut_fm_royalfm",
+    "_v116_fifo_seq": 149962
+  },
+  {
+    "artist": "Sniff 'n' the Tears",
+    "title": "The Thrill Of It All",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 149963
+  },
+  {
+    "artist": "Wainwright Rufus",
+    "title": "The One You Love",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 149964
+  },
+  {
+    "artist": "El Perro Del Mar",
+    "title": "Somebody's baby",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 149965
+  },
+  {
+    "artist": "Avoid Catoblepone",
+    "title": "Clash",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 75347,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Avoid Catoblepone\" track:\"Clash\""
+      ],
+      "replay_query": "artist:\"Avoid Catoblepone\" track:\"Clash\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Avoid Catoblepone\" track:\"Clash\""
+      ],
+      "at": 1798654332,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798657932
   }
 ]
