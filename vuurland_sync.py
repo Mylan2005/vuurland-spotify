@@ -4579,12 +4579,18 @@ def find_spotify_track(
         if _v327_query:
             query = _v327_query
             matcher_state["strategy"] = "v327_ordinary_version_last_resort"
+    if not catalog_id:
+        _v330_hint = v297.dec30_query(artist,title,matcher_state,search_variant)
+        if _v330_hint:
+            query = _v330_hint
+            matcher_state["strategy"] = "v330_independent_release_retrieval"
     # Online strategy selection operates only on the already planned,
     # generic retry Search. Never override specialized release/credit/version
     # hints or create another API call. The same candidate guards run below.
     if (not catalog_id and search_variant >= 1 and not protected_query
             and not _v316_query and not _v327_query and not _v317_fallback
             and not v297.dec25_retry_relevant(artist, title)
+            and not v297.dec30_retry_relevant(artist, title)
             and not any((_v278_hint, _v294_mix_hint, _v293_hint,
                          _v295_album_query, _v297_index_query, _v304_radio_query,
                          _v306_encoding_query, _v310_release_query))
@@ -5757,7 +5763,14 @@ def find_spotify_track(
         if _v297_title != item.get("name", ""):
             item = dict(item, name=_v297_title)
         v277_raw_name = item.get("name", "")
-        _v316_candidate_title = v243_canonical_mix(v316.canonical(v277_raw_name))
+        _v330_credits = [a.get("name", "") for a in spotify_artist_objects]
+        _v330_album = (item.get("album") or {}).get("name","")
+        if not v297.dec30_ordinary_candidate_allowed(artist,title,_v330_credits,_v330_album):
+            v268.reject(matcher_state,item,"v330_independent_release_identity")
+            continue
+        _v330_candidate_title = v297.dec30_candidate_title(
+            artist,title,v277_raw_name,_v330_credits,_v330_album,search_variant)
+        _v316_candidate_title = v243_canonical_mix(v316.canonical(_v330_candidate_title))
         _instrumental_core, _instrumental_label = v261_version_parts(_v316_candidate_title)
         if _instrumental_label == "instrumental":
             # The source already canonicalizes pure Instrumental Mix/Version;
