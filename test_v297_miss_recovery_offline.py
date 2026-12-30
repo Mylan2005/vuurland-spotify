@@ -511,5 +511,108 @@ class Dec26AlbumAnnotationRecovery(unittest.TestCase):
             check("Kiasmos","Thrown (Original Mix)","Kiasmos","Thrown (Other Remix)","Thrown EP",False)
 
 
+class Dec30ReportedMisses(unittest.TestCase):
+    def test_exact_metadata_and_bounded_queries(self):
+        from v203_matcher_upgrade_requeue import applicable_rules
+        pairs = (
+            ("Nor Elle","Sunsufin'","Nor Elle","Sunsurfin'","Kombologi"),
+            ("Mr. Elevator & The Brain Hotel","Fuzz Phantom","Mr. Elevator","Fuzz Phantom","When The Morning Greets You"),
+            ("? ? corp.","I?will?put?my?arms?around?you","猫 シ Corp.","I Will Put My Arms Around You","Blue Dream"),
+            ("Sigur Ros","Hopppolla","Sigur Rós","Hoppípolla","Takk..."),
+            ("Esthero","I Love You (Non-Album Track)","Esthero","I Love You","O.G. Bitch"),
+            ("Avoid Catoblepone","Clash","Avoid Catoblépone","Clash","Musiques De Chambre Froide"),
+            ("Syupeo Jenjang","Dawn Of The Hypocrites","Syupeo Jenjang","Dawn Of The Hypocrites","Apocalypse"),
+            ("ML","(u r my) dentist","ML","(u r my) dentist","Everyone Looks Like Somebody Else"),
+            ("Mazzy Star","Tell Me Now","Mazzy Star","Tell Me Now","Batman Forever"),
+            ("After Dusk","The Bitter Love","After Dusk","The Bitter Love","End Of Our Days"),
+            ("Boduf Songs","Internal Memo","Boduf Songs","Internal Memo","Internal Memo"),
+            ("Days Of Fate","Final Destination","Days Of Fate","Final Destination","Traffic"),
+        )
+        for a,t,credit,title,album in pairs:
+            self.assertEqual(v.release_metadata(a,t),(credit,title))
+            self.assertIn("v330_dec30_release_recovery",applicable_rules(a,t))
+            self.assertIsNone(v.dec30_query(a,t,{},0))
+            first=v.dec30_query(a,t,{},1)
+            self.assertIn(album,first)
+            self.assertNotEqual(first,v.dec30_query(a,t,{"v272_queries":[first]},2))
+        for a,t in (("Unknown","Hopppolla"),("Sigur Ros","Hopppolla (Live)"),
+                    ("? ? corp.","I?will?put?my?arms?around?you (Other Mix)"),
+                    ("Moses Sumney","Dwell in the Dark"),
+                    ("Other Artist","I Love You (Non-Album Track)"),
+                    ("Unknown","????????")):
+            self.assertEqual(v.release_metadata(a,t),(a,t))
+            self.assertFalse(v.dec30_retry_relevant(a,t))
+        for a,t,expected in (
+            ("Burial","Shell of Light (Shlohmo Remix)","Untrue"),
+            ("Alexis Taylor","In The Light Of The Room (Blended Mix - Betsy Taylor & Alexis Taylor)","Piano"),
+            ("Asaf Avidan & The Mojos","One Day/Reckoning Song (Wankelmut Remix)","The Reckoning"),
+        ):
+            self.assertIn("v330_dec30_release_recovery",applicable_rules(a,t))
+            self.assertIn("Mix" if a=="Alexis Taylor" else ("Wankelmut" if a.startswith("Asaf") else "Shlohmo"),v.dec30_query(a,t,{},1))
+            self.assertIn(expected,v.dec30_query(a,t,{},2))
+
+    def test_exact_candidate_aliases(self):
+        a,t=v.release_metadata("Asaf Avidan & The Mojos","One Day/Reckoning Song (Wankelmut Remix)")
+        self.assertEqual(v.dec30_candidate_title(a,t,"Reckoning Song (One Day)",[a],"The Reckoning",2),"One Day / Reckoning Song")
+        self.assertEqual(v.dec30_candidate_title(a,t,"Reckoning Song (One Day)",[a],"The Reckoning",1),"Reckoning Song (One Day)")
+        self.assertEqual(v.dec30_candidate_title(a,t,"Reckoning Song (One Day)",["Asaf Avidan"],"The Reckoning",2),"Reckoning Song (One Day)")
+        self.assertEqual(v.dec30_candidate_title(a,t,"Reckoning Song (Other Remix)",[a],"The Reckoning",2),"Reckoning Song (Other Remix)")
+        self.assertEqual(v.dec30_candidate_title(a,t,"Reckoning Song (One Day)",[a],"Other album",2),"Reckoning Song (One Day)")
+        self.assertEqual(v.dec30_candidate_title("Mazzy Star","Tell Me Now","Tell Me Now - Batman Forever Soundtrack",["Mazzy Star"],"Batman Forever",1),"Tell Me Now")
+        self.assertFalse(v.dec30_ordinary_candidate_allowed("ML","(u r my) dentist",["ML"],"Other album"))
+        self.assertFalse(v.dec30_ordinary_candidate_allowed("猫 シ Corp.","I Will Put My Arms Around You",["Corp."],"Blue Dream"))
+        self.assertFalse(v.dec30_ordinary_candidate_allowed("Esthero","I Love You",["Esthero"],"Other Album"))
+        a,t=v.release_metadata("Alexis Taylor","In The Light Of The Room (Blended Mix - Betsy Taylor & Alexis Taylor)")
+        self.assertEqual(v.dec30_candidate_title(a,t,"In The Light Of The Room - Blended Mix - Betsy Taylor & Alexis Taylor",[a],"Listen With Piano",1),t)
+        self.assertNotEqual(v.dec30_candidate_title(a,t,"In The Light Of The Room (Betsy Taylor Version)",[a],"Listen With Piano",1),t)
+
+    def test_actual_production_matcher(self):
+        import os,tempfile
+        from unittest.mock import patch
+        from contextlib import redirect_stdout
+        from io import StringIO
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,
+                {"VUURLAND_DATA_DIR":tmp,"SPOTIFY_CLIENT_ID":"offline"}):
+            import vuurland_sync as live
+            def check(a,t,credit,name,album,ok,attempt=2,extra=()):
+                row={"name":name,"artists":[{"name":artist} for artist in (credit,*extra)],
+                     "uri":"spotify:track:synthetic","id":"synthetic","album":{"name":album},"is_playable":True}
+                state={}
+                with patch.object(live,"spotify_request",return_value={"tracks":{"items":[row]}}) as req, \
+                     patch.object(live,"load_cache",return_value={}), redirect_stdout(StringIO()):
+                    result=live.find_spotify_track(a,t,search_variant=attempt,matcher_state=state)
+                self.assertEqual(result,"spotify:track:synthetic" if ok else None,(a,t,credit,name,album,state.get("reason"),state.get("rejections")))
+                req.assert_called_once()
+            for a,t,credit,name,album in (
+                ("Sigur Ros","Hopppolla","Sigur Rós","Hoppípolla","Takk..."),
+                ("Nor Elle","Sunsufin'","Nor Elle","Sunsurfin'","Kombologi"),
+                ("Mr. Elevator & The Brain Hotel","Fuzz Phantom","Mr. Elevator","Fuzz Phantom","When The Morning Greets You"),
+                ("Mazzy Star","Tell Me Now","Mazzy Star","Tell Me Now - Batman Forever Soundtrack","Batman Forever"),
+                ("Esthero","I Love You (Non-Album Track)","Esthero","I Love You (Non-Album Track)","O.G. Bitch"),
+                ("? ? corp.","I?will?put?my?arms?around?you","猫 シ Corp.","Ｉ　Ｗｉｌｌ　Ｐｕｔ　Ｍｙ　Ａｒｍｓ　Ａｒｏｕｎｄ　Ｙｏｕ","Blue Dream"),
+                ("ML","(u r my) dentist","ML","(U R My) Dentist","Everyone Looks Like Somebody Else"),
+                ("Syupeo Jenjang","Dawn Of The Hypocrites","Syupeo Jenjang","Dawn Of The Hypocrites","Apocalypse"),
+                ("Avoid Catoblepone","Clash","Avoid Catoblépone","Clash","Musiques De Chambre Froide"),
+                ("Boduf Songs","Internal Memo","Boduf Songs","Internal Memo","Internal Memo"),
+                ("After Dusk","The Bitter Love","After Dusk","The Bitter Love","End Of Our Days"),
+                ("Days Of Fate","Final Destination","Days Of Fate","Final Destination","Traffic"),
+            ):
+                check(a,t,credit,name,album,True)
+                check(a,t,"Unrelated Artist",name,album,False)
+                check(a,t,credit,name+" (Live)",album,False)
+                check(a,t,credit,name,album,False,extra=("Unrequested Artist",))
+            a,t="Burial","Shell of Light (Shlohmo Remix)"
+            check(a,t,a,"Shell of Light","Untrue",True)
+            check(a,t,a,"Shell of Light (Other Remix)","Other release",False)
+            a,t="Asaf Avidan & The Mojos","One Day/Reckoning Song (Wankelmut Remix)"
+            check(a,t,a,"One Day / Reckoning Song - Wankelmut Remix","One Day / Reckoning Song",True,attempt=1)
+            check(a,t,a,"Reckoning Song (One Day)","The Reckoning",True)
+            check(a,t,a,"Reckoning Song (One Day)","Other Album",False)
+            check(a,t,a,"Reckoning Song (Other Remix)","The Reckoning",False)
+            a,t="Alexis Taylor","In The Light Of The Room (Blended Mix - Betsy Taylor & Alexis Taylor)"
+            check(a,t,a,"In The Light Of The Room - Blended Mix - Betsy Taylor & Alexis Taylor","Listen With Piano",True,attempt=1)
+            check(a,t,a,"In The Light Of The Room","Piano",True)
+            check(a,t,a,"In The Light Of The Room (Other Mix)","Piano",False)
+
 if __name__=="__main__":
     unittest.main()
