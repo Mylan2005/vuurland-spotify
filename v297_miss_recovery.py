@@ -294,7 +294,7 @@ _DEC25_VERSION_HINTS = {
 }
 
 def dec26_exact_studio(artist,title):
-    return (str(artist).strip().casefold(),str(title).strip().casefold()) in {
+    return dec30_key(artist,title) in _DEC30_ALBUMS or (str(artist).strip().casefold(),str(title).strip().casefold()) in {
         ("sea power","carrion"), ("andrew bird","a nervous tic motion of the head to the left"),
         ("lizzy mcalpine","ceilings"), ("milky chance","living in a haze"),
         ("franz ferdinand","evil and a heathen"),
@@ -375,12 +375,154 @@ _CLOCK=re.compile(r"^([01]\d|2[0-3])([0-5]\d)\s+(.+)$")
 _EDITION_SUFFIX=re.compile(r"^(.*?)\s*(?:\(([^()]*)\)|\[([^\[\]]*)\]|\s+[-–—]\s+(.+))$")
 _TRUNCATED=re.compile(r"(?:/\s*)?(?:\.{3}|…)\s*[)\]]*\s*$")
 
+# Dec 30: owner-supplied radio metadata corroborated by independent releases.
+# No Spotify IDs, search results or availability assertions.
+# Sources: sigurros.bandcamp.com/track/hopp-polla-2; Rad Cat Records'
+# When The Morning Greets You; catsystemcorp.bandcamp.com/album/--8;
+# n5md.com/discography/106/ML-Everyone-Looks-Like-Somebody-Else;
+# Morc Tapes Internal Memo; Gothic Music Records America End Of Our Days;
+# syupeojenjang.bandcamp.com/album/apocalypse; Mole Listening Pearls MOLE068;
+# Atlantic Batman Forever OST; O.G. Bitch single (label distribution);
+# Asaf Avidan/Telmavar The Reckoning and 2012 Wankelmut single;
+# Hyperdub Untrue; Moshi Moshi Listen With(out) Piano and Piano.
+_DEC30_CORRECTIONS = {
+    ("nor elle", "sunsufin'"): ("Nor Elle", "Sunsurfin'"),
+    ("nor elle", "sunsufin’"): ("Nor Elle", "Sunsurfin'"),
+    ("mr. elevator & the brain hotel", "fuzz phantom"): ("Mr. Elevator", "Fuzz Phantom"),
+    ("? ? corp.", "i?will?put?my?arms?around?you"): ("猫 シ Corp.", "I Will Put My Arms Around You"),
+    ("sigur ros", "hopppolla"): ("Sigur Rós", "Hoppípolla"),
+    ("sigur rós", "hopppolla"): ("Sigur Rós", "Hoppípolla"),
+    ("esthero", "i love you (non-album track)"): ("Esthero", "I Love You"),
+    ("avoid catoblepone", "clash"): ("Avoid Catoblépone", "Clash"),
+    # Preserve both named musicians; move the complete mix label to a
+    # conventional order, so the existing exact-mix and final ordinary
+    # fallback validators apply. No other credit or version is changed.
+    ("alexis taylor", "in the light of the room (blended mix - betsy taylor & alexis taylor)"):
+        ("Alexis Taylor", "In The Light Of The Room (Betsy Taylor & Alexis Taylor Blended Mix)"),
+    ("asaf avidan & the mojos", "one day/reckoning song (wankelmut remix)"):
+        ("Asaf Avidan & The Mojos", "One Day / Reckoning Song (Wankelmut Remix)"),
+}
+_DEC30_ALBUMS = {
+    ("after dusk", "the bitter love"): "End Of Our Days",
+    ("days of fate", "final destination"): "Traffic",
+    ("boduf songs", "internal memo"): "Internal Memo",
+    ("syupeo jenjang", "dawn of the hypocrites"): "Apocalypse",
+    ("nor elle", "sunsurfin'"): "Kombologi",
+    ("ml", "(u r my) dentist"): "Everyone Looks Like Somebody Else",
+    ("猫 シ corp.", "i will put my arms around you"): "Blue Dream",
+    ("avoid catoblépone", "clash"): "Musiques De Chambre Froide",
+    ("mr. elevator", "fuzz phantom"): "When The Morning Greets You",
+    ("mazzy star", "tell me now"): "Batman Forever",
+    ("sigur rós", "hoppípolla"): "Takk...",
+    ("esthero", "i love you"): "O.G. Bitch",
+}
+_DEC30_ASAF = ("asaf avidan & the mojos", "one day / reckoning song (wankelmut remix)")
+_DEC30_ALEXIS = ("alexis taylor", "in the light of the room (betsy taylor & alexis taylor blended mix)")
+_DEC30_BURIAL = ("burial", "shell of light (shlohmo remix)")
+_DEC30_PAID = ("paid & live feat. lauryn hill", "all my time")
+
+
+def dec30_key(a,t):
+    return str(a).strip().casefold(), str(t).strip().casefold()
+
+
+def dec30_retry_relevant(a,t):
+    k=dec30_key(a,t)
+    return k in _DEC30_CORRECTIONS or k in _DEC30_ALBUMS or k in {
+        _DEC30_ASAF,_DEC30_ALEXIS,_DEC30_BURIAL,_DEC30_PAID}
+
+
+def dec30_query(artist,title,state,attempt):
+    """Existing retry slots only; specific mix first, ordinary on final retry."""
+    if attempt < 1:
+        return None
+    a,t=_DEC30_CORRECTIONS.get(dec30_key(artist,title),(str(artist).strip(),str(title).strip()))
+    k=dec30_key(a,t)
+    def q(v): return '"'+str(v).replace('"',' ').strip()+'"'
+    options=[]
+    if k==_DEC30_ASAF:
+        options = ([f'artist:{q(a)} track:{q("Reckoning Song")} album:{q("The Reckoning")}']
+                   if attempt>=2 else [f'artist:{q(a)} track:{q("Reckoning Song")} {q("Wankelmut")}'])
+    elif k==_DEC30_ALEXIS:
+        options = ([f'artist:{q(a)} track:{q("In The Light Of The Room")} album:{q("Piano")}']
+                   if attempt>=2 else [f'artist:{q(a)} track:{q("In The Light Of The Room")} {q("Blended Mix")} {q("Betsy Taylor")}'])
+    elif k==_DEC30_BURIAL:
+        options=([f'artist:{q(a)} album:{q("Untrue")} track:{q("Shell of Light")}']
+                 if attempt>=2 else [f'artist:{q(a)} track:{q("Shell of Light")} {q("Shlohmo Remix")}'])
+    elif k==_DEC30_PAID:
+        options=[f'artist:{q("Paid & Live")} track:{q(t)} {q("Lauryn Hill")}',
+                 f'{q("Paid & Live")} {q(t)} {q("Lauryn Hill")}']
+    elif k in _DEC30_ALBUMS:
+        album=_DEC30_ALBUMS[k]
+        options=[f'artist:{q(a)} album:{q(album)} track:{q(t)}',
+                 f'{q(a)} {q(t)} {q(album)}']
+    seen={" ".join(str(x).casefold().split()) for x in
+          state.get("v272_queries",state.get("queries",[]))}
+    return next((x for x in options if " ".join(x.casefold().split()) not in seen),None)
+
+
+def _dec30_literal(s):
+    # Unicode identity, preserving non-Latin characters; accent and
+    # typography differences only. Never use '?' as a wildcard.
+    import unicodedata
+    value=unicodedata.normalize("NFKD",str(s).casefold())
+    return "".join(c for c in value if c.isalnum())
+
+
+def dec30_candidate_title(artist,title,candidate,credits,album,attempt):
+    """Exact documented title aliases; the normal matcher still validates
+    credit, edition, region, performance and deduplication. Never mutate item."""
+    k=dec30_key(artist,title)
+    raw=str(candidate).strip()
+    ck=_dec30_literal(raw)
+    names=[_dec30_literal(c) for c in credits]
+    alb=_dec30_literal(album)
+    if k==("mazzy star","tell me now") and names==["mazzystar"] and alb.startswith("batmanforever"):
+        if ck=="tellmenowbatmanforeversoundtrack":
+            return "Tell Me Now"
+    if k==("esthero","i love you") and names==["esthero"] and alb.startswith("ogbitch"):
+        if ck=="iloveyounonalbumtrack":
+            return "I Love You"
+    if k==_DEC30_ALEXIS and names in (["alexistaylor"],["alexistaylor","betsytaylor"]):
+        if ck in {"inthelightoftheroomblendedmixbetsytayloralexistaylor",
+                  "inthelightoftheroombetsytayloralexistaylorblendedmix"}:
+            return title
+    if k==_DEC30_ASAF and names in (
+            ["asafavidanthemojos"], ["asafavidan","themojos"],
+            ["asafavidanthemojos","wankelmut"], ["asafavidan","themojos","wankelmut"]):
+        if ck in {"onedayreckoningsongwankelmutremix","reckoningsongonedaywankelmutremix"}:
+            return title
+        if ck in {"reckoningsong","reckoningsongoneday","onedayreckoningsong"} and attempt>=2 and alb=="thereckoning" and "wankelmut" not in names:
+            return "One Day / Reckoning Song"
+    return candidate
+
+
+def dec30_ordinary_candidate_allowed(artist,title,credits,album):
+    """Especially ambiguous artist/track names require exact independent
+    release context; leave all unrelated recordings unchanged."""
+    k=dec30_key(artist,title)
+    if k not in _DEC30_ALBUMS:
+        return True
+    names=[_dec30_literal(c) for c in credits]
+    if names!=[_dec30_literal(artist)]:
+        return False
+    if k in {("ml","(u r my) dentist"),("after dusk","the bitter love"),
+             ("猫 シ corp.","i will put my arms around you")}:
+        return _dec30_literal(album)==_dec30_literal(_DEC30_ALBUMS[k])
+    if k==("mazzy star","tell me now"):
+        return _dec30_literal(album).startswith("batmanforever")
+    if k==("esthero","i love you"):
+        return _dec30_literal(album).startswith("ogbitch")
+    return True
+
+
 def release_metadata(artist,title):
     a,t=str(artist).strip(),str(title).strip()
     # Lavender Buds is released under El Michels Affair alone; the label
     # confirms Clairo's vocal performance on this exact recording.
     a,t=_DEC15.get((a.casefold(),t.casefold()),(a,t))
     a,t=_DEC25_CORRECTIONS.get((a.casefold(),t.casefold()),(a,t))
+    a,t=_DEC30_CORRECTIONS.get(dec30_key(a,t),(a,t))
     # Factory FAC 293: the England New Order credit is the documented
     # New Order single; preserve the exact named Subbuteo Mix and remove only
     # the observed release-year annotation. Do not equate alternate mixes.
@@ -528,6 +670,8 @@ def release_query(artist,title,state,attempt,protected=False):
     if attempt<1:
         return None
     a,t=release_metadata(artist,title)
+    if hint := dec30_query(a,t,state,attempt):
+        return hint
     def q(v): return '"'+str(v).replace('"',' ').strip()+'"'
     options=[]
     if (a.casefold(), t.casefold()) == ("new order","world in motion (subbuteo mix)"):
