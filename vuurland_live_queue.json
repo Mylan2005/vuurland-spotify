@@ -372874,12 +372874,6 @@
     "_v116_fifo_seq": 89601
   },
   {
-    "artist": "Nico Muhly",
-    "title": "Drones in a Large Cycles",
-    "source": "soma_deep_space_one",
-    "_v116_fifo_seq": 89602
-  },
-  {
     "artist": "Virgin Prunes",
     "title": "REVENGE",
     "source": "caprice_post_punk",
@@ -816776,5 +816770,159 @@
     "title": "Country Figs",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 158171
+  },
+  {
+    "artist": "July Skies",
+    "title": "They Played in the Harvest Fields at Dusk",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 158172
+  },
+  {
+    "artist": "The Feelies",
+    "title": "Time For A Witness",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 158173
+  },
+  {
+    "artist": "Teen Daze",
+    "title": "Reykjavik, January 2015",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 158174
+  },
+  {
+    "artist": "U.S. Maple",
+    "title": "My Lil' Shocker",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 158175
+  },
+  {
+    "artist": "Ben Cox",
+    "title": "Van Allen",
+    "source": "soma_groove_salad_classic",
+    "_v116_fifo_seq": 158176
+  },
+  {
+    "artist": "allthesetinyvoices",
+    "title": "Sun Vox",
+    "source": "soma_space_station",
+    "_v116_fifo_seq": 158177
+  },
+  {
+    "artist": "Clifford T. Ward",
+    "title": "Home",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 158178
+  },
+  {
+    "artist": "Roxy Music",
+    "title": "If It Takes All Night",
+    "source": "caprice_art_rock",
+    "_v116_fifo_seq": 158179
+  },
+  {
+    "artist": "Nico Muhly",
+    "title": "Drones in a Large Cycles",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 89602,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0X6V8TizRQHobsCifDkrZQ",
+          "title": "Half-Tone Bubbles",
+          "artists": [
+            "Natalie Beridze",
+            "kordz"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4e33GFzvXLM301ecT20F0E",
+          "title": "Drone Strike",
+          "artists": [
+            "Jamie T"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6orxAe7w10u26b4lk1xIp1",
+          "title": "Lost Boy",
+          "artists": [
+            "Jaden"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3TuITweXB29YB1Uo9O4KEZ",
+          "title": "Through the Barricades",
+          "artists": [
+            "Oscar van der Veer"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0ZIGgfa9cd5whnWqnvscQ1",
+          "title": "Lost Boy",
+          "artists": [
+            "Jaden"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1ikSY270jZYR99e78Y5MtO",
+          "title": "Humanitarian Raid",
+          "artists": [
+            "Jordan Smart"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7phonWO3v99rcZUz9bjFAW",
+          "title": "Chapter 5",
+          "artists": [
+            "Imagination Audio Books"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2vJxKKWIXiQbabETYJ7Otr",
+          "title": "Drowsy Drift",
+          "artists": [
+            "Nika Bloom"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "05I9ics40PHcnY1EZUI0rH",
+          "title": "Migic Look",
+          "artists": [
+            "Leander"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6mhjPKxky5WNbNb4hPxOLd",
+          "title": "Sentiment",
+          "artists": [
+            "Mowgli"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Nico Muhly Drones in a Large Cycles"
+      ],
+      "replay_query": "Nico Muhly Drones in a Large Cycles",
+      "hints": [],
+      "queries": [
+        "Nico Muhly Drones in a Large Cycles"
+      ],
+      "at": 1798730684,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798734285
   }
 ]
