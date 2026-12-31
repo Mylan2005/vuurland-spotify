@@ -380621,12 +380621,6 @@
     "_v116_fifo_seq": 91169
   },
   {
-    "artist": "F.P.",
-    "title": "Lost Generation",
-    "source": "caprice_synthpop",
-    "_v116_fifo_seq": 91171
-  },
-  {
     "artist": "Populous",
     "title": "Bon Bon Pour Les Rappers",
     "source": "soma_groove_salad_2",
@@ -799645,5 +799639,158 @@
     "title": "They Look In, We Look Out",
     "source": "soma_groove_salad_2",
     "_v116_fifo_seq": 155441
+  },
+  {
+    "artist": "The Hard Ground",
+    "title": "Two by Two",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 155442
+  },
+  {
+    "artist": "Hella",
+    "title": "The D. Ekan/Biblical Violence",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 155443
+  },
+  {
+    "artist": "The Holloways",
+    "title": "Fuck Ups",
+    "source": "laut_fm_indieandmore",
+    "_v116_fifo_seq": 155444
+  },
+  {
+    "artist": "Faith And The Muse",
+    "title": "The Burning Season",
+    "source": "caprice_gothic_rock",
+    "_v116_fifo_seq": 155445
+  },
+  {
+    "artist": "This Eternal Decay",
+    "title": "Don't Talk",
+    "source": "caprice_synthpop",
+    "_v116_fifo_seq": 155446
+  },
+  {
+    "artist": "Acetone",
+    "title": "Midnight Cowboy",
+    "source": "caprice_slowcore",
+    "_v116_fifo_seq": 155447
+  },
+  {
+    "artist": "F.P.",
+    "title": "Lost Generation",
+    "source": "caprice_synthpop",
+    "_v116_fifo_seq": 91171,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7ekh0PR6D96Y3pYAhsdN4M",
+          "title": "Lost Generation",
+          "artists": [
+            "Rizzle Kicks"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "47egofGITJu55kiAwTMKPr",
+          "title": "Generation Lost",
+          "artists": [
+            "Faada Freddy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7vgQ9Pou1fbN6ikCXk3xkm",
+          "title": "Lost I (feat. Saimiri)",
+          "artists": [
+            "Hinkstep",
+            "Saimiri"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1B53Y95tPd4ah4FExO0egE",
+          "title": "What They Do",
+          "artists": [
+            "The Roots"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6dlbp9t6McWNc8r8ZXtYvP",
+          "title": "Lost",
+          "artists": [
+            "LUN8"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6GUHbWi00zgzYnyN6JALTQ",
+          "title": "Nanana",
+          "artists": [
+            "The Kelly Family"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Umb6gglUjvJJSe1k41SAl",
+          "title": "Victory",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Ix4uP4yoRo2UY4O0xm5Ez",
+          "title": "Lost in Some Dream",
+          "artists": [
+            "Isaac Roux"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "28llpmq1IXmhOt0xxxiOe9",
+          "title": "Project Mayhem",
+          "artists": [
+            "L'Onde NOIRe"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ool7vxitQx16lY86e7lfL",
+          "title": "You Cannot Be The Spokesman Of A Silent Nation",
+          "artists": [
+            "David Lapadat"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Lost Generation F.P."
+      ],
+      "replay_query": "Lost Generation F.P.",
+      "hints": [
+        {
+          "title": "Lost Generation",
+          "artists": [
+            "Rizzle Kicks"
+          ],
+          "id": "7ekh0PR6D96Y3pYAhsdN4M",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Lost Generation F.P."
+      ],
+      "at": 1798705669,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798709269
   }
 ]
