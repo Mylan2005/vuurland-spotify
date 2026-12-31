@@ -24258,12 +24258,6 @@
     "_v116_fifo_seq": 29177
   },
   {
-    "artist": "Llyod Cole",
-    "title": "Sim Trees Head Lights Glass Jar",
-    "source": "indie_select",
-    "_v116_fifo_seq": 29178
-  },
-  {
     "artist": "Jean Michel Jarre/Julia Holter",
     "title": "These Creatures",
     "source": "dj_neihtul",
@@ -784165,5 +784159,146 @@
     "title": "Council of Nine",
     "source": "soma_synphaera",
     "_v116_fifo_seq": 153021
+  },
+  {
+    "artist": "Andrea Perry",
+    "title": "Another Bad Idea",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 153022
+  },
+  {
+    "artist": "Hollywood Holt",
+    "title": "Hollywood (Sammy Bananas Remix)",
+    "source": "soma_poptron",
+    "_v116_fifo_seq": 153023
+  },
+  {
+    "artist": "Captain Sensible",
+    "title": "Zaro Nebula Part 1",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 153024
+  },
+  {
+    "artist": "Wakeman with Wakeman",
+    "title": "Dylic",
+    "source": "caprice_art_rock",
+    "_v116_fifo_seq": 153025
+  },
+  {
+    "artist": "Nik Page",
+    "title": "Mysteryland",
+    "source": "caprice_gothic_rock",
+    "_v116_fifo_seq": 153026
+  },
+  {
+    "artist": "Blume",
+    "title": "Walking In The Darkness",
+    "source": "caprice_synthpop",
+    "_v116_fifo_seq": 153027
+  },
+  {
+    "artist": "Llyod Cole",
+    "title": "Sim Trees Head Lights Glass Jar",
+    "source": "indie_select",
+    "_v116_fifo_seq": 29178,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "016CGhRSv4yt057A9Kx7GF",
+          "title": "Landscapes Lies",
+          "artists": [
+            "Ases Trane"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2E3kJr2rUAH1z1av8GL6ix",
+          "title": "Magnetic",
+          "artists": [
+            "Keter K."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7K38lMBg9ietQPAVyy7B5y",
+          "title": "Alive",
+          "artists": [
+            "Tey Trees"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6sTxLj2E1WZgxpEVJmiOWr",
+          "title": "Passing Owls",
+          "artists": [
+            "Sander Volm"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "33c0JKpjRoaEgSpJJWa8Cu",
+          "title": "Lighthouse",
+          "artists": [
+            "Jared Testa"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6f9ExCaDFlgdkmrCfI5xSW",
+          "title": "Odar",
+          "artists": [
+            "Garnett Evey"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4QPKr64AT71UyyNkufE7VQ",
+          "title": "Bliss",
+          "artists": [
+            "Wouter van der List"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7lQOfS4hduRYnhwGqYtgwJ",
+          "title": "The Last Thought I Keep",
+          "artists": [
+            "HOPELESS"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2MEn7nS6vqgPLCKwh9Wmz8",
+          "title": "Buck Won't Leave",
+          "artists": [
+            "Clancy Cobb"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0lDw4B0rGRXWo2yLx48sEl",
+          "title": "Christmas in the Holler",
+          "artists": [
+            "JK ANDERSON"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Lloyd Cole Sim Trees Head Lights Glass Jar"
+      ],
+      "replay_query": "Lloyd Cole Sim Trees Head Lights Glass Jar",
+      "hints": [],
+      "queries": [
+        "Lloyd Cole Sim Trees Head Lights Glass Jar"
+      ],
+      "at": 1798683807,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798687407
   }
 ]
