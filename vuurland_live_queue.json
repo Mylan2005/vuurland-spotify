@@ -373294,12 +373294,6 @@
     "_v116_fifo_seq": 89702
   },
   {
-    "artist": "\"Sir\" Oliver Mally",
-    "title": "Strong Believer",
-    "source": "laut_fm_brent_faiyaz_radio",
-    "_v116_fifo_seq": 89705
-  },
-  {
     "artist": "beabadoobee",
     "title": "Ever Seen",
     "source": "radio_britannia",
@@ -820250,5 +820244,184 @@
     "title": "4X4",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 158663
+  },
+  {
+    "artist": "Renata Zeiguer",
+    "title": "Picnic in the Dark",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 158664
+  },
+  {
+    "artist": "Autolux",
+    "title": "Robots In The Garden",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 158665
+  },
+  {
+    "artist": "Housse de Racket",
+    "title": "Oh Yeah",
+    "source": "laut_fm_royalfm",
+    "_v116_fifo_seq": 158666
+  },
+  {
+    "artist": "jarguna",
+    "title": "Shuar Tales",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 158667
+  },
+  {
+    "artist": "George Washington Brown, arranged by Van Dyke Parks",
+    "title": "Donovan's Colours (Mono Single Mix)",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 158668
+  },
+  {
+    "artist": "\"Sir\" Oliver Mally",
+    "title": "Strong Believer",
+    "source": "laut_fm_brent_faiyaz_radio",
+    "_v116_fifo_seq": 89705,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4tkMwxliBXRusiNjwHFpd1",
+          "title": "Stronger",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6LM6TCsULaKe4EtkobNGXX",
+          "title": "Girl from the North Country",
+          "artists": [
+            "\"Sir\" Oliver Mally"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "3EHKtzTjIXq5zPCNnD9zcL",
+          "title": "You Must Be Crazy",
+          "artists": [
+            "\"Sir\" Oliver Mally"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "6Umb6gglUjvJJSe1k41SAl",
+          "title": "Victory",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6M5uTqXFz3VyZQPyzRDC4h",
+          "title": "Down with the Blues",
+          "artists": [
+            "\"Sir\" Oliver Mally"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "5yQsuIjhLazb7NzSsUktgi",
+          "title": "Keep on Rolling with the Punches",
+          "artists": [
+            "\"Sir\" Oliver Mally"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "40nliYyhYc4Mk9wy5I9uWk",
+          "title": "SAY I",
+          "artists": [
+            "Saukrates",
+            "OB O'Brien"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1lcFhGrPvib79Hqm7umnKs",
+          "title": "Trenches Luv",
+          "artists": [
+            "T.I BLAZE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7aDaRFyWb05LOr0JQsRhwk",
+          "title": "Say I",
+          "artists": [
+            "Saukrates",
+            "OB OBrien"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1m9y51MQSWzitVvMqsvPJU",
+          "title": "Soul Food",
+          "artists": [
+            "Sy Ari Da Kid",
+            "Trouble"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Strong Believer \"Sir\" Oliver"
+      ],
+      "replay_query": "Strong Believer \"Sir\" Oliver",
+      "hints": [
+        {
+          "title": "Girl from the North Country",
+          "artists": [
+            "\"Sir\" Oliver Mally"
+          ],
+          "id": "6LM6TCsULaKe4EtkobNGXX",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "You Must Be Crazy",
+          "artists": [
+            "\"Sir\" Oliver Mally"
+          ],
+          "id": "3EHKtzTjIXq5zPCNnD9zcL",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Down with the Blues",
+          "artists": [
+            "\"Sir\" Oliver Mally"
+          ],
+          "id": "6M5uTqXFz3VyZQPyzRDC4h",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Keep on Rolling with the Punches",
+          "artists": [
+            "\"Sir\" Oliver Mally"
+          ],
+          "id": "5yQsuIjhLazb7NzSsUktgi",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Strong Believer \"Sir\" Oliver"
+      ],
+      "at": 1798735290,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798738890
   }
 ]
