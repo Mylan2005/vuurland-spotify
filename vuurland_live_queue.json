@@ -293562,12 +293562,6 @@
     "_v116_fifo_seq": 75280
   },
   {
-    "artist": "Captain Beefheart & the Magic Band",
-    "title": "Harp Boogie Iii - (1972 Radio Phone-In)",
-    "source": "caprice_psychedelic_rock",
-    "_v116_fifo_seq": 75287
-  },
-  {
     "artist": "Pink Anderson",
     "title": "The Boll Weevil",
     "source": "caprice_psychedelic_rock",
@@ -788263,5 +788257,187 @@
     "title": "Sooner Than Soon (Extended)",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 153666
+  },
+  {
+    "artist": "Jerry Paper",
+    "title": "Kill the Dream",
+    "source": "kexp_astral_plane",
+    "_v116_fifo_seq": 153667
+  },
+  {
+    "artist": "OSEES",
+    "title": "Plastic Plant",
+    "source": "kexp_astral_plane",
+    "_v116_fifo_seq": 153668
+  },
+  {
+    "artist": "Sango",
+    "title": "269",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 153669
+  },
+  {
+    "artist": "Blanket",
+    "title": "The Mighty Deep",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 153670
+  },
+  {
+    "artist": "Com Truise",
+    "title": "Data Kiss",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 153671
+  },
+  {
+    "artist": "Nox Arcana",
+    "title": "Alhazred's Vision",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 153672
+  },
+  {
+    "artist": "Beach House",
+    "title": "Baby",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 153673
+  },
+  {
+    "artist": "Eskimo Disco",
+    "title": "Japanese Girl (Fred Falke Club Edit)",
+    "source": "laut_fm_royalfm",
+    "_v116_fifo_seq": 153674
+  },
+  {
+    "artist": "Eurythmics",
+    "title": "Doubleplusgood",
+    "source": "laut_fm_planet80s",
+    "_v116_fifo_seq": 153675
+  },
+  {
+    "artist": "Get A Move On",
+    "title": "Mr Scruff",
+    "source": "soma_groove_salad_classic",
+    "_v116_fifo_seq": 153676
+  },
+  {
+    "artist": "Emancipator",
+    "title": "Land & Sea (Feat. Molly Parti)",
+    "source": "soma_groove_salad_2",
+    "_v116_fifo_seq": 153677
+  },
+  {
+    "artist": "Captain Beefheart & the Magic Band",
+    "title": "Harp Boogie Iii - (1972 Radio Phone-In)",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 75287,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4R1qnKezYfEISFvVaOZDwy",
+          "title": "Harp Boogie Ii - (1972 Radio)",
+          "artists": [
+            "Captain Beefheart"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2ZGCi9kUo8GD7EtZyZwlHf",
+          "title": "Harp Boogie Iii - (1972 Radio Phone-in)",
+          "artists": [
+            "Captain Beefheart"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2g1QWGM4fOddN29RXfIl1O",
+          "title": "Dancefloor",
+          "artists": [
+            "Captain Kaiser"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "54X7VeCF3qgapvH8IcV15o",
+          "title": "De Ebbenhout blues",
+          "artists": [
+            "Wigbert"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5jfBkjqVViA4C8Jjnfns6t",
+          "title": "The Rock and Roll Heaven Hotel",
+          "artists": [
+            "Jasmine Tea"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5g27PJPyJG9KuNQWRIOaFj",
+          "title": "The Rock and Roll Heaven Hotel",
+          "artists": [
+            "Jasmine Tea"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "\"Captain Beefheart\" Harp Boogie Iii -"
+      ],
+      "replay_query": "\"Captain Beefheart\" Harp Boogie Iii -",
+      "hints": [
+        {
+          "title": "Harp Boogie Iii - (1972 Radio Phone-in)",
+          "artists": [
+            "Captain Beefheart"
+          ],
+          "id": "2ZGCi9kUo8GD7EtZyZwlHf",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Captain Beefheart\" Harp Boogie Iii -"
+      ],
+      "at": 1798690027,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798693627
   }
 ]
