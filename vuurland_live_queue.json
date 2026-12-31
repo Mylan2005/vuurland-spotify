@@ -367975,12 +367975,6 @@
     "_v116_fifo_seq": 88365
   },
   {
-    "artist": "José González",
-    "title": "Get 'Em High / Lovestain (w/ Kanye West, Talib Kweli & Common)",
-    "source": "laut_fm_bon_iver_radio",
-    "_v116_fifo_seq": 88366
-  },
-  {
     "artist": "Aldous Harding",
     "title": "San Francisco",
     "source": "laut_fm_big_thief_radio",
@@ -809912,5 +809906,159 @@
     "title": "Philosopher",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 157041
+  },
+  {
+    "artist": "Luxuria",
+    "title": "Ticket",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 157042
+  },
+  {
+    "artist": "Slint",
+    "title": "Pam (4 track vocal demo)",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 157044
+  },
+  {
+    "artist": "Ya Ho Wa 13",
+    "title": "Yod He Vau He",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 157045
+  },
+  {
+    "artist": "The Orphans",
+    "title": "Looks Like Trouble",
+    "source": "laut_fm_royalfm",
+    "_v116_fifo_seq": 157046
+  },
+  {
+    "artist": "Steve Roach",
+    "title": "Resonation Revelation",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 157047
+  },
+  {
+    "artist": "Headie One",
+    "title": "18HUNNA (feat. Dave) (Four Tet Remix)",
+    "source": "nicecream_green",
+    "_v116_fifo_seq": 157048
+  },
+  {
+    "artist": "José González",
+    "title": "Get 'Em High / Lovestain (w/ Kanye West, Talib Kweli & Common)",
+    "source": "laut_fm_bon_iver_radio",
+    "_v116_fifo_seq": 88366,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5MD0n5OdhzQE8TGbGO0n7c",
+          "title": "You & We",
+          "artists": [
+            "José González"
+          ],
+          "reason": "mandatory_guest_missing"
+        },
+        {
+          "id": "3NyNhCNfk1r1fC03T4VSDE",
+          "title": "Mars Needs Woman",
+          "artists": [
+            "Novastar"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0mjB0AWAsneHqT1H2cOisO",
+          "title": "Tear You Up",
+          "artists": [
+            "Iskander Moon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "360VkSTITvF55weIKoaNTw",
+          "title": "Jesus Lord pt 2",
+          "artists": [
+            "Kanye West"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1lhTwvJst07UqcOE68h0IZ",
+          "title": "Let’s Bash",
+          "artists": [
+            "The Unauthorized Bash Brothers Experience",
+            "The Lonely Island"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3UlYBTkShcEsMYSXtC5Vu1",
+          "title": "Jesus Lord pt 2",
+          "artists": [
+            "Kanye West"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "12weYKSIplgg4ThINWtrAy",
+          "title": "My Time",
+          "artists": [
+            "Horrorshow",
+            "Turquoise Prince"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4vZ11He2zngFgYPNkhxkqh",
+          "title": "BICICLETA",
+          "artists": [
+            "Jose Franco SSW"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "77yFJrTrRR5wnBpPOjAaZd",
+          "title": "Built To Last",
+          "artists": [
+            "Tee Grizzley"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "José González Get 'Em High Lovestain"
+      ],
+      "replay_query": "José González Get 'Em High Lovestain",
+      "hints": [
+        {
+          "title": "You & We",
+          "artists": [
+            "José González"
+          ],
+          "id": "5MD0n5OdhzQE8TGbGO0n7c",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "José González Get 'Em High Lovestain"
+      ],
+      "at": 1798720231,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798723831
   }
 ]
