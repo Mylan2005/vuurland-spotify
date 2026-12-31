@@ -367429,12 +367429,6 @@
     "_v116_fifo_seq": 87994
   },
   {
-    "artist": "New Century",
-    "title": "Break down the wall (Free Elections Mix)",
-    "source": "laut_fm_planet80s",
-    "_v116_fifo_seq": 87996
-  },
-  {
     "artist": "Mojave 3",
     "title": "The Mutineer",
     "source": "laut_fm_cigarettes_after_sex_radio",
@@ -779615,5 +779609,155 @@
     "title": "Purple Nightshades",
     "source": "caprice_gothic_rock",
     "_v116_fifo_seq": 152332
+  },
+  {
+    "artist": "The Silent Comedy",
+    "title": "Gasoline",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 152333
+  },
+  {
+    "artist": "Man",
+    "title": "Four Day Louise",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 152334
+  },
+  {
+    "artist": "Oral Habit",
+    "title": "Thin Trippin'",
+    "source": "laut_fm_popklub",
+    "_v116_fifo_seq": 152335
+  },
+  {
+    "artist": "Clap Your Hands Say Yeah",
+    "title": "Over And Over Again (Lost And Found)",
+    "source": "laut_fm_the_clash_of_music",
+    "_v116_fifo_seq": 152336
+  },
+  {
+    "artist": "SBB",
+    "title": "Urodziny w Roskilde",
+    "source": "caprice_art_rock",
+    "_v116_fifo_seq": 152337
+  },
+  {
+    "artist": "The Jim Yoshii Pile-Up",
+    "title": "Lines Drawn",
+    "source": "caprice_slowcore",
+    "_v116_fifo_seq": 152338
+  },
+  {
+    "artist": "New Century",
+    "title": "Break down the wall (Free Elections Mix)",
+    "source": "laut_fm_planet80s",
+    "_v116_fifo_seq": 87996,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0G1fuoyh5SWQnjCxuCHlwF",
+          "title": "Acid Turkish Bath (Shelter from the Storm)",
+          "artists": [
+            "Kasabian"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1A2PWRltFrX8iB8IP3CUgo",
+          "title": "St. Elmos Fire (Man in Motion)",
+          "artists": [
+            "John Parr"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1lZeAoeRbCSKRyqx1PBvT6",
+          "title": "St Elmo's Fire (Anniversary Edition)",
+          "artists": [
+            "John Parr"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42fMbyyQOHB1rMGaG7upWH",
+          "title": "St Elmo's Fire",
+          "artists": [
+            "John Parr"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1eLU27PPFxBhbp1CBjPh9J",
+          "title": "1Train (feat. Kendrick Lamar, Joey Bada$$, Yelawolf, Danny Brown, Action Bronson & Big K.R.I.T.)",
+          "artists": [
+            "A$AP Rocky",
+            "Kendrick Lamar",
+            "Joey Bada$$",
+            "Yelawolf",
+            "Danny Brown",
+            "Action Bronson",
+            "Big K.R.I.T."
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6JvIjI8H3yxpigROd3Cv9N",
+          "title": "Stuff (feat. Travis Scott)",
+          "artists": [
+            "Lil Baby",
+            "Travis Scott"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0E4rdzKGOOVrk0blU7iDHo",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3FuJVRxp3tguqTLwc0pike",
+          "title": "Slaughterhouse (feat. Bryan Garris)",
+          "artists": [
+            "Motionless In White",
+            "Bryan Garris",
+            "Knocked Loose"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "New Century Break down the wall (Free Elections Mix)"
+      ],
+      "replay_query": "New Century Break down the wall (Free Elections Mix)",
+      "hints": [],
+      "queries": [
+        "New Century Break down the wall (Free Elections Mix)"
+      ],
+      "at": 1798677729,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798681329
   }
 ]
