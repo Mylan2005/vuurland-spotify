@@ -380975,12 +380975,6 @@
     "_v116_fifo_seq": 91085
   },
   {
-    "artist": "Xymox",
-    "title": "In The City",
-    "source": "caprice_gothic_rock",
-    "_v116_fifo_seq": 91087
-  },
-  {
     "artist": "Neutral Lies",
     "title": "Ransack Your Dignity",
     "source": "caprice_synthpop",
@@ -781326,5 +781320,123 @@
     "title": "Hang On",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 152576
+  },
+  {
+    "artist": "Joris Voorn",
+    "title": "No Revolution (Technasia Remix 1)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 152577
+  },
+  {
+    "artist": "ESKOSTATIC",
+    "title": "Serpentines and Valleys",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 152578
+  },
+  {
+    "artist": "Xymox",
+    "title": "In The City",
+    "source": "caprice_gothic_rock",
+    "_v116_fifo_seq": 91087,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1tNJrcVe6gwLEiZCtprs1u",
+          "title": "3 Nights",
+          "artists": [
+            "Dominic Fike"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1xwpNDm3dzTlxuL9UcouoR",
+          "title": "The Clansman - Live in Mexico City, Palacio de los Deportes, Mexico, September 2019",
+          "artists": [
+            "Iron Maiden"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4qYHnP5AmKzXbJhciPV8si",
+          "title": "Ain't No Love In The Heart Of The City - Single Version",
+          "artists": [
+            "Bobby \"Blue\" Bland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5IXA8J6Xugs507nAzwSa5F",
+          "title": "Sinner",
+          "artists": [
+            "The Last Dinner Party"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5OpwZViQUOos3cSrEo5qXv",
+          "title": "Elephant",
+          "artists": [
+            "bôa"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "063INhKihyReF0Yc45KU2e",
+          "title": "The Clang of the City",
+          "artists": [
+            "The Fraidies"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7KovsQCwKJRG7sgdvuUnsc",
+          "title": "The Trumpets Of Jericho",
+          "artists": [
+            "Modena City Ramblers",
+            "Terry Woods"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6gojQHWRjOnwMneCnfGa19",
+          "title": "The Interests of Entities",
+          "artists": [
+            "City Frequencies"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "339misIviujFlPSkWvmxjC",
+          "title": "Crowd",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "In The City Clan of"
+      ],
+      "replay_query": "In The City Clan of",
+      "hints": [],
+      "queries": [
+        "In The City Clan of"
+      ],
+      "at": 1798679805,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798683405
   }
 ]
