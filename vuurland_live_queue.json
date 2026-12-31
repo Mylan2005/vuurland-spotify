@@ -20286,12 +20286,6 @@
     "_v116_fifo_seq": 28259
   },
   {
-    "artist": "Chris Zippel",
-    "title": "07 - Chris Zippel - Wandering (Aurora-Mix)",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 28260
-  },
-  {
     "artist": "Popstrangers",
     "title": "Jane",
     "source": "dkfm_shoegaze",
@@ -792356,12 +792350,6 @@
     "_v116_fifo_seq": 154583
   },
   {
-    "artist": "Mum",
-    "title": "The ballad of the broken birdie records (Ruxpin Rmx II)",
-    "source": "dj_neihtul",
-    "_v116_fifo_seq": 154584
-  },
-  {
     "artist": "An Aesthetic Anaesthetic",
     "title": "I Don't Want to Sound Like a Dickhole or Nothin', but God Should Look Like Gandalf",
     "source": "caprice_shoegaze",
@@ -821343,5 +821331,127 @@
     "title": "Baby Konyawa",
     "source": "caprice_downtempo",
     "_v116_fifo_seq": 158808
+  },
+  {
+    "artist": "MØAA",
+    "title": "Jaw",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 158809
+  },
+  {
+    "artist": "Ziemba",
+    "title": "A Nightmare",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 158810
+  },
+  {
+    "artist": "Ozdemir Erdogan (ve orkestrasi)",
+    "title": "Uzun Ince Bir Yoldayim",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 158811
+  },
+  {
+    "artist": "The Orb",
+    "title": "Outlands",
+    "source": "dirty_radio",
+    "_v116_fifo_seq": 158812
+  },
+  {
+    "artist": "Balil",
+    "title": "Norte Route",
+    "source": "dirty_radio",
+    "_v116_fifo_seq": 158813
+  },
+  {
+    "artist": "Omar Souleyman",
+    "title": "Darb El Hawa",
+    "source": "dirty_radio",
+    "_v116_fifo_seq": 158814
+  },
+  {
+    "artist": "New Young Pony Club",
+    "title": "We Want To",
+    "source": "soma_poptron",
+    "_v116_fifo_seq": 158815
+  },
+  {
+    "artist": "Nimanty",
+    "title": "One Light-Year Only",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 158816
+  },
+  {
+    "artist": "Telefon Tel Aviv",
+    "title": "Lotus Above Water",
+    "source": "caprice_idm_ambient",
+    "_v116_fifo_seq": 158817
+  },
+  {
+    "artist": "Chris Zippel",
+    "title": "07 - Chris Zippel - Wandering (Aurora-Mix)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 28260,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3LCgEmQCmMu1SuAftRr2I8",
+          "title": "Wandering - Aurora Mix",
+          "artists": [
+            "Chris Zippel"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "6SNAIFtyswVqMv8EgJ9MH2",
+          "title": "The Milky Way",
+          "artists": [
+            "Aurora Borealis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4zkhwKB80K68JoX0QFA3KH",
+          "title": "Aurora",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3kSI9ScMUXb6apVQeS7T9n",
+          "title": "Aurora",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Chris Zippel 07 Chris Zippel Wandering (Aurora-Mix)"
+      ],
+      "replay_query": "Chris Zippel 07 Chris Zippel Wandering (Aurora-Mix)",
+      "hints": [
+        {
+          "title": "Wandering - Aurora Mix",
+          "artists": [
+            "Chris Zippel"
+          ],
+          "id": "3LCgEmQCmMu1SuAftRr2I8",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Chris Zippel 07 Chris Zippel Wandering (Aurora-Mix)"
+      ],
+      "at": 1798736666,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798740266
   }
 ]
