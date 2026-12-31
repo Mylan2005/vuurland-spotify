@@ -356869,12 +356869,6 @@
     "_v116_fifo_seq": 85790
   },
   {
-    "artist": "Hippo Campus",
-    "title": "Bambi [Explicit]",
-    "source": "laut_fm_alternative_radio",
-    "_v116_fifo_seq": 85791
-  },
-  {
     "artist": "Foals",
     "title": "Night Swimmers (Mura Masa Edit)",
     "source": "caprice_math_rock",
@@ -700085,12 +700079,6 @@
     "_v116_fifo_seq": 140664
   },
   {
-    "artist": "EL VY",
-    "title": "Return To The Moon",
-    "source": "laut_fm_alternative_radio",
-    "_v116_fifo_seq": 140665
-  },
-  {
     "artist": "Coldcut",
     "title": "Colors the Soul (feat. Dom Spitzer)",
     "source": "dirty_radio",
@@ -743178,12 +743166,6 @@
     "title": "How?",
     "source": "flux_finest",
     "_v116_fifo_seq": 147321
-  },
-  {
-    "artist": "The Kooks",
-    "title": "Naive",
-    "source": "laut_fm_alternative_radio",
-    "_v116_fifo_seq": 147322
   },
   {
     "artist": "Marc Almond",
@@ -833807,5 +833789,202 @@
     "title": "Dear friend",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 160723
+  },
+  {
+    "artist": "MARTINA TOPLEY-BIRD",
+    "title": "Baby Blue",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 160724
+  },
+  {
+    "artist": "18 Carat Affair",
+    "title": "Kaleidoscopics",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 160725
+  },
+  {
+    "artist": "Official Version",
+    "title": "I'll Lift You",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 160726
+  },
+  {
+    "artist": "Apsurde",
+    "title": "SAVEyou",
+    "source": "caprice_synthpop",
+    "_v116_fifo_seq": 160727
+  },
+  {
+    "artist": "Das Butterschnitzel",
+    "title": "Finder",
+    "source": "soma_groove_salad_2",
+    "_v116_fifo_seq": 160728
+  },
+  {
+    "artist": "Hippo Campus",
+    "title": "Bambi [Explicit]",
+    "source": "laut_fm_alternative_radio",
+    "_v116_fifo_seq": 85791,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "45ewhNby8MgyWw6HmT7HKJ",
+          "title": "Bambi",
+          "artists": [
+            "Hippo Campus"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "45I4rYlEhr2iEzxHHB5CnB",
+          "title": "Bambi - Recorded at Spotify Studios NYC",
+          "artists": [
+            "Hippo Campus"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "0wYHNmR2jCAv5hOyxRzdUV",
+          "title": "Bambi",
+          "artists": [
+            "Hippo Campus"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "4plEqX51fRQK9v4V3wC4BJ",
+          "title": "Bambi - Demo",
+          "artists": [
+            "Hippo Campus"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "0ZzHczjnimyMcRfnO09fhP",
+          "title": "Doubt",
+          "artists": [
+            "Hippo Campus"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "6Ndu9KoNHoFI8qpSKXBluz",
+          "title": "Bubbles",
+          "artists": [
+            "Hippo Campus"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "780fdbjUgUGBPvI0vO7LyK",
+          "title": "Hippie Man",
+          "artists": [
+            "Equal Idiots"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2IcujkB93BlksKQ4L5OIqC",
+          "title": "The Backseat",
+          "artists": [
+            "Zornik"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GAxv65pUTCWs18n6Y6jqp",
+          "title": "Hippie - Radio Edit",
+          "artists": [
+            "Skumic",
+            "Point.Blank"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4P06KOJqwwkXTQSUcAye3v",
+          "title": "Hippie Shake",
+          "artists": [
+            "K3"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Hippo Campus Bambi [Explicit]"
+      ],
+      "replay_query": "Hippo Campus Bambi [Explicit]",
+      "hints": [
+        {
+          "title": "Bambi",
+          "artists": [
+            "Hippo Campus"
+          ],
+          "id": "45ewhNby8MgyWw6HmT7HKJ",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Bambi - Recorded at Spotify Studios NYC",
+          "artists": [
+            "Hippo Campus"
+          ],
+          "id": "45I4rYlEhr2iEzxHHB5CnB",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Bambi",
+          "artists": [
+            "Hippo Campus"
+          ],
+          "id": "0wYHNmR2jCAv5hOyxRzdUV",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Bambi - Demo",
+          "artists": [
+            "Hippo Campus"
+          ],
+          "id": "4plEqX51fRQK9v4V3wC4BJ",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Doubt",
+          "artists": [
+            "Hippo Campus"
+          ],
+          "id": "0ZzHczjnimyMcRfnO09fhP",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Bubbles",
+          "artists": [
+            "Hippo Campus"
+          ],
+          "id": "6Ndu9KoNHoFI8qpSKXBluz",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Hippo Campus Bambi [Explicit]"
+      ],
+      "at": 1798754178,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798757778
   }
 ]
