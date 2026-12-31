@@ -125792,12 +125792,6 @@
     "_v116_fifo_seq": 48747
   },
   {
-    "artist": "Black Sheep Wall",
-    "title": "Care By Carcenogenic",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48755
-  },
-  {
     "artist": "UpcDowncLeftcRightcAbc + Start",
     "title": "Sadako's Fury",
     "source": "laut_fm_post_rock",
@@ -802361,13 +802355,6 @@
     "_v116_fifo_seq": 156084
   },
   {
-    "artist": "Year Of No Light",
-    "title": "Saignee/Revelations",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48048,
-    "_v34_retry_at": 1798714993
-  },
-  {
     "artist": "Empires of Light",
     "title": "The Argonaut",
     "source": "caprice_post_metal",
@@ -822266,5 +822253,143 @@
     "title": "You",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 158948
+  },
+  {
+    "artist": "Cattac",
+    "title": "Why Do You Fear",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 158949
+  },
+  {
+    "artist": "Kerrs Pink",
+    "title": "Fearful Heart",
+    "source": "caprice_art_rock",
+    "_v116_fifo_seq": 158950
+  },
+  {
+    "artist": "Emmon",
+    "title": "Black light",
+    "source": "caprice_synthpop",
+    "_v116_fifo_seq": 158951
+  },
+  {
+    "artist": "Red House Painters",
+    "title": "Helicopter",
+    "source": "caprice_slowcore",
+    "_v116_fifo_seq": 158952
+  },
+  {
+    "artist": "Year Of No Light",
+    "title": "Saignee/Revelations",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48048,
+    "_v34_retry_at": 1798741383
+  },
+  {
+    "artist": "Black Sheep Wall",
+    "title": "Care By Carcenogenic",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48755,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "55Fpeuuc2sbQiy74eA1gTt",
+          "title": "Wolf in Sheep's Clothing",
+          "artists": [
+            "Set It Off",
+            "William Beckett"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2stEJLTY3p7LBqW2XwHw4A",
+          "title": "Krazy",
+          "artists": [
+            "Makaveli"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4tkMwxliBXRusiNjwHFpd1",
+          "title": "Stronger",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1tpidJ4FBn9TwshePh1bc3",
+          "title": "Wolf In Sheep's Clothing [REBORN]",
+          "artists": [
+            "Set It Off"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7M2cKcvCnflzp9WcxGjlbm",
+          "title": "Barbed Wire",
+          "artists": [
+            "Kendrick Lamar",
+            "Ash Riser"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5iHrGBHGpHgrsXnTgxI6gI",
+          "title": "Heads Or Tails",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6GPsqudRugdp1b9BEu6vvT",
+          "title": "Burn Me Down",
+          "artists": [
+            "Black Box Revelation"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6PR7FoMfgzqhRioV0i4nTy",
+          "title": "Poster Child",
+          "artists": [
+            "Khantrast"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Care By Carcenogenic Black Sheep"
+      ],
+      "replay_query": "Care By Carcenogenic Black Sheep",
+      "hints": [],
+      "queries": [
+        "Care By Carcenogenic Black Sheep"
+      ],
+      "at": 1798737790,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798741390
   }
 ]
