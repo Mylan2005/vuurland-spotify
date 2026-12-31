@@ -1194,12 +1194,6 @@
     "_v270_retry": true
   },
   {
-    "artist": "SMOLIK FEAT. MIKA",
-    "title": "Enjoy the Sound",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 17879
-  },
-  {
     "artist": "ANA COMAN",
     "title": "Cum E?ti",
     "source": "dark_edge",
@@ -6635,12 +6629,6 @@
     "_v116_fifo_seq": 22198
   },
   {
-    "artist": "SASAMI",
-    "title": "Free",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 22205
-  },
-  {
     "artist": "Panda Riot",
     "title": "Helios (Live)",
     "source": "dkfm_shoegaze",
@@ -10884,12 +10872,6 @@
     "title": "northern automatic music",
     "source": "dkfm_shoegaze",
     "_v116_fifo_seq": 24647
-  },
-  {
-    "artist": "ORBITAL",
-    "title": "The Box",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 24650
   },
   {
     "artist": "PSYCHIC TWIN",
@@ -508518,12 +508500,6 @@
     "_v116_fifo_seq": 111389
   },
   {
-    "artist": "GOO GOO DOLLS",
-    "title": "Iris",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 111390
-  },
-  {
     "artist": "Jenny Hval",
     "title": "A Silver Fox",
     "source": "caprice_indie_folk",
@@ -597505,12 +597481,6 @@
     "_v116_fifo_seq": 125047
   },
   {
-    "artist": "TOM PETTY AND THE HEARTBREAKERS",
-    "title": "Walls (Circus)",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 125048
-  },
-  {
     "artist": "Wess Meets West",
     "title": "Son, Talk Your Devils Down (Extinction)",
     "source": "caprice_post_rock",
@@ -607906,12 +607876,6 @@
     "title": "The Cherry Tree Carol",
     "source": "caprice_art_rock",
     "_v116_fifo_seq": 126588
-  },
-  {
-    "artist": "NADA SURF",
-    "title": "Where Is My Mind?",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 126589
   },
   {
     "artist": "Animal Ghosts",
@@ -675942,12 +675906,6 @@
     "_v34_retry_at": 1798549680
   },
   {
-    "artist": "THE KILLERS",
-    "title": "Mr. Brightside",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 136905
-  },
-  {
     "artist": "Smoke Fairies",
     "title": "Vanishing Line",
     "source": "radio_britannia",
@@ -687043,12 +687001,6 @@
     "title": "For An Unborn",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 138615
-  },
-  {
-    "artist": "SNOW PATROL",
-    "title": "Set The Fire To The Third Bar",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 138616
   },
   {
     "artist": "Terem",
@@ -777973,12 +777925,6 @@
     "_v116_fifo_seq": 152449
   },
   {
-    "artist": "THE BIG PINK",
-    "title": "Hit The Ground (Superman)",
-    "source": "dark_edge",
-    "_v116_fifo_seq": 152450
-  },
-  {
     "artist": "Southwest Hotel",
     "title": "Lightning Boy",
     "source": "dkfm_shoegaze",
@@ -820918,5 +820864,148 @@
     "title": "Call Me Wrong",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 158746
+  },
+  {
+    "artist": "The Velvet Underground & Nico",
+    "title": "I'm Waiting for the Man",
+    "source": "laut_fm_rockthefolk",
+    "_v116_fifo_seq": 158747
+  },
+  {
+    "artist": "Van She",
+    "title": "Strangers (Strip Steve Remix)",
+    "source": "laut_fm_royalfm",
+    "_v116_fifo_seq": 158748
+  },
+  {
+    "artist": "Antony and the Johnsons",
+    "title": "Swanlights",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 158749
+  },
+  {
+    "artist": "Pitch Black",
+    "title": "Empty Spaces Missing Units",
+    "source": "soma_groove_salad_2",
+    "_v116_fifo_seq": 158750
+  },
+  {
+    "artist": "SMOLIK FEAT. MIKA",
+    "title": "Enjoy the Sound",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 17879,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5r32XpBpqRpaK5OxamLIWp",
+          "title": "Enjoy the sound",
+          "artists": [
+            "Smolik",
+            "Mika Urbaniak"
+          ],
+          "reason": "guest_credit_mismatch"
+        },
+        {
+          "id": "6FNpgPgWAxrtH6uYwDAOmU",
+          "title": "Music On The Radio",
+          "artists": [
+            "Empire Of The Sun"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0FoEQ5MUMwOrnQ4pWyrfrA",
+          "title": "Music On The Radio",
+          "artists": [
+            "Empire Of The Sun"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7qhNiOVggMw2y3ypxAyyZT",
+          "title": "My Heroics, Part One",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2OKo7g3KfmCt3kyLvUAL0g",
+          "title": "The Search",
+          "artists": [
+            "NF"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4DvoYgOZXnqmKuc2GzzFHz",
+          "title": "39 Intro",
+          "artists": [
+            "J. Cole"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6gIgB4sGliVmisT36yiST7",
+          "title": "JUNE GLOOM",
+          "artists": [
+            "Forrest Frank",
+            "PARTY WAVE"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3oLe5ZILASG8vU5dxIMfLY",
+          "title": "The Search",
+          "artists": [
+            "NF"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Enjoy the Sound SMOLIK"
+      ],
+      "replay_query": "Enjoy the Sound SMOLIK",
+      "hints": [
+        {
+          "title": "Enjoy the sound",
+          "artists": [
+            "Smolik",
+            "Mika Urbaniak"
+          ],
+          "id": "5r32XpBpqRpaK5OxamLIWp",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Enjoy the Sound SMOLIK"
+      ],
+      "at": 1798736065,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798739665
   }
 ]
