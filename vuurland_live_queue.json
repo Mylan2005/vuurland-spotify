@@ -293424,12 +293424,6 @@
     "_v116_fifo_seq": 75280
   },
   {
-    "artist": "Pink Anderson",
-    "title": "The Boll Weevil",
-    "source": "caprice_psychedelic_rock",
-    "_v116_fifo_seq": 75288
-  },
-  {
     "artist": "The Legendary Pink Dots",
     "title": "Guilty Man",
     "source": "caprice_psychedelic_rock",
@@ -806240,5 +806234,134 @@
     "title": "Dog Teeth",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 156529
+  },
+  {
+    "artist": "Vok",
+    "title": "Breaking Bones",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 156530
+  },
+  {
+    "artist": "ElisaBat Muse",
+    "title": "Machinery",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 156531
+  },
+  {
+    "artist": "Stephen Gray",
+    "title": "Standing Idle",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 156532
+  },
+  {
+    "artist": "Aztec Camera",
+    "title": "How It Is",
+    "source": "caprice_britpop",
+    "_v116_fifo_seq": 156533
+  },
+  {
+    "artist": "Pink Anderson",
+    "title": "The Boll Weevil",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 75288,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "74k5TLwZnkrLorX33DOArF",
+          "title": "Boll Weevil",
+          "artists": [
+            "Shocking Blue"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5jRnmQJAwBbtikNcvYbp3B",
+          "title": "Little Sister",
+          "artists": [
+            "Elvis Presley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1u8T5EVNoIP7bxcn4ZMlsm",
+          "title": "The Biggest Ball of Twine In Minnesota",
+          "artists": [
+            "\"Weird Al\" Yankovic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42KZovoCaiMhxskWGA68gt",
+          "title": "Silvio",
+          "artists": [
+            "Bob Dylan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3i3HEXZRAQ4d7SQeB0098V",
+          "title": "The Biggest Ball of Twine In Minnesota",
+          "artists": [
+            "\"Weird Al\" Yankovic"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Wc4tanbT3laxY3dweuOib",
+          "title": "Little Sister (Remaster)",
+          "artists": [
+            "Elvis Presley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7KaSmr2Ha3p96JHwpHGSKu",
+          "title": "Little Sister (Bonus Track)",
+          "artists": [
+            "Elvis Presley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "62KVqRtHSmdljf1Pl9XbDF",
+          "title": "Pink & Blue",
+          "artists": [
+            "The Van Jets"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7zUyNjdSHZ91UBPzzjQD0P",
+          "title": "Anders",
+          "artists": [
+            "Bazart"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Pink Anderson The Boll Weevil"
+      ],
+      "replay_query": "Pink Anderson The Boll Weevil",
+      "hints": [],
+      "queries": [
+        "Pink Anderson The Boll Weevil"
+      ],
+      "at": 1798715572,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798719172
   }
 ]
