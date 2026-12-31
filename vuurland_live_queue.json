@@ -370685,12 +370685,6 @@
     "_v116_fifo_seq": 89088
   },
   {
-    "artist": "Banco De Gaia",
-    "title": "Soufie (Blue Mix)",
-    "source": "soma_space_station",
-    "_v116_fifo_seq": 89089
-  },
-  {
     "artist": "The Walkabouts",
     "title": "Harvey's Quote to Me",
     "source": "caprice_indie_folk",
@@ -816559,5 +816553,168 @@
     "title": "The Life Aquatic (Radio Edit)",
     "source": "soma_groove_salad_2",
     "_v116_fifo_seq": 158154
+  },
+  {
+    "artist": "The Black Keys",
+    "title": "Beautiful People (Stay High)",
+    "source": "indie_x_fm",
+    "_v116_fifo_seq": 158155
+  },
+  {
+    "artist": "Tropics",
+    "title": "Patricia Glow",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 158156
+  },
+  {
+    "artist": "Q65",
+    "title": "Sour Wine",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 158157
+  },
+  {
+    "artist": "Catharsis",
+    "title": "Docteur Pleu",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 158158
+  },
+  {
+    "artist": "Kyoto",
+    "title": "Rebirth",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 158159
+  },
+  {
+    "artist": "Migala",
+    "title": "Suburbian Empty Movie Theatre",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 158160
+  },
+  {
+    "artist": "Emerson Lake & Palmer",
+    "title": "Brain Salad Surgery",
+    "source": "caprice_art_rock",
+    "_v116_fifo_seq": 158161
+  },
+  {
+    "artist": "Banco De Gaia",
+    "title": "Soufie (Blue Mix)",
+    "source": "soma_space_station",
+    "_v116_fifo_seq": 89089,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6kFE0fR2Wct46mxXW6q2GK",
+          "title": "Soufie (Blue Mix) - Live",
+          "artists": [
+            "Banco De Gaia"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5Oau0nwi1toumk4lShjlRn",
+          "title": "Bitties in the BK Lounge",
+          "artists": [
+            "De La Soul"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7vwqHw9jXr87uOSjwXMd5V",
+          "title": "Soft Spot",
+          "artists": [
+            "Lenny Lenny"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5e43tWgtbfuIiHQkHve7Hu",
+          "title": "Bimma",
+          "artists": [
+            "Carnage",
+            "Smoke Boys"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1MK5pRGoWNlexPyzvFscRq",
+          "title": "How Does It Feel ?",
+          "artists": [
+            "Selah Sue",
+            "The Gallands",
+            "Stéphane Galland",
+            "Elvin Galland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4iYfxeDrnc25Oah1nSE2Ze",
+          "title": "Hum Connection - Edit Mix",
+          "artists": [
+            "Lee Mashup",
+            "Stone Warley"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2JYtSRxRXj6XhHbPERmsJx",
+          "title": "GIVE AND RECEIVE",
+          "artists": [
+            "Coast Contra"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4rKEWNZrYYo66knSxFxE2J",
+          "title": "Vuelve",
+          "artists": [
+            "Anuel AA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "43cwMuALbAYrTplAXStPMa",
+          "title": "Vuelve",
+          "artists": [
+            "Anuel AA"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Soufie (Blue Mix) Banco De"
+      ],
+      "replay_query": "Soufie (Blue Mix) Banco De",
+      "hints": [
+        {
+          "title": "Soufie (Blue Mix) - Live",
+          "artists": [
+            "Banco De Gaia"
+          ],
+          "id": "6kFE0fR2Wct46mxXW6q2GK",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Soufie (Blue Mix) Banco De"
+      ],
+      "at": 1798730526,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798734126
   }
 ]
