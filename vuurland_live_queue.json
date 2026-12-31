@@ -358285,12 +358285,6 @@
     "_v116_fifo_seq": 86006
   },
   {
-    "artist": "Ariel Pink's Haunted Graffiti",
-    "title": "Mature Themes",
-    "source": "laut_fm_mac_demarco_radio",
-    "_v116_fifo_seq": 86007
-  },
-  {
     "artist": "Yves Tumor",
     "title": "Lovely Sewer",
     "source": "laut_fm_blood_orange_radio",
@@ -748175,12 +748169,6 @@
     "_v116_fifo_seq": 147691
   },
   {
-    "artist": "Boy Pablo",
-    "title": "Hey Girl",
-    "source": "laut_fm_mac_demarco_radio",
-    "_v116_fifo_seq": 147692
-  },
-  {
     "artist": "The Men",
     "title": "I See No One",
     "source": "laut_fm_the_clash_of_music",
@@ -784924,12 +784912,6 @@
     "_v116_fifo_seq": 153184
   },
   {
-    "artist": "Yellow Days",
-    "title": "What's It All For?",
-    "source": "laut_fm_mac_demarco_radio",
-    "_v116_fifo_seq": 153185
-  },
-  {
     "artist": "Lurve",
     "title": "Gambit",
     "source": "laut_fm_popklub",
@@ -790420,5 +790402,146 @@
     "title": "I Hadn't Known (I only heard) (Bonus Track)",
     "source": "nicecream_green",
     "_v116_fifo_seq": 154005
+  },
+  {
+    "artist": "Rock-A-Teens",
+    "title": "Woo Hoo",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 154006
+  },
+  {
+    "artist": "Tristan Brusch",
+    "title": "Baggersee",
+    "source": "flux_finest",
+    "_v116_fifo_seq": 154007
+  },
+  {
+    "artist": "Johnny Clarke",
+    "title": "Easy Skanking",
+    "source": "laut_fm_royalfm",
+    "_v116_fifo_seq": 154008
+  },
+  {
+    "artist": "Trylok",
+    "title": "Fortune",
+    "source": "caprice_synthpop",
+    "_v116_fifo_seq": 154009
+  },
+  {
+    "artist": "Ariel Pink's Haunted Graffiti",
+    "title": "Mature Themes",
+    "source": "laut_fm_mac_demarco_radio",
+    "_v116_fifo_seq": 86007,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5Td7byCdyfRQy9Cp5TSMGq",
+          "title": "Mature Themes",
+          "artists": [
+            "Ariel Pink"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1e4kwCOOIv8OHBHSd3avgQ",
+          "title": "Baby",
+          "artists": [
+            "Ariel Pink",
+            "DāM-FunK"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "40Oy8cQ4tF4WfRJa7z5mbi",
+          "title": "Only in My Dreams",
+          "artists": [
+            "Ariel Pink"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1COtOK66Nhr3MvdtNHs16P",
+          "title": "Kinski Assassin",
+          "artists": [
+            "Ariel Pink"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SoQpMQHaFrXKT6Md2nWSD",
+          "title": "Symphony of the Nymph",
+          "artists": [
+            "Ariel Pink"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5AjZ4Mgxi905WZS05S0Q8H",
+          "title": "Driftwood",
+          "artists": [
+            "Ariel Pink"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "42SgAwo91IGC6LbKjrm77g",
+          "title": "Give or Take a Few",
+          "artists": [
+            "Marble Sounds"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3JnLAodzKMi3zKdh0YsLP8",
+          "title": "Always on the Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1MVY6Gy3xQ8VuGQKY3JOBi",
+          "title": "Aerial",
+          "artists": [
+            "Steve Stanton"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Mature Themes Ariel Pink's"
+      ],
+      "replay_query": "Mature Themes Ariel Pink's",
+      "hints": [
+        {
+          "title": "Mature Themes",
+          "artists": [
+            "Ariel Pink"
+          ],
+          "id": "5Td7byCdyfRQy9Cp5TSMGq",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Mature Themes Ariel Pink's"
+      ],
+      "at": 1798692889,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798696489
   }
 ]
