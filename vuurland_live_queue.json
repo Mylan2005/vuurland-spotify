@@ -381978,12 +381978,6 @@
     "_v116_fifo_seq": 91730
   },
   {
-    "artist": "Fad Gadget",
-    "title": "Collapsing New People (12' Version)",
-    "source": "caprice_new_wave",
-    "_v116_fifo_seq": 91731
-  },
-  {
     "artist": "Tosca",
     "title": "Oysters In May",
     "source": "soma_groove_salad_2",
@@ -836385,5 +836379,181 @@
     "title": "Cave-In",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 161142
+  },
+  {
+    "artist": "Fats Comet And The Big Sound",
+    "title": "Bop Bop",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 161143
+  },
+  {
+    "artist": "Elsiane",
+    "title": "Soul Travelling",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 161144
+  },
+  {
+    "artist": "The Crazy World Of Arthur Brown",
+    "title": "Twisted Wreckage",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 161145
+  },
+  {
+    "artist": "Saint Tropez Caps",
+    "title": "No Fears",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 161146
+  },
+  {
+    "artist": "Xmal Deutschland",
+    "title": "Qual (12' remix)",
+    "source": "caprice_gothic_rock",
+    "_v116_fifo_seq": 161147
+  },
+  {
+    "artist": "Fad Gadget",
+    "title": "Collapsing New People (12' Version)",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 91731,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1Gl6hl9aROxra536kT0Zz3",
+          "title": "Collapsing New People",
+          "artists": [
+            "Fad Gadget"
+          ],
+          "reason": "named_variant_mismatch"
+        },
+        {
+          "id": "1dAnQEzmV2bKIBByeeYLHA",
+          "title": "Collapsing New People - Berlin Mix",
+          "artists": [
+            "Fad Gadget"
+          ],
+          "reason": "named_variant_mismatch"
+        },
+        {
+          "id": "018l4V7OfOcDHm7uo7sBbY",
+          "title": "Collapsing New People",
+          "artists": [
+            "Fad Gadget"
+          ],
+          "reason": "named_variant_mismatch"
+        },
+        {
+          "id": "4negPUdiz4GrMdqfy2AWct",
+          "title": "Collapsing New People",
+          "artists": [
+            "Fad Gadget"
+          ],
+          "reason": "named_variant_mismatch"
+        },
+        {
+          "id": "1qBlFv0SFWwAqzLLJRUZBC",
+          "title": "I Was Going Somewhere With This",
+          "artists": [
+            "Chris Rewired"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6OrBlnGw7D5vEbacxjo6Uo",
+          "title": "Tweet Yourself Right",
+          "artists": [
+            "Reggie Watts"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3o4rFszz6sGzNS9ZBOLtTJ",
+          "title": "The Alice's Restaurant Multi-Colored Rainbow Roach Affair",
+          "artists": [
+            "Arlo Guthrie"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2RNavZHU9IaAhGmqJ2Nbyh",
+          "title": "Mountain",
+          "artists": [
+            "juglitter"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6BSpk93XTt2CJ7gpROG6zU",
+          "title": "The Next Rap God 2",
+          "artists": [
+            "Dax"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0FsGTdZLwYyn47497YQJOQ",
+          "title": "Political Stray",
+          "artists": [
+            "Corruptitated"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Fad Gadget Collapsing New People (12' Version)"
+      ],
+      "replay_query": "Fad Gadget Collapsing New People (12' Version)",
+      "hints": [
+        {
+          "title": "Collapsing New People",
+          "artists": [
+            "Fad Gadget"
+          ],
+          "id": "1Gl6hl9aROxra536kT0Zz3",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Collapsing New People - Berlin Mix",
+          "artists": [
+            "Fad Gadget"
+          ],
+          "id": "1dAnQEzmV2bKIBByeeYLHA",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Collapsing New People",
+          "artists": [
+            "Fad Gadget"
+          ],
+          "id": "018l4V7OfOcDHm7uo7sBbY",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Collapsing New People",
+          "artists": [
+            "Fad Gadget"
+          ],
+          "id": "4negPUdiz4GrMdqfy2AWct",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Fad Gadget Collapsing New People (12' Version)"
+      ],
+      "at": 1798758207,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798761807
   }
 ]
