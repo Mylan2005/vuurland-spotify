@@ -379433,12 +379433,6 @@
     "_v116_fifo_seq": 91388
   },
   {
-    "artist": "Vive la Fete",
-    "title": "La Verite - Radio Edit",
-    "source": "caprice_synthpop",
-    "_v116_fifo_seq": 91391
-  },
-  {
     "artist": "Avoure",
     "title": "Aura",
     "source": "sunshine_peaceful_beats",
@@ -855156,5 +855150,143 @@
     "title": "Stay Gold",
     "source": "soma_groove_salad_2",
     "_v116_fifo_seq": 164191
+  },
+  {
+    "artist": "Vive la Fete",
+    "title": "La Verite - Radio Edit",
+    "source": "caprice_synthpop",
+    "_v116_fifo_seq": 91391,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7BM7fTduvprhiq0VIB8Q1G",
+          "title": "La Vérité - Live in Lokeren '26",
+          "artists": [
+            "Vive La Fête"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "2TDABeNBdiCDhRIK1xDpUj",
+          "title": "La Vérité",
+          "artists": [
+            "Vive La Fête"
+          ],
+          "reason": "version_fallback_identity"
+        },
+        {
+          "id": "3NXECMwI60ae5pxOJc28Yt",
+          "title": "Touche Pas",
+          "artists": [
+            "Vive La Fête"
+          ],
+          "reason": "version_fallback_identity"
+        },
+        {
+          "id": "1a9dva86uoh3JZVfa4tJtW",
+          "title": "Vive La Fête",
+          "artists": [
+            "Ymke"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3I5NzoVIeavqHdT7Qbl9gw",
+          "title": "Traantjes",
+          "artists": [
+            "Zwangere Guy",
+            "Sef"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2o4NbdzXSpy0b6cLBLPqwL",
+          "title": "Traantjes",
+          "artists": [
+            "Zwangere Guy",
+            "Sef"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "72turotC0y5VI0W3VMAcwj",
+          "title": "Vive ma liberté",
+          "artists": [
+            "Arno"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6y20BV5L33R8YXM0YuI38N",
+          "title": "No One Knows",
+          "artists": [
+            "Queens of the Stone Age"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ANe5axUt4qd4jljLvHiuk",
+          "title": "Le jour après la fin du monde",
+          "artists": [
+            "Corneille"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "38tLgv6yLNyFENttYkwAnS",
+          "title": "SOLDAT D'ÉLITE",
+          "artists": [
+            "B.B. Jacques"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Vive la Fete \"La Verite\" radio edit"
+      ],
+      "replay_query": "Vive la Fete \"La Verite\" radio edit",
+      "hints": [
+        {
+          "title": "La Vérité - Live in Lokeren '26",
+          "artists": [
+            "Vive La Fête"
+          ],
+          "id": "7BM7fTduvprhiq0VIB8Q1G",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "La Vérité",
+          "artists": [
+            "Vive La Fête"
+          ],
+          "id": "2TDABeNBdiCDhRIK1xDpUj",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Touche Pas",
+          "artists": [
+            "Vive La Fête"
+          ],
+          "id": "3NXECMwI60ae5pxOJc28Yt",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Vive la Fete \"La Verite\" radio edit"
+      ],
+      "at": 1798786431,
+      "reason": "identity_found_other_guard"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798790031
   }
 ]
