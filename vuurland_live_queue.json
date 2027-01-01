@@ -125719,12 +125719,6 @@
     "_v116_fifo_seq": 48801
   },
   {
-    "artist": "Last Minute To Jaffna",
-    "title": "Chapter X",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48802
-  },
-  {
     "artist": "Moonlight Breakfast",
     "title": "Rosy Cheeks",
     "source": "flux_lounge",
@@ -873591,13 +873585,6 @@
     "_v116_fifo_seq": 167431
   },
   {
-    "artist": "Year Of No Light",
-    "title": "Saignee/Revelations",
-    "source": "caprice_post_metal",
-    "_v116_fifo_seq": 48048,
-    "_v34_retry_at": 1798820844
-  },
-  {
     "artist": "OLIVER MALCOLM",
     "title": "Runaway",
     "source": "dark_edge",
@@ -894053,5 +894040,158 @@
     "title": "Doll's House",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 170315
+  },
+  {
+    "artist": "Shiny Toy Guns",
+    "title": "If I Lost You",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 170316
+  },
+  {
+    "artist": "Early Day Miners + Unwed Sailor",
+    "title": "Mosaic",
+    "source": "caprice_slowcore",
+    "_v116_fifo_seq": 170317
+  },
+  {
+    "artist": "Year Of No Light",
+    "title": "Saignee/Revelations",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48048,
+    "_v34_retry_at": 1798848129
+  },
+  {
+    "artist": "Last Minute To Jaffna",
+    "title": "Chapter X",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 48802,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6OSTA1Fx4ZzLoQxJ7F84Dy",
+          "title": "Chapter XIV",
+          "artists": [
+            "Last Minute To Jaffna"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "1azf8xRFBYTkaUY0x78lbf",
+          "title": "Chapter XIII",
+          "artists": [
+            "Last Minute To Jaffna"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "24m7IIeb45SuaoA1r36X4r",
+          "title": "Chapter XII",
+          "artists": [
+            "Last Minute To Jaffna"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "2jC9rcIrnWLYvZN6YaM0Nz",
+          "title": "Chapter XXV",
+          "artists": [
+            "Last Minute To Jaffna"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "0izJIYwOoi2Uw5KzbuII5T",
+          "title": "Chapter XXVI",
+          "artists": [
+            "Last Minute To Jaffna"
+          ],
+          "reason": "short_title_threshold"
+        },
+        {
+          "id": "2Ahti69ad2PXClo0RCJqUv",
+          "title": "Chapter XV",
+          "artists": [
+            "Last Minute To Jaffna"
+          ],
+          "reason": "short_title_threshold"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Last Minute To Jaffna\" track:\"Chapter X\""
+      ],
+      "replay_query": "artist:\"Last Minute To Jaffna\" track:\"Chapter X\"",
+      "hints": [
+        {
+          "title": "Chapter XIV",
+          "artists": [
+            "Last Minute To Jaffna"
+          ],
+          "id": "6OSTA1Fx4ZzLoQxJ7F84Dy",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Chapter XIII",
+          "artists": [
+            "Last Minute To Jaffna"
+          ],
+          "id": "1azf8xRFBYTkaUY0x78lbf",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Chapter XII",
+          "artists": [
+            "Last Minute To Jaffna"
+          ],
+          "id": "24m7IIeb45SuaoA1r36X4r",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Chapter XXV",
+          "artists": [
+            "Last Minute To Jaffna"
+          ],
+          "id": "2jC9rcIrnWLYvZN6YaM0Nz",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Chapter XXVI",
+          "artists": [
+            "Last Minute To Jaffna"
+          ],
+          "id": "0izJIYwOoi2Uw5KzbuII5T",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Chapter XV",
+          "artists": [
+            "Last Minute To Jaffna"
+          ],
+          "id": "2Ahti69ad2PXClo0RCJqUv",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"Last Minute To Jaffna\" track:\"Chapter X\""
+      ],
+      "at": 1798844536,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798848136
   }
 ]
