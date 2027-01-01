@@ -362456,12 +362456,6 @@
     "_v116_fifo_seq": 87520
   },
   {
-    "artist": "H.I.M.",
-    "title": "Rendezvous with Anus [El Presidente Version]",
-    "source": "laut_fm_placebo_radio",
-    "_v116_fifo_seq": 87521
-  },
-  {
     "artist": "Badflower",
     "title": "The Jester",
     "source": "laut_fm_nothing_but_thieves_radio",
@@ -809605,12 +809599,6 @@
     "_v116_fifo_seq": 157742
   },
   {
-    "artist": "The Smashing Pumpkins",
-    "title": "1979",
-    "source": "laut_fm_placebo_radio",
-    "_v116_fifo_seq": 157743
-  },
-  {
     "artist": "Peter Grummich",
     "title": "Kimono",
     "source": "soma_space_station",
@@ -881171,5 +881159,131 @@
     "title": "Goodbye",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 168331
+  },
+  {
+    "artist": "18 Carat Affair",
+    "title": "107.3",
+    "source": "caprice_chillwave",
+    "_v116_fifo_seq": 168332
+  },
+  {
+    "artist": "Agnes Obel",
+    "title": "Run Cried the Crawling",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 168333
+  },
+  {
+    "artist": "Marc Gartman",
+    "title": "Luf Kanh Brhak Ur Hrt",
+    "source": "caprice_slowcore",
+    "_v116_fifo_seq": 168334
+  },
+  {
+    "artist": "H.I.M.",
+    "title": "Rendezvous with Anus [El Presidente Version]",
+    "source": "laut_fm_placebo_radio",
+    "_v116_fifo_seq": 87521,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Eob4vmlBF2GBk6soMRfOc",
+          "title": "Producelast - Radio Edit",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "339misIviujFlPSkWvmxjC",
+          "title": "Crowd",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6YMPu36VGIknb8Ey1ohW3j",
+          "title": "Loca (feat. Dizzee Rascal)",
+          "artists": [
+            "Shakira",
+            "Dizzee Rascal"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2Sk7RnSVAQGcTovlJQ5FD1",
+          "title": "Loca (feat. Dizzee Rascal) - Freemasons Radio Edit",
+          "artists": [
+            "Shakira",
+            "Dizzee Rascal",
+            "Freemasons"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4wWddaStqsjdHbuoMFhj6l",
+          "title": "H.G.T.V. Freestyle",
+          "artists": [
+            "Pusha T"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3G2o85wI9MEEY2P2ftNFjq",
+          "title": "Bottles of Beer",
+          "artists": [
+            "Your Favorite Martian"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "77jTkbdg9WjylK4koc0vUe",
+          "title": "Remember (A Tribute to the Expos)",
+          "artists": [
+            "Annakin Slayd"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5QhM73ziCOxsnzXzddX8A2",
+          "title": "Mi Valle",
+          "artists": [
+            "GEO"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Rendezvous with Anus [El Presidente Version] H.I.M."
+      ],
+      "replay_query": "Rendezvous with Anus [El Presidente Version] H.I.M.",
+      "hints": [],
+      "queries": [
+        "Rendezvous with Anus [El Presidente Version] H.I.M."
+      ],
+      "at": 1798825477,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798829077
   }
 ]
