@@ -292842,12 +292842,6 @@
     "_v116_fifo_seq": 75273
   },
   {
-    "artist": "This Town Needs Guns",
-    "title": "Pig",
-    "source": "caprice_indie_rock",
-    "_v116_fifo_seq": 75280
-  },
-  {
     "artist": "Jeremy Passion",
     "title": "Better",
     "source": "black_corvette",
@@ -878040,5 +878034,115 @@
     "title": "In Dir",
     "source": "caprice_synthpop",
     "_v116_fifo_seq": 167832
+  },
+  {
+    "artist": "White Magic",
+    "title": "All the World Wept",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 167833
+  },
+  {
+    "artist": "Sea Oleena",
+    "title": "Lull",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 167834
+  },
+  {
+    "artist": "Death Loves Veronica",
+    "title": "Whore",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 167835
+  },
+  {
+    "artist": "Message",
+    "title": "The Rope",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 167836
+  },
+  {
+    "artist": "BB Brunes",
+    "title": "Aficionado",
+    "source": "laut_fm_indieandmore",
+    "_v116_fifo_seq": 167837
+  },
+  {
+    "artist": "Mauxuam",
+    "title": "Wiggly Things",
+    "source": "caprice_idm_ambient",
+    "_v116_fifo_seq": 167838
+  },
+  {
+    "artist": "Peter Pearson",
+    "title": "Seeing in the Dawn (Original Mix)",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 167839
+  },
+  {
+    "artist": "Tim McMorris",
+    "title": "It's a Beautiful Day",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 167840
+  },
+  {
+    "artist": "This Town Needs Guns",
+    "title": "Pig",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 75280,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1gM2UO1R0aPVovhri0LSMj",
+          "title": "Pig",
+          "artists": [
+            "TTNG"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2oh5cEYghVEiggIdTKV88x",
+          "title": "Pig - Acoustic",
+          "artists": [
+            "TTNG"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"This Town Needs Guns\" track:\"Pig\""
+      ],
+      "replay_query": "artist:\"This Town Needs Guns\" track:\"Pig\"",
+      "hints": [
+        {
+          "title": "Pig",
+          "artists": [
+            "TTNG"
+          ],
+          "id": "1gM2UO1R0aPVovhri0LSMj",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Pig - Acoustic",
+          "artists": [
+            "TTNG"
+          ],
+          "id": "2oh5cEYghVEiggIdTKV88x",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "artist:\"This Town Needs Guns\" track:\"Pig\""
+      ],
+      "at": 1798821090,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798824690
   }
 ]
