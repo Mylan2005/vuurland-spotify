@@ -378902,12 +378902,6 @@
     "_v116_fifo_seq": 91606
   },
   {
-    "artist": "ASP",
-    "title": "Eisige Wirklichkeit [Contra Uermes version]",
-    "source": "caprice_gothic_rock",
-    "_v116_fifo_seq": 91607
-  },
-  {
     "artist": "OK Go",
     "title": "Return (Live at Tipitina's Uptown: New Orleans, LA, 11/6/10)",
     "source": "caprice_indie_twee",
@@ -889814,5 +889808,109 @@
     "title": "Prelude To Breakfast",
     "source": "soma_groove_salad_2",
     "_v116_fifo_seq": 169648
+  },
+  {
+    "artist": "Tom Verlaine",
+    "title": "Rotation",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 169649
+  },
+  {
+    "artist": "Mark Farina",
+    "title": "Midnight Calling (From Vol. 1)",
+    "source": "dirty_radio",
+    "_v116_fifo_seq": 169650
+  },
+  {
+    "artist": "ABSOLUTE.",
+    "title": "String Theory (121 Breaks Mix)",
+    "source": "dirty_radio",
+    "_v116_fifo_seq": 169651
+  },
+  {
+    "artist": "Hot Chip",
+    "title": "Melody of Love (Adelphi Music Factory 'Time To Bring Peace' Remix)",
+    "source": "dirty_radio",
+    "_v116_fifo_seq": 169652
+  },
+  {
+    "artist": "St. Vincent",
+    "title": "Dancing With a Ghost (Pearson Sound Remix)",
+    "source": "dirty_radio",
+    "_v116_fifo_seq": 169653
+  },
+  {
+    "artist": "Annie",
+    "title": "Hey Annie",
+    "source": "caprice_synthpop",
+    "_v116_fifo_seq": 169654
+  },
+  {
+    "artist": "ASP",
+    "title": "Eisige Wirklichkeit [Contra Uermes version]",
+    "source": "caprice_gothic_rock",
+    "_v116_fifo_seq": 91607,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4RhMcDuLC8JIbzbZfnNhap",
+          "title": "Eisige Wirklichkeit - Contra Uermes Version",
+          "artists": [
+            "ASP"
+          ],
+          "reason": "named_version_identity"
+        },
+        {
+          "id": "6vhaQlAB0f6pcwgEM2fZHr",
+          "title": "Alles Moet Kapot",
+          "artists": [
+            "Belgian Asociality"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "62WXkSlvF3uiHeRYgjVkze",
+          "title": "control",
+          "artists": [
+            "Warhaus"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1W0Ddj7ttF56JDpb1S86ab",
+          "title": "Het Is Gedaan",
+          "artists": [
+            "Belgian Asociality"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Eisige Wirklichkeit [Contra Uermes version] ASP"
+      ],
+      "replay_query": "Eisige Wirklichkeit [Contra Uermes version] ASP",
+      "hints": [
+        {
+          "title": "Eisige Wirklichkeit - Contra Uermes Version",
+          "artists": [
+            "ASP"
+          ],
+          "id": "4RhMcDuLC8JIbzbZfnNhap",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Eisige Wirklichkeit [Contra Uermes version] ASP"
+      ],
+      "at": 1798838013,
+      "reason": "identity_found_other_guard"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798841613
   }
 ]
