@@ -555867,111 +555867,6 @@
     "_v116_fifo_seq": 119259
   },
   {
-    "artist": "Tallest Man On Earth",
-    "title": "Weather Of A Killing Kind",
-    "source": "laut_fm_tallest_man_on_earth",
-    "_v116_fifo_seq": 91867,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "5YlLH9NhkYJyLsdYvNTqHr",
-          "title": "Weather Girl",
-          "artists": [
-            "Trixie Whitley"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4ZNLCYJzz8fct8HXZOw1SI",
-          "title": "Chemical",
-          "artists": [
-            "Dead Man Ray"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1M4DLMsOQOrBxY8Qiq6kzE",
-          "title": "Scars",
-          "artists": [
-            "Stan Van Samang"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2tpvzi1hHp8RLkI7nUZzgP",
-          "title": "Touching Stone",
-          "artists": [
-            "J Flynn"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5mbbTVHb8grXHGZPJr3raB",
-          "title": "Seven Horses In The Sky",
-          "artists": [
-            "The Pebbles"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4YgB2EQVdJwgIbYK3dGuFj",
-          "title": "Think About the Way",
-          "artists": [
-            "Ice Mc"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5LYiARL5og03dtiBfdUHHp",
-          "title": "Heavens To Betsy",
-          "artists": [
-            "Jackson Dean"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "09HIVvGv0Cdy0C9smiirlq",
-          "title": "I Wanna Know",
-          "artists": [
-            "Joe"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "30UxZNBiIyNT5YjnC8QvmK",
-          "title": "Addicted To This Lie",
-          "artists": [
-            "Martina Vince"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3Kau8kqGjHVF43Q7TNtt6l",
-          "title": "Any Man Of Mine",
-          "artists": [
-            "Shania Twain"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "request_kind": "search",
-      "v272_queries": [
-        "Weather Of A Killing Kind Tallest Man"
-      ],
-      "replay_query": "Weather Of A Killing Kind Tallest Man",
-      "hints": [],
-      "queries": [
-        "Weather Of A Killing Kind Tallest Man"
-      ],
-      "at": 1798410771,
-      "reason": "neither_identity_found"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1798414371
-  },
-  {
     "artist": "Mood Rings",
     "title": "Hollow Dye (Defected Crystal)",
     "source": "caprice_shoegaze",
@@ -876367,12 +876262,6 @@
     "_v116_fifo_seq": 167746
   },
   {
-    "artist": "Laura Marling",
-    "title": "Devil's Spoke",
-    "source": "laut_fm_tallest_man_on_earth",
-    "_v116_fifo_seq": 167747
-  },
-  {
     "artist": "TENDER",
     "title": "Living",
     "source": "dark_edge",
@@ -890545,5 +890434,69 @@
     "title": "Tree Shadow (alt. version)",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 169743
+  },
+  {
+    "artist": "White Heaven",
+    "title": "4 Hours (In the Afternoon)",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 169744
+  },
+  {
+    "artist": "Dense & Fourth Dimension",
+    "title": "Dawn",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 169745
+  },
+  {
+    "artist": "Echo Grid",
+    "title": "Insomnia",
+    "source": "caprice_idm_ambient",
+    "_v116_fifo_seq": 169746
+  },
+  {
+    "artist": "Tallest Man On Earth",
+    "title": "Weather Of A Killing Kind",
+    "source": "laut_fm_tallest_man_on_earth",
+    "_v116_fifo_seq": 91867,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5ZDhO0qA8CUcVieTWYlcsW",
+          "title": "Weather of a Killing Kind",
+          "artists": [
+            "Yield the Ghost"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "v325_bounded_learning",
+      "request_kind": "search",
+      "v272_queries": [
+        "Weather Of A Killing Kind Tallest Man",
+        "track:\"Weather Of A Killing Kind\""
+      ],
+      "replay_query": "track:\"Weather Of A Killing Kind\"",
+      "hints": [
+        {
+          "title": "Weather of a Killing Kind",
+          "artists": [
+            "Yield the Ghost"
+          ],
+          "id": "5ZDhO0qA8CUcVieTWYlcsW",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Weather Of A Killing Kind Tallest Man",
+        "track:\"Weather Of A Killing Kind\""
+      ],
+      "at": 1798838945,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1798860545
   }
 ]
