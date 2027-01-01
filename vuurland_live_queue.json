@@ -383191,12 +383191,6 @@
     "_v116_fifo_seq": 91976
   },
   {
-    "artist": "Florida Rains",
-    "title": "Red Swingline",
-    "source": "soma_fluid",
-    "_v116_fifo_seq": 91977
-  },
-  {
     "artist": "Neil On Impression",
     "title": "The Perfect Tango",
     "source": "caprice_post_rock",
@@ -842857,5 +842851,139 @@
     "title": "Moving To New York (Kyte Remix)",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 162190
+  },
+  {
+    "artist": "Film School",
+    "title": "Time To Listen",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 162191
+  },
+  {
+    "artist": "Shed Seven",
+    "title": "Enemies & Friends",
+    "source": "caprice_britpop",
+    "_v116_fifo_seq": 162192
+  },
+  {
+    "artist": "The Lover Speaks",
+    "title": "Of Tears",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 162193
+  },
+  {
+    "artist": "Ugress",
+    "title": "Cloister Collapse",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 162194
+  },
+  {
+    "artist": "Florida Rains",
+    "title": "Red Swingline",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 91977,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "5Vd9RvvGZh3Fab437BR3Qj",
+          "title": "Florida Sun",
+          "artists": [
+            "Brylo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3se7GkWeQSKwTeBxvdlXWS",
+          "title": "Global Warming",
+          "artists": [
+            "Yeek"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2R1ai42gzeNgpuf4tL80bP",
+          "title": "Rocketman Remix feat. Kodak Black",
+          "artists": [
+            "Boosie Badazz",
+            "Jeezy",
+            "Kodak Black"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "79yc8GrJIlG0OdWK3ilI5T",
+          "title": "Rocketman feat. Kodak Black - Remix",
+          "artists": [
+            "Boosie Badazz & Jeezy",
+            "Boosie Badazz",
+            "Jeezy",
+            "Kodak Black"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5sjqoP7oAzy2pbZbceu8E5",
+          "title": "Somewhere Between 10 & 20",
+          "artists": [
+            "Christopher Sandoval"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1brbVGpsLmRhx3wb3FJC0V",
+          "title": "Joy Ride",
+          "artists": [
+            "Joshy K"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5539JeOGnpgumpXGYnuzQ4",
+          "title": "Joy Ride",
+          "artists": [
+            "Joshy K"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0dYubYVmRFH4FDnQ13lCjf",
+          "title": "Somewhere Between 10 and 20",
+          "artists": [
+            "Christopher Sandoval"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5olEVMDttPK7MqKfkTlDiN",
+          "title": "Somewhere Between 10 and 20",
+          "artists": [
+            "Christopher Sandoval"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5TIu11INcA5VmDLuSNX1Us",
+          "title": "Peach Faygo",
+          "artists": [
+            "Jimmy Britnell"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Florida Rains Red Swingline"
+      ],
+      "replay_query": "Florida Rains Red Swingline",
+      "hints": [],
+      "queries": [
+        "Florida Rains Red Swingline"
+      ],
+      "at": 1798767690,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798771290
   }
 ]
