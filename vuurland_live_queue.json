@@ -359500,12 +359500,6 @@
     "_v116_fifo_seq": 86848
   },
   {
-    "artist": "New Order",
-    "title": "Temptation (Original 7'' Version)",
-    "source": "laut_fm_depeche_mode_radio",
-    "_v116_fifo_seq": 86850
-  },
-  {
     "artist": "Moses Sumney",
     "title": "Seeds",
     "source": "laut_fm_jeff_buckley_radio",
@@ -881789,5 +881783,134 @@
     "title": "The Swan",
     "source": "soma_groove_salad_2",
     "_v116_fifo_seq": 168422
+  },
+  {
+    "artist": "Shayfer James",
+    "title": "Diggin' Up Hatchets",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 168423
+  },
+  {
+    "artist": "Suede",
+    "title": "The 2 Of Us",
+    "source": "caprice_britpop",
+    "_v116_fifo_seq": 168424
+  },
+  {
+    "artist": "New Order",
+    "title": "Temptation (Original 7'' Version)",
+    "source": "laut_fm_depeche_mode_radio",
+    "_v116_fifo_seq": 86850,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2oKmhA5u0DksQqImsvo0PM",
+          "title": "Temptation (7\" Version)",
+          "artists": [
+            "New Order"
+          ],
+          "reason": "named_variant_mismatch"
+        },
+        {
+          "id": "2nEqkD7AogFzSZOzhnXQrG",
+          "title": "Suspicion (Remaster)",
+          "artists": [
+            "TOY"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7eCMcfknN0KkonGQPmRDSp",
+          "title": "Forget Me Now",
+          "artists": [
+            "POLIÇA"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0Ac4sXn5Poy2x3qURwNhcl",
+          "title": "Fire - Conversation",
+          "artists": [
+            "Alison Moyet"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5CRHesnBGFewwfwzzyI7I6",
+          "title": "continuation changes what continues",
+          "artists": [
+            "Herclueless"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0mbBd1VB6PHPLTmXTaz93r",
+          "title": "The New Man",
+          "artists": [
+            "Irradiant"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2l6nZokiBjpvTyYnmoz4gl",
+          "title": "Fire (Conversation)",
+          "artists": [
+            "Alison Moyet"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7bDZqzktQjesoNxPe5EGfW",
+          "title": "Quantum Leap Year",
+          "artists": [
+            "GODDAMN GOTHS ON METH",
+            "Dang Demon Ghost Moth"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "New Order Temptation (Original 7'' Version)"
+      ],
+      "replay_query": "New Order Temptation (Original 7'' Version)",
+      "hints": [
+        {
+          "title": "Temptation (7\" Version)",
+          "artists": [
+            "New Order"
+          ],
+          "id": "2oKmhA5u0DksQqImsvo0PM",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "New Order Temptation (Original 7'' Version)"
+      ],
+      "at": 1798826290,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798829890
   }
 ]
