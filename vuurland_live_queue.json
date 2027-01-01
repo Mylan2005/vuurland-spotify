@@ -365935,12 +365935,6 @@
     "_v116_fifo_seq": 88328
   },
   {
-    "artist": "Technotronic",
-    "title": "Pump up the jam (Razormaid Mix)",
-    "source": "laut_fm_planet80s",
-    "_v116_fifo_seq": 88332
-  },
-  {
     "artist": "Dead Leaf Echo",
     "title": "Thought Talk",
     "source": "caprice_shoegaze",
@@ -857815,12 +857809,6 @@
     "_v116_fifo_seq": 164814
   },
   {
-    "artist": "Xymox",
-    "title": "Imagination",
-    "source": "laut_fm_planet80s",
-    "_v116_fifo_seq": 164815
-  },
-  {
     "artist": "Quantic",
     "title": "Fresh Rhythm",
     "source": "soma_groove_salad_2",
@@ -870072,5 +870060,175 @@
     "title": "Ghosts",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 166578
+  },
+  {
+    "artist": "69 Jazzfunkclassics",
+    "title": "Ladies And Gentlemen",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 166579
+  },
+  {
+    "artist": "Longwave",
+    "title": "Great Northwest",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 166580
+  },
+  {
+    "artist": "a-ha",
+    "title": "Memorial Beach",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 166581
+  },
+  {
+    "artist": "Technotronic",
+    "title": "Pump up the jam (Razormaid Mix)",
+    "source": "laut_fm_planet80s",
+    "_v116_fifo_seq": 88332,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "21qnJAMtzC6S5SESuqQLEK",
+          "title": "Pump Up The Jam",
+          "artists": [
+            "Technotronic"
+          ],
+          "reason": "mix_original_full_title_guard"
+        },
+        {
+          "id": "0UAEHlFR79k9CJvknSGUNf",
+          "title": "Pump Up The Jam - Edit",
+          "artists": [
+            "Technotronic",
+            "Felly"
+          ],
+          "reason": "version_not_allowed"
+        },
+        {
+          "id": "5DsWreZuo87rPWo0T21CT8",
+          "title": "Pump Up The Jam",
+          "artists": [
+            "Technotronic"
+          ],
+          "reason": "mix_original_full_title_guard"
+        },
+        {
+          "id": "6b5gaDGd1zlJtCM873Q23D",
+          "title": "Pump Up The Jam - NightFunk Remix",
+          "artists": [
+            "Technotronic",
+            "NightFunk"
+          ],
+          "reason": "performance_modifiers"
+        },
+        {
+          "id": "3wLPRjw2XQpmowqXUXb3UF",
+          "title": "Get Up (Rattle) [feat. Far East Movement] - Vocal Edit",
+          "artists": [
+            "Bingo Players",
+            "Far East Movement"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3bu6Gu2lzm9VEoab1za8BM",
+          "title": "Get Up (Rattle) [feat. Far East Movement] - Vocal Edit",
+          "artists": [
+            "Bingo Players",
+            "Far East Movement"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3WZF00QrzMu6bd6UlxJr2s",
+          "title": "Virtual Zone - Tom Boonen Remix",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ZDL1Ap2Mwhk5xhmQ41Ei2",
+          "title": "Boom! Shake the Room",
+          "artists": [
+            "DJ Jazzy Jeff & The Fresh Prince"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Pump up the jam (Razormaid Mix) Technotronic"
+      ],
+      "replay_query": "Pump up the jam (Razormaid Mix) Technotronic",
+      "hints": [
+        {
+          "title": "Pump Up The Jam",
+          "artists": [
+            "Technotronic"
+          ],
+          "id": "21qnJAMtzC6S5SESuqQLEK",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Pump Up The Jam - Edit",
+          "artists": [
+            "Technotronic",
+            "Felly"
+          ],
+          "id": "0UAEHlFR79k9CJvknSGUNf",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Pump Up The Jam",
+          "artists": [
+            "Technotronic"
+          ],
+          "id": "5DsWreZuo87rPWo0T21CT8",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Pump Up The Jam - NightFunk Remix",
+          "artists": [
+            "Technotronic",
+            "NightFunk"
+          ],
+          "id": "6b5gaDGd1zlJtCM873Q23D",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Pump up the jam (Razormaid Mix) Technotronic"
+      ],
+      "at": 1798809077,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798812677
   }
 ]
