@@ -293590,12 +293590,6 @@
     "_v116_fifo_seq": 75463
   },
   {
-    "artist": "Dvar",
-    "title": "Yas Haar",
-    "source": "caprice_darkwave",
-    "_v116_fifo_seq": 75464
-  },
-  {
     "artist": "Wintry",
     "title": "Voices (FFFC Remix)",
     "source": "caprice_darkwave",
@@ -878312,5 +878306,59 @@
     "title": "Are You Blue Or Are You Blind?",
     "source": "caprice_britpop",
     "_v116_fifo_seq": 167869
+  },
+  {
+    "artist": "Tokyo Shoegazer",
+    "title": "Remains",
+    "source": "big_sonic_heaven",
+    "_v116_fifo_seq": 167870
+  },
+  {
+    "artist": "Mandrake Memorial",
+    "title": "Something In The Air (bonus)",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 167871
+  },
+  {
+    "artist": "Richard Ashcroft The Verve",
+    "title": "A Song For The Lovers",
+    "source": "flux_finest",
+    "_v116_fifo_seq": 167872
+  },
+  {
+    "artist": "Buddha Bar, Achex, Kabmusic, Abbouqi & Ider Prod",
+    "title": "Magwani",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 167873
+  },
+  {
+    "artist": "Mesh",
+    "title": "Open Up the Ground",
+    "source": "caprice_synthpop",
+    "_v116_fifo_seq": 167874
+  },
+  {
+    "artist": "Dvar",
+    "title": "Yas Haar",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 75464,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Dvar\" track:\"Yas Haar\""
+      ],
+      "replay_query": "artist:\"Dvar\" track:\"Yas Haar\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Dvar\" track:\"Yas Haar\""
+      ],
+      "at": 1798821415,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798825015
   }
 ]
