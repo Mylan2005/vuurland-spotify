@@ -878035,12 +878035,6 @@
     "_v116_fifo_seq": 167992
   },
   {
-    "artist": "Fever Ray",
-    "title": "If I Had a Heart (Luca Musto Edition)",
-    "source": "gri_balkon",
-    "_v116_fifo_seq": 167993
-  },
-  {
     "artist": "Love Spirals Downwards",
     "title": "Forgo",
     "source": "caprice_dream_pop",
@@ -885417,14 +885411,6 @@
     "title": "Pileus (Infinite Edit)",
     "source": "caprice_idm_ambient",
     "_v116_fifo_seq": 169112
-  },
-  {
-    "artist": "DAB",
-    "title": "The Blues",
-    "source": "gri_balkon",
-    "_v34_search_variant": 0,
-    "_v270_retry": true,
-    "_v116_fifo_seq": 169113
   },
   {
     "artist": "Jay-Jay Johanson",
@@ -893082,5 +893068,168 @@
     "title": "Magic (No Bunny)",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 170181
+  },
+  {
+    "artist": "Luna",
+    "title": "Sleeping Pill",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 170182
+  },
+  {
+    "artist": "Arrange",
+    "title": "Dark Rooms",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 170183
+  },
+  {
+    "artist": "Moonface",
+    "title": "Shitty City",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 170184
+  },
+  {
+    "artist": "Them",
+    "title": "Square Room",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 170185
+  },
+  {
+    "artist": "Nektar",
+    "title": "Angel",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 170186
+  },
+  {
+    "artist": "Placebo",
+    "title": "Hang On To Your IQ",
+    "source": "laut_fm_herzrasenfm",
+    "_v116_fifo_seq": 170187
+  },
+  {
+    "artist": "Red Flag",
+    "title": "Electromachine",
+    "source": "caprice_synthpop",
+    "_v116_fifo_seq": 170188
+  },
+  {
+    "artist": "DAB",
+    "title": "The Blues",
+    "source": "gri_balkon",
+    "_v34_search_variant": 1,
+    "_v270_retry": true,
+    "_v116_fifo_seq": 169113,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "55snxxF4bHptZKtWcMlssL",
+          "title": "The Blues Ain't Never Gonna Die",
+          "artists": [
+            "Lurupean Dub Stars"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1b9HUmHQCyaSxBGAt0P3ST",
+          "title": "The Blues Ain't Never Gonna Die",
+          "artists": [
+            "Lurupean Dub Stars"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4glPrsjjEkqQNPLOMzfrkW",
+          "title": "When The Blues Come Back Around",
+          "artists": [
+            "Michael DuBois"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "47eMsROrL5EIAjTPP8Nuy3",
+          "title": "St. Louis Blues: The \"St. Louis\" Blues (Arr. C. Norman)",
+          "artists": [
+            "W.C. Handy",
+            "Marion Harris",
+            "Charles A. Prince Orchestra"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5vvCSiWkwfqAryhExD9Svd",
+          "title": "Way Down Where the Blues Began",
+          "artists": [
+            "Edmond Hall",
+            "W.C. Handy",
+            "W.C. Handy's Orchestra"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3l56QzAUGUObZ83NynrWRY",
+          "title": "The Jass - 'Lazy Blues'",
+          "artists": [
+            "Dabney's Band"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2OtHBtrAVDXj9Qi1sFtyuz",
+          "title": "After the Blues",
+          "artists": [
+            "Lily Dabbs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7p9zBrEUkr2X8wg3lr06JE",
+          "title": "I'll Play The Blues For You (feat. J. W. Williams)",
+          "artists": [
+            "Shun Kikuta",
+            "J.W.Williams"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6MWizLqUkYhDMfDoeUKly5",
+          "title": "Born to Play the Blues",
+          "artists": [
+            "Morgan Giosa",
+            "Frank Varela",
+            "Jake Kulak",
+            "Tony Delisio",
+            "Alex Giosa",
+            "Gene Donaldson",
+            "Chris Dabbo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "10QpUT5fSzOlKcPtETn3AF",
+          "title": "Every Day I Have the Blues",
+          "artists": [
+            "Morgan Giosa",
+            "Frank Varela",
+            "Johnny Marino",
+            "Tony Delisio",
+            "Alex Giosa",
+            "Chris Dabbo"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"DAB\" track:\"The Blues\""
+      ],
+      "replay_query": "artist:\"DAB\" track:\"The Blues\"",
+      "hints": [],
+      "queries": [
+        "artist:\"DAB\" track:\"The Blues\""
+      ],
+      "at": 1798843285,
+      "reason": "neither_identity_found"
+    },
+    "_v34_retry_at": 1798846885
   }
 ]
