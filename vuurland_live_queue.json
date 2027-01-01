@@ -293243,12 +293243,6 @@
     "_v116_fifo_seq": 75390
   },
   {
-    "artist": "As In We",
-    "title": "Three For All",
-    "source": "caprice_math_rock",
-    "_v116_fifo_seq": 75395
-  },
-  {
     "artist": "Spidergawd",
     "title": "Into Tomorrow",
     "source": "caprice_psychedelic_rock",
@@ -878414,5 +878408,151 @@
     "title": "Innocent",
     "source": "caprice_gothic_rock",
     "_v116_fifo_seq": 167883
+  },
+  {
+    "artist": "Purity Ring",
+    "title": "Watersong",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 167884
+  },
+  {
+    "artist": "Sharktank",
+    "title": "For Myself",
+    "source": "flux_finest",
+    "_v116_fifo_seq": 167885
+  },
+  {
+    "artist": "Noel Gallagher's High Flying Birds",
+    "title": "Wandering Star",
+    "source": "caprice_britpop",
+    "_v116_fifo_seq": 167886
+  },
+  {
+    "artist": "Lars Leonhard",
+    "title": "Spaceflight",
+    "source": "soma_synphaera",
+    "_v116_fifo_seq": 167887
+  },
+  {
+    "artist": "Jens Buchert",
+    "title": "Smoorland",
+    "source": "soma_groove_salad_2",
+    "_v116_fifo_seq": 167888
+  },
+  {
+    "artist": "As In We",
+    "title": "Three For All",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 75395,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "6nkPt5LUQRtX15aW1xAL8Y",
+          "title": "Three German Dances, K.605: No. 3 in C, Trio \"Die Schlittenfahrt\"",
+          "artists": [
+            "Wolfgang Amadeus Mozart",
+            "Academy of St. Martin in the Fields",
+            "Sir Neville Marriner"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Ye4niSXscwpj4smkb5ioO",
+          "title": "Symphony No. 6 in F Major, Op. 68, \"Pastorale\": I. Allegro ma non troppo, \"Awakening of cheerful feelings on arriving in the countryside\"",
+          "artists": [
+            "Ludwig van Beethoven",
+            "Yo-Yo Ma",
+            "Emanuel Ax",
+            "Leonidas Kavakos"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0aBXUYZnPGercCeyjriEtl",
+          "title": "Three From Two",
+          "artists": [
+            "Khruangbin"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2kTEVwP9rWegoqCu5gIG51",
+          "title": "Cello Sonata in G Minor, Op. 19: II. Allegro Scherzando (Transc. for Cello And Three Marimbas by Nicolas Cousin)",
+          "artists": [
+            "Sergei Rachmaninoff",
+            "Trio SR9",
+            "Astrig Siranossian"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "20xzsllmLzt5PNqZIrYQ6h",
+          "title": "Concerto for 2 Keyboards in C Minor, Bwv 1062: III. Allegro assai",
+          "artists": [
+            "Johann Sebastian Bach",
+            "Michael Behringer",
+            "Robert Hill",
+            "Cologne Chamber Orchestra",
+            "Helmut Müller-Brühl"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0zLClc0emc6qUeV1p5nc99",
+          "title": "No More Parties In LA",
+          "artists": [
+            "Kanye West"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6GyEbkODJvWcySV1Mp6GPt",
+          "title": "Pruno",
+          "artists": [
+            "Stone Temple Pilots"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4qKhD5m91YB7IP7kUsDJCA",
+          "title": "Apartment 419",
+          "artists": [
+            "Laila!"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ixXNFA2GellJKbQwL0WfS",
+          "title": "All For One",
+          "artists": [
+            "ArtiPhakt"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0IPiRoKrhs0D4VBcjjI7jg",
+          "title": "All For One",
+          "artists": [
+            "ArtiPhakt"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Three For All As In"
+      ],
+      "replay_query": "Three For All As In",
+      "hints": [],
+      "queries": [
+        "Three For All As In"
+      ],
+      "at": 1798821579,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798825179
   }
 ]
