@@ -421088,12 +421088,6 @@
     "_v116_fifo_seq": 98354
   },
   {
-    "artist": "Abfall",
-    "title": "Es Wirft Mich [Tape Master]",
-    "source": "kexp_mechanical_breakdown",
-    "_v116_fifo_seq": 98358
-  },
-  {
     "artist": "Velvet Condom",
     "title": "Ice Disco",
     "source": "caprice_shoegaze",
@@ -876922,5 +876916,124 @@
     "title": "I Didn't Think Your Kiss Would Affect Me",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 167691
+  },
+  {
+    "artist": "Kooma",
+    "title": "Wave After Wave",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 167692
+  },
+  {
+    "artist": "Billy Squier",
+    "title": "My Kinda Lover",
+    "source": "laut_fm_rockthefolk",
+    "_v116_fifo_seq": 167693
+  },
+  {
+    "artist": "Abfall",
+    "title": "Es Wirft Mich [Tape Master]",
+    "source": "kexp_mechanical_breakdown",
+    "_v116_fifo_seq": 98358,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0mydUN9EhC55Hek8bqxYWG",
+          "title": "End of the Line",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6LKIm6ZSRijMSAuIBQEawW",
+          "title": "Lotus Eater - Radio Edit",
+          "artists": [
+            "Zippora",
+            "DJ Philip"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1oeEI7sdMWE9gq2yWebhry",
+          "title": "Mutter Natur",
+          "artists": [
+            "Suzan Zahide"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0sPTgEeRy6HD4rIkoRBJzM",
+          "title": "Karten",
+          "artists": [
+            "Kuba"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6cDSV3misih5Jt0fXGpgG8",
+          "title": "Mbappe",
+          "artists": [
+            "LuckyLucc"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5q5cla4yyT6ILDFe4vR1FC",
+          "title": "Breakeven",
+          "artists": [
+            "Höhenflug"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "75a1WHWRsLAd4riWeGTvhE",
+          "title": "Samy Deluxe, Pt. II",
+          "artists": [
+            "Dynamite Deluxe"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6WsR7jKdRMrRW8c3eyVt98",
+          "title": "Wenn Sie Dich Nicht Mehr Brauchen",
+          "artists": [
+            "Olli Pa"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3U8qpe20AdOAhPp6GxYCeE",
+          "title": "Luzern",
+          "artists": [
+            "Enver Lezi",
+            "Chanel Lynn"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Es Wirft Mich [Tape Master] Abfall"
+      ],
+      "replay_query": "Es Wirft Mich [Tape Master] Abfall",
+      "hints": [],
+      "queries": [
+        "Es Wirft Mich [Tape Master] Abfall"
+      ],
+      "at": 1798819797,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798823397
   }
 ]
