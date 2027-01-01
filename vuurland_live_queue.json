@@ -24387,12 +24387,6 @@
     "_v116_fifo_seq": 29248
   },
   {
-    "artist": "John Yoko",
-    "title": "Lali Puna - Morning Paper",
-    "source": "indie_select",
-    "_v116_fifo_seq": 29249
-  },
-  {
     "artist": "Bathrobe",
     "title": "Mori",
     "source": "dkfm_shoegaze",
@@ -798782,12 +798776,6 @@
     "_v116_fifo_seq": 156222
   },
   {
-    "artist": "Villagers",
-    "title": "A Trick of the Light (Bibio Remix)",
-    "source": "indie_select",
-    "_v116_fifo_seq": 156223
-  },
-  {
     "artist": "strange bodies",
     "title": "you",
     "source": "dkfm_shoegaze",
@@ -824398,12 +824386,6 @@
     "_v116_fifo_seq": 160026
   },
   {
-    "artist": "Michael Brook& Pieter Nooten",
-    "title": "Searching",
-    "source": "indie_select",
-    "_v116_fifo_seq": 160027
-  },
-  {
     "artist": "M83",
     "title": "Last Saturday",
     "source": "caprice_shoegaze",
@@ -837622,12 +837604,6 @@
     "_v116_fifo_seq": 161923
   },
   {
-    "artist": "The Joy Formidable",
-    "title": "I Don't Want To See You Like this",
-    "source": "indie_select",
-    "_v116_fifo_seq": 161924
-  },
-  {
     "artist": "FOG",
     "title": "Acid Dream",
     "source": "dkfm_shoegaze",
@@ -842069,12 +842045,6 @@
     "title": "Mirage of Bliss, Pt. I",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 162626
-  },
-  {
-    "artist": "The Cure",
-    "title": "Love Song",
-    "source": "indie_select",
-    "_v116_fifo_seq": 162627
   },
   {
     "artist": "YOT CLUB",
@@ -892604,5 +892574,81 @@
     "title": "Great Depression",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 170095
+  },
+  {
+    "artist": "Ellie Goulding",
+    "title": "Lights ( Caizzz remix)",
+    "source": "dj_neihtul",
+    "_v116_fifo_seq": 170097
+  },
+  {
+    "artist": "Lorrén",
+    "title": "Tropical Commotion",
+    "source": "black_corvette",
+    "_v116_fifo_seq": 170098
+  },
+  {
+    "artist": "Shigeto",
+    "title": "Lamp Lighting",
+    "source": "soma_groove_salad_2",
+    "_v116_fifo_seq": 170099
+  },
+  {
+    "artist": "John Yoko",
+    "title": "Lali Puna - Morning Paper",
+    "source": "indie_select",
+    "_v116_fifo_seq": 29249,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2V4jY09PHhJpM5hpbHcSKs",
+          "title": "Sleeping Beauty",
+          "artists": [
+            "End of the World",
+            "Epik High"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5iK8aeAYiyd0eZKfpaCdbI",
+          "title": "Sleeping Beauty",
+          "artists": [
+            "PAUL"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "28j9sqpLMjFrbpIexab76n",
+          "title": "Morning Paper",
+          "artists": [
+            "Mia Orchard"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1DZcgXfMaw4eA6wGvjmllq",
+          "title": "Morning Mist",
+          "artists": [
+            "Monty"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "John Yoko Lali Puna Morning Paper"
+      ],
+      "replay_query": "John Yoko Lali Puna Morning Paper",
+      "hints": [],
+      "queries": [
+        "John Yoko Lali Puna Morning Paper"
+      ],
+      "at": 1798842353,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798845953
   }
 ]
