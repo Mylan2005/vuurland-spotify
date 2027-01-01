@@ -292974,12 +292974,6 @@
     "_v116_fifo_seq": 75273
   },
   {
-    "artist": "The Pigeon Detectives",
-    "title": "I'm Not Gonna Take It",
-    "source": "caprice_indie_rock",
-    "_v116_fifo_seq": 75279
-  },
-  {
     "artist": "This Town Needs Guns",
     "title": "Pig",
     "source": "caprice_indie_rock",
@@ -861157,5 +861151,128 @@
     "title": "Tomorrow",
     "source": "caprice_synthpop",
     "_v116_fifo_seq": 165154
+  },
+  {
+    "artist": "Constants",
+    "title": "Austere",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 165155
+  },
+  {
+    "artist": "Goethes Erben",
+    "title": "Nachspiel",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 165156
+  },
+  {
+    "artist": "Mandrake Memorial",
+    "title": "Just A Blur (Version 3)",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 165157
+  },
+  {
+    "artist": "The Pigeon Detectives",
+    "title": "I'm Not Gonna Take It",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 75279,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "0dAn58pe2GWDTlqa2Th4mP",
+          "title": "Babycakes",
+          "artists": [
+            "3 Of A Kind"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0k5aMahuLoaL8Rt8omvRub",
+          "title": "Nothing's Gonna Stop Us Now",
+          "artists": [
+            "Starship"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6dcxtv1LlQkXtwOxIWsSif",
+          "title": "Die For You",
+          "artists": [
+            "From Ashes to New"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3hUSTeZvKBhIq52JC35j4Y",
+          "title": "Rags 'n' Run",
+          "artists": [
+            "Admiral Freebee"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7n3LQeOporTa5MuwvEKeFk",
+          "title": "Nothing's Gonna Stop Us Now",
+          "artists": [
+            "Starship"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6oVxXO5oQ4pTpO8RSnkzvv",
+          "title": "Dress",
+          "artists": [
+            "Taylor Swift"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2PdIo7ewQPuAsP99LVg9uy",
+          "title": "Wrong Way",
+          "artists": [
+            "Sublime"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5mbbTVHb8grXHGZPJr3raB",
+          "title": "Seven Horses In The Sky",
+          "artists": [
+            "The Pebbles"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2xawDSDpOeTSi45sKtSwSZ",
+          "title": "Not Going Anywhere",
+          "artists": [
+            "Berre"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3Dvd1h7ZCRJVKBvIKEytbk",
+          "title": "Not Going Anywhere",
+          "artists": [
+            "Berre"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Pigeon Detectives I'm Not Gonna Take It"
+      ],
+      "replay_query": "Pigeon Detectives I'm Not Gonna Take It",
+      "hints": [],
+      "queries": [
+        "Pigeon Detectives I'm Not Gonna Take It"
+      ],
+      "at": 1798795254,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798798854
   }
 ]
