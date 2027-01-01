@@ -370241,12 +370241,6 @@
     "_v116_fifo_seq": 89449
   },
   {
-    "artist": "Groove Armada",
-    "title": "Insde My Mind (Blue Skies)",
-    "source": "soma_groove_salad_classic",
-    "_v116_fifo_seq": 89451
-  },
-  {
     "artist": "Birdy",
     "title": "Let It All Go",
     "source": "caprice_indie_folk",
@@ -852523,13 +852517,6 @@
     "_v116_fifo_seq": 164014
   },
   {
-    "artist": "Kinema",
-    "title": "Katia",
-    "source": "soma_groove_salad_classic",
-    "_v116_fifo_seq": 89268,
-    "_v34_retry_at": 1798788321
-  },
-  {
     "artist": "Kousuke Ogawa",
     "title": "Tom Vac",
     "source": "soma_groove_salad_classic",
@@ -870386,5 +870373,164 @@
     "title": "Pagliaccio",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 166608
+  },
+  {
+    "artist": "The Notwist",
+    "title": "Welcome Back",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 166609
+  },
+  {
+    "artist": "Secos & Molhados",
+    "title": "Contudo",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 166610
+  },
+  {
+    "artist": "Gentoo",
+    "title": "Henslow's Sparrow",
+    "source": "dirty_radio",
+    "_v116_fifo_seq": 166611
+  },
+  {
+    "artist": "Richard Devine",
+    "title": "Vecpr",
+    "source": "dirty_radio",
+    "_v116_fifo_seq": 166612
+  },
+  {
+    "artist": "Shed Seven",
+    "title": "Bully Boy",
+    "source": "caprice_britpop",
+    "_v116_fifo_seq": 166614
+  },
+  {
+    "artist": "Onetwo",
+    "title": "Cloud 9ine",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 166615
+  },
+  {
+    "artist": "Idaho",
+    "title": "Fuel",
+    "source": "caprice_slowcore",
+    "_v116_fifo_seq": 166616
+  },
+  {
+    "artist": "Kinema",
+    "title": "Katia",
+    "source": "soma_groove_salad_classic",
+    "_v116_fifo_seq": 89268,
+    "_v34_retry_at": 1798812998
+  },
+  {
+    "artist": "Groove Armada",
+    "title": "Insde My Mind (Blue Skies)",
+    "source": "soma_groove_salad_classic",
+    "_v116_fifo_seq": 89451,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3fvDLsiTHPQNgzuMd3Mpb5",
+          "title": "Slow Hand",
+          "artists": [
+            "The Pointer Sisters"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4xkAlQGlKDHpEcRcmtWfc4",
+          "title": "How Does It Feel?",
+          "artists": [
+            "Lézard"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6jhAJgaS9OttFwP5Cn8WII",
+          "title": "Ocean",
+          "artists": [
+            "FISHER",
+            "AR/CO"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7cN5M5xQgljTIDX65h9EF3",
+          "title": "Verano!",
+          "artists": [
+            "Ivana June"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0e5K24g47Xze7bR6eftsHT",
+          "title": "Lose Myself",
+          "artists": [
+            "The Bausa"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5FzRD0vdPEC1kcdxXNKAHV",
+          "title": "The Only Thing (uit Liefde Voor Muziek) - Live",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2145qAsdc3Ju8IZPx2rVmn",
+          "title": "Just a Lie",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "68N8LWiI28QpOe80WQ96b1",
+          "title": "Salve",
+          "artists": [
+            "dublon",
+            "TABLE",
+            "Deza"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5RBCLnEWOUpDzuDB3xZ4MP",
+          "title": "Salve",
+          "artists": [
+            "dublon",
+            "TABLE",
+            "Deza"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Groove Armada Insde My Mind"
+      ],
+      "replay_query": "Groove Armada Insde My Mind",
+      "hints": [],
+      "queries": [
+        "Groove Armada Insde My Mind"
+      ],
+      "at": 1798809406,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798813006
   }
 ]
