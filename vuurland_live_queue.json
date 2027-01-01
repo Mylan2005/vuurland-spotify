@@ -370523,12 +370523,6 @@
     "_v116_fifo_seq": 89355
   },
   {
-    "artist": "Kousuke Ogawa",
-    "title": "Tom Vac",
-    "source": "soma_groove_salad_classic",
-    "_v116_fifo_seq": 89356
-  },
-  {
     "artist": "Sunlight Ascending",
     "title": "Picking Up Where We Left off",
     "source": "caprice_shoegaze",
@@ -834712,13 +834706,6 @@
     "_v116_fifo_seq": 161076
   },
   {
-    "artist": "Kinema",
-    "title": "Katia",
-    "source": "soma_groove_salad_classic",
-    "_v116_fifo_seq": 89268,
-    "_v34_retry_at": 1798761174
-  },
-  {
     "artist": "Lumenette",
     "title": "Alaska",
     "source": "caprice_dream_pop",
@@ -853954,5 +853941,78 @@
     "title": "Erwin The Spacedog",
     "source": "laut_fm_stone_prog",
     "_v116_fifo_seq": 164007
+  },
+  {
+    "artist": "Serena-Maneesh",
+    "title": "D.I.W.S.W.T.T.D",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 164008
+  },
+  {
+    "artist": "No Joy",
+    "title": "Maggie Says I Love You",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 164009
+  },
+  {
+    "artist": "And So I Watch You From Afar",
+    "title": "Think:Breathe:Destroy",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 164010
+  },
+  {
+    "artist": "I.E.M. (The Incredible Expanding Mindfuck)",
+    "title": "Cicadian Haze",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 164011
+  },
+  {
+    "artist": "Cathedrals",
+    "title": "Unbound",
+    "source": "soma_indiepop",
+    "_v116_fifo_seq": 164012
+  },
+  {
+    "artist": "Transponder",
+    "title": "Approaching Sector V",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 164013
+  },
+  {
+    "artist": "Embrace",
+    "title": "Retread",
+    "source": "caprice_britpop",
+    "_v116_fifo_seq": 164014
+  },
+  {
+    "artist": "Kinema",
+    "title": "Katia",
+    "source": "soma_groove_salad_classic",
+    "_v116_fifo_seq": 89268,
+    "_v34_retry_at": 1798788321
+  },
+  {
+    "artist": "Kousuke Ogawa",
+    "title": "Tom Vac",
+    "source": "soma_groove_salad_classic",
+    "_v116_fifo_seq": 89356,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "artist:\"Kousuke Ogawa\" track:\"Tom Vac\""
+      ],
+      "replay_query": "artist:\"Kousuke Ogawa\" track:\"Tom Vac\"",
+      "hints": [],
+      "queries": [
+        "artist:\"Kousuke Ogawa\" track:\"Tom Vac\""
+      ],
+      "at": 1798784729,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798788329
   }
 ]
