@@ -590773,173 +590773,6 @@
     "_v116_fifo_seq": 124398
   },
   {
-    "artist": "The Walters",
-    "title": "The Walters -- I Love You So",
-    "source": "laut_fm_current_joys_radio",
-    "_v116_fifo_seq": 85190,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "4SqWKzw0CbA05TGszDgMlc",
-          "title": "I Love You So",
-          "artists": [
-            "The Walters"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "5cjagrNaegv6IQZKflkPTf",
-          "title": "I Love You So - Acoustic",
-          "artists": [
-            "The Walters"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "40at1IRgEDeq0Jun0VNsz2",
-          "title": "La ritournelle",
-          "artists": [
-            "Sébastien Tellier"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1VOSSXuWRcBj2rpfxNdX9v",
-          "title": "Broken Window Serenade",
-          "artists": [
-            "Whiskey Myers"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1mSzuXVjjKC0bPh6iG6xjy",
-          "title": "Girl, You'll Be a Woman Soon",
-          "artists": [
-            "Urge Overkill"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0TouC5CDvcsluzTi1oSRJD",
-          "title": "Changes",
-          "artists": [
-            "Faul & Wad",
-            "PNAU"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "3Lnf4aMMRSu80PqR5EWLza",
-          "title": "I Love You So",
-          "artists": [
-            "The Walters"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "663WmagKphtm76tjk9Y6wG",
-          "title": "I Love You So",
-          "artists": [
-            "The Walters"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "1SUapghPGdIkx0Dsu4dAK7",
-          "title": "I Love You So",
-          "artists": [
-            "The Walters"
-          ],
-          "reason": "title_score_threshold"
-        },
-        {
-          "id": "1NAZXq1c6z5o7TMIcddwZt",
-          "title": "I Love You So",
-          "artists": [
-            "The Walters"
-          ],
-          "reason": "title_score_threshold"
-        }
-      ],
-      "strategy": "initial",
-      "request_kind": "search",
-      "v272_queries": [
-        "The Walters -- I Love You So Walters"
-      ],
-      "replay_query": "The Walters -- I Love You So Walters",
-      "hints": [
-        {
-          "title": "I Love You So",
-          "artists": [
-            "The Walters"
-          ],
-          "id": "4SqWKzw0CbA05TGszDgMlc",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "I Love You So - Acoustic",
-          "artists": [
-            "The Walters"
-          ],
-          "id": "5cjagrNaegv6IQZKflkPTf",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "I Love You So",
-          "artists": [
-            "The Walters"
-          ],
-          "id": "3Lnf4aMMRSu80PqR5EWLza",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "I Love You So",
-          "artists": [
-            "The Walters"
-          ],
-          "id": "663WmagKphtm76tjk9Y6wG",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "I Love You So",
-          "artists": [
-            "The Walters"
-          ],
-          "id": "1SUapghPGdIkx0Dsu4dAK7",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        },
-        {
-          "title": "I Love You So",
-          "artists": [
-            "The Walters"
-          ],
-          "id": "1NAZXq1c6z5o7TMIcddwZt",
-          "artist_hit": true,
-          "title_hit": false,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "The Walters -- I Love You So Walters"
-      ],
-      "at": 1798448949,
-      "reason": "artist_found_title_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 1,
-    "_v34_retry_at": 1798452549
-  },
-  {
     "artist": "The Away Days",
     "title": "Dream of How",
     "source": "caprice_dream_pop",
@@ -592274,12 +592107,6 @@
     "title": "Kevin's",
     "source": "caprice_indie_folk",
     "_v116_fifo_seq": 124580
-  },
-  {
-    "artist": "Eyedress",
-    "title": "Something About You",
-    "source": "laut_fm_current_joys_radio",
-    "_v116_fifo_seq": 124581
   },
   {
     "artist": "Subdream",
@@ -862679,5 +862506,37 @@
     "title": "Blue Velvet",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 165386
+  },
+  {
+    "artist": "The Crocketts",
+    "title": "1939 Returning",
+    "source": "eight_radio",
+    "_v116_fifo_seq": 165387
+  },
+  {
+    "artist": "The Walters",
+    "title": "The Walters -- I Love You So",
+    "source": "laut_fm_current_joys_radio",
+    "_v116_fifo_seq": 85190,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "planned",
+      "request_kind": "search",
+      "v272_queries": [
+        "The Walters -- I Love You So Walters",
+        "artist:\"Walters\" track:\"The Walters -- I Love You So\""
+      ],
+      "replay_query": "artist:\"Walters\" track:\"The Walters -- I Love You So\"",
+      "hints": [],
+      "queries": [
+        "The Walters -- I Love You So Walters",
+        "artist:\"Walters\" track:\"The Walters -- I Love You So\""
+      ],
+      "at": 1798797575,
+      "reason": "no_results"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 2,
+    "_v34_retry_at": 1798819175
   }
 ]
