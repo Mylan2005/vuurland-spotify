@@ -381610,12 +381610,6 @@
     "_v116_fifo_seq": 92127
   },
   {
-    "artist": "Klimeks",
-    "title": "Float Sequence",
-    "source": "soma_fluid",
-    "_v116_fifo_seq": 92129
-  },
-  {
     "artist": "Red Lorry Yellow Lorry",
     "title": "This Today",
     "source": "caprice_post_punk",
@@ -895315,5 +895309,145 @@
     "title": "The Dancing Ground",
     "source": "caprice_art_rock",
     "_v116_fifo_seq": 170518
+  },
+  {
+    "artist": "THE DRUMS",
+    "title": "Me And The Moon",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 170519
+  },
+  {
+    "artist": "Brendan Benson",
+    "title": "The Pledge",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 170520
+  },
+  {
+    "artist": "Marc Almond",
+    "title": "The Edge Of Heartbreak",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 170521
+  },
+  {
+    "artist": "Savoy Grand",
+    "title": "Last Night On Earth",
+    "source": "caprice_slowcore",
+    "_v116_fifo_seq": 170522
+  },
+  {
+    "artist": "East India Youth",
+    "title": "Beaming White",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 170523
+  },
+  {
+    "artist": "Klimeks",
+    "title": "Float Sequence",
+    "source": "soma_fluid",
+    "_v116_fifo_seq": 92129,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4xkAlQGlKDHpEcRcmtWfc4",
+          "title": "How Does It Feel?",
+          "artists": [
+            "Lézard"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1sr1NnVTSUZL2xGzlkiq1G",
+          "title": "Sky Saw (2004 Remaster)",
+          "artists": [
+            "Brian Eno"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2TMqSM6fYyoGrjIxMyZjV3",
+          "title": "Rigor Mortis",
+          "artists": [
+            "Flesh",
+            "Bones"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5SobvSAHOiN96u9ciTiGid",
+          "title": "Producelast - Original Mix",
+          "artists": [
+            "Trancescape"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4J4iFbnh3CpAdhkqGab1qr",
+          "title": "Sky Saw (2004 Remaster)",
+          "artists": [
+            "Brian Eno"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4VQCfqVRvOEQHVUdZJC0Jv",
+          "title": "Song About a Star",
+          "artists": [
+            "Okkervil River"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4G8SwfTSeg2OXxr4YncBQH",
+          "title": "Death as an Option",
+          "artists": [
+            "Theo Miserlis",
+            "Jared Bertheaume"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4w5la4Hud0vy7mSZpY16bf",
+          "title": "The Hypnotic",
+          "artists": [
+            "The Roots",
+            "D'Angelo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5dCi1Y8lJT6o97MtEINbjU",
+          "title": "The Hypnotic",
+          "artists": [
+            "The Roots",
+            "D'Angelo"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1Kb2VrdQtGj4kKyy3dMmrD",
+          "title": "malice at the pix",
+          "artists": [
+            "Shy High",
+            "Pedro"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Float Sequence Klimeks"
+      ],
+      "replay_query": "Float Sequence Klimeks",
+      "hints": [],
+      "queries": [
+        "Float Sequence Klimeks"
+      ],
+      "at": 1798846703,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798850303
   }
 ]
