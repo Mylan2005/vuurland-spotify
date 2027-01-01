@@ -819240,113 +819240,6 @@
     "_v116_fifo_seq": 158711
   },
   {
-    "artist": "Polar",
-    "title": "Bipolar Dream",
-    "source": "dreampop_radio",
-    "_v34_search_variant": 1,
-    "_v270_retry": true,
-    "_v116_fifo_seq": 150042,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "6o5IjQYm7Ami6vRrzzYMZn",
-          "title": "bipolar",
-          "artists": [
-            "dreamxoxo"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "0YG388x794Z8C0CEDc9LYO",
-          "title": "Bipolar Disorder - Radio Edit",
-          "artists": [
-            "Kaiserdisco"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "2rzjjpdvQULG4pvdqhpafD",
-          "title": "Dream-Hunger Paradox",
-          "artists": [
-            "Bipolar Bears"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "5Ta1sXtO9tXOaUacYm7tH8",
-          "title": "BiPolar (feat. Quavo)",
-          "artists": [
-            "Gucci Mane",
-            "Quavo"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4DZY332RRou8sefpzO6fzL",
-          "title": "bipolar dreams",
-          "artists": [
-            "silentsoul"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4fGT0JiaqoHShrg6uSsKfB",
-          "title": "BiPolar (feat. Quavo)",
-          "artists": [
-            "Gucci Mane",
-            "Quavo"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "4YWan1qrW9MbP6mSSKAcGe",
-          "title": "Bi-Polar",
-          "artists": [
-            "Kottonmouth Kings"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "36DGG4TzyHv8umwvLFgPBs",
-          "title": "Bi-Polar - Live",
-          "artists": [
-            "Kottonmouth Kings"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "22PKbxJlJrUuDCzKUDuD4H",
-          "title": "Tony Hawk Pro Skater 4",
-          "artists": [
-            "$uicideboy$"
-          ],
-          "reason": "primary_artist_score"
-        },
-        {
-          "id": "1dvBFPc92vNUAzJxMXKgfU",
-          "title": "Americamnesia",
-          "artists": [
-            "Illuzination"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "initial",
-      "request_kind": "search",
-      "v272_queries": [
-        "Bipolar Dream Polar"
-      ],
-      "replay_query": "Bipolar Dream Polar",
-      "hints": [],
-      "queries": [
-        "Bipolar Dream Polar"
-      ],
-      "at": 1798735752,
-      "reason": "neither_identity_found"
-    },
-    "_v34_retry_at": 1798739352
-  },
-  {
     "artist": "Morabeza Tobacco",
     "title": "Ally Mceal",
     "source": "caprice_dream_pop",
@@ -839819,5 +839712,67 @@
     "title": "Very Famous",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 161675
+  },
+  {
+    "artist": "The Chemical Brothers",
+    "title": "Under Neon Lights ft St. Vincent",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 161676
+  },
+  {
+    "artist": "Nina Hagen Band",
+    "title": "Auf'm Friedhof",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 161677
+  },
+  {
+    "artist": "Fuck Art; Let's Dance!",
+    "title": "Trial & Error",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 161678
+  },
+  {
+    "artist": "Stillife",
+    "title": "Lose No More",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 161679
+  },
+  {
+    "artist": "The Sound Of Silence",
+    "title": "The Poison",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 161680
+  },
+  {
+    "artist": "The Perishers",
+    "title": "Victorious",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 161682
+  },
+  {
+    "artist": "Polar",
+    "title": "Bipolar Dream",
+    "source": "dreampop_radio",
+    "_v34_search_variant": 2,
+    "_v270_retry": true,
+    "_v116_fifo_seq": 150042,
+    "_v264_matcher": {
+      "rejections": [],
+      "strategy": "v325_bounded_learning",
+      "request_kind": "search",
+      "v272_queries": [
+        "Bipolar Dream Polar",
+        "artist:\"Polar\" track:\"Bipolar Dream\""
+      ],
+      "replay_query": "artist:\"Polar\" track:\"Bipolar Dream\"",
+      "hints": [],
+      "queries": [
+        "Bipolar Dream Polar",
+        "artist:\"Polar\" track:\"Bipolar Dream\""
+      ],
+      "at": 1798763180,
+      "reason": "no_results"
+    },
+    "_v34_retry_at": 1798784780
   }
 ]
