@@ -293848,12 +293848,6 @@
     "_v116_fifo_seq": 75521
   },
   {
-    "artist": "L'Altra",
-    "title": "A Day Between",
-    "source": "soma_digitalis",
-    "_v116_fifo_seq": 75522
-  },
-  {
     "artist": "Bibio",
     "title": "Saint Christopher",
     "source": "soma_digitalis",
@@ -879002,5 +878996,144 @@
     "title": "Hear My Baby Call",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 167952
+  },
+  {
+    "artist": "Jay-Jay Johanson",
+    "title": "Extended Beats",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 167953
+  },
+  {
+    "artist": "Happyness",
+    "title": "Great Minds Think Alike, All Brains Taste The Same",
+    "source": "laut_fm_a_passing_feeling",
+    "_v116_fifo_seq": 167954
+  },
+  {
+    "artist": "Tindersticks",
+    "title": "The Waiting Room",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 167955
+  },
+  {
+    "artist": "Freescha",
+    "title": "Frozen Stiff",
+    "source": "caprice_idm_ambient",
+    "_v116_fifo_seq": 167956
+  },
+  {
+    "artist": "Violet District",
+    "title": "Necessary Goodbyes",
+    "source": "caprice_art_rock",
+    "_v116_fifo_seq": 167957
+  },
+  {
+    "artist": "L'Altra",
+    "title": "A Day Between",
+    "source": "soma_digitalis",
+    "_v116_fifo_seq": 75522,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7lEZ4UjPAjgu20XyTZm0j8",
+          "title": "In Between",
+          "artists": [
+            "Mooneye"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1EUrIO8vLRkzPgPcqIi4Jw",
+          "title": "American tterroristt",
+          "artists": [
+            "RXKNephew"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1g0E5vO6UgFYzjGEyx7DJ1",
+          "title": "Four Times More",
+          "artists": [
+            "Elisa Waut"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3nhWd97E1zDTErm6AJCqJn",
+          "title": "Taxi",
+          "artists": [
+            "J.Bernardt"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1HvcuVwBcxnt27FXGd3tMv",
+          "title": "When Other Worlds Await",
+          "artists": [
+            "Ghinzu"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1U40TD7aj8On3pFM0bRcFr",
+          "title": "The day",
+          "artists": [
+            "Emmy d'Arc"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7KysI43rsjlhjTeWO6ePUq",
+          "title": "It's Five O'Clock Somewhere",
+          "artists": [
+            "Alan Jackson",
+            "Jimmy Buffett"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5GO4rpfnM2lghVqEulTJUf",
+          "title": "They Say",
+          "artists": [
+            "Common",
+            "John Legend",
+            "Kanye West"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5Y7J0Xsp8wFyZBhU79ceQM",
+          "title": "Open Plan Living",
+          "artists": [
+            "Mako Road"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5dhYmSVGhAVVSf5uTwj7hv",
+          "title": "Two Matches (feat. Ab-Soul)",
+          "artists": [
+            "Mac Miller",
+            "Ab-Soul"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "A Day Between L'Altra"
+      ],
+      "replay_query": "A Day Between L'Altra",
+      "hints": [],
+      "queries": [
+        "A Day Between L'Altra"
+      ],
+      "at": 1798822226,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798825826
   }
 ]
