@@ -367237,12 +367237,6 @@
     "_v116_fifo_seq": 88788
   },
   {
-    "artist": "Nathaniel Rateliff & The Night Sweats",
-    "title": "Howling At Nothing (Official Music Video) (128kbit AAC)",
-    "source": "laut_fm_hozier_radio",
-    "_v116_fifo_seq": 88790
-  },
-  {
     "artist": "Lone",
     "title": "Minor Suns (Lance Neptune Remix)",
     "source": "laut_fm_boards_of_canada_radio",
@@ -807835,12 +807829,6 @@
     "_v116_fifo_seq": 157461
   },
   {
-    "artist": "Ray Lamontagne",
-    "title": "Part Two - In My Own Way",
-    "source": "laut_fm_hozier_radio",
-    "_v116_fifo_seq": 157462
-  },
-  {
     "artist": "Germind",
     "title": "Supervoid",
     "source": "soma_space_station",
@@ -882908,5 +882896,165 @@
     "title": "Ging Gage",
     "source": "caprice_idm_ambient",
     "_v116_fifo_seq": 168586
+  },
+  {
+    "artist": "LA FEMME",
+    "title": "Nouvelle-Orléans",
+    "source": "dark_edge",
+    "_v116_fifo_seq": 168587
+  },
+  {
+    "artist": "Stendhal Syndrome",
+    "title": "The End of Time",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 168588
+  },
+  {
+    "artist": "Designer Drugs",
+    "title": "Follow Me",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 168589
+  },
+  {
+    "artist": "F/i",
+    "title": "Near The Beginning",
+    "source": "caprice_space_rock",
+    "_v116_fifo_seq": 168590
+  },
+  {
+    "artist": "Bear's Den",
+    "title": "Don't Let the Sun Steal You Away",
+    "source": "laut_fm_rockthefolk",
+    "_v116_fifo_seq": 168591
+  },
+  {
+    "artist": "Cujo",
+    "title": "Phat Ass Joint",
+    "source": "soma_groove_salad_classic",
+    "_v116_fifo_seq": 168592
+  },
+  {
+    "artist": "Charlie Mars",
+    "title": "Let The Meter Run",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 168593
+  },
+  {
+    "artist": "Nathaniel Rateliff & The Night Sweats",
+    "title": "Howling At Nothing (Official Music Video) (128kbit AAC)",
+    "source": "laut_fm_hozier_radio",
+    "_v116_fifo_seq": 88790,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "2YhAqgvjzU2Rw44rAqzGl6",
+          "title": "Howling At Nothing",
+          "artists": [
+            "Nathaniel Rateliff & The Night Sweats"
+          ],
+          "reason": "title_score_threshold"
+        },
+        {
+          "id": "2tRxHjEkdgGMv9kZbOyqOH",
+          "title": "And It's Still Alright",
+          "artists": [
+            "Nathaniel Rateliff"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ZNLCYJzz8fct8HXZOw1SI",
+          "title": "Chemical",
+          "artists": [
+            "Dead Man Ray"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "16of4ixTYvWgVDyEtT3d2u",
+          "title": "As the Bottle Runs Dry (1994 Remaster)",
+          "artists": [
+            "The Wolf Banes"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3ewGCf7EWXn8PkSl6LXE8W",
+          "title": "Nothing on My Radio",
+          "artists": [
+            "The Scabs"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0ZM4bI6LyFlzcJN6poXGr5",
+          "title": "Fire In the Booth",
+          "artists": [
+            "Nines"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4aJREp4naI370LtLeitlc0",
+          "title": "Fuck Content ID",
+          "artists": [
+            "Dan Bull"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "07dMoh9gW06wTuiCmy5xg0",
+          "title": "Reveal",
+          "artists": [
+            "Emmy d'Arc"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3P56JsxagG8l0TlsJEeUH3",
+          "title": "Till the sun goes up : Commentary (with Che Yubina, Hoonch)",
+          "artists": [
+            "So!YoON!",
+            "Che Yubina",
+            "hoonch"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "00saHGBJ0NrEqTh3ZksGS5",
+          "title": "Don't Need a Reason",
+          "artists": [
+            "JT Music"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "\"Nathaniel Rateliff\" Howling At Nothing (Official Music Video)"
+      ],
+      "replay_query": "\"Nathaniel Rateliff\" Howling At Nothing (Official Music Video)",
+      "hints": [
+        {
+          "title": "Howling At Nothing",
+          "artists": [
+            "Nathaniel Rateliff & The Night Sweats"
+          ],
+          "id": "2YhAqgvjzU2Rw44rAqzGl6",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "\"Nathaniel Rateliff\" Howling At Nothing (Official Music Video)"
+      ],
+      "at": 1798827933,
+      "reason": "artist_found_title_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798831533
   }
 ]
