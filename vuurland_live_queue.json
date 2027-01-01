@@ -833190,54 +833190,6 @@
     "_v116_fifo_seq": 160845
   },
   {
-    "artist": "Daniel Caesar",
-    "title": "CYANIDE REMIX (feat. Koffee)",
-    "source": "laut_fm_daniel_caesar_radio",
-    "_v116_fifo_seq": 88188,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "1087W2iAl2M08JCTgz6cw1",
-          "title": "CYANIDE REMIX (feat. Koffee)",
-          "artists": [
-            "Daniel Caesar",
-            "Original Koffee"
-          ],
-          "reason": "mandatory_guest_missing"
-        }
-      ],
-      "strategy": "specialized",
-      "request_kind": "search",
-      "v272_queries": [
-        "Daniel Caesar CYANIDE REMIX",
-        "artist:\"Daniel Caesar\" track:\"CYANIDE REMIX\""
-      ],
-      "replay_query": "artist:\"Daniel Caesar\" track:\"CYANIDE REMIX\"",
-      "hints": [
-        {
-          "title": "CYANIDE REMIX (feat. Koffee)",
-          "artists": [
-            "Daniel Caesar",
-            "Original Koffee"
-          ],
-          "id": "1087W2iAl2M08JCTgz6cw1",
-          "artist_hit": true,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Daniel Caesar CYANIDE REMIX",
-        "artist:\"Daniel Caesar\" track:\"CYANIDE REMIX\""
-      ],
-      "at": 1798755308,
-      "reason": "identity_found_other_guard"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 2,
-    "_v34_retry_at": 1798776908
-  },
-  {
     "artist": "CYMBALS EAT GUITARS",
     "title": "Wind Phoenix (Proper Name)",
     "source": "dark_edge",
@@ -852802,5 +852754,35 @@
     "title": "Kimono",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 163800
+  },
+  {
+    "artist": "Starflyer 59",
+    "title": "This I Don't Need",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 163801
+  },
+  {
+    "artist": "Moonbell",
+    "title": "Fashion Weak",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 163802
+  },
+  {
+    "artist": "Technicolor Skies",
+    "title": "The Endurer",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 163803
+  },
+  {
+    "artist": "Fields",
+    "title": "Charming The Flames",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 163804
+  },
+  {
+    "artist": "I Know Leopard",
+    "title": "Embers",
+    "source": "laut_fm_a_passing_feeling",
+    "_v116_fifo_seq": 163805
   }
 ]
