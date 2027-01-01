@@ -293100,12 +293100,6 @@
     "_v116_fifo_seq": 75254
   },
   {
-    "artist": "British Sea Power",
-    "title": "What You're Doing",
-    "source": "caprice_indie_rock",
-    "_v116_fifo_seq": 75262
-  },
-  {
     "artist": "Jorja Smith",
     "title": "Burn",
     "source": "black_corvette",
@@ -843855,5 +843849,146 @@
     "title": "Percy's Theme",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 162347
+  },
+  {
+    "artist": "The Moth Gatherer",
+    "title": "A Road of Gravel and Skulls",
+    "source": "caprice_post_metal",
+    "_v116_fifo_seq": 162348
+  },
+  {
+    "artist": "Srub",
+    "title": "Tak Plyashet Smert'",
+    "source": "caprice_post_punk",
+    "_v116_fifo_seq": 162349
+  },
+  {
+    "artist": "Moon Martin",
+    "title": "Deeper (Into Love)",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 162350
+  },
+  {
+    "artist": "Transalento",
+    "title": "Tyris",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 162351
+  },
+  {
+    "artist": "British Sea Power",
+    "title": "What You're Doing",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 75262,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "3hwIRJGYpMVlKPtPqZ6zCR",
+          "title": "What You're Doing",
+          "artists": [
+            "Sea Power"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0FLBNqc5oAiTt4J2e3fe3y",
+          "title": "Blurry",
+          "artists": [
+            "Puddle Of Mudd"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "30LhXbIEA2tqqL0yHXIRu9",
+          "title": "Jamie",
+          "artists": [
+            "Remi Wolf"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7mimnm2QlSzW3J38FRMETP",
+          "title": "Thinking of You (1995 Remaster)",
+          "artists": [
+            "Sister Sledge"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6BtvyHYabaP6cfzktPaPsz",
+          "title": "Sensational",
+          "artists": [
+            "Portland"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1UxisKljksGRNwJBPp4Tri",
+          "title": "Valerie (feat. Amy Winehouse) - Version Revisited",
+          "artists": [
+            "Mark Ronson",
+            "Amy Winehouse"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0G28iw87v3Z33sGoou9g4w",
+          "title": "Narwhal, Narwhal",
+          "artists": [
+            "The Treebees"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5Y6k6ffHWaEAZOa0EzMZb3",
+          "title": "Narwhal, Narwhal - Music Box",
+          "artists": [
+            "The Treebees"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "47KftX9kkRDAAV13rdVi3T",
+          "title": "Narwhal, Narwhal - Acoustic Version",
+          "artists": [
+            "The Treebees"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "339misIviujFlPSkWvmxjC",
+          "title": "Crowd",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "What You're Doing British Sea"
+      ],
+      "replay_query": "What You're Doing British Sea",
+      "hints": [
+        {
+          "title": "What You're Doing",
+          "artists": [
+            "Sea Power"
+          ],
+          "id": "3hwIRJGYpMVlKPtPqZ6zCR",
+          "artist_hit": false,
+          "title_hit": true,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "What You're Doing British Sea"
+      ],
+      "at": 1798769131,
+      "reason": "title_found_credit_differs"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798772731
   }
 ]
