@@ -2604,12 +2604,6 @@
     "_v116_fifo_seq": 19139
   },
   {
-    "artist": "winded",
-    "title": "DOUBLE MEMOIR",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 19140
-  },
-  {
     "artist": "Big Cove",
     "title": "Matchsticks",
     "source": "dkfm_shoegaze",
@@ -755665,12 +755659,6 @@
     "_v116_fifo_seq": 149544
   },
   {
-    "artist": "Whimsical",
-    "title": "Beautiful Virtue (2016)",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 149545
-  },
-  {
     "artist": "Great Lake Swimmers",
     "title": "The Animals Of The World",
     "source": "caprice_indie_folk",
@@ -802612,12 +802600,6 @@
     "title": "Silver Malcolm",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 156643
-  },
-  {
-    "artist": "hazy waters",
-    "title": "are you there",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 156644
   },
   {
     "artist": "The Checks",
@@ -856312,13 +856294,6 @@
     "_v116_fifo_seq": 164631
   },
   {
-    "artist": "highspire",
-    "title": "joke's on you",
-    "source": "dkfm_shoegaze",
-    "_v116_fifo_seq": 17400,
-    "_v34_retry_at": 1798793980
-  },
-  {
     "artist": "Sad Lovers and Giants",
     "title": "When I See You",
     "source": "caprice_post_punk",
@@ -874084,5 +874059,145 @@
     "title": "Magic Number",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 167265
+  },
+  {
+    "artist": "FEIST",
+    "title": "Limit to your love",
+    "source": "vuurland",
+    "_v116_fifo_seq": 167266
+  },
+  {
+    "artist": "Astrid Swan",
+    "title": "Four Months To Kill",
+    "source": "laut_fm_a_passing_feeling",
+    "_v116_fifo_seq": 167267
+  },
+  {
+    "artist": "The Vaselines",
+    "title": "Molly's Lips",
+    "source": "laut_fm_royalfm",
+    "_v116_fifo_seq": 167268
+  },
+  {
+    "artist": "Colfax",
+    "title": "Sirius Frequency",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 167269
+  },
+  {
+    "artist": "highspire",
+    "title": "joke's on you",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 17400,
+    "_v34_retry_at": 1798819257
+  },
+  {
+    "artist": "winded",
+    "title": "DOUBLE MEMOIR",
+    "source": "dkfm_shoegaze",
+    "_v116_fifo_seq": 19140,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "047Hh4z841QIZz2FvAicNs",
+          "title": "BEWITCHED",
+          "artists": [
+            "Spinning Cupids"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "7yzwszgJUDrllWnG9cQkxQ",
+          "title": "Movin' Bass - GTA Remix",
+          "artists": [
+            "Rick Ross",
+            "JAŸ-Z"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2tZb4E7uwqTLDLytZxsiRd",
+          "title": "Where They Are",
+          "artists": [
+            "Ntwali"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "14BLDTS7FisSfd1geuGQyi",
+          "title": "BEWITCHED",
+          "artists": [
+            "Spinning Cupids"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "018wOeNDel4zOEQolpbG8n",
+          "title": "Where They Are",
+          "artists": [
+            "Ntwali"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4L1PcTfqtsDDocHjQEklwv",
+          "title": "Movin' Bass",
+          "artists": [
+            "Rick Ross",
+            "JAŸ-Z"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0DZeuFGG0xs0p9OhL4u6CS",
+          "title": "Dubbel Y",
+          "artists": [
+            "Yong Yello"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "11tPMwwXzn1rlWNJzVu2H4",
+          "title": "Gunz Yo",
+          "artists": [
+            "Sage Francis"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2qFqOYNMUpPlgRKCStAnnF",
+          "title": "Thanos",
+          "artists": [
+            "MoMoBaby",
+            "Dank Kastle"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "71qqi4WcbOeGtCSrS0XjVw",
+          "title": "Movin' Bass",
+          "artists": [
+            "Rick Ross",
+            "JAŸ-Z"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "DOUBLE MEMOIR winded"
+      ],
+      "replay_query": "DOUBLE MEMOIR winded",
+      "hints": [],
+      "queries": [
+        "DOUBLE MEMOIR winded"
+      ],
+      "at": 1798815665,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798819265
   }
 ]
