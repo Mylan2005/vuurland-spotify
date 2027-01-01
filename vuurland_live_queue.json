@@ -118278,12 +118278,6 @@
     "_v34_retry_at": 1796638430
   },
   {
-    "artist": "UpcDowncLeftcRightcAbc + Start",
-    "title": "Stand Shadowless Like Silence",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 47012
-  },
-  {
     "artist": "Vet Trip",
     "title": "Shogun's Sister",
     "source": "dkfm_shoegaze",
@@ -820798,13 +820792,6 @@
     "_v116_fifo_seq": 158938
   },
   {
-    "artist": "Capulet",
-    "title": "Champ",
-    "source": "laut_fm_post_rock",
-    "_v116_fifo_seq": 46510,
-    "_v34_retry_at": 1798741223
-  },
-  {
     "artist": "Skeler",
     "title": "Umbrella (Skeler Remix)",
     "source": "soma_fluid",
@@ -841110,5 +841097,141 @@
     "title": "In Iron Light",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 161900
+  },
+  {
+    "artist": "Lily of the Valley",
+    "title": "*",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 161901
+  },
+  {
+    "artist": "Anomie Belle",
+    "title": "Amy Song",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 161902
+  },
+  {
+    "artist": "Lucius",
+    "title": "Genevieve",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 161903
+  },
+  {
+    "artist": "The Lemon Twigs",
+    "title": "If You Give Enough",
+    "source": "caprice_chamber_pop",
+    "_v116_fifo_seq": 161904
+  },
+  {
+    "artist": "Capulet",
+    "title": "Champ",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 46510,
+    "_v34_retry_at": 1798768722
+  },
+  {
+    "artist": "UpcDowncLeftcRightcAbc + Start",
+    "title": "Stand Shadowless Like Silence",
+    "source": "laut_fm_post_rock",
+    "_v116_fifo_seq": 47012,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4Ydz8VmhPcQrDXkqOlA1PK",
+          "title": "Silence",
+          "artists": [
+            "LLUCID"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "15kc3DJyYixeEEq5kRRrOm",
+          "title": "Break It Down Again",
+          "artists": [
+            "Tears For Fears"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "4ObBeBwmuuPycYmgMYFvxj",
+          "title": "Burn",
+          "artists": [
+            "AB Lass"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0KTNZte4LPPKq9t5lRwHB9",
+          "title": "Envoi",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "70M5IzWpbizxtFrPX99JyB",
+          "title": "Envoi",
+          "artists": [
+            "Absynthe Minded"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "22czgsXJkPnGzkJMXQyMFX",
+          "title": "Remember?",
+          "artists": [
+            "ise"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "1BKT2I9x4RGKaKqW4up34s",
+          "title": "Ruff Ryders' Anthem",
+          "artists": [
+            "DMX"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3vOVVOaZDeYU2jlW5NLUCD",
+          "title": "Be You",
+          "artists": [
+            "Those Damn Crows"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0MSTxF501TyzjuRTHZz46g",
+          "title": "DON'T YOU LIE",
+          "artists": [
+            "Offset"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "initial",
+      "request_kind": "search",
+      "v272_queries": [
+        "Stand Shadowless Like Silence Upcdownc"
+      ],
+      "replay_query": "Stand Shadowless Like Silence Upcdownc",
+      "hints": [],
+      "queries": [
+        "Stand Shadowless Like Silence Upcdownc"
+      ],
+      "at": 1798765130,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798768730
   }
 ]
