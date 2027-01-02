@@ -365151,12 +365151,6 @@
     "_v116_fifo_seq": 88462
   },
   {
-    "artist": "Camouflage",
-    "title": "Love is a shield (Extended Mix)",
-    "source": "laut_fm_planet80s",
-    "_v116_fifo_seq": 88464
-  },
-  {
     "artist": "Swell Maps",
     "title": "Blenheim Shots",
     "source": "caprice_post_punk",
@@ -904747,5 +904741,177 @@
     "title": "You Lost",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 172094
+  },
+  {
+    "artist": "Yukno",
+    "title": "Die Sterne Von Unten",
+    "source": "flux_finest",
+    "_v116_fifo_seq": 172095
+  },
+  {
+    "artist": "Camouflage",
+    "title": "Love is a shield (Extended Mix)",
+    "source": "laut_fm_planet80s",
+    "_v116_fifo_seq": 88464,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "7IBff7ScohvP2pdfHR6YLE",
+          "title": "Love Is A Shield",
+          "artists": [
+            "Camouflage"
+          ],
+          "reason": "mix_original_full_title_guard"
+        },
+        {
+          "id": "0CUOpSpXaEVeQsWGYhIKIq",
+          "title": "Love Is A Shield - Extended Version",
+          "artists": [
+            "Camouflage"
+          ],
+          "reason": "version_family_mismatch"
+        },
+        {
+          "id": "05weyT0PK0Q4bvFX99kDkz",
+          "title": "Love Is A Shield - Single Version",
+          "artists": [
+            "Camouflage"
+          ],
+          "reason": "mix_original_full_title_guard"
+        },
+        {
+          "id": "4FbggLbp93wM7pAhSZStlb",
+          "title": "Love Is A Shield",
+          "artists": [
+            "Camouflage"
+          ],
+          "reason": "mix_original_full_title_guard"
+        },
+        {
+          "id": "5kVRwcw5N9qMa2FLCpP9ds",
+          "title": "Love Is A Shield - Single Version / Remastered 2014",
+          "artists": [
+            "Camouflage"
+          ],
+          "reason": "mix_original_full_title_guard"
+        },
+        {
+          "id": "5wZzk9uZclHLgYSlGhjY6B",
+          "title": "Love Is A Shield - Single Version",
+          "artists": [
+            "Camouflage"
+          ],
+          "reason": "mix_original_full_title_guard"
+        },
+        {
+          "id": "3RptaQ5Xb8WvtpItZ2f9Hi",
+          "title": "Snuff",
+          "artists": [
+            "Slipknot"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3auN63rMDBPfrvuer0MOCi",
+          "title": "Snuff (Live in London, '16)",
+          "artists": [
+            "Corey Taylor"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2vPZ4Lklyu75zBR3SgbFNI",
+          "title": "Snuff",
+          "artists": [
+            "Slipknot"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2mzM4Y0Rnx2BDZqRnhQ5Q6",
+          "title": "Free Mind",
+          "artists": [
+            "Tems"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Camouflage \"Love is a shield\" extended mix"
+      ],
+      "replay_query": "Camouflage \"Love is a shield\" extended mix",
+      "hints": [
+        {
+          "title": "Love Is A Shield",
+          "artists": [
+            "Camouflage"
+          ],
+          "id": "7IBff7ScohvP2pdfHR6YLE",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Love Is A Shield - Extended Version",
+          "artists": [
+            "Camouflage"
+          ],
+          "id": "0CUOpSpXaEVeQsWGYhIKIq",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Love Is A Shield - Single Version",
+          "artists": [
+            "Camouflage"
+          ],
+          "id": "05weyT0PK0Q4bvFX99kDkz",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Love Is A Shield",
+          "artists": [
+            "Camouflage"
+          ],
+          "id": "4FbggLbp93wM7pAhSZStlb",
+          "artist_hit": true,
+          "title_hit": true,
+          "playable": true
+        },
+        {
+          "title": "Love Is A Shield - Single Version / Remastered 2014",
+          "artists": [
+            "Camouflage"
+          ],
+          "id": "5kVRwcw5N9qMa2FLCpP9ds",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        },
+        {
+          "title": "Love Is A Shield - Single Version",
+          "artists": [
+            "Camouflage"
+          ],
+          "id": "5wZzk9uZclHLgYSlGhjY6B",
+          "artist_hit": true,
+          "title_hit": false,
+          "playable": true
+        }
+      ],
+      "queries": [
+        "Camouflage \"Love is a shield\" extended mix"
+      ],
+      "at": 1798882859,
+      "reason": "identity_found_other_guard"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798886459
   }
 ]
