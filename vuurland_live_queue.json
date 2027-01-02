@@ -293068,12 +293068,6 @@
     "_v116_fifo_seq": 75402
   },
   {
-    "artist": "Esbe",
-    "title": "Counting Stars (Esbe Tribute Remix)",
-    "source": "caprice_trip_hop",
-    "_v116_fifo_seq": 75408
-  },
-  {
     "artist": "Olive",
     "title": "Love Affair",
     "source": "caprice_trip_hop",
@@ -911469,5 +911463,180 @@
     "title": "Icecap Decline",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 173194
+  },
+  {
+    "artist": "Silversun Pickups",
+    "title": "Freakazoid",
+    "source": "pinguin_indie",
+    "_v116_fifo_seq": 173195
+  },
+  {
+    "artist": "William Tyler",
+    "title": "We Can't Go Home Again",
+    "source": "caprice_indie_folk",
+    "_v116_fifo_seq": 173196
+  },
+  {
+    "artist": "Luna",
+    "title": "Motel Bambi",
+    "source": "caprice_dream_pop",
+    "_v116_fifo_seq": 173197
+  },
+  {
+    "artist": "Autolux",
+    "title": "Spots",
+    "source": "caprice_shoegaze",
+    "_v116_fifo_seq": 173198
+  },
+  {
+    "artist": "te",
+    "title": "Anxiety is not about the issue. It is actually about people's 'mind' related to the issue that they are afraid of.",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 173199
+  },
+  {
+    "artist": "Emily Wells",
+    "title": "Symphony 7: Dreams, Memories & Heaven",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 173200
+  },
+  {
+    "artist": "Say Hi To Your Mom",
+    "title": "The Forest Scares The Hell Out Of Me",
+    "source": "caprice_indie_rock",
+    "_v116_fifo_seq": 173201
+  },
+  {
+    "artist": "Starover Blue",
+    "title": "Old Believer",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 173202
+  },
+  {
+    "artist": "The Grand Mirage",
+    "title": "#6",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 173203
+  },
+  {
+    "artist": "Sopor Aeternus & The Ensemble Of Shadows",
+    "title": "It Is Safe To Sleep Alone",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 173204
+  },
+  {
+    "artist": "Gallops",
+    "title": "Miami Spider",
+    "source": "caprice_math_rock",
+    "_v116_fifo_seq": 173205
+  },
+  {
+    "artist": "Imogen Heap",
+    "title": "Shine",
+    "source": "soma_lush",
+    "_v116_fifo_seq": 173206
+  },
+  {
+    "artist": "Gary Numan",
+    "title": "Cars ('E' Reg. Model)",
+    "source": "caprice_new_wave",
+    "_v116_fifo_seq": 173207
+  },
+  {
+    "artist": "Autism",
+    "title": "AI=0",
+    "source": "caprice_idm_ambient",
+    "_v116_fifo_seq": 173208
+  },
+  {
+    "artist": "Voices Of Massada",
+    "title": "Taken",
+    "source": "caprice_gothic_rock",
+    "_v116_fifo_seq": 173209
+  },
+  {
+    "artist": "Amplifier",
+    "title": "Invader",
+    "source": "laut_fm_stone_prog",
+    "_v116_fifo_seq": 173210
+  },
+  {
+    "artist": "Dakota Suite | Emanuele Errante",
+    "title": "They Could Feel The End Of All Things",
+    "source": "caprice_slowcore",
+    "_v116_fifo_seq": 173211
+  },
+  {
+    "artist": "LP",
+    "title": "When We're High",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 173212
+  },
+  {
+    "artist": "Esbe",
+    "title": "Counting Stars (Esbe Tribute Remix)",
+    "source": "caprice_trip_hop",
+    "_v116_fifo_seq": 75408,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "4iMWSOZZtbYtKzIlPHansM",
+          "title": "Counting Stars",
+          "artists": [
+            "VLP",
+            "Like Buraq"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2MUgft41q0YFIYbj1hBwMR",
+          "title": "Counting Stars",
+          "artists": [
+            "This Will Bring You Luck"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "5ApkANBh71Odp6uxQ4lQHu",
+          "title": "Star Wash (Kane vs Viper Mix)",
+          "artists": [
+            "Dave Kane"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2x9sSaWVwkJV8EhLoifpd2",
+          "title": "I Am Free",
+          "artists": [
+            "The Mackenzie",
+            "Jessy"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "69XbXl9UYqVNVQf0J7UmQu",
+          "title": "More",
+          "artists": [
+            "Ão"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Counting Stars (Esbe Tribute Remix) Esbe"
+      ],
+      "replay_query": "Counting Stars (Esbe Tribute Remix) Esbe",
+      "hints": [],
+      "queries": [
+        "Counting Stars (Esbe Tribute Remix) Esbe"
+      ],
+      "at": 1798894158,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798897758
   }
 ]
