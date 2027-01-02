@@ -889020,52 +889020,6 @@
     "_v116_fifo_seq": 169746
   },
   {
-    "artist": "Tallest Man On Earth",
-    "title": "Weather Of A Killing Kind",
-    "source": "laut_fm_tallest_man_on_earth",
-    "_v116_fifo_seq": 91867,
-    "_v264_matcher": {
-      "rejections": [
-        {
-          "id": "5ZDhO0qA8CUcVieTWYlcsW",
-          "title": "Weather of a Killing Kind",
-          "artists": [
-            "Yield the Ghost"
-          ],
-          "reason": "primary_artist_score"
-        }
-      ],
-      "strategy": "v325_bounded_learning",
-      "request_kind": "search",
-      "v272_queries": [
-        "Weather Of A Killing Kind Tallest Man",
-        "track:\"Weather Of A Killing Kind\""
-      ],
-      "replay_query": "track:\"Weather Of A Killing Kind\"",
-      "hints": [
-        {
-          "title": "Weather of a Killing Kind",
-          "artists": [
-            "Yield the Ghost"
-          ],
-          "id": "5ZDhO0qA8CUcVieTWYlcsW",
-          "artist_hit": false,
-          "title_hit": true,
-          "playable": true
-        }
-      ],
-      "queries": [
-        "Weather Of A Killing Kind Tallest Man",
-        "track:\"Weather Of A Killing Kind\""
-      ],
-      "at": 1798838945,
-      "reason": "title_found_credit_differs"
-    },
-    "_v270_retry": true,
-    "_v34_search_variant": 2,
-    "_v34_retry_at": 1798860545
-  },
-  {
     "artist": "CONNAN MOCKASIN & DEVONTÉ HYNES",
     "title": "La Fat Fur",
     "source": "dark_edge",
@@ -899363,12 +899317,6 @@
     "_v116_fifo_seq": 171276
   },
   {
-    "artist": "Laura Marling",
-    "title": "Devil's Spoke",
-    "source": "laut_fm_tallest_man_on_earth",
-    "_v116_fifo_seq": 171277
-  },
-  {
     "artist": "Alesandro Corvaglia",
     "title": "Out Of The Gate",
     "source": "laut_fm_stone_prog",
@@ -906725,5 +906673,47 @@
     "title": "Blue",
     "source": "caprice_slowcore",
     "_v116_fifo_seq": 172374
+  },
+  {
+    "artist": "Blueneck",
+    "title": "Counting Out",
+    "source": "caprice_post_rock",
+    "_v116_fifo_seq": 172375
+  },
+  {
+    "artist": "Savage Rose",
+    "title": "Wild Child - 1973",
+    "source": "caprice_psychedelic_rock",
+    "_v116_fifo_seq": 172376
+  },
+  {
+    "artist": "Moonface",
+    "title": "Everyone Is Noah, Everyone Is The Ark",
+    "source": "laut_fm_indieandmore",
+    "_v116_fifo_seq": 172377
+  },
+  {
+    "artist": "Xerxes",
+    "title": "Soldier Field",
+    "source": "caprice_idm_ambient",
+    "_v116_fifo_seq": 172378
+  },
+  {
+    "artist": "40 Winks",
+    "title": "Progress",
+    "source": "caprice_downtempo",
+    "_v116_fifo_seq": 172379
+  },
+  {
+    "artist": "Untoten",
+    "title": "Geht in das Licht!",
+    "source": "caprice_gothic_rock",
+    "_v116_fifo_seq": 172380
+  },
+  {
+    "artist": "Seapony",
+    "title": "Never Be",
+    "source": "caprice_indie_twee",
+    "_v116_fifo_seq": 172381
   }
 ]
