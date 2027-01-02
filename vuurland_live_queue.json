@@ -293362,12 +293362,6 @@
     "_v116_fifo_seq": 75463
   },
   {
-    "artist": "Wintry",
-    "title": "Voices (FFFC Remix)",
-    "source": "caprice_darkwave",
-    "_v116_fifo_seq": 75465
-  },
-  {
     "artist": "The Redneck Manifesto",
     "title": "Soundscapes Over Landscapes",
     "source": "caprice_math_rock",
@@ -896421,5 +896415,104 @@
     "title": "Sparks",
     "source": "caprice_indie_twee",
     "_v116_fifo_seq": 170690
+  },
+  {
+    "artist": "Brookville",
+    "title": "Life In The Shade",
+    "source": "caprice_indie_electronic",
+    "_v116_fifo_seq": 170691
+  },
+  {
+    "artist": "Das Holz",
+    "title": "Verknallt",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 170692
+  },
+  {
+    "artist": "Steve Hauschildt",
+    "title": "Arpeggiare",
+    "source": "soma_deep_space_one",
+    "_v116_fifo_seq": 170693
+  },
+  {
+    "artist": "Wintry",
+    "title": "Voices (FFFC Remix)",
+    "source": "caprice_darkwave",
+    "_v116_fifo_seq": 75465,
+    "_v264_matcher": {
+      "rejections": [
+        {
+          "id": "1dhrGOl9xTbArWlzAFJeJh",
+          "title": "Voices",
+          "artists": [
+            "Neon"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3PkdDGD3Ej1TbbkOdS3NXx",
+          "title": "Virtual Zone",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6Umb6gglUjvJJSe1k41SAl",
+          "title": "Victory",
+          "artists": [
+            "Daan"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "6idUFJt8AeyH5qWEAfffTI",
+          "title": "Control",
+          "artists": [
+            "Junk Project"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "2NEbUPuqQQqOH8wAFQhE8S",
+          "title": "Afflitto - Original 1997 Version",
+          "artists": [
+            "Fiocco"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "3GT6Dm5AwEgsNjOlyxf2DW",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        },
+        {
+          "id": "0E4rdzKGOOVrk0blU7iDHo",
+          "title": "Zillion Heaven",
+          "artists": [
+            "Virtual Zone"
+          ],
+          "reason": "primary_artist_score"
+        }
+      ],
+      "strategy": "specialized",
+      "request_kind": "search",
+      "v272_queries": [
+        "Voices (FFFC Remix) Wintry"
+      ],
+      "replay_query": "Voices (FFFC Remix) Wintry",
+      "hints": [],
+      "queries": [
+        "Voices (FFFC Remix) Wintry"
+      ],
+      "at": 1798848419,
+      "reason": "neither_identity_found"
+    },
+    "_v270_retry": true,
+    "_v34_search_variant": 1,
+    "_v34_retry_at": 1798852019
   }
 ]
